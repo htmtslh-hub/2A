@@ -1,0 +1,44 @@
+{
+  "id": "t378",
+  "slug": "draftline-atelier",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T12:40:25.890Z",
+  "demo": "/demos/draftline-atelier/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "8bde91794ede",
+  "sha256": "8bde91794ede802edac0bff9ce3bd4ce5a6fd4d484a778f5fafefbdf9fa6dd9f",
+  "demoHtmlSha256": "0a9aff2f6797f3e9fa1d03ada2e8d0e6206b05246e2fb4c6928b1f9d2d5b0b86",
+  "demoSha256": "3d146322d5ffa9a0097cde8f853c665b2a29a740b4b9aa5d0d97e902b84ce6d3",
+  "bytes": 494322,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.451,
+      "action": "click",
+      "selector": "#dlNextBtn"
+    },
+    {
+      "seconds": 4.829,
+      "action": "click",
+      "selector": "#dlNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1399
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\draftline-atelier-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\draftline-atelier-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\draftline-atelier-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\draftline-atelier-return.jpg"
+  ]
+}

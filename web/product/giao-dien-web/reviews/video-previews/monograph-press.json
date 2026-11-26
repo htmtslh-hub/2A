@@ -1,0 +1,44 @@
+{
+  "id": "t377",
+  "slug": "monograph-press",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T12:40:06.707Z",
+  "demo": "/demos/monograph-press/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "3913e8a7f940",
+  "sha256": "3913e8a7f94070c87172b18ef09593fe6aaf7f4cc9a80940aa6a703c2c8c4a8c",
+  "demoHtmlSha256": "461d1194cc33fd15b2f38d5e0e9fec3cb4094e6b5a75116190f439d3aaf41fe4",
+  "demoSha256": "7e82ceb42e09d1db573adec1dd4b175ec8299a0566c971b62bc7afc9fc5c357a",
+  "bytes": 449837,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.467,
+      "action": "click",
+      "selector": "#mpNextBtn"
+    },
+    {
+      "seconds": 4.83,
+      "action": "click",
+      "selector": "#mpNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1213
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\monograph-press-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\monograph-press-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\monograph-press-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\monograph-press-return.jpg"
+  ]
+}

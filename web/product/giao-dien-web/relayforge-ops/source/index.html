@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relayforge Ops — Deterministic Workflow Automation Console (Demo)</title>
+  <meta name="description" content="Obsidian and marigold workflow automation showcase featuring a four-stage SVG packet pipeline, live declarative YAML generator, monthly/annual pricing switcher and local YAML export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="rf-header">
+    <div class="rf-bar">
+      <a class="rf-brand" href="#pipeline">
+        <svg class="rf-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect x="3" y="3" width="22" height="22" rx="6" fill="none" stroke="#F0B85A" stroke-width="2"/>
+          <path d="M8 14 H20 M15 9 L20 14 L15 19" fill="none" stroke="#6BE0D4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Relayforge Ops</span>
+      </a>
+
+      <nav class="rf-nav" aria-label="Primary navigation">
+        <ul id="rfNavList" class="rf-nav-list">
+          <li><a href="#pipeline">Pipeline</a></li>
+          <li><a href="#yaml">Live YAML</a></li>
+          <li><a href="#sla">Reliability</a></li>
+          <li><a href="#tiers">Pricing</a></li>
+          <li><a href="#contact">Dispatch</a></li>
+        </ul>
+      </nav>
+
+      <div class="rf-ctrl">
+        <button id="motionToggleBtn" class="rf-btn rf-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button id="rfMenuBtn" class="rf-btn rf-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="rfNavList">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="rf-console">
+    <section id="pipeline" class="rf-hero" aria-labelledby="rfHeroTitle">
+      <div class="rf-hero-intro">
+        <p class="rf-kicker">Deterministic Event Orchestration (Demo)</p>
+        <h1 id="rfHeroTitle">Automate Operational Pipelines Without Black-Box Drift.</h1>
+        <p class="rf-lead">Relayforge Ops validates incoming webhooks, enforces typed schemas and routes deterministic jobs with replayable audit logs.</p>
+        <div class="rf-actions rf-center">
+          <button id="rfNextBtn" class="rf-btn rf-btn-primary" type="button" data-next>Advance workflow stage</button>
+          <a class="rf-btn rf-btn-outline" href="#tiers">Compare plans</a>
+        </div>
+      </div>
+
+      <figure class="rf-bus-card">
+        <div class="rf-bus-head">
+          <span id="rfStageTitle" class="rf-stage-label">Stage 01 · Webhook Ingest</span>
+          <span id="rfStageLatency" class="rf-num">P99: 14 MS · RETRIES: 3</span>
+        </div>
+
+        <svg class="rf-svg" viewBox="0 0 680 260" role="img" aria-label="Four-node deterministic automation pipeline with moving amber packet token" focusable="false">
+          <rect x="0" y="0" width="680" height="260" rx="12" fill="#0E0C12"/>
+          <path d="M 96 122 L 245 122 L 394 122 L 584 122" fill="none" stroke="#342E40" stroke-width="4" stroke-linecap="round"/>
+          <path d="M 96 122 L 584 122" fill="none" stroke="#6BE0D4" stroke-width="2" stroke-dasharray="7 8" class="rf-bus-pulse"/>
+
+          <g>
+            <rect x="48" y="86" width="96" height="72" rx="10" fill="#1C1922" stroke="#F0B85A" stroke-width="2"/>
+            <rect x="197" y="86" width="96" height="72" rx="10" fill="#1C1922" stroke="#6BE0D4" stroke-width="1.8"/>
+            <rect x="346" y="86" width="96" height="72" rx="10" fill="#1C1922" stroke="#6BE0D4" stroke-width="1.8"/>
+            <rect x="536" y="86" width="96" height="72" rx="10" fill="#1C1922" stroke="#6BE0D4" stroke-width="1.8"/>
+          </g>
+
+          <g id="rfTokenNode" transform="translate(96, 122)">
+            <rect x="-56" y="-44" width="112" height="88" rx="14" fill="#F0B85A" fill-opacity="0.16" stroke="#F0B85A" stroke-width="3"/>
+            <circle cx="0" cy="-44" r="6" fill="#6BE0D4"/>
+          </g>
+
+          <text x="96" y="126" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#F4F2ED">01 INGEST</text>
+          <text x="245" y="126" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#F4F2ED">02 SCHEMA</text>
+          <text x="394" y="126" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#F4F2ED">03 ROUTE</text>
+          <text x="584" y="126" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#F4F2ED">04 ARCHIVE</text>
+          <text id="rfSvgFoot" x="340" y="232" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#F0B85A">PIPELINE NODE 01 · HMAC SIGNATURE VERIFIED · P99 14 MS</text>
+        </svg>
+
+        <div class="rf-stage-chips" role="group" aria-label="Select pipeline node">
+          <button class="rf-chip is-active" type="button" data-stage="0" aria-pressed="true">01 Ingest</button>
+          <button class="rf-chip" type="button" data-stage="1" aria-pressed="false">02 Schema</button>
+          <button class="rf-chip" type="button" data-stage="2" aria-pressed="false">03 Route</button>
+          <button class="rf-chip" type="button" data-stage="3" aria-pressed="false">04 Archive</button>
+        </div>
+        <figcaption class="rf-cap">Click any node or press Advance workflow stage to move the execution token and inspect its YAML manifest.</figcaption>
+      </figure>
+    </section>
+
+    <div class="rf-split-ops rf-reveal">
+      <section id="yaml" class="rf-panel" aria-labelledby="rfYamlTitle">
+        <div class="rf-panel-head">
+          <div>
+            <p class="rf-kicker">Declarative Manifest</p>
+            <h2 id="rfYamlTitle">Live Stage Pipeline YAML</h2>
+          </div>
+          <button id="rfDownloadBtn" class="rf-btn rf-btn-primary" type="button">Download .txt YAML</button>
+        </div>
+        <pre id="rfYamlPre" class="rf-pre" tabindex="0"></pre>
+        <p id="rfStatus" class="rf-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="sla" class="rf-panel" aria-labelledby="rfSlaTitle">
+        <p class="rf-kicker">Operational Guarantees</p>
+        <h2 id="rfSlaTitle">Built for Auditable Replay</h2>
+        <div class="rf-acc">
+          <details open>
+            <summary>Idempotent retry keys on every dispatch</summary>
+            <p>Duplicate webhook bursts collapse cleanly using deterministic SHA-256 event keys before downstream queues execute.</p>
+          </details>
+          <details>
+            <summary>Zero-retention payload redaction</summary>
+            <p>Sensitive fields are scrubbed in memory after schema validation so audit logs store only structural hashes.</p>
+          </details>
+          <details>
+            <summary>Static offline template boundaries</summary>
+            <p>This showcase demonstrates pipeline UI, billing switches and local YAML file export without live cloud connectors.</p>
+          </details>
+        </div>
+        <blockquote class="rf-quote">
+          <p>“Moving 18 brittle cron scripts into typed YAML stages cut weekend incident pages to zero.”</p>
+          <footer><cite>Tomasz Kowalski · Principal SRE (Fictional Demo)</cite></footer>
+        </blockquote>
+      </section>
+    </div>
+
+    <section id="tiers" class="rf-panel rf-reveal" aria-labelledby="rfTierTitle">
+      <div class="rf-tier-head">
+        <div>
+          <p class="rf-kicker">Transparent Capacity Tiers (Illustrative)</p>
+          <h2 id="rfTierTitle">Predictable Execution Quotas</h2>
+        </div>
+        <div class="rf-bill-toggle" role="group" aria-label="Select billing cadence">
+          <button class="rf-bill-btn is-active" type="button" data-bill="monthly" aria-pressed="true">Monthly</button>
+          <button class="rf-bill-btn" type="button" data-bill="annual" aria-pressed="false">Annual (-20%)</button>
+        </div>
+      </div>
+
+      <div class="rf-tier-grid">
+        <article class="rf-tier">
+          <p class="rf-tier-tag">STARTER</p>
+          <h3>Core Pipelines</h3>
+          <p class="rf-price rf-num" data-plan="starter">$49 / mo</p>
+          <p class="rf-muted">Up to 250k typed events monthly, 7-day replay archive and 3 concurrent workers.</p>
+        </article>
+        <article class="rf-tier rf-tier-featured">
+          <p class="rf-tier-tag">SCALE · POPULAR</p>
+          <h3>Production Mesh</h3>
+          <p class="rf-price rf-num" data-plan="scale">$189 / mo</p>
+          <p class="rf-muted">Up to 3M events monthly, 30-day immutable audit log, HMAC signing and dead-letter replay.</p>
+        </article>
+        <article class="rf-tier">
+          <p class="rf-tier-tag">DEDICATED</p>
+          <h3>Isolated Cluster</h3>
+          <p class="rf-price rf-num" data-plan="dedicated">$640 / mo</p>
+          <p class="rf-muted">Single-tenant EU/US execution regions, custom retention policies and direct SRE channel.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="rf-cta-band rf-reveal" aria-labelledby="rfContactTitle">
+      <div>
+        <p class="rf-kicker">Engineering Architecture Review</p>
+        <h2 id="rfContactTitle">Ready to Standardise Your Event Bus?</h2>
+        <p class="rf-muted"><output id="rfSummaryOut">Stage 01 Webhook Ingest · Monthly billing · ops@relayforgeops.example.</output></p>
+      </div>
+      <div class="rf-actions">
+        <a class="rf-btn rf-btn-primary" href="mailto:ops@relayforgeops.example?subject=Relayforge%20Pipeline%20Review">Email ops@relayforgeops.example</a>
+        <a class="rf-btn rf-btn-outline" href="#pipeline">Back to pipeline</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rf-footer">
+    <p><strong>Relayforge Ops</strong> — Static automation showcase template (<a href="mailto:ops@relayforgeops.example">ops@relayforgeops.example</a>). Illustrative demo quotas.</p>
+    <a href="#pipeline">Top</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

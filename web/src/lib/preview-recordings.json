@@ -4366,5 +4366,47 @@
     "height": 600,
     "fps": 30,
     "audio": false
+  },
+  "monograph-press": {
+    "status": "recorded",
+    "productVersion": "1.0.0",
+    "revision": "3913e8a7f940",
+    "sha256": "3913e8a7f94070c87172b18ef09593fe6aaf7f4cc9a80940aa6a703c2c8c4a8c",
+    "demoHtmlSha256": "461d1194cc33fd15b2f38d5e0e9fec3cb4094e6b5a75116190f439d3aaf41fe4",
+    "demoSha256": "7e82ceb42e09d1db573adec1dd4b175ec8299a0566c971b62bc7afc9fc5c357a",
+    "bytes": 449837,
+    "duration": 14.966667,
+    "width": 960,
+    "height": 600,
+    "fps": 30,
+    "audio": false
+  },
+  "draftline-atelier": {
+    "status": "recorded",
+    "productVersion": "1.0.0",
+    "revision": "8bde91794ede",
+    "sha256": "8bde91794ede802edac0bff9ce3bd4ce5a6fd4d484a778f5fafefbdf9fa6dd9f",
+    "demoHtmlSha256": "0a9aff2f6797f3e9fa1d03ada2e8d0e6206b05246e2fb4c6928b1f9d2d5b0b86",
+    "demoSha256": "3d146322d5ffa9a0097cde8f853c665b2a29a740b4b9aa5d0d97e902b84ce6d3",
+    "bytes": 494322,
+    "duration": 14.966667,
+    "width": 960,
+    "height": 600,
+    "fps": 30,
+    "audio": false
+  },
+  "relayforge-ops": {
+    "status": "recorded",
+    "productVersion": "1.0.0",
+    "revision": "708e6cf1e3f5",
+    "sha256": "708e6cf1e3f5fbe39cf7ced7bbaa956dc6384b37268666de947c6f0351a57a5d",
+    "demoHtmlSha256": "4f9b1ee6001c99fdc3a990371705b93c4b6796c5a3f54b2ed2dfa28dabd1015d",
+    "demoSha256": "ea023d9657cceaf0b64640f33b6b3e801665a0ce0686474b3d3b0550906e1ddf",
+    "bytes": 423674,
+    "duration": 14.966667,
+    "width": 960,
+    "height": 600,
+    "fps": 30,
+    "audio": false
   }
 }

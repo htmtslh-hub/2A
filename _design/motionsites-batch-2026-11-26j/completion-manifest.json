@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26j",
+  "date": "2026-11-26",
+  "shift": "J",
+  "deployment": {
+    "id": "dpl_9g3VbVxzeeiE6sNVRUgCuMH9ccSA",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": true
+  },
+  "templates": [
+    {
+      "catalogId": "t377",
+      "slug": "monograph-press",
+      "accessTier": "free",
+      "category": "communication",
+      "sourcePromptId": "tech-noir-about",
+      "version": "1.0.0",
+      "zipBytes": 17058,
+      "zipSha256": "02169e520dd9132e9811bd28fd0145a15931639b683c3820114e1cffadc4d32b",
+      "domSimilarityMax": 0.277,
+      "forgeScore": 100,
+      "mp4Bytes": 449837,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "3913e8a7f940",
+      "liveUrl": "https://forgezone.store/?mau=t377"
+    },
+    {
+      "catalogId": "t378",
+      "slug": "draftline-atelier",
+      "accessTier": "premium",
+      "category": "portfolio",
+      "sourcePromptId": "5",
+      "version": "1.0.0",
+      "zipBytes": 17442,
+      "zipSha256": "0105b92ba43fbb7d127ad08437ed53ced5d698519a408f9a6f17cc752c7fff1c",
+      "domSimilarityMax": 0.349,
+      "forgeScore": 100,
+      "mp4Bytes": 494322,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "8bde91794ede",
+      "liveUrl": "https://forgezone.store/?mau=t378"
+    },
+    {
+      "catalogId": "t379",
+      "slug": "relayforge-ops",
+      "accessTier": "premium",
+      "category": "commerce",
+      "sourcePromptId": "10",
+      "version": "1.0.0",
+      "zipBytes": 17250,
+      "zipSha256": "a364949a60da94ef34942ba4a81f6cc659c37b083d9a192f475baee2f30183be",
+      "domSimilarityMax": 0.3267,
+      "forgeScore": 100,
+      "mp4Bytes": 423674,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "708e6cf1e3f5",
+      "liveUrl": "https://forgezone.store/?mau=t379"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 315,
+    "driveSyncedTotal": 316,
+    "membershipChecks": 2482,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t378/t379"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "t379",
+  "slug": "relayforge-ops",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T12:40:44.757Z",
+  "demo": "/demos/relayforge-ops/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "708e6cf1e3f5",
+  "sha256": "708e6cf1e3f5fbe39cf7ced7bbaa956dc6384b37268666de947c6f0351a57a5d",
+  "demoHtmlSha256": "4f9b1ee6001c99fdc3a990371705b93c4b6796c5a3f54b2ed2dfa28dabd1015d",
+  "demoSha256": "ea023d9657cceaf0b64640f33b6b3e801665a0ce0686474b3d3b0550906e1ddf",
+  "bytes": 423674,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.492,
+      "action": "click",
+      "selector": "#rfNextBtn"
+    },
+    {
+      "seconds": 4.851,
+      "action": "click",
+      "selector": "#rfNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1407
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\relayforge-ops-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\relayforge-ops-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\relayforge-ops-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\relayforge-ops-return.jpg"
+  ]
+}

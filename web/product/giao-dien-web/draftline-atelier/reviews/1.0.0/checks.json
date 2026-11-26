@@ -1,0 +1,869 @@
+{
+  "slug": "draftline-atelier",
+  "version": "1.0.0",
+  "date": "2026-11-26T12:36:09.944Z",
+  "os": "win32",
+  "zipBytes": 17442,
+  "sha256": "0105b92ba43fbb7d127ad08437ed53ced5d698519a408f9a6f17cc752c7fff1c",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#main"
+          },
+          {
+            "label": "Draftline Atelier",
+            "href": "#blueprint",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#blueprint"
+          },
+          {
+            "label": "Blueprint",
+            "href": "#blueprint",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#blueprint"
+          },
+          {
+            "label": "Sprints",
+            "href": "#sprints",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#sprints"
+          },
+          {
+            "label": "Scope Lab",
+            "href": "#estimator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#estimator"
+          },
+          {
+            "label": "Case Index",
+            "href": "#engagements",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#engagements"
+          },
+          {
+            "label": "Dispatch",
+            "href": "#dispatch",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#dispatch"
+          },
+          {
+            "label": "Estimate sprint scope",
+            "href": "#estimator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#estimator"
+          },
+          {
+            "label": "Email hello@draftlineatelier.example",
+            "href": "mailto:hello@draftlineatelier.example?subject=Draftline%20Sprint%20Brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@draftlineatelier.example?subject=Draftline%20Sprint%20Brief"
+          },
+          {
+            "label": "hello@draftlineatelier.example",
+            "href": "mailto:hello@draftlineatelier.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@draftlineatelier.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#blueprint",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#blueprint"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              18,
+              69,
+              59
+            ],
+            "ratio": 10.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Draftline Atelier",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 14.87,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-btn dl-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 15.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-kicker",
+            "text": "Independent Product & Systems Studio (De",
+            "colour": "rgb(176, 51, 24)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 6.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-num dl-coord",
+            "text": "SHEET 01 · SCALE 1:10 · VELLUM",
+            "colour": "rgb(73, 87, 84)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 7.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Measured Craft Turning Product Vision In",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 15.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-btn dl-btn-outline",
+            "text": "Estimate sprint scope",
+            "colour": "rgb(18, 69, 59)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 10.43,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-pill is-active",
+            "text": "01 Brand",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              176,
+              51,
+              24
+            ],
+            "ratio": 6.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-kicker",
+            "text": "Four Delivery Phases",
+            "colour": "rgb(176, 51, 24)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 5.69,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Fixed-Scope Sprints With Tangible Artifa",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 14.87,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-demo-note",
+            "text": "Demo only — calculates indicative sprint",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              230,
+              234,
+              227
+            ],
+            "ratio": 13.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Total Window",
+            "colour": "rgb(73, 87, 84)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 6.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-kicker",
+            "text": "Recent Archive (Fictional Demo Clients)",
+            "colour": "rgb(176, 51, 24)",
+            "background": [
+              230,
+              234,
+              227
+            ],
+            "ratio": 5.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Selected Product Engagements",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              230,
+              234,
+              227
+            ],
+            "ratio": 13.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "hello@draftlineatelier.example",
+            "colour": "rgb(18, 69, 59)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Rotate sprint blueprint",
+          "colour": "rgb(176, 51, 24)",
+          "width": "3px",
+          "ratio": 6.07
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#main"
+          },
+          {
+            "label": "Draftline Atelier",
+            "href": "#blueprint",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#blueprint"
+          },
+          {
+            "label": "Blueprint",
+            "href": "#blueprint",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#blueprint"
+          },
+          {
+            "label": "Sprints",
+            "href": "#sprints",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#sprints"
+          },
+          {
+            "label": "Scope Lab",
+            "href": "#estimator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#estimator"
+          },
+          {
+            "label": "Case Index",
+            "href": "#engagements",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#engagements"
+          },
+          {
+            "label": "Dispatch",
+            "href": "#dispatch",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#dispatch"
+          },
+          {
+            "label": "Estimate sprint scope",
+            "href": "#estimator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#estimator"
+          },
+          {
+            "label": "Email hello@draftlineatelier.example",
+            "href": "mailto:hello@draftlineatelier.example?subject=Draftline%20Sprint%20Brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@draftlineatelier.example?subject=Draftline%20Sprint%20Brief"
+          },
+          {
+            "label": "hello@draftlineatelier.example",
+            "href": "mailto:hello@draftlineatelier.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@draftlineatelier.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#blueprint",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/draftline-atelier/index.html#blueprint"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              18,
+              69,
+              59
+            ],
+            "ratio": 10.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Draftline Atelier",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 14.87,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-btn dl-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 15.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-kicker",
+            "text": "Independent Product & Systems Studio (De",
+            "colour": "rgb(176, 51, 24)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 6.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-num dl-coord",
+            "text": "SHEET 01 · SCALE 1:10 · VELLUM",
+            "colour": "rgb(73, 87, 84)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 7.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Measured Craft Turning Product Vision In",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 15.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-btn dl-btn-outline",
+            "text": "Estimate sprint scope",
+            "colour": "rgb(18, 69, 59)",
+            "background": [
+              250,
+              251,
+              249
+            ],
+            "ratio": 10.43,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-pill is-active",
+            "text": "01 Brand",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              176,
+              51,
+              24
+            ],
+            "ratio": 6.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-kicker",
+            "text": "Four Delivery Phases",
+            "colour": "rgb(176, 51, 24)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 5.69,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Fixed-Scope Sprints With Tangible Artifa",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 14.87,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-demo-note",
+            "text": "Demo only — calculates indicative sprint",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              230,
+              234,
+              227
+            ],
+            "ratio": 13.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Total Window",
+            "colour": "rgb(73, 87, 84)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 6.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "dl-kicker",
+            "text": "Recent Archive (Fictional Demo Clients)",
+            "colour": "rgb(176, 51, 24)",
+            "background": [
+              230,
+              234,
+              227
+            ],
+            "ratio": 5.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Selected Product Engagements",
+            "colour": "rgb(24, 33, 31)",
+            "background": [
+              230,
+              234,
+              227
+            ],
+            "ratio": 13.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "hello@draftlineatelier.example",
+            "colour": "rgb(18, 69, 59)",
+            "background": [
+              242,
+              244,
+              240
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Rotate sprint blueprint",
+          "colour": "rgb(176, 51, 24)",
+          "width": "3px",
+          "ratio": 6.07
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "draftline-atelier/assets/css/style.css",
+    "draftline-atelier/assets/js/main.js",
+    "draftline-atelier/CUSTOMISE.md",
+    "draftline-atelier/index.html",
+    "draftline-atelier/LICENCE.txt",
+    "draftline-atelier/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monograph Press — Calm Software Charter &amp; Manifesto (Demo)</title>
+  <meta name="description" content="Editorial newsprint manifesto template featuring a brass letterpress carriage SVG, four interactive charter clauses, legacy-vs-calm table and local TXT charter pledge export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="mp-header">
+    <a class="mp-brand" href="#charter">
+      <svg class="mp-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+        <rect x="3" y="4" width="22" height="20" rx="3" fill="#16335B"/>
+        <line x1="8" y1="10" x2="20" y2="10" stroke="#F5F2EB" stroke-width="2.2"/>
+        <line x1="8" y1="15" x2="17" y2="15" stroke="#F5F2EB" stroke-width="2.2"/>
+        <circle cx="19" cy="19" r="2.5" fill="#D97236"/>
+      </svg>
+      <span>Monograph Press</span>
+    </a>
+
+    <nav class="mp-nav" aria-label="Primary navigation">
+      <ul id="mpNavList" class="mp-nav-list">
+        <li><a href="#charter">Charter</a></li>
+        <li><a href="#clauses">Clauses</a></li>
+        <li><a href="#contrast">Comparison</a></li>
+        <li><a href="#pledge">Colophon</a></li>
+      </ul>
+    </nav>
+
+    <div class="mp-ctrl">
+      <button id="motionToggleBtn" class="mp-btn mp-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button id="mpMenuBtn" class="mp-btn mp-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="mpNavList">Menu</button>
+    </div>
+  </header>
+
+  <main id="main" class="mp-sheet">
+    <article class="mp-broadsheet">
+      <section id="charter" class="mp-masthead" aria-labelledby="mpHeroTitle">
+        <p class="mp-kicker">Edition 04 · Calm Engineering Broadsheet (Demo)</p>
+        <h1 id="mpHeroTitle">Software Should Serve Your Craft, Never Interrupt It.</h1>
+        <p class="mp-lead">We built Monograph Press around quiet, predictable tools that stay legible offline, respect attention, and leave zero operational noise behind.</p>
+
+        <div class="mp-actions">
+          <button id="mpNextBtn" class="mp-btn mp-btn-primary" type="button" data-next>Advance charter clause</button>
+          <a class="mp-btn mp-btn-outline" href="#pledge">Download charter (.txt)</a>
+        </div>
+
+        <figure class="mp-press-frame">
+          <div class="mp-frame-head">
+            <span id="mpClauseTitle" class="mp-clause-name">Clause I · Quiet Defaults</span>
+            <span id="mpClauseIndex" class="mp-num">CLAUSE 01 / 04</span>
+          </div>
+
+          <svg class="mp-svg" viewBox="0 0 640 280" role="img" aria-label="Letterpress proof rail with gliding brass vernier type carriage across four charter clauses" focusable="false">
+            <rect x="0" y="0" width="640" height="280" rx="12" fill="#EAE4D7"/>
+            <rect x="28" y="32" width="584" height="196" rx="8" fill="#FAF8F2" stroke="#C9BFA9" stroke-width="2"/>
+            <line x1="64" y1="126" x2="576" y2="126" stroke="#16335B" stroke-width="3"/>
+            <line x1="64" y1="138" x2="576" y2="138" stroke="#C9BFA9" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+            <rect x="92" y="72" width="96" height="44" rx="6" fill="#E8E1D3" stroke="#16335B" stroke-width="1.5"/>
+            <rect x="216" y="72" width="96" height="44" rx="6" fill="#E8E1D3" stroke="#16335B" stroke-width="1.5"/>
+            <rect x="340" y="72" width="96" height="44" rx="6" fill="#E8E1D3" stroke="#16335B" stroke-width="1.5"/>
+            <rect x="464" y="72" width="96" height="44" rx="6" fill="#E8E1D3" stroke="#16335B" stroke-width="1.5"/>
+
+            <g id="mpTypeCarriage" transform="translate(140, 126)">
+              <rect x="-52" y="-60" width="104" height="72" rx="8" fill="#9B3D12" fill-opacity="0.14" stroke="#9B3D12" stroke-width="2.5"/>
+              <polygon points="0,12 -10,28 10,28" fill="#9B3D12"/>
+              <circle cx="0" cy="0" r="6" fill="#16335B"/>
+            </g>
+
+            <text x="140" y="99" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#16335B">I · QUIET</text>
+            <text x="264" y="99" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#16335B">II · CLEAR</text>
+            <text x="388" y="99" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#16335B">III · LOCAL</text>
+            <text x="512" y="99" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#16335B">IV · DURABLE</text>
+            <text id="mpSvgStatus" x="320" y="204" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#9B3D12">PROOF I · QUIET DEFAULTS · ZERO UNSOLICITED POPUPS</text>
+          </svg>
+
+          <div class="mp-clause-tabs" role="group" aria-label="Select charter clause">
+            <button class="mp-tab is-active" type="button" data-clause="0" aria-pressed="true">I · Quiet</button>
+            <button class="mp-tab" type="button" data-clause="1" aria-pressed="false">II · Clear</button>
+            <button class="mp-tab" type="button" data-clause="2" aria-pressed="false">III · Local</button>
+            <button class="mp-tab" type="button" data-clause="3" aria-pressed="false">IV · Durable</button>
+          </div>
+          <figcaption class="mp-cap">Advance clauses to glide the brass proof carriage and inspect each principle below.</figcaption>
+        </figure>
+      </section>
+
+      <section id="clauses" class="mp-panel mp-reveal" aria-labelledby="mpActiveHeading">
+        <div class="mp-prog-head">
+          <p class="mp-kicker">Active Charter Reading</p>
+          <span id="mpReadPct" class="mp-num">25%</span>
+        </div>
+        <progress id="mpProgress" max="4" value="1">1 of 4</progress>
+        <h2 id="mpActiveHeading">Clause I — Quiet Defaults</h2>
+        <p id="mpActiveBody" class="mp-essay">Every screen opens ready for work: zero notification badges demanding attention, zero modal overlays blocking reading, and honest labels on every control.</p>
+        <p id="mpActiveRule" class="mp-rule-pill">Design benchmark: Zero unsolicited modals on initial load.</p>
+      </section>
+
+      <section id="contrast" class="mp-panel mp-reveal" aria-labelledby="mpCompareHeading">
+        <p class="mp-kicker">Operational Contrast</p>
+        <h2 id="mpCompareHeading">Noisy SaaS Habits vs. Monograph Practice</h2>
+        <div class="mp-table-wrap">
+          <table class="mp-table">
+            <thead>
+              <tr>
+                <th scope="col">Dimension</th>
+                <th scope="col">Conventional Chaos</th>
+                <th scope="col">Monograph Standard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Initial Load</td><td>Auto-playing chat drawers &amp; banners</td><td>Quiet full-text document immediately readable</td></tr>
+              <tr><td>Data Ownership</td><td>Proprietary locked workspace exports</td><td>Plain-text UTF-8 files downloadable locally</td></tr>
+              <tr><td>Dependencies</td><td>Heavy remote tracker bundles</td><td>Zero external requests; opens over file://</td></tr>
+              <tr><td>Motion Ethics</td><td>Endless pulsing alerts</td><td>Finite transitions with explicit pause switch</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="pledge" class="mp-panel mp-reveal" aria-labelledby="mpPledgeTitle">
+        <p class="mp-kicker">Signed Colophon &amp; Offline Copy</p>
+        <h2 id="mpPledgeTitle">Archive the Four-Clause Charter (.txt)</h2>
+        <blockquote class="mp-quote">
+          <p>“We measure software maturity not by the volume of prompts it sends, but by how many uninterrupted hours it returns to the people using it.”</p>
+          <footer><cite>Soren Lind &amp; Editorial Board · Monograph Press (Fictional Demo)</cite></footer>
+        </blockquote>
+        <div class="mp-actions">
+          <button id="mpDownloadBtn" class="mp-btn mp-btn-primary" type="button">Download Charter (.txt)</button>
+          <a class="mp-btn mp-btn-outline" href="mailto:press@monographpress.example?subject=Monograph%20Charter%20Note">Email press@monographpress.example</a>
+        </div>
+        <p id="mpStatus" class="mp-status" role="status" aria-live="polite"></p>
+      </section>
+    </article>
+
+    <aside class="mp-sidebar" aria-label="Edition metadata and pillars">
+      <section class="mp-side-box">
+        <p class="mp-kicker">Edition Imprint</p>
+        <h2>Publication Specs</h2>
+        <dl class="mp-dl">
+          <div><dt>Issue</dt><dd class="mp-num">Vol. 04 · 2026</dd></div>
+          <div><dt>Runtime</dt><dd>100% Static</dd></div>
+          <div><dt>Trackers</dt><dd class="mp-num">0 scripts</dd></div>
+          <div><dt>Format</dt><dd>Offline UTF-8</dd></div>
+        </dl>
+      </section>
+
+      <article class="mp-side-box">
+        <p class="mp-kicker">Custody Guarantee</p>
+        <h3>Readable Ten Years Ahead</h3>
+        <p class="mp-muted">Standard semantic HTML and readable stylesheets keep your studio manifesto archive intact without framework rebuilds.</p>
+      </article>
+    </aside>
+  </main>
+
+  <footer class="mp-footer">
+    <p><strong>Monograph Press</strong> — Static editorial manifesto template (<a href="mailto:press@monographpress.example">press@monographpress.example</a>). Works offline.</p>
+    <a href="#charter">Return to masthead</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

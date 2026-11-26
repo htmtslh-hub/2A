@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Draftline Atelier — Product Design &amp; Engineering Sprints (Demo)</title>
+  <meta name="description" content="Daylight drafting-vellum digital studio template featuring a pivoting protractor blueprint SVG, four agency sprint cards, interactive local scope estimator and JSON brief export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="dl-header">
+    <a class="dl-brand" href="#blueprint">
+      <svg class="dl-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+        <path d="M4 22 L14 5 L24 22 Z" fill="none" stroke="#12453B" stroke-width="2.2"/>
+        <circle cx="14" cy="17" r="3" fill="#B03318"/>
+      </svg>
+      <span>Draftline Atelier</span>
+    </a>
+
+    <nav class="dl-nav" aria-label="Primary navigation">
+      <ul id="dlNavList" class="dl-nav-list">
+        <li><a href="#blueprint">Blueprint</a></li>
+        <li><a href="#sprints">Sprints</a></li>
+        <li><a href="#estimator">Scope Lab</a></li>
+        <li><a href="#engagements">Case Index</a></li>
+        <li><a href="#dispatch">Dispatch</a></li>
+      </ul>
+    </nav>
+
+    <div class="dl-ctrl">
+      <button id="motionToggleBtn" class="dl-btn dl-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button id="dlMenuBtn" class="dl-btn dl-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="dlNavList">Menu</button>
+    </div>
+  </header>
+
+  <main id="main" class="dl-board">
+    <section id="blueprint" class="dl-stage-band" aria-labelledby="dlHeroTitle">
+      <div class="dl-meta-strip">
+        <p class="dl-kicker">Independent Product &amp; Systems Studio (Demo)</p>
+        <p class="dl-num dl-coord">SHEET 01 · SCALE 1:10 · VELLUM</p>
+      </div>
+
+      <div class="dl-stage-grid">
+        <figure class="dl-draft-fig">
+          <svg class="dl-svg" viewBox="0 0 600 320" role="img" aria-label="Architectural drafting protractor with rotating vernier arm across four agency sprint arcs" focusable="false">
+            <rect x="0" y="0" width="600" height="320" rx="12" fill="#E6EAE3"/>
+            <g stroke="#CBD3C6" stroke-width="1">
+              <line x1="0" y1="80" x2="600" y2="80"/><line x1="0" y1="160" x2="600" y2="160"/><line x1="0" y1="240" x2="600" y2="240"/>
+              <line x1="150" y1="0" x2="150" y2="320"/><line x1="300" y1="0" x2="300" y2="320"/><line x1="450" y1="0" x2="450" y2="320"/>
+            </g>
+
+            <path d="M 100 250 A 200 200 0 0 1 500 250" fill="none" stroke="#12453B" stroke-width="2.5"/>
+            <path d="M 155 250 A 145 145 0 0 1 445 250" fill="none" stroke="#12453B" stroke-width="1.2" stroke-dasharray="5 5"/>
+            <line x1="80" y1="250" x2="520" y2="250" stroke="#18211F" stroke-width="2"/>
+
+            <circle cx="136" cy="148" r="6" fill="#12453B"/>
+            <circle cx="235" cy="64" r="6" fill="#12453B"/>
+            <circle cx="365" cy="64" r="6" fill="#12453B"/>
+            <circle cx="464" cy="148" r="6" fill="#12453B"/>
+
+            <g id="dlCompassArm" transform="translate(300, 250) rotate(-60)">
+              <line x1="0" y1="0" x2="0" y2="-198" stroke="#B03318" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="0" cy="-198" r="10" fill="#B03318" fill-opacity="0.22" stroke="#B03318" stroke-width="2.5"/>
+              <circle cx="0" cy="0" r="11" fill="#12453B" stroke="#F2F4F0" stroke-width="2.5"/>
+            </g>
+
+            <text x="112" y="130" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#18211F">01 BRAND</text>
+            <text x="235" y="46" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#18211F">02 TOKENS</text>
+            <text x="365" y="46" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#18211F">03 MOTION</text>
+            <text x="488" y="130" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#18211F">04 LAUNCH</text>
+            <text id="dlSvgReadout" x="300" y="294" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#12453B">SPRINT 01 · BRAND SYSTEMS · ARC -60° · 2 WEEKS</text>
+          </svg>
+          <figcaption class="dl-cap">Rotate the drafting arm to inspect each phase of our four-sprint delivery model.</figcaption>
+        </figure>
+
+        <div class="dl-hero-right">
+          <h1 id="dlHeroTitle">Measured Craft Turning Product Vision Into Shipped Code.</h1>
+          <p class="dl-lead">Draftline Atelier partners with engineering-led teams to deliver verifiable design systems, responsive frontends, and documented handoffs without agency bloat.</p>
+          <div class="dl-btn-row">
+            <button id="dlNextBtn" class="dl-btn dl-btn-primary" type="button" data-next>Rotate sprint blueprint</button>
+            <a class="dl-btn dl-btn-outline" href="#estimator">Estimate sprint scope</a>
+          </div>
+          <div class="dl-sprint-pills" role="group" aria-label="Select agency sprint">
+            <button class="dl-pill is-active" type="button" data-sprint="0" aria-pressed="true">01 Brand</button>
+            <button class="dl-pill" type="button" data-sprint="1" aria-pressed="false">02 Tokens</button>
+            <button class="dl-pill" type="button" data-sprint="2" aria-pressed="false">03 Motion</button>
+            <button class="dl-pill" type="button" data-sprint="3" aria-pressed="false">04 Launch</button>
+          </div>
+          <p id="dlSprintNote" class="dl-active-note">Active phase: 01 Brand Systems — visual direction, type scale and surface contrast checks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sprints" class="dl-reveal" aria-labelledby="dlSprintsTitle">
+      <p class="dl-kicker">Four Delivery Phases</p>
+      <h2 id="dlSprintsTitle">Fixed-Scope Sprints With Tangible Artifacts</h2>
+      <ul class="dl-quad">
+        <li>
+          <article class="dl-sprint-card is-active" data-scard="0">
+            <p class="dl-idx">PHASE 01 · 2 WEEKS</p>
+            <h3>Brand &amp; Visual Architecture</h3>
+            <p>Typography hierarchy, colour contrast tokens and editorial grid templates built directly in browser code.</p>
+          </article>
+        </li>
+        <li>
+          <article class="dl-sprint-card" data-scard="1">
+            <p class="dl-idx">PHASE 02 · 2 WEEKS</p>
+            <h3>Design Token Engineering</h3>
+            <p>Three-layer CSS variable architecture, accessible focus rings and component specs ready for product repos.</p>
+          </article>
+        </li>
+        <li>
+          <article class="dl-sprint-card" data-scard="2">
+            <p class="dl-idx">PHASE 03 · 1 WEEK</p>
+            <h3>Choreographed Prototypes</h3>
+            <p>Finite requestAnimationFrame interactions, scroll transitions and pause controls tested at 60 fps.</p>
+          </article>
+        </li>
+        <li>
+          <article class="dl-sprint-card" data-scard="3">
+            <p class="dl-idx">PHASE 04 · 1 WEEK</p>
+            <h3>Production QA &amp; Launch</h3>
+            <p>Cross-browser layout audits across desktop and mobile viewports plus clean handoff documentation.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="estimator" class="dl-panel dl-reveal" aria-labelledby="dlEstTitle">
+      <p class="dl-kicker">Interactive Scope Calculator</p>
+      <h2 id="dlEstTitle">Configure Sprint Duration &amp; Deliverables</h2>
+
+      <form id="dlScopeForm" class="dl-form" novalidate>
+        <p class="dl-demo-note">Demo only — calculates indicative sprint duration and placeholder budget locally in your browser; nothing is submitted.</p>
+
+        <div class="dl-form-grid">
+          <fieldset class="dl-fieldset">
+            <legend>Engagement cadence</legend>
+            <label class="dl-choice"><input type="radio" name="cadence" value="2" checked><span>Compact Sprint (2 weeks)</span></label>
+            <label class="dl-choice"><input type="radio" name="cadence" value="4"><span>Core System (4 weeks)</span></label>
+            <label class="dl-choice"><input type="radio" name="cadence" value="6"><span>Full Flagship (6 weeks)</span></label>
+          </fieldset>
+
+          <fieldset class="dl-fieldset">
+            <legend>Optional modules</legend>
+            <label class="dl-choice"><input type="checkbox" id="dlOptTokens" checked><span>CSS Token Audit (+1 wk)</span></label>
+            <label class="dl-choice"><input type="checkbox" id="dlOptMotion"><span>Custom SVG Motion (+1 wk)</span></label>
+            <label class="dl-choice"><input type="checkbox" id="dlOptDocs"><span>Playbook &amp; Handoff (+0.5 wk)</span></label>
+          </fieldset>
+        </div>
+
+        <div class="dl-est-out">
+          <div class="dl-kpi"><span>Total Window</span><output id="dlWeeksOut" class="dl-num">3.0 weeks</output></div>
+          <div class="dl-kpi"><span>Indicative Fee</span><output id="dlFeeOut" class="dl-num">$9,600</output></div>
+          <div class="dl-kpi">
+            <label for="dlCapMeter">Quarter slot load</label>
+            <meter id="dlCapMeter" min="0" max="100" low="40" high="80" optimum="60" value="48">48%</meter>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section id="engagements" class="dl-panel dl-panel-tint dl-reveal" aria-labelledby="dlCaseTitle">
+      <p class="dl-kicker">Recent Archive (Fictional Demo Clients)</p>
+      <h2 id="dlCaseTitle">Selected Product Engagements</h2>
+      <dl class="dl-case-dl">
+        <div><dt>Northstar Telemetry</dt><dd>Unified 42 dashboard tables and keyboard shortcuts into one zero-dependency CSS token layer in 4 weeks.</dd></div>
+        <div><dt>Kestrel Hardware</dt><dd>Designed launch site and interactive cross-section product viewer with sub-20 KiB static bundle.</dd></div>
+        <div><dt>Bramwell Ledger</dt><dd>Rebuilt marketing architecture and WCAG AA contrast palette across 12 landing templates.</dd></div>
+      </dl>
+    </section>
+
+    <section id="dispatch" class="dl-panel dl-reveal" aria-labelledby="dlDispatchTitle">
+      <div class="dl-dispatch-row">
+        <div>
+          <p class="dl-kicker">Local Scope Handoff (No Server)</p>
+          <h2 id="dlDispatchTitle">Export Your Sprint Brief (.json)</h2>
+          <p class="dl-muted"><output id="dlBriefSummary">Sprint 01 Brand Systems · 3.0 weeks · $9,600 demo estimate · hello@draftlineatelier.example.</output></p>
+        </div>
+        <div class="dl-btn-row">
+          <button id="dlDownloadBtn" class="dl-btn dl-btn-primary" type="button">Download Brief (.json)</button>
+          <a class="dl-btn dl-btn-outline" href="mailto:hello@draftlineatelier.example?subject=Draftline%20Sprint%20Brief">Email hello@draftlineatelier.example</a>
+        </div>
+      </div>
+      <p id="dlStatus" class="dl-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="dl-footer">
+    <p><strong>Draftline Atelier</strong> — Static agency showcase template (<a href="mailto:hello@draftlineatelier.example">hello@draftlineatelier.example</a>). Illustrative sprint figures.</p>
+    <a href="#blueprint">Back to top</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

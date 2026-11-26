@@ -46,6 +46,112 @@ export interface RealTemplate {
 }
 
 export const REAL_TEMPLATES: Record<string, RealTemplate> = {
+  t377: {
+    "slug": "monograph-press",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Monograph Press: Calm Charter",
+        "desc": "Bản tuyên ngôn phần mềm biên tập tông giấy báo ấm, xanh Phổ và nâu gỉ với thanh trượt máy in chữ đồng SVG chạy finite RAF qua 4 điều khoản hiến chương, thanh tiến độ đọc, bảng so sánh vận hành và xuất bản hiến chương TXT cục bộ.",
+        "tags": [
+          "Tuyên ngôn biên tập",
+          "Máy in chữ SVG",
+          "Xuất hiến chương TXT"
+        ]
+      },
+      "en": {
+        "name": "Monograph Press: Calm Charter",
+        "desc": "A warm newsprint, deep Prussian cobalt and rust ochre editorial manifesto featuring a brass letterpress carriage SVG gliding via finite RAF across four charter clauses, live progress meter, operational comparison table and offline TXT charter export.",
+        "tags": [
+          "Editorial manifesto",
+          "Letterpress rail SVG",
+          "TXT charter export"
+        ]
+      },
+      "zh": {
+        "name": "Monograph Press：冷静软件宣言",
+        "desc": "暖新闻纸、普鲁士蓝与铁锈赭配色编辑风软件宣言页，内置四条款黄铜活字滑架矢量平移动画、阅读进度条、传统与冷静架构对比表及本地 TXT 宣言书导出。",
+        "tags": [
+          "编辑风宣言",
+          "活字滑架矢量",
+          "TXT 宣言导出"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t378: {
+    "slug": "draftline-atelier",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Draftline Atelier: Sprint Studio",
+        "desc": "Trang giới thiệu studio thiết kế & kỹ thuật sản phẩm tông giấy vẽ sáng, xanh thông và đỏ son với thước đo góc bản vẽ SVG xoay finite RAF qua 4 giai đoạn sprint, bộ ước tính phạm vi & ngân sách cục bộ (Demo only) và xuất brief JSON.",
+        "tags": [
+          "Studio thiết kế sprint",
+          "Thước đo bản vẽ SVG",
+          "Ước tính phạm vi JSON"
+        ]
+      },
+      "en": {
+        "name": "Draftline Atelier: Sprint Studio",
+        "desc": "A daylight drafting vellum, deep spruce pine and signal vermilion product studio showcase featuring a pivoting protractor blueprint SVG across four delivery sprints, local scope and fee calculator (Demo only), client index and JSON brief export.",
+        "tags": [
+          "Design sprint studio",
+          "Protractor blueprint SVG",
+          "Scope calculator"
+        ]
+      },
+      "zh": {
+        "name": "Draftline Atelier：设计冲刺工作室",
+        "desc": "绘图硫酸纸、深云杉绿与信号朱红配色数字产品工作室展示页，内置四阶段旋转量角器蓝图矢量动画、本地冲刺周期与预算估算器、客户案例索引及 JSON 需求导出。",
+        "tags": [
+          "产品设计工作室",
+          "蓝图量角器矢量",
+          "周期估算器"
+        ]
+      }
+    }
+  },
+  t379: {
+    "slug": "relayforge-ops",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Relayforge Ops: Pipeline Console",
+        "desc": "Bảng điều khiển tự động hoá luồng sự kiện tông đêm obsidian, vàng cúc và xanh ngọc với sơ đồ 4 nút xử lý SVG chạy finite RAF, khung YAML khai báo tự cập nhật theo từng nút, bảng giá 3 gói chuyển Tháng/Năm (-20%) và tải file YAML cục bộ.",
+        "tags": [
+          "Tự động hoá sự kiện",
+          "Đường ống 4 nút SVG",
+          "Xem YAML & đổi giá"
+        ]
+      },
+      "en": {
+        "name": "Relayforge Ops: Pipeline Console",
+        "desc": "An obsidian mahogany, warm marigold and electric cyan workflow orchestration showcase featuring a four-node SVG packet pipeline driven by finite RAF, live declarative YAML viewer, reliability FAQ, Monthly/Annual pricing switcher and local YAML export.",
+        "tags": [
+          "Workflow automation",
+          "Packet pipeline SVG",
+          "Live YAML & pricing"
+        ]
+      },
+      "zh": {
+        "name": "Relayforge Ops：确定性自动化控制台",
+        "desc": "黑曜石暗夜、金盏琥珀与电光青配色工作流自动化展示页，内置四节点事件总线令牌矢量动画、实时联动声明式 YAML 预览、可靠性说明、月付/年付切换定价及本地 YAML 导出。",
+        "tags": [
+          "工作流自动化",
+          "四节点总线矢量",
+          "YAML 与定价切换"
+        ]
+      }
+    }
+  },
   t374: {
     "slug": "sunwell-foundry",
     "cat": "portfolio",

@@ -1,0 +1,795 @@
+{
+  "slug": "monograph-press",
+  "version": "1.0.0",
+  "date": "2026-11-26T12:35:00.947Z",
+  "os": "win32",
+  "zipBytes": 17058,
+  "sha256": "02169e520dd9132e9811bd28fd0145a15931639b683c3820114e1cffadc4d32b",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#main"
+          },
+          {
+            "label": "Monograph Press",
+            "href": "#charter",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#charter"
+          },
+          {
+            "label": "Charter",
+            "href": "#charter",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#charter"
+          },
+          {
+            "label": "Clauses",
+            "href": "#clauses",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#clauses"
+          },
+          {
+            "label": "Comparison",
+            "href": "#contrast",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#contrast"
+          },
+          {
+            "label": "Colophon",
+            "href": "#pledge",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#pledge"
+          },
+          {
+            "label": "Download charter (.txt)",
+            "href": "#pledge",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#pledge"
+          },
+          {
+            "label": "Email press@monographpress.example",
+            "href": "mailto:press@monographpress.example?subject=Monograph%20Charter%20Note",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:press@monographpress.example?subject=Monograph%20Charter%20Note"
+          },
+          {
+            "label": "press@monographpress.example",
+            "href": "mailto:press@monographpress.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:press@monographpress.example"
+          },
+          {
+            "label": "Return to masthead",
+            "href": "#charter",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#charter"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              22,
+              51,
+              91
+            ],
+            "ratio": 12.66,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Monograph Press",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 15.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-btn mp-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-kicker",
+            "text": "Edition 04 · Calm Engineering Broadsheet",
+            "colour": "rgb(155, 61, 18)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 6.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Software Should Serve Your Craft, Never ",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 15.3,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-lead",
+            "text": "We built Monograph Press around quiet, p",
+            "colour": "rgb(76, 85, 97)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 6.76,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-btn mp-btn-outline",
+            "text": "Download charter (.txt)",
+            "colour": "rgb(22, 51, 91)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 12.23,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-clause-name",
+            "text": "Clause I · Quiet Defaults",
+            "colour": "rgb(155, 61, 18)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 6.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-cap",
+            "text": "Advance clauses to glide the brass proof",
+            "colour": "rgb(76, 85, 97)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 7.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Clause I — Quiet Defaults",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-rule-pill",
+            "text": "Design benchmark: Zero unsolicited modal",
+            "colour": "rgb(22, 51, 91)",
+            "background": [
+              234,
+              228,
+              215
+            ],
+            "ratio": 9.99,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“We measure software maturity not by the",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              234,
+              228,
+              215
+            ],
+            "ratio": 13.5,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "press@monographpress.example",
+            "colour": "rgb(22, 51, 91)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 11.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Advance charter clause",
+          "colour": "rgb(155, 61, 18)",
+          "width": "3px",
+          "ratio": 6.12
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#main"
+          },
+          {
+            "label": "Monograph Press",
+            "href": "#charter",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#charter"
+          },
+          {
+            "label": "Charter",
+            "href": "#charter",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#charter"
+          },
+          {
+            "label": "Clauses",
+            "href": "#clauses",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#clauses"
+          },
+          {
+            "label": "Comparison",
+            "href": "#contrast",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#contrast"
+          },
+          {
+            "label": "Colophon",
+            "href": "#pledge",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#pledge"
+          },
+          {
+            "label": "Download charter (.txt)",
+            "href": "#pledge",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#pledge"
+          },
+          {
+            "label": "Email press@monographpress.example",
+            "href": "mailto:press@monographpress.example?subject=Monograph%20Charter%20Note",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:press@monographpress.example?subject=Monograph%20Charter%20Note"
+          },
+          {
+            "label": "press@monographpress.example",
+            "href": "mailto:press@monographpress.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:press@monographpress.example"
+          },
+          {
+            "label": "Return to masthead",
+            "href": "#charter",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/monograph-press/index.html#charter"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              22,
+              51,
+              91
+            ],
+            "ratio": 12.66,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Monograph Press",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 15.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-btn mp-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-kicker",
+            "text": "Edition 04 · Calm Engineering Broadsheet",
+            "colour": "rgb(155, 61, 18)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 6.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Software Should Serve Your Craft, Never ",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 15.3,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-lead",
+            "text": "We built Monograph Press around quiet, p",
+            "colour": "rgb(76, 85, 97)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 6.76,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-btn mp-btn-outline",
+            "text": "Download charter (.txt)",
+            "colour": "rgb(22, 51, 91)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 12.23,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-clause-name",
+            "text": "Clause I · Quiet Defaults",
+            "colour": "rgb(155, 61, 18)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 6.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-cap",
+            "text": "Advance clauses to glide the brass proof",
+            "colour": "rgb(76, 85, 97)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 7.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Clause I — Quiet Defaults",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mp-rule-pill",
+            "text": "Design benchmark: Zero unsolicited modal",
+            "colour": "rgb(22, 51, 91)",
+            "background": [
+              234,
+              228,
+              215
+            ],
+            "ratio": 9.99,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“We measure software maturity not by the",
+            "colour": "rgb(24, 28, 34)",
+            "background": [
+              234,
+              228,
+              215
+            ],
+            "ratio": 13.5,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "press@monographpress.example",
+            "colour": "rgb(22, 51, 91)",
+            "background": [
+              245,
+              242,
+              235
+            ],
+            "ratio": 11.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Advance charter clause",
+          "colour": "rgb(155, 61, 18)",
+          "width": "3px",
+          "ratio": 6.12
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "monograph-press/assets/css/style.css",
+    "monograph-press/assets/js/main.js",
+    "monograph-press/CUSTOMISE.md",
+    "monograph-press/index.html",
+    "monograph-press/LICENCE.txt",
+    "monograph-press/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

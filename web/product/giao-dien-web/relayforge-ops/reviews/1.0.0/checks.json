@@ -1,0 +1,917 @@
+{
+  "slug": "relayforge-ops",
+  "version": "1.0.0",
+  "date": "2026-11-26T12:37:21.077Z",
+  "os": "win32",
+  "zipBytes": 17250,
+  "sha256": "a364949a60da94ef34942ba4a81f6cc659c37b083d9a192f475baee2f30183be",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#main"
+          },
+          {
+            "label": "Relayforge Ops",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          },
+          {
+            "label": "Pipeline",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          },
+          {
+            "label": "Live YAML",
+            "href": "#yaml",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#yaml"
+          },
+          {
+            "label": "Reliability",
+            "href": "#sla",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#sla"
+          },
+          {
+            "label": "Pricing",
+            "href": "#tiers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#tiers"
+          },
+          {
+            "label": "Dispatch",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#contact"
+          },
+          {
+            "label": "Compare plans",
+            "href": "#tiers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#tiers"
+          },
+          {
+            "label": "Email ops@relayforgeops.example",
+            "href": "mailto:ops@relayforgeops.example?subject=Relayforge%20Pipeline%20Review",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@relayforgeops.example?subject=Relayforge%20Pipeline%20Review"
+          },
+          {
+            "label": "Back to pipeline",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          },
+          {
+            "label": "ops@relayforgeops.example",
+            "href": "mailto:ops@relayforgeops.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@relayforgeops.example"
+          },
+          {
+            "label": "Top",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 1,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [
+          "rfBusFlow"
+        ],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(20, 18, 24)",
+            "background": [
+              240,
+              184,
+              90
+            ],
+            "ratio": 10.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Relayforge Ops",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 16.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-btn rf-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 15.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-kicker",
+            "text": "Deterministic Event Orchestration (Demo)",
+            "colour": "rgb(107, 224, 212)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 11.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Automate Operational Pipelines Without B",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 16.62,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-lead",
+            "text": "Relayforge Ops validates incoming webhoo",
+            "colour": "rgb(180, 175, 191)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 8.7,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-btn rf-btn-outline",
+            "text": "Compare plans",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 10.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-stage-label",
+            "text": "Stage 01 · Webhook Ingest",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 9.66,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-cap",
+            "text": "Click any node or press Advance workflow",
+            "colour": "rgb(180, 175, 191)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 8.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-kicker",
+            "text": "Declarative Manifest",
+            "colour": "rgb(107, 224, 212)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 10.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Live Stage Pipeline YAML",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 15.49,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“Moving 18 brittle cron scripts into typ",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 14.24,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-price rf-num",
+            "text": "$49 / mo",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 10.37,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-tier-tag",
+            "text": "SCALE · POPULAR",
+            "colour": "rgb(107, 224, 212)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 10.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-price rf-num",
+            "text": "$189 / mo",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 8.88,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-muted",
+            "text": "Up to 3M events monthly, 30-day immutabl",
+            "colour": "rgb(180, 175, 191)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 7.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Advance workflow stage",
+          "colour": "rgb(107, 224, 212)",
+          "width": "3px",
+          "ratio": 11.72
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#main"
+          },
+          {
+            "label": "Relayforge Ops",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          },
+          {
+            "label": "Pipeline",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          },
+          {
+            "label": "Live YAML",
+            "href": "#yaml",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#yaml"
+          },
+          {
+            "label": "Reliability",
+            "href": "#sla",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#sla"
+          },
+          {
+            "label": "Pricing",
+            "href": "#tiers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#tiers"
+          },
+          {
+            "label": "Dispatch",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#contact"
+          },
+          {
+            "label": "Compare plans",
+            "href": "#tiers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#tiers"
+          },
+          {
+            "label": "Email ops@relayforgeops.example",
+            "href": "mailto:ops@relayforgeops.example?subject=Relayforge%20Pipeline%20Review",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@relayforgeops.example?subject=Relayforge%20Pipeline%20Review"
+          },
+          {
+            "label": "Back to pipeline",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          },
+          {
+            "label": "ops@relayforgeops.example",
+            "href": "mailto:ops@relayforgeops.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@relayforgeops.example"
+          },
+          {
+            "label": "Top",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/relayforge-ops/index.html#pipeline"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 1,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [
+          "rfBusFlow"
+        ],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(20, 18, 24)",
+            "background": [
+              240,
+              184,
+              90
+            ],
+            "ratio": 10.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Relayforge Ops",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 16.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-btn rf-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 15.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-kicker",
+            "text": "Deterministic Event Orchestration (Demo)",
+            "colour": "rgb(107, 224, 212)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 11.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Automate Operational Pipelines Without B",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 16.62,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-lead",
+            "text": "Relayforge Ops validates incoming webhoo",
+            "colour": "rgb(180, 175, 191)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 8.7,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-btn rf-btn-outline",
+            "text": "Compare plans",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 10.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-stage-label",
+            "text": "Stage 01 · Webhook Ingest",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 9.66,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-cap",
+            "text": "Click any node or press Advance workflow",
+            "colour": "rgb(180, 175, 191)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 8.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-kicker",
+            "text": "Declarative Manifest",
+            "colour": "rgb(107, 224, 212)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 10.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Live Stage Pipeline YAML",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              28,
+              25,
+              34
+            ],
+            "ratio": 15.49,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“Moving 18 brittle cron scripts into typ",
+            "colour": "rgb(244, 242, 237)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 14.24,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-price rf-num",
+            "text": "$49 / mo",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              20,
+              18,
+              24
+            ],
+            "ratio": 10.37,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-tier-tag",
+            "text": "SCALE · POPULAR",
+            "colour": "rgb(107, 224, 212)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 10.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-price rf-num",
+            "text": "$189 / mo",
+            "colour": "rgb(240, 184, 90)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 8.88,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "rf-muted",
+            "text": "Up to 3M events monthly, 30-day immutabl",
+            "colour": "rgb(180, 175, 191)",
+            "background": [
+              36,
+              32,
+              44
+            ],
+            "ratio": 7.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Advance workflow stage",
+          "colour": "rgb(107, 224, 212)",
+          "width": "3px",
+          "ratio": 11.72
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "relayforge-ops/assets/css/style.css",
+    "relayforge-ops/assets/js/main.js",
+    "relayforge-ops/CUSTOMISE.md",
+    "relayforge-ops/index.html",
+    "relayforge-ops/LICENCE.txt",
+    "relayforge-ops/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

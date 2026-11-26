@@ -3,13 +3,13 @@
   "totalTemplates": 748,
   "summary": {
     "total": 748,
-    "alreadyUsedIn2A": 243,
-    "queuedUnusedFreeWithPrompt": 98,
-    "queuedUnusedPremiumWithPreview": 407,
+    "alreadyUsedIn2A": 246,
+    "queuedUnusedFreeWithPrompt": 97,
+    "queuedUnusedPremiumWithPreview": 405,
     "statusCounts": {
-      "built_in_2A": 87,
+      "built_in_2A": 90,
       "already_used_in_2A": 150,
-      "queued_unused": 505,
+      "queued_unused": 502,
       "processed_in_2A": 6
     }
   },
@@ -667,9 +667,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Agency",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "draftline-atelier",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26j",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-glassmorphism-agency-preview-CGqeRoqP.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-glassmorphism-agency-poster-BEMcgqRb.png",
       "githubUrl": null,
@@ -769,9 +769,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "AI / SaaS",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "relayforge-ops",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26j",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-synapse-ai-preview-BjBuH68i.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-synapse-ai-poster-LxdBC470.png",
       "githubUrl": null,
@@ -6812,9 +6812,9 @@
       "promptSource": "official_api",
       "category": "About",
       "type": "about",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "monograph-press",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26j",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/animated%20(48).webp",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -18761,6 +18761,6 @@
     }
   ],
   "totalItems": 742,
-  "updatedAt": "2026-11-26T11:51:00.761Z",
-  "manualBuildCheckpoint": "manual-original-batch-2026-11-26i"
+  "updatedAt": "2026-11-26T12:45:37.961Z",
+  "manualBuildCheckpoint": "manual-original-batch-2026-11-26j"
 }

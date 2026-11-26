@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary page ground (`#F9F9FE`), ink (`--fg: #202039`), `--muted: #5b587f`, and scoped button/tab chrome (`.ste86-btn-black`, `.ste86-grad-line`, `.ste86-tab-bar`/`.ste86-tab-btn`) use the updated indigo UI palette. Keep partner strips and media imagery independent.

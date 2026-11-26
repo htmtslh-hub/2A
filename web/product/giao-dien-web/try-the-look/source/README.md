@@ -11,3 +11,8 @@ Welcome to the **Try the Look — Runway** (`try-the-look` / `t280`) commercial 
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary header, dialog, right `.rw__panel` / `.rw__bundle` / mobile `.rw__picker` (`#f8f1ea`), primary buttons (`#6b487d` with `#fff` text), and muted labels/prices (`--rw-muted: #5b4b63`) use the Aubergine/sand UI palette. Keep the left `#ffffff` model stage (`--rw-stage`), `.rw__spot`/`.rw__haze`/`.rw__reflect`, and garment photography unchanged.

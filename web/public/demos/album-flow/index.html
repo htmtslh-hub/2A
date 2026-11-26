@@ -10,17 +10,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #050506;
-      --surface: #0d0d10;
-      --surface-elevated: #16161b;
-      --ink: #f4f4f5;
-      --fg: #f4f4f5;
-      --mute: #8a8a90;
-      --muted: #8a8a90;
+      --bg: #10231b;
+      --surface: #15231c;
+      --surface-elevated: #15231c;
+      --ink: #f3f7ef;
+      --fg: #f3f7ef;
+      --mute: #ccdcd3;
+      --muted: #ccdcd3;
       --glow: 120, 90, 200;
-      --accent: #8b6cf6;
-      --accent-text: #b7a2ff;
-      --accent-strong: #6d48e5;
+      --accent: #209655;
+      --accent-text: #2ac871;
+      --accent-strong: #197732;
       --on-accent: #ffffff;
       --font-display: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
       --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -380,6 +380,21 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 540px) {
+      #topBar { padding: 10px 10px !important; gap: 6px !important; }
+      #topBar .brand { font-size: 13px !important; gap: 6px !important; flex-shrink: 0; }
+      .top-actions { gap: 4px !important; flex-wrap: nowrap; min-width: 0; }
+      .top-actions .hud-ctrl { padding: 5px 7px !important; font-size: 10.5px !important; white-space: nowrap; }
+      #np { max-width: calc(100vw - 16px) !important; gap: 6px !important; padding: 8px 10px !important; }
+      #np .bar, #np .tm { display: none !important; }
+      #np .info { min-width: 0 !important; max-width: none !important; flex: 1 1 auto !important; }
+      #flipTrigger { padding: 5px 8px !important; font-size: 10.5px !important; white-space: nowrap; flex-shrink: 0; }
+    }
+    @media (max-width: 390px) {
+      #prevAlbumBtn, #nextAlbumBtn { display: none !important; }
     }
   </style>
 </head>

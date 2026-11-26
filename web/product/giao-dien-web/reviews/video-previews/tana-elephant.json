@@ -2,15 +2,15 @@
   "id": "t310",
   "slug": "tana-elephant",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T23:49:16.127Z",
+  "date": "2026-11-25T12:56:45.958Z",
   "demo": "/demos/tana-elephant/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "e547a752e66c",
-  "sha256": "e547a752e66cc4aabb068aaac6263b1669ec3c004715ccbba08b931d97d4141b",
-  "demoHtmlSha256": "067bed98de0798342a2fb704c8e8938710c432bc06152a4ddbf1e1a8ce91cbdc",
-  "demoSha256": "fc9d653b1ff8eb91cfd4a891010710e284b49e4fe8d25f552ae236564cd7a66e",
-  "bytes": 669993,
+  "revision": "25f777c9b12b",
+  "sha256": "25f777c9b12bd17f2e1e3bf40aae259c72858dfd70bd899cce6e6ab4d42dca08",
+  "demoHtmlSha256": "b4f90e83fa8db84c84f106ff64bc7c1149724262097e442ffd2fd249c78759df",
+  "demoSha256": "90aad1b200cbfdb1c6e2f4e811ebd3a5a2fdb57b8fe8615e38956dea1eddc170",
+  "bytes": 737004,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.585,
+      "seconds": 2.691,
       "action": "click",
       "selector": "#seeMapBtn"
     },
     {
-      "seconds": 4.969,
+      "seconds": 5.053,
       "action": "click",
       "selector": "#menuToggleBtn"
     },

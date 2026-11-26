@@ -2,15 +2,15 @@
   "id": "t72",
   "slug": "designpro",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T06:37:19.615Z",
+  "date": "2026-11-25T13:13:34.902Z",
   "demo": "/demos/designpro/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "4979be832af2",
-  "sha256": "4979be832af2426a094d41bade839e48e992d40f760f558a4e47d96bef436bdf",
-  "demoHtmlSha256": "acfff3e74097b16acaebba02cdd3da4a147204e684d544b224463127d4e4a8d3",
-  "demoSha256": "60ccab55c0e44097d80fb9b3126069c23a40e764526ce60dc8149f0275ebc65b",
-  "bytes": 1000907,
+  "revision": "27862c5bc672",
+  "sha256": "27862c5bc67264f8129e2c5c7af6aa0c27b2ca862475d11eacac7f15418af470",
+  "demoHtmlSha256": "b1993ddef09cabf5bd4ef212f139607384633e76ab2f575d9aa4e576ce3e339c",
+  "demoSha256": "d03e03d006b2038d4e2b48e0cfac9f78ff29db06e9df99b0d091f84036680e61",
+  "bytes": 757579,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.791,
+      "seconds": 3.03,
       "action": "designpro-open-enroll"
     },
     {
-      "seconds": 5.914,
+      "seconds": 6.293,
       "action": "designpro-submit-and-close"
     },
     {

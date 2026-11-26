@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary outer chrome, headings, footer, and legal UI use `--bg: #edf6f5`, `--ink: #102a2e`, `--glass-b: rgba(237, 246, 245, 0.55)`, and Marine/mist controls. Keep all three videos, photography, `.prod-shell` sky behind masked `.hand`, green `#7fb07a` status dot, amber progress checks, and SVG gauges unchanged.

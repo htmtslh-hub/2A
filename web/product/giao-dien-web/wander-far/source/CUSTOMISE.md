@@ -9,7 +9,7 @@ This template is delivered as a single self-contained file (`index.html`) with p
 1. **Update Page Metadata (`<head>`):**
    Edit `<title>` and `<meta name="description">` in `index.html` (lines 7–8) for your travel brand or boutique lodge collection.
 2. **Adjust Color Tokens (`:root`):**
-   Modify `--bg` (`#FEFEFE`), `--ink` (`#0B0E0C`), `--text` (`#222223`), `--label` (`#111313`), `--muted` (`#6E7070`), `--lede` (`#727274`), `--hairline` (`#E6E6E7`), `--navy-btn` (`#00286E`), and `--navy-accent` (`#0A2A72`).
+   Modify `--bg` (`#f8f1ea`), `--ink` (`#2a1f32`), `--text` (`#2a1f32`), `--label` (`#111313`), `--muted` (`#6d5377`), `--lede` (`#625468`), `--hairline` (`#E6E6E7`), `--navy-btn` (`#1a1f7c`), and `--navy-accent` (`#1e1d88`).
 3. **Swap Typography (`<head>` & `:root`):**
    Update the `Inter` (`opsz 14..32`, weights `400–700`) and `IBM Plex Mono` font links or point `--font-display`, `--font-sans`, and `--font-mono` to local `.woff2` files.
 4. **Edit Header Row (`#heroHeadline` & `#heroLede`):**
@@ -55,3 +55,8 @@ This template is delivered as a single self-contained file (`index.html`) with p
     > "Enhance `#tabsRow` in `index.html` with WAI-ARIA tablist keyboard navigation so pressing `ArrowLeft` and `ArrowRight` moves focus and activates the adjacent booking tab."
 12. **Export Static Dark-Mode Variant:**
     > "Create a blue-hour dark mode toggle in `:root` of `index.html` using `#080D16` background, `#F4F6FA` headline ink, `#1C2638` hairlines, and `#3B76F6` accent."
+
+
+### Current UI palette
+
+Ordinary paper, ink, and navy-keyed CTA UI use `--bg: #f8f1ea`, `--ink: #2a1f32`, `--text: #2a1f32`, `--muted: #6d5377`, `--lede: #625468`, `--navy-btn: #1a1f7c`, and `--navy-accent: #1e1d88`. Keep photography and card media independent.

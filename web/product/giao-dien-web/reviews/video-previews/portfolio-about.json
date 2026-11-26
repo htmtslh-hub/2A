@@ -2,15 +2,15 @@
   "id": "t241",
   "slug": "portfolio-about",
   "browser": "153.0.8010.12",
-  "date": "2026-11-05T14:41:32.313Z",
+  "date": "2026-11-25T14:17:29.771Z",
   "demo": "/demos/portfolio-about/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "54bf15a33040",
-  "sha256": "54bf15a33040b321320ee1db10bcc67221e17b2314628a4d318904016d9cffdd",
-  "demoHtmlSha256": "3f34a28b8bd877c60ea629738ef513144a2c51ebaf929b076e0e0ac5274b2513",
-  "demoSha256": "9cf347db80a4e49a9b2b051defdacbb0a78110941cb72e7433098d48c521f857",
-  "bytes": 403260,
+  "revision": "d3a7d89ba6f2",
+  "sha256": "d3a7d89ba6f2df02db8770cb90d4c99bd1de9bb1f273a99d1487ee014b372e40",
+  "demoHtmlSha256": "a3e90b1bb5f618bfa31e90ac851d326d73d9bde541a75b37460eff962514ae36",
+  "demoSha256": "c1a19cd774da8c5265a8ab02b854b0a49fd8314e9ec4402d895adf1d63cde666",
+  "bytes": 475525,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.475,
+      "seconds": 2.62,
       "action": "click",
       "selector": "#scrubSweepBtn"
     },
     {
-      "seconds": 4.847,
+      "seconds": 4.959,
       "action": "click",
       "selector": "#scrubSweepBtn"
     },

@@ -31,3 +31,8 @@ const timeDelta = (deltaX / viewportWidth) * video.duration * 0.8;
 ## 3. Editing Metrics, Capabilities & Architecture Layers
 
 Modify the `METRICS_DATA`, `TECH_ITEMS`, and `ARCHITECTURE_LAYERS` arrays in `src/App.tsx` to update the numbers, labels, and descriptions.
+
+
+## Current UI palette
+
+Ordinary section canvases use `#291E2A`; navbar action uses `#B9DDD0` with `#2A2330` ink, and its existing hover paint uses `#CCE6DB`. Edit the scoped block at the end of `src/index.css` and the matching hover literal in `src/App.tsx`. White SVG/currentColor logos, media, gradients and translucent surfaces remain separate.

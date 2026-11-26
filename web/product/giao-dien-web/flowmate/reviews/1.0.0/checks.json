@@ -1,0 +1,603 @@
+{
+  "slug": "flowmate",
+  "version": "1.0.0",
+  "date": "2026-11-17T10:11:24.525Z",
+  "os": "win32",
+  "zipBytes": 19199,
+  "sha256": "65243276909bbf3dd5212b8f80641bcfff16de0c5d7480f82129da6ae83dc730",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#main"
+          },
+          {
+            "label": "FlowMate",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#main"
+          },
+          {
+            "label": "The board",
+            "href": "#board",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#board"
+          },
+          {
+            "label": "Keep your work",
+            "href": "#keeping-work",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#keeping-work"
+          },
+          {
+            "label": "Open the board ↘",
+            "href": "#board",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#board"
+          },
+          {
+            "label": "Ask about this template",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to the board",
+            "href": "#board",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#board"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "FlowMate",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              248,
+              247,
+              243
+            ],
+            "ratio": 13.89,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "The board",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              248,
+              247,
+              243
+            ],
+            "ratio": 13.89,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Open the board ↘",
+            "colour": "rgb(254, 254, 251)",
+            "background": [
+              40,
+              94,
+              70
+            ],
+            "ratio": 7.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "The small things studio",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.74,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Example tasks. Save a JSON copy before c",
+            "colour": "rgb(86, 92, 87)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 6.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "To do 1",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              238,
+              239,
+              234
+            ],
+            "ratio": 12.89,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "1",
+            "colour": "rgb(86, 92, 87)",
+            "background": [
+              238,
+              239,
+              234
+            ],
+            "ratio": 5.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Open the board ↘",
+          "colour": "rgb(23, 78, 149)",
+          "width": "3px",
+          "ratio": 7.65
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#main"
+          },
+          {
+            "label": "FlowMate",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#main"
+          },
+          {
+            "label": "The board",
+            "href": "#board",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#board"
+          },
+          {
+            "label": "Keep your work",
+            "href": "#keeping-work",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#keeping-work"
+          },
+          {
+            "label": "Open the board ↘",
+            "href": "#board",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#board"
+          },
+          {
+            "label": "Ask about this template",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to the board",
+            "href": "#board",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4331/flowmate/index.html#board"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "FlowMate",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              248,
+              247,
+              243
+            ],
+            "ratio": 13.89,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "The board",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              248,
+              247,
+              243
+            ],
+            "ratio": 13.89,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Open the board ↘",
+            "colour": "rgb(254, 254, 251)",
+            "background": [
+              40,
+              94,
+              70
+            ],
+            "ratio": 7.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "The small things studio",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.74,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Example tasks. Save a JSON copy before c",
+            "colour": "rgb(86, 92, 87)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 6.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "To do 1",
+            "colour": "rgb(37, 40, 38)",
+            "background": [
+              238,
+              239,
+              234
+            ],
+            "ratio": 12.89,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "1",
+            "colour": "rgb(86, 92, 87)",
+            "background": [
+              238,
+              239,
+              234
+            ],
+            "ratio": 5.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Open the board ↘",
+          "colour": "rgb(23, 78, 149)",
+          "width": "3px",
+          "ratio": 7.65
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "flowmate/assets/css/style.css",
+    "flowmate/assets/js/main.js",
+    "flowmate/CUSTOMISE.md",
+    "flowmate/index.html",
+    "flowmate/LICENCE.txt",
+    "flowmate/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -2,15 +2,15 @@
   "id": "t81",
   "slug": "synapsex",
   "browser": "153.0.8010.12",
-  "date": "2026-10-20T08:03:52.068Z",
+  "date": "2026-11-25T13:12:50.187Z",
   "demo": "/demos/synapsex/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "2ee0aaac2d5e",
-  "sha256": "2ee0aaac2d5e61756bce932ddcda63d944ef5378523fce423fadba844c761160",
-  "demoHtmlSha256": "c26dd569c6fb06cb7819c0bafb51a06eb491ca0c1d702de4dcd509ea22935eb0",
-  "demoSha256": "1d9d334b74a5a13105431029aa7242fff3d545c03ef51663b8020b9d935d9b36",
-  "bytes": 809041,
+  "revision": "bd306ac3d8dd",
+  "sha256": "bd306ac3d8dd37bdc8e295738e875bc13135d5a2b7d977099950b7e00040a3eb",
+  "demoHtmlSha256": "53b8d2e79b440ee2cae9b7460aa3fcfe6665e1235b86e64f87de92833d84a504",
+  "demoSha256": "21459e9cbd44c12d057e160d604d6ecce342fe6e2071bb80b22ead12dce67f34",
+  "bytes": 1106003,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.902,
+      "seconds": 2.938,
       "action": "synapsex-scrub-hero-and-open-menu"
     },
     {
-      "seconds": 5.292,
+      "seconds": 5.221,
       "action": "synapsex-scramble-hover-and-close-menu"
     },
     {

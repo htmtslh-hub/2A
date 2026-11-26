@@ -2,15 +2,15 @@
   "id": "t98",
   "slug": "digital-epoch",
   "browser": "153.0.8010.12",
-  "date": "2026-10-24T13:52:20.015Z",
+  "date": "2026-11-25T14:20:00.596Z",
   "demo": "/demos/digital-epoch/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "f29c9a7f675c",
-  "sha256": "f29c9a7f675c481bebdea73d0e09000f0a300e5125d7f4282fe485181f7d22f6",
-  "demoHtmlSha256": "fd2f36ae38a0cd69d6886c4a0f369c9377f0eecf1e33554de7dd03f20373cd68",
-  "demoSha256": "1a48bd9d42ced4f1f405d7fd252e440c61f631a7fa32a6de38a912ac57fce0d9",
-  "bytes": 656217,
+  "revision": "4caf8401a308",
+  "sha256": "4caf8401a30873f99882386c76e79ca93e99fb721a2931f42693ecab705cf9a1",
+  "demoHtmlSha256": "5ca1562827a2f1bed1e3667390ecf3febc62f022fbb6f67c8f4eb669fd57a159",
+  "demoSha256": "02edc0de8910fdcc2bad1a866f38a10e50947a7d35bb8ce7dbe2bb25317bf9f1",
+  "bytes": 720384,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.479,
+      "seconds": 2.571,
       "action": "digital-epoch-open-contact-modal"
     },
     {
-      "seconds": 5.18,
+      "seconds": 5.241,
       "action": "digital-epoch-close-modal-and-hover-marquee"
     },
     {
@@ -35,7 +31,7 @@
       "target": 498
     },
     {
-      "seconds": 10.069,
+      "seconds": 10.391,
       "action": "digital-epoch-switch-builder-sdk"
     }
   ],

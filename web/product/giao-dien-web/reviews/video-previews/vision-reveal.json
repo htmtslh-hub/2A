@@ -1,0 +1,46 @@
+{
+  "id": "t332",
+  "slug": "vision-reveal",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:57:13.712Z",
+  "demo": "/demos/vision-reveal/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "2eee1de40db5",
+  "sha256": "2eee1de40db51917ea47c1ecaf59c9d38b8999eefa77c687b393aa6ae98d944b",
+  "demoHtmlSha256": "9e7a94eb2fd6a653776706d761c2c6b61dbb3ea3861cd1dcb382f5eb3f804ff9",
+  "demoSha256": "b9b7ffe76593ec28cdeb526e54fa2d73e65c51db49652fe70dfb9eafffa29ba9",
+  "bytes": 436933,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.458,
+      "action": "reveal-artwork",
+      "selector": "#reveal",
+      "value": "88"
+    },
+    {
+      "seconds": 4.815,
+      "action": "reveal-artwork",
+      "selector": "#reveal",
+      "value": "18"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vision-reveal-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vision-reveal-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vision-reveal-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vision-reveal-return.jpg"
+  ]
+}

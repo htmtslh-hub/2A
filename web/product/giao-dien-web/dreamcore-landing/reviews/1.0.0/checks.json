@@ -1,0 +1,495 @@
+{
+  "slug": "dreamcore-landing",
+  "version": "1.0.0",
+  "date": "2026-11-16T10:13:43.862Z",
+  "os": "win32",
+  "zipBytes": 19193,
+  "sha256": "eaf57da04cc61d61ec63cec98117949d71728fdfea6ec970091e5f01c3df2361",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#main"
+          },
+          {
+            "label": "Dreamcore",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#main"
+          },
+          {
+            "label": "The rooms",
+            "href": "#rooms",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#rooms"
+          },
+          {
+            "label": "Make a postcard",
+            "href": "#postcard",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#postcard"
+          },
+          {
+            "label": "Enter the dream",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "01The quiet atriumA threshold with nothing on the other side. Follow the floor lines until they meet.Enter room",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "02The tide roomThe water holds still. The stairs suggest somewhere else, without promising an arrival.Enter room",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "03The far fieldA door without a wall. A soft horizon that leaves the rest to your imagination.Enter room",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "Download SVG postcard",
+            "href": "#postcard-output",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#postcard-output"
+          },
+          {
+            "label": "Return to the beginning",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip",
+            "text": "Skip to content",
+            "colour": "rgb(56, 37, 31)",
+            "background": [
+              247,
+              221,
+              199
+            ],
+            "ratio": 11.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wordmark",
+            "text": "Dreamcore",
+            "colour": "rgb(56, 37, 31)",
+            "background": [
+              247,
+              221,
+              199
+            ],
+            "ratio": 11.1,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Enter the dream",
+            "colour": "rgb(255, 241, 228)",
+            "background": [
+              166,
+              61,
+              41
+            ],
+            "ratio": 5.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Enter the dream",
+          "colour": "rgb(166, 61, 41)",
+          "width": "3px",
+          "ratio": 4.85
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#main"
+          },
+          {
+            "label": "Dreamcore",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#main"
+          },
+          {
+            "label": "The rooms",
+            "href": "#rooms",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#rooms"
+          },
+          {
+            "label": "Make a postcard",
+            "href": "#postcard",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#postcard"
+          },
+          {
+            "label": "Enter the dream",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "01The quiet atriumA threshold with nothing on the other side. Follow the floor lines until they meet.Enter room",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "02The tide roomThe water holds still. The stairs suggest somewhere else, without promising an arrival.Enter room",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "03The far fieldA door without a wall. A soft horizon that leaves the rest to your imagination.Enter room",
+            "href": "#observatory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#observatory"
+          },
+          {
+            "label": "Download SVG postcard",
+            "href": "#postcard-output",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#postcard-output"
+          },
+          {
+            "label": "Return to the beginning",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/dreamcore-landing/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip",
+            "text": "Skip to content",
+            "colour": "rgb(56, 37, 31)",
+            "background": [
+              247,
+              221,
+              199
+            ],
+            "ratio": 11.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wordmark",
+            "text": "Dreamcore",
+            "colour": "rgb(56, 37, 31)",
+            "background": [
+              247,
+              221,
+              199
+            ],
+            "ratio": 11.1,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Enter the dream",
+            "colour": "rgb(255, 241, 228)",
+            "background": [
+              166,
+              61,
+              41
+            ],
+            "ratio": 5.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Enter the dream",
+          "colour": "rgb(166, 61, 41)",
+          "width": "3px",
+          "ratio": 4.85
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "dreamcore-landing/assets/css/style.css",
+    "dreamcore-landing/assets/js/main.js",
+    "dreamcore-landing/CUSTOMISE.md",
+    "dreamcore-landing/index.html",
+    "dreamcore-landing/LICENCE.txt",
+    "dreamcore-landing/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

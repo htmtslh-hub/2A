@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FlowMate: Make room for the work</title>
+    <meta
+      name="description"
+      content="A local three-column task board. Add, edit and move tasks, then save a JSON copy. No account required."
+    />
+    <meta property="og:title" content="FlowMate: A little room to focus" />
+    <meta
+      property="og:description"
+      content="An editable local task board with portable JSON files."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#main"
+        ><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M3 27V5H15V15H29V27ZM15 5V15M3 15H15"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        >FlowMate</a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#board">The board</a><a href="#keeping-work">Keep your work</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="intro" aria-labelledby="hero-title">
+        <h1 id="hero-title">Make room<br />for the work.</h1>
+        <div class="intro-note">
+          <p>
+            One board. Three stages. Move a thought out of your head and give it
+            a place to go.
+          </p>
+          <a class="primary" href="#board"
+            >Open the board <span aria-hidden="true">↘</span></a
+          >
+        </div>
+      </section>
+      <section class="workspace" id="board" aria-labelledby="board-title">
+        <div class="workspace-heading">
+          <div>
+            <h2 id="board-title">The small things studio</h2>
+          </div>
+          <p id="board-count" role="status">3 tasks · 1 complete</p>
+        </div>
+        <div class="board-tools" id="board-tools" hidden>
+          <button id="new-task">Add a task</button
+          ><button id="export-board">Save JSON</button
+          ><label class="file-label" for="import-board"
+            >Open JSON<input
+              id="import-board"
+              type="file"
+              accept=".json,application/json"
+          /></label>
+        </div>
+        <p id="board-message" role="status">
+          Example tasks. Save a JSON copy before closing or refreshing.
+        </p>
+        <div class="board-columns">
+          <section class="lane" aria-labelledby="todo-title">
+            <h3 id="todo-title">To do <span data-count="todo">1</span></h3>
+            <ol id="todo-list">
+              <li class="task">
+                <p class="task-title">Outline the first page</p>
+                <p class="task-notes">
+                  Write the question this page should answer.
+                </p>
+                <p class="task-state">To do</p>
+              </li>
+            </ol>
+          </section>
+          <section class="lane" aria-labelledby="doing-title">
+            <h3 id="doing-title">
+              In progress <span data-count="doing">1</span>
+            </h3>
+            <ol id="doing-list">
+              <li class="task">
+                <p class="task-title">Collect the useful details</p>
+                <p class="task-notes">
+                  Keep only the material that helps the reader decide.
+                </p>
+                <p class="task-state">In progress</p>
+              </li>
+            </ol>
+          </section>
+          <section class="lane" aria-labelledby="done-title">
+            <h3 id="done-title">Done <span data-count="done">1</span></h3>
+            <ol id="done-list">
+              <li class="task">
+                <p class="task-title">Choose a starting point</p>
+                <p class="task-notes">A small first step is enough.</p>
+                <p class="task-state">Done</p>
+              </li>
+            </ol>
+          </section>
+        </div>
+        <noscript
+          ><p>
+            This is the read-only example board. Enable JavaScript to edit tasks
+            and save or open a JSON copy.
+          </p></noscript
+        >
+        <form id="task-editor" hidden aria-labelledby="editor-title">
+          <h3 id="editor-title">Add a task</h3>
+          <p>Demo only: edits stay in this session. Save JSON to keep your board.</p>
+          <input id="edit-id" type="hidden" />
+          <div class="editor-grid">
+            <label for="task-title"
+              >Task title <span>(required, 100 characters)</span
+              ><input id="task-title" maxlength="100" required /></label
+            ><label for="task-status"
+              >Stage<select id="task-status">
+                <option value="todo">To do</option>
+                <option value="doing">In progress</option>
+                <option value="done">Done</option>
+              </select></label
+            ><label class="notes-label" for="task-notes"
+              >Notes <span>(up to 500 characters)</span
+              ><textarea id="task-notes" maxlength="500" rows="3"></textarea>
+            </label>
+          </div>
+          <div class="editor-actions">
+            <button class="primary" type="submit">Save task</button
+            ><button id="cancel-edit" type="button">Cancel</button>
+          </div>
+        </form>
+        <div id="import-confirm" class="confirmation" hidden>
+          <h3>Replace this board?</h3>
+          <p id="import-summary"></p>
+          <p>
+            Unsaved tasks on this board will be replaced. Save the current JSON
+            first if you need it.
+          </p>
+          <button id="confirm-import">Replace board</button
+          ><button id="cancel-import">Keep current board</button>
+        </div>
+      </section>
+      <section
+        class="keeping"
+        id="keeping-work"
+        aria-labelledby="keeping-title"
+      >
+        <div>
+          <h2 id="keeping-title">Close the tab.<br />Keep the thinking.</h2>
+          <p>
+            Your board lives in this page’s memory. There is no account,
+            background save or cloud sync. Save a JSON copy before leaving; open
+            that file to continue another session.
+          </p>
+        </div>
+        <dl>
+          <div>
+            <dt>01 / Capture</dt>
+            <dd>
+              Give a task a clear title. Notes are optional. The board accepts
+              up to 30 tasks.
+            </dd>
+          </div>
+          <div>
+            <dt>02 / Move</dt>
+            <dd>
+              Use each task’s stage selector to move it. Edit changes the words;
+              Remove asks before deleting.
+            </dd>
+          </div>
+          <div>
+            <dt>03 / Keep</dt>
+            <dd>
+              Save JSON downloads the current board. Open JSON checks the file
+              before asking to replace your board. Only open files you meant to
+              use.
+            </dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+    <footer>
+      <p>FlowMate / An original local workspace</p>
+      <a href="mailto:hello@example.com">Ask about this template</a>
+      <p>Demo address. Replace before publishing.</p>
+      <a href="#board">Back to the board</a>
+    </footer>
+  </body>
+</html>

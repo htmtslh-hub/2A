@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Almanac Twelve — Annual Cultural Exhibition &amp; Print Recap</title>
+  <meta name="description" content="Warm archival cream and claret burgundy annual cultural recap with an animated halftone inline SVG poster strip, graduated timeline scrubber and local bookmark export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="at-skip" href="#main">Skip to main content</a>
+
+  <header class="at-bar">
+    <div class="at-bar-in">
+      <a class="at-brand" href="#recap">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="26" height="26" rx="5" fill="#7a1c38"/>
+          <circle cx="11" cy="11" r="3" fill="#f6f2ea"/>
+          <circle cx="19" cy="11" r="3" fill="#f6f2ea"/>
+          <rect x="8" y="18" width="14" height="4" rx="2" fill="#f6f2ea"/>
+        </svg>
+        <span>Almanac Twelve</span>
+      </a>
+
+      <nav class="at-nav-wrap" aria-label="Main navigation">
+        <menu class="at-menu" id="atNavMenu">
+          <li><a href="#recap">Timeline</a></li>
+          <li><a href="#months">Six Chapters</a></li>
+          <li><a href="#tally">Year Tally</a></li>
+          <li><a href="#edition">Reading List</a></li>
+        </menu>
+      </nav>
+
+      <div class="at-tools">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="at-btn" aria-pressed="false">Pause motion</button>
+        <button type="button" id="atMenuBtn" class="at-btn at-menu-btn menu-toggle" aria-expanded="false" aria-controls="atNavMenu" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="at-page">
+    <section id="recap" class="at-masthead" aria-labelledby="atHeroTitle">
+      <div class="at-head-center">
+        <p class="at-issue">ALMANAC VOL. 26 · CULTURAL YEAR RECAP (DEMO)</p>
+        <h1 id="atHeroTitle">Six Seasons of Objects, Sound &amp; Print.</h1>
+        <p class="at-lead">Scrub the graduated timeline ruler or advance chapter by chapter across Almanac Twelve’s archival exhibitions, lectures and limited monographs.</p>
+        <div class="at-cta-row">
+          <button type="button" class="at-btn at-btn--claret" id="atNextChBtn" data-next>Next chapter</button>
+          <a class="at-btn" href="#edition">Export reading list</a>
+        </div>
+      </div>
+
+      <figure class="at-strip-frame" aria-labelledby="atStripCap">
+        <div class="at-strip-meta">
+          <strong id="atActiveTitle">01 · JAN — Ceramic Echo</strong>
+          <span class="at-mono" id="atActivePlace">Gallery North · Sound &amp; Kiln</span>
+        </div>
+
+        <svg id="atStripSvg" class="at-svg" viewBox="0 0 720 296" role="img" focusable="false" aria-label="Horizontal strip of six halftone vector exhibition posters above a graduated monthly timeline ruler">
+          <defs>
+            <pattern id="atDots" width="8" height="8" patternUnits="userSpaceOnUse">
+              <circle cx="3" cy="3" r="1.4" fill="#1a1716" opacity="0.16"/>
+            </pattern>
+            <clipPath id="atStripClip">
+              <rect x="12" y="12" width="696" height="218" rx="10"/>
+            </clipPath>
+          </defs>
+
+          <rect x="1" y="1" width="718" height="294" rx="14" fill="#fffdf9" stroke="#cfc4b4" stroke-width="1.5"/>
+          <rect x="12" y="12" width="696" height="218" rx="10" fill="#efe8da"/>
+
+          <g clip-path="url(#atStripClip)">
+            <g id="atStripTrack" transform="translate(260, 0)">
+              <g transform="translate(0, 24)">
+                <rect width="184" height="194" rx="10" fill="#7a1c38"/>
+                <rect width="184" height="194" rx="10" fill="url(#atDots)"/>
+                <circle cx="92" cy="84" r="46" fill="#f6f2ea"/>
+                <circle cx="92" cy="84" r="22" fill="#1d3a4c"/>
+                <text x="16" y="160" class="at-svg-pt">01 · CERAMIC ECHO</text>
+                <text x="16" y="178" class="at-svg-pm">JANUARY · KILN STUDY</text>
+              </g>
+
+              <g transform="translate(206, 24)">
+                <rect width="184" height="194" rx="10" fill="#1d3a4c"/>
+                <rect width="184" height="194" rx="10" fill="url(#atDots)"/>
+                <path d="M40 124 L92 36 L144 124 Z" fill="#f6f2ea"/>
+                <circle cx="92" cy="96" r="16" fill="#7a1c38"/>
+                <text x="16" y="160" class="at-svg-pt">02 · BRASS &amp; REED</text>
+                <text x="16" y="178" class="at-svg-pm">MARCH · CHAMBER SET</text>
+              </g>
+
+              <g transform="translate(412, 24)">
+                <rect width="184" height="194" rx="10" fill="#b46a24"/>
+                <rect width="184" height="194" rx="10" fill="url(#atDots)"/>
+                <rect x="34" y="42" width="116" height="78" rx="6" fill="#fffdf9"/>
+                <path d="M46 106 Q92 48 138 106" fill="none" stroke="#1d3a4c" stroke-width="6"/>
+                <text x="16" y="160" class="at-svg-pt">03 · PAPER BRIDGES</text>
+                <text x="16" y="178" class="at-svg-pm">MAY · FOLD ARCHIVE</text>
+              </g>
+
+              <g transform="translate(618, 24)">
+                <rect width="184" height="194" rx="10" fill="#2c5e4f"/>
+                <rect width="184" height="194" rx="10" fill="url(#atDots)"/>
+                <circle cx="92" cy="78" r="38" fill="#f6f2ea"/>
+                <rect x="36" y="84" width="112" height="36" fill="#1d3a4c"/>
+                <text x="16" y="160" class="at-svg-pt">04 · SALT LIGHT</text>
+                <text x="16" y="178" class="at-svg-pm">JULY · COASTAL FILM</text>
+              </g>
+
+              <g transform="translate(824, 24)">
+                <rect width="184" height="194" rx="10" fill="#4b355c"/>
+                <rect width="184" height="194" rx="10" fill="url(#atDots)"/>
+                <g stroke="#f6f2ea" stroke-width="5">
+                  <line x1="42" y1="44" x2="142" y2="44"/>
+                  <line x1="42" y1="68" x2="142" y2="68"/>
+                  <line x1="42" y1="92" x2="142" y2="92"/>
+                  <line x1="42" y1="116" x2="142" y2="116"/>
+                </g>
+                <text x="16" y="160" class="at-svg-pt">05 · LOOM STUDIES</text>
+                <text x="16" y="178" class="at-svg-pm">SEPTEMBER · TEXTILE</text>
+              </g>
+
+              <g transform="translate(1030, 24)">
+                <rect width="184" height="194" rx="10" fill="#32383e"/>
+                <rect width="184" height="194" rx="10" fill="url(#atDots)"/>
+                <rect x="46" y="38" width="92" height="86" rx="4" fill="#f6f2ea"/>
+                <rect x="60" y="54" width="64" height="14" fill="#7a1c38"/>
+                <rect x="60" y="78" width="44" height="10" fill="#1d3a4c"/>
+                <text x="16" y="160" class="at-svg-pt">06 · WINTER FOLIO</text>
+                <text x="16" y="178" class="at-svg-pm">NOVEMBER · MONOGRAPH</text>
+              </g>
+            </g>
+          </g>
+
+          <line x1="36" y1="254" x2="684" y2="254" stroke="#786e68" stroke-width="1.5"/>
+          <g stroke="#786e68" stroke-width="1.5">
+            <line x1="60" y1="246" x2="60" y2="262"/>
+            <line x1="180" y1="246" x2="180" y2="262"/>
+            <line x1="300" y1="246" x2="300" y2="262"/>
+            <line x1="420" y1="246" x2="420" y2="262"/>
+            <line x1="540" y1="246" x2="540" y2="262"/>
+            <line x1="660" y1="246" x2="660" y2="262"/>
+          </g>
+          <g class="at-svg-ticks">
+            <text x="60" y="280" text-anchor="middle">JAN</text>
+            <text x="180" y="280" text-anchor="middle">MAR</text>
+            <text x="300" y="280" text-anchor="middle">MAY</text>
+            <text x="420" y="280" text-anchor="middle">JUL</text>
+            <text x="540" y="280" text-anchor="middle">SEP</text>
+            <text x="660" y="280" text-anchor="middle">NOV</text>
+          </g>
+          <g id="atRulerNeedle" transform="translate(60, 254)">
+            <polygon points="-7,-14 7,-14 0,-2" fill="#7a1c38"/>
+            <circle cx="0" cy="0" r="5" fill="#7a1c38"/>
+          </g>
+        </svg>
+
+        <div class="at-scrubber-bar">
+          <label for="atRange" class="at-range-lbl">Timeline scrubber</label>
+          <input id="atRange" class="at-range" type="range" min="0" max="5" step="1" value="0">
+          <span class="at-mono" id="atMonthReadout">Chapter 1 / 6</span>
+        </div>
+        <p class="at-essay" id="atEssayText">Opening winter showcase pairing stoneware acoustic vessels with field tapes from coastal kilns.</p>
+        <figcaption id="atStripCap" class="at-cap">Illustrative halftone exhibition strip; move the timeline scrubber or click Next chapter to animate the ruler.</figcaption>
+      </figure>
+    </section>
+
+    <section id="months" class="at-months" aria-labelledby="atMonthsHeading">
+      <div class="at-sec-head">
+        <h2 id="atMonthsHeading">Six-Chapter Programme Ledger</h2>
+        <p>Inspect any chapter in the strip above or bookmark highlights to build your local printable reading list.</p>
+      </div>
+
+      <ol class="at-grid">
+        <li>
+          <span class="at-month-tag">JANUARY · 01</span>
+          <h3>Ceramic Echo</h3>
+          <p>Resonant stoneware studies and acoustic vessel essays in Gallery North.</p>
+          <div class="at-card-btns">
+            <button type="button" class="at-btn at-btn--sm" data-ch="0">Focus strip</button>
+            <button type="button" class="at-btn at-btn--sm is-saved" data-save-ch="0" aria-pressed="true">Bookmarked</button>
+          </div>
+        </li>
+        <li>
+          <span class="at-month-tag">MARCH · 02</span>
+          <h3>Brass &amp; Reed</h3>
+          <p>Intimate chamber recordings scored for horn, harmonium and room resonance.</p>
+          <div class="at-card-btns">
+            <button type="button" class="at-btn at-btn--sm" data-ch="1">Focus strip</button>
+            <button type="button" class="at-btn at-btn--sm is-saved" data-save-ch="1" aria-pressed="true">Bookmarked</button>
+          </div>
+        </li>
+        <li>
+          <span class="at-month-tag">MAY · 03</span>
+          <h3>Paper Bridges</h3>
+          <p>Folding geometry, architectural concertinas and Japanese paper engineering.</p>
+          <div class="at-card-btns">
+            <button type="button" class="at-btn at-btn--sm" data-ch="2">Focus strip</button>
+            <button type="button" class="at-btn at-btn--sm" data-save-ch="2" aria-pressed="false">Bookmark</button>
+          </div>
+        </li>
+        <li>
+          <span class="at-month-tag">JULY · 04</span>
+          <h3>Salt Light</h3>
+          <p>16mm coastal daylight studies projected on raw limewash courtyard walls.</p>
+          <div class="at-card-btns">
+            <button type="button" class="at-btn at-btn--sm" data-ch="3">Focus strip</button>
+            <button type="button" class="at-btn at-btn--sm" data-save-ch="3" aria-pressed="false">Bookmark</button>
+          </div>
+        </li>
+        <li>
+          <span class="at-month-tag">SEPTEMBER · 05</span>
+          <h3>Loom Studies</h3>
+          <p>Woven colour blocks and jacquard punch-card diagrams from four workshops.</p>
+          <div class="at-card-btns">
+            <button type="button" class="at-btn at-btn--sm" data-ch="4">Focus strip</button>
+            <button type="button" class="at-btn at-btn--sm" data-save-ch="4" aria-pressed="false">Bookmark</button>
+          </div>
+        </li>
+        <li>
+          <span class="at-month-tag">NOVEMBER · 06</span>
+          <h3>Winter Folio</h3>
+          <p>Year-end Smyth-sewn compendium indexing every essay, score and photograph.</p>
+          <div class="at-card-btns">
+            <button type="button" class="at-btn at-btn--sm" data-ch="5">Focus strip</button>
+            <button type="button" class="at-btn at-btn--sm" data-save-ch="5" aria-pressed="false">Bookmark</button>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="tally" class="at-numbers" aria-labelledby="atTallyHeading">
+      <div class="at-sec-head">
+        <h2 id="atTallyHeading">Annual Demo Tally &amp; Curatorial Notes</h2>
+        <p>Sample counts included for editorial layout preview—replace with verified programme numbers before publication.</p>
+      </div>
+
+      <div class="at-tally-row">
+        <article class="at-stat"><strong class="at-mono">06</strong><span>Exhibitions (Demo)</span></article>
+        <article class="at-stat"><strong class="at-mono">18</strong><span>Public Talks (Demo)</span></article>
+        <article class="at-stat"><strong class="at-mono">04</strong><span>Monographs (Demo)</span></article>
+        <article class="at-stat"><strong class="at-mono">12</strong><span>Audio Notes (Demo)</span></article>
+      </div>
+
+      <div class="at-details-grid">
+        <details class="at-detail">
+          <summary>How is the print edition distributed?</summary>
+          <p>This static template connects print inquiries directly via email. Replace the contact address with your bookstore or publisher URL when publishing.</p>
+        </details>
+        <details class="at-detail">
+          <summary>Can I add my own archival photography to the strip?</summary>
+          <p>Yes. Follow Prompt 05 in CUSTOMISE.md to swap the halftone SVG cards for local WebP images while preserving the timeline scrubber behaviour.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="edition" class="at-edition" aria-labelledby="atEdHeading">
+      <div class="at-ed-card">
+        <div>
+          <span class="at-issue">Local Bookmark Export (No Server)</span>
+          <h2 id="atEdHeading">Save Your Curated Almanac List</h2>
+          <p id="atBookmarkSummary">Bookmarked chapters (2): 01 Ceramic Echo, 02 Brass &amp; Reed.</p>
+        </div>
+        <div class="at-cta-row">
+          <button type="button" class="at-btn at-btn--claret" id="atExportTxtBtn">Download Reading List (.txt)</button>
+          <a class="at-btn" href="mailto:editor@almanactwelve.example?subject=Almanac%20Twelve%20Print%20Enquiry">Email editor@almanactwelve.example</a>
+        </div>
+        <p class="at-status" id="atStatusMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="at-foot">
+    <div class="at-foot-in">
+      <p><strong>Almanac Twelve</strong> — Fictional cultural year recap (<a href="mailto:editor@almanactwelve.example">editor@almanactwelve.example</a>). Replace demo exhibitions and counts before publishing.</p>
+      <a href="#recap">Back to masthead</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

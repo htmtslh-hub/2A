@@ -1,0 +1,34 @@
+{
+  "id": "t349",
+  "slug": "solgrid-dispatch",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T15:06:12.699Z",
+  "demo": "/demos/solgrid-dispatch/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "2b8452a40f43",
+  "sha256": "2b8452a40f430dcec2f8d23cc16f011214d4491bb1d2e9440e3a008b10bf59bf",
+  "demoHtmlSha256": "89b26e32db24c0821a06f6751eeab37b4ca05ff26d998a936d68d8800928cf69",
+  "demoSha256": "52931eb55a37ebe77ef82df34f9fbde6b6cd9c08f20dfdfe5aa1e78292c79887",
+  "bytes": 438351,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1332
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solgrid-dispatch-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solgrid-dispatch-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solgrid-dispatch-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solgrid-dispatch-return.jpg"
+  ]
+}

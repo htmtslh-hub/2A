@@ -10,14 +10,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #120F0D;
-      --surface: rgba(30, 24, 20, 0.76);
-      --surface-2: rgba(255, 248, 240, 0.06);
-      --text: #FAF6F2;
-      --muted: rgba(250, 246, 242, 0.76);
-      --accent: #F59E0B;
-      --accent-text: #FDE68A;
-      --border: rgba(255, 248, 240, 0.14);
+      --bg: #10231b;
+      --surface: rgba(21, 35, 28, 0.76);
+      --surface-2: rgba(251, 248, 253, 0.06);
+      --text: #ffffff;
+      --muted: rgba(238, 250, 244, 0.76);
+      --accent: #2bca72;
+      --accent-text: #c0f2d6;
+      --border: rgba(251, 248, 253, 0.14);
       --radius-card: 24px;
       --font-display: 'Instrument Serif', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -199,7 +199,7 @@
     }
     .wel17-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(253, 230, 138, 0.4);
+      border-color: rgba(192, 242, 214, 0.4);
     }
     .wel17-rhythm-grid {
       display: grid;
@@ -220,7 +220,7 @@
       transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
     }
     .wel17-mode-pill.is-active, .wel17-mode-pill:hover {
-      background: rgba(245, 158, 11, 0.18);
+      background: rgba(43, 202, 114, 0.18);
       border-color: var(--accent);
       color: var(--accent-text);
     }
@@ -239,7 +239,7 @@
     .wel17-modal-box {
       max-width: 540px;
       width: 100%;
-      background: #1C1613;
+      background: #15231C;
       border: 1px solid var(--border);
       border-radius: 24px;
       padding: 32px;
@@ -251,6 +251,17 @@
     @media (max-width: 600px) {
       .wel17-hero-center { padding: 40px 16px 64px; }
       .wel17-card { padding: 20px; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 920px) {
+      .wel17-bento, .wel17-rhythm-grid { grid-template-columns: minmax(0, 1fr); }
+      .wel17-bento > *, .wel17-rhythm-grid > *, .wel17-card { min-width: 0; max-width: 100%; }
+    }
+    @media (max-width: 600px) {
+      .wel17-card { padding: 18px 16px; }
+      .wel17-card > div { flex-wrap: wrap; gap: 8px; max-width: 100%; }
+      .wel17-card input[type="range"] { width: 100%; max-width: 100%; }
     }
   </style>
 </head>
@@ -537,11 +548,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

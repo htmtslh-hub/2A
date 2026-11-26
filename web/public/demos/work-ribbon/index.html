@@ -64,12 +64,12 @@
 
     .skip-link {
       position: fixed; top: -100px; left: 16px; z-index: 100;
-      padding: 8px 14px; background: #ffffff; color: #000000;
+      padding: 8px 14px; background: #EBF8C6; color: #1A220D;
       font-size: 11px; text-transform: uppercase; text-decoration: none;
       transition: transform 0.2s var(--ease-out);
     }
-    .skip-link:focus-visible { transform: translateY(112px); outline: 2px solid #ffffff; }
-    :focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
+    .skip-link:focus-visible { transform: translateY(112px); outline: 2px solid #EBF8C6; }
+    :focus-visible { outline: 2px solid #EBF8C6; outline-offset: 3px; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
 
     canvas#gl {
@@ -85,7 +85,7 @@
     nav.ui button {
       position: fixed;
       z-index: 5;
-      color: #ffffff;
+      color: #EBF8C6;
       font: 500 clamp(9px, calc(10 * var(--u)), 14px) / 1.4 "Inter Tight", system-ui, sans-serif;
       text-transform: uppercase;
       letter-spacing: 0;
@@ -109,7 +109,7 @@
     nav.ui .tr { right: calc(80 * var(--u)); top: calc(40 * var(--u)); }
     nav.ui .bl { left: calc(80 * var(--u)); bottom: calc(40 * var(--u)); }
     nav.ui .br { right: calc(80 * var(--u)); bottom: calc(40 * var(--u)); }
-    nav.ui .bl span { opacity: 0.5; }
+    nav.ui .bl span { opacity: 0.5; color: #ffffff; }
 
     @media (max-width: 1024px) {
       nav.ui a, nav.ui button { font-size: clamp(9.5px, calc(10.5 * var(--u)), 14px); }
@@ -135,7 +135,7 @@
     .loader i {
       display: block;
       height: 2px;
-      background: #ffffff;
+      background: #EBF8C6;
       animation: dash 1s ease-in-out infinite;
     }
     .loader i:nth-child(1) { width: 44px; animation-delay: 0s; }

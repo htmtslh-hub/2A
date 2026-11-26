@@ -10,7 +10,7 @@
 
 ## Key Features
 
-- **48px Rounded Hero Container & Video Stage:** `1400px` max-width white frame (`600px` tall) with a `scale(1.05)` looping 3D architectural video background (`74f9b798-3f00-4e86-8a01-377aa16ffeaa.mp4`), `Outfit` display typography (`#0a1b33`), and `#0a152d` pill CTA.
+- **48px Rounded Hero Container & Video Stage:** `1400px` max-width pale-pink frame (`600px` tall) with a `scale(1.05)` looping 3D architectural video background (`74f9b798-3f00-4e86-8a01-377aa16ffeaa.mp4`), `Outfit` display typography (`#290d3c`), and `#240a2e` pill CTA.
 - **Floating Frosted Bottom Navbar:** Centered `backdrop-filter: blur(24px)` pill navigation featuring a `✦` motion pause/resume button, `Products`, `Docs`, and `Get in touch ›` pill button.
 - **Seamless Dual-Set Partner Marquee:** Infinite CSS `@keyframes marqueeScroll` (`0 → -50%`) with edge fade masks and `8` partner cards (`Procure`, `Shopify`, `Blender`, `Figma`, `Spotify`, `Lottielab`, `Google Cloud`, `Bing`) that reveal full-bleed color gradients and inverted white logos on hover.
 - **Modular Architecture Inspector & Partner Modal (+15–20% Creative Enhancements):** Interactive 3-tab protocol telemetry & SDK code switcher (`01 Core Protocol`, `02 Builder SDK`, `03 Enterprise Mesh`) plus an accessible partner inquiry dialog (`#epochModal`).

@@ -2,15 +2,15 @@
   "id": "t323",
   "slug": "pixel-garden",
   "browser": "153.0.8010.12",
-  "date": "2026-11-11T00:45:10.042Z",
+  "date": "2026-11-25T14:16:35.888Z",
   "demo": "/demos/pixel-garden/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "0558d5938abe",
-  "sha256": "0558d5938abe856b450d1c69a45f3acfa2986cb0158ea50ae2ac4406b3b8113d",
-  "demoHtmlSha256": "673a21ea4157ac48b438483b1d96648fcc29ac9c6ef111e8160f4bc7985d9354",
-  "demoSha256": "d8334f5ae8ec914a7e50069698e0ea91f5b84c3e7077fd7ffce3050dc940d3e8",
-  "bytes": 2137644,
+  "revision": "e611d9a367e9",
+  "sha256": "e611d9a367e9dba2123452bd04e18e3c1baf97f1ade34e6ffa678383e1ac801e",
+  "demoHtmlSha256": "dcd2af2fe7309e6ae9208b6317fdf78f7a48e5b8211f4ef4b6639d23d46c17d5",
+  "demoSha256": "8929ade6039a73234892a7a345d892c370eb5ca7da428003421244c1b1aad9a0",
+  "bytes": 2027609,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.544,
+      "seconds": 2.788,
       "action": "click",
       "selector": "#dnpStormCycleBtn"
     },
     {
-      "seconds": 4.88,
+      "seconds": 5.437,
       "action": "click",
       "selector": "#dnpStormCycleBtn"
     },

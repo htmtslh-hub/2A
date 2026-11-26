@@ -10,17 +10,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-paper: #dadada;
+      --bg-paper: #d0dcde;
       --bg-black: #000000;
       --surface-dark: #0a0a0a;
-      --ink-dark: #111111;
+      --ink-dark: #0d1213;
       --ink-muted: #5e5e5e;
-      --ink-light: #f4f4f4;
-      --ink-grey: #6f6f6f;
+      --ink-light: #f1f5f5;
+      --ink-grey: #547479;
       --accent: #111111;
       --accent-text: #555555;
-      --border-light: rgba(17, 17, 17, 0.14);
-      --border-dark: rgba(255, 255, 255, 0.16);
+      --border-light: rgba(13, 18, 19, 0.14);
+      --border-dark: rgba(237, 246, 245, 0.16);
       --font-sans: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-display: 'Archivo', sans-serif;
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -821,6 +821,24 @@
     @keyframes pulseGlow {
       0%, 100% { opacity: 0.85; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.03); }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 768px) {
+      .orv-header { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+      .orv-nav-pill { grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; max-width: 100%; }
+      .orv-nav-indicator { width: 25%; }
+      .orv-header-right { justify-content: space-between; flex-wrap: wrap; gap: 8px; width: 100%; }
+      .orv-glass-tiles { flex-wrap: wrap; gap: 8px; }
+      .orv-glass-tile { width: 50px; height: 50px; }
+      .orv-hero-grid, .orv-trust-cards { grid-template-columns: minmax(0, 1fr); }
+      .orv-hero-grid > *, .orv-trust-cards > * { min-width: 0; max-width: 100%; }
+    }
+    @media (max-width: 420px) {
+      .orv-hero { padding: 14px 12px 28px; }
+      .orv-dark-zone { padding: 0 12px 56px; }
+      .orv-trust-panel { padding: 20px 14px; }
+      .orv-nav-pill button, .orv-nav-pill a { font-size: 11px; padding: 0 4px; }
     }
   </style>
 </head>

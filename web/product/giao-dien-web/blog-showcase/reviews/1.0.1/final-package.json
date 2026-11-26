@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-16",
+  "scope": "Final package documentation-only delta; historical browser report is retained unchanged.",
+  "baselineZip": "E:\\DONG_PHU\\2A\\_design\\motionsites-completion\\technical-baselines\\blog-showcase.zip",
+  "baselineBytes": 301053,
+  "baselineSha256": "92edbf4bb21778649a8d12ab588497931b38358384be8af406cfe1a1ef06483d",
+  "browserEvidence": "checks.json",
+  "finalZip": "E:\\DONG_PHU\\2A\\web\\product\\giao-dien-web\\blog-showcase\\blog-showcase.zip",
+  "finalBytes": 301508,
+  "finalSha256": "cc80d80e73ce10642e6fed9c0f0625b522d7eb465d392e97f8bcdca8ec5802fc",
+  "changedFiles": [
+    "LICENCE.txt",
+    "README.md"
+  ],
+  "allOtherEntryBytesUnchanged": true,
+  "zipCrcValid": true,
+  "allFinalEntriesMatchSource": true,
+  "reviewNoticeCoversReferenceDerivedCodeAndMedia": true,
+  "browserRerun": "Not repeated for two documentation changes. Every HTML/CSS/JS/media/vendor/CUSTOMISE byte is identical to the browser-tested baseline."
+}

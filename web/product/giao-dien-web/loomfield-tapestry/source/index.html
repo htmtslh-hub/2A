@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Loomfield Studio: Woven Textile &amp; Tension Lab</title>
+    <meta
+      name="description"
+      content="An indigo dye vault and saffron gold woven textile studio portfolio featuring an interactive SVG Jacquard tapestry with damped spring drape physics and weave ledger."
+    />
+    <meta property="og:title" content="Loomfield Studio: Woven Textile &amp; Tension Lab" />
+    <meta
+      property="og:description"
+      content="Inspect four woven textile motifs, trigger damped drape physics on the SVG loom, and review commissioned wall editions."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to tapestry stage</a>
+    <header class="loom-header">
+      <div class="loom-bar-inner container">
+        <a class="loom-brand" href="#main">
+          <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+            <rect x="5" y="6" width="26" height="4" rx="2" fill="var(--accent)" />
+            <path d="M9 10v19M15 10v19M21 10v19M27 10v19" stroke="currentColor" stroke-width="2" />
+            <path d="M7 16h22M7 23h22" stroke="var(--accent)" stroke-width="2" />
+          </svg>
+          <span>Loomfield Studio</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Atelier navigation">
+          <ul class="loom-menu">
+            <li><a href="#tapestry-stage">Loom lab</a></li>
+            <li><a href="#weave-ledger">Thread specs</a></li>
+            <li><a href="#editions">Wall editions</a></li>
+            <li><a href="#dye-process">Dye house</a></li>
+            <li><a href="#commission">Commission</a></li>
+          </ul>
+          <button
+            type="button"
+            id="motionToggleBtn"
+            data-motion-toggle
+            aria-pressed="false"
+            hidden
+          >
+            Pause motion
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="tapestry-hero container" id="tapestry-stage" aria-labelledby="hero-heading">
+        <figure class="loom-stage">
+          <svg
+            id="tapestry-svg"
+            viewBox="0 0 440 420"
+            role="img"
+            focusable="false"
+            aria-label="Loomfield Studio suspended Jacquard tapestry in Saffron Chevron weave hanging from a turned brass loom dowel"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <defs>
+              <linearGradient id="loomBackdrop" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#18243a" />
+                <stop offset="100%" stop-color="#0d131f" />
+              </linearGradient>
+              <linearGradient id="dowelGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#b58024" />
+                <stop offset="50%" stop-color="#f2c464" />
+                <stop offset="100%" stop-color="#9e6c1c" />
+              </linearGradient>
+            </defs>
+            <rect x="14" y="14" width="412" height="392" rx="14" fill="url(#loomBackdrop)" stroke="#2d405e" stroke-width="2" />
+            <g stroke="#22324c" stroke-width="1">
+              <line x1="48" y1="36" x2="48" y2="384" />
+              <line x1="392" y1="36" x2="392" y2="384" />
+              <line x1="36" y1="54" x2="404" y2="54" />
+            </g>
+            <!-- Hanging cord and brass loom dowel -->
+            <path d="M126 54 L220 26 L314 54" fill="none" stroke="#c5d1e2" stroke-width="2" />
+            <circle cx="220" cy="26" r="4.5" fill="#e6a732" />
+            <g id="dowel-bar">
+              <rect x="86" y="48" width="268" height="12" rx="6" fill="url(#dowelGrad)" />
+              <circle cx="96" cy="54" r="3" fill="#0e1420" />
+              <circle cx="344" cy="54" r="3" fill="#0e1420" />
+            </g>
+            <!-- Animated suspended tapestry body -->
+            <g id="cloth-assembly">
+              <path
+                id="cloth-body"
+                d="M108 60 L332 60 Q332 195 332 332 Q220 344 108 332 Q108 195 108 60 Z"
+                fill="#1d2d4a"
+                stroke="#f2c464"
+                stroke-width="2.2"
+              />
+              <path
+                id="weave-band-a"
+                d="M120 104 Q220 124 320 104 L320 156 Q220 176 120 156 Z"
+                fill="#e6a732"
+              />
+              <path
+                id="weave-band-b"
+                d="M120 184 Q220 162 320 184 L320 236 Q220 214 120 236 Z"
+                fill="#d96b52"
+              />
+              <path
+                id="weave-band-c"
+                d="M120 262 Q220 282 320 262 L320 306 Q220 324 120 306 Z"
+                fill="#f2ece0"
+              />
+              <g id="warp-threads" stroke="#0e1420" stroke-opacity="0.34" stroke-width="1.5">
+                <line x1="146" y1="64" x2="146" y2="332" />
+                <line x1="184" y1="64" x2="184" y2="334" />
+                <line x1="220" y1="64" x2="220" y2="336" />
+                <line x1="256" y1="64" x2="256" y2="334" />
+                <line x1="294" y1="64" x2="294" y2="332" />
+              </g>
+              <g id="tassels" stroke="#f2c464" stroke-width="2.4" stroke-linecap="round">
+                <line x1="126" y1="334" x2="126" y2="366" />
+                <line x1="158" y1="336" x2="158" y2="370" />
+                <line x1="190" y1="338" x2="190" y2="372" />
+                <line x1="220" y1="339" x2="220" y2="374" />
+                <line x1="250" y1="338" x2="250" y2="372" />
+                <line x1="282" y1="336" x2="282" y2="370" />
+                <line x1="314" y1="334" x2="314" y2="366" />
+              </g>
+            </g>
+          </svg>
+          <figcaption id="tapestry-caption" role="status">
+            Saffron Chevron · 18 ends/cm · Damped spring drape ready
+          </figcaption>
+        </figure>
+
+        <div class="loom-controls">
+          <p class="eyebrow">Jacquard &amp; Natural Dye Portfolio · Woven on Handlooms</p>
+          <h1 id="hero-heading">Textiles woven with tension, rhythm and mineral dye.</h1>
+          <p class="hero-copy">
+            Loomfield Studio creates architectural wall tapestries from Belgian linen and
+            botanical indigo. Switch woven motifs below or tug the tapestry to watch damped
+            warp tension settle in real time.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn--accent" href="#commission">Commission a tapestry</a>
+            <button type="button" class="btn btn--ghost" id="cycle-weave-btn" data-next hidden>
+              Next weave motif
+            </button>
+          </div>
+
+          <div class="motif-deck" id="motif-deck" hidden>
+            <div class="control-group">
+              <span class="control-label">1. Select woven motif</span>
+              <div class="pill-grid" role="group" aria-label="Tapestry weave motifs">
+                <button type="button" class="pill-btn is-active" data-motif="chevron" aria-pressed="true">Saffron Chevron</button>
+                <button type="button" class="pill-btn" data-motif="bauhaus" aria-pressed="false">Indigo Bauhaus</button>
+                <button type="button" class="pill-btn" data-motif="lattice" aria-pressed="false">Madder Lattice</button>
+                <button type="button" class="pill-btn" data-motif="horizon" aria-pressed="false">Ochre Horizon</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">2. Test drape impulse</span>
+              <div class="impulse-row" role="group" aria-label="Tapestry drape impulses">
+                <button type="button" class="nudge-btn" data-impulse="-32">Tug left corner</button>
+                <button type="button" class="nudge-btn" data-impulse="28">Center billow</button>
+                <button type="button" class="nudge-btn" data-impulse="0">Settle taut</button>
+              </div>
+            </div>
+          </div>
+
+          <noscript>
+            <p class="nojs-notice">
+              JavaScript is turned off. The Saffron Chevron default specimen and full studio
+              edition ledger remain visible below.
+            </p>
+          </noscript>
+        </div>
+      </article>
+
+      <section class="weave-ledger container" id="weave-ledger" aria-labelledby="ledger-heading" data-reveal>
+        <div class="section-intro">
+          <h2 id="ledger-heading">Live loom &amp; fiber specification</h2>
+          <p>
+            Illustrative handloom thread counts and acoustic weight measurements for the
+            selected tapestry motif.
+          </p>
+        </div>
+        <dl class="thread-dl">
+          <div class="thread-cell">
+            <dt>Active motif</dt>
+            <dd id="spec-motif">Saffron Chevron</dd>
+          </div>
+          <div class="thread-cell">
+            <dt>Warp density</dt>
+            <dd id="spec-warp">18 ends / cm</dd>
+          </div>
+          <div class="thread-cell">
+            <dt>Weft fiber</dt>
+            <dd id="spec-fiber">Belgian linen &amp; raw wool</dd>
+          </div>
+          <div class="thread-cell">
+            <dt>Natural dye bath</dt>
+            <dd id="spec-dye">Fermented indigo &amp; weld</dd>
+          </div>
+          <div class="thread-cell">
+            <dt>Panel dimensions</dt>
+            <dd id="spec-size">140 × 195 cm</dd>
+          </div>
+          <div class="thread-cell">
+            <dt>Acoustic absorption</dt>
+            <dd id="spec-nrc">NRC 0.62 (illustrative)</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="editions-shelf container" id="editions" aria-labelledby="editions-heading" data-reveal>
+        <div class="section-intro">
+          <h2 id="editions-heading">Commissioned wall editions</h2>
+          <p>
+            Three fictional studio archive pieces showing scale, hanging hardware and textile
+            density. Replace with your own verified works before publishing.
+          </p>
+        </div>
+        <div class="edition-grid">
+          <article class="edition-card">
+            <span class="edition-num">Edition 01 · 2026</span>
+            <h3>Harbor Dye Study IV</h3>
+            <p>
+              Double-cloth indigo warp woven with unbleached hemp ridges for timber-lined
+              listening rooms and reading halls.
+            </p>
+            <p class="edition-meta">160 × 220 cm · 4.8 kg · Turned brass dowel</p>
+            <a class="edition-link" href="#commission">Request edition sheet</a>
+          </article>
+
+          <article class="edition-card">
+            <span class="edition-num">Edition 02 · 2026</span>
+            <h3>Madder &amp; Ochre Diptych</h3>
+            <p>
+              Split acoustic panels dyed in madder root and weld blossom, hung with a 40 mm
+              shadow reveal off masonry walls.
+            </p>
+            <p class="edition-meta">2 × (95 × 180 cm) · 5.4 kg · Concealed walnut cleat</p>
+            <a class="edition-link" href="#commission">Request edition sheet</a>
+          </article>
+
+          <article class="edition-card">
+            <span class="edition-num">Edition 03 · 2025</span>
+            <h3>Quiet Weft Monolith</h3>
+            <p>
+              High-twist charcoal wool weft crossed by hand-spun saffron selvage stripes to
+              dampen mid-frequency lobby echo.
+            </p>
+            <p class="edition-meta">130 × 240 cm · 6.1 kg · Brushed bronze rod</p>
+            <a class="edition-link" href="#commission">Request edition sheet</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="dye-process container" id="dye-process" aria-labelledby="process-heading" data-reveal>
+        <div class="section-intro">
+          <h2 id="process-heading">Four stages from dye vat to gallery wall</h2>
+          <p>Every tapestry is warped, dyed and hemmed in small numbered batches.</p>
+        </div>
+        <ol class="dye-list">
+          <li>
+            <strong>01 · Yarn scouring &amp; mordant</strong>
+            <p>Raw linen and merino skeins are washed in soft rainwater and steeped in alum.</p>
+          </li>
+          <li>
+            <strong>02 · Botanical vat dipping</strong>
+            <p>Indigo, madder root and weld flowers build deep matte tones over six immersions.</p>
+          </li>
+          <li>
+            <strong>03 · Countermarch weaving</strong>
+            <p>Eight-shaft pedal drafts lock interlocking geometry under calibrated beam tension.</p>
+          </li>
+          <li>
+            <strong>04 · Steam blocking &amp; rod fit</strong>
+            <p>Finished panels rest flat for 72 hours before sewing brass hanging sleeves.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="atelier-commission container" id="commission" aria-labelledby="commission-heading" data-reveal>
+        <div class="commission-box">
+          <div class="commission-copy">
+            <h2 id="commission-heading">Start a custom weave brief</h2>
+            <p>
+              Loomfield Studio is a fictional demonstration atelier. Replace the example email
+              and local spec export with your real studio contact before launch.
+            </p>
+          </div>
+          <div class="commission-actions">
+            <button type="button" class="btn btn--ghost" id="download-spec-btn" hidden>
+              Download weave TXT
+            </button>
+            <a class="btn btn--accent" href="mailto:loom@loomfield.example?subject=Tapestry%20commission%20brief">
+              Email loom@loomfield.example
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>Loomfield Studio — Fictional woven textile static template. Replace demo works and email before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,809 @@
+{
+  "slug": "meridian-talent",
+  "version": "1.0.0",
+  "date": "2026-11-26T07:56:09.186Z",
+  "os": "win32",
+  "zipBytes": 18421,
+  "sha256": "11e4de040923419e5384690f2648bd963a32d3d5a1e1cbe108b2c05cf011f98f",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#main"
+          },
+          {
+            "label": "Meridian Talent",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#pipeline"
+          },
+          {
+            "label": "Conduit",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#pipeline"
+          },
+          {
+            "label": "Estimator",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#planner"
+          },
+          {
+            "label": "Rubrics",
+            "href": "#rubrics",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#rubrics"
+          },
+          {
+            "label": "Oversight",
+            "href": "#audit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#audit"
+          },
+          {
+            "label": "Live JSON",
+            "href": "#consult",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#consult"
+          },
+          {
+            "label": "Inspect JSON brief",
+            "href": "#consult",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#consult"
+          },
+          {
+            "label": "Email advisory@meridiantalent.example",
+            "href": "mailto:advisory@meridiantalent.example?subject=Meridian%20Hiring%20Consult",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:advisory@meridiantalent.example?subject=Meridian%20Hiring%20Consult"
+          },
+          {
+            "label": "advisory@meridiantalent.example",
+            "href": "mailto:advisory@meridiantalent.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:advisory@meridiantalent.example"
+          },
+          {
+            "label": "Back to conduit",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#pipeline"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              75,
+              29,
+              78
+            ],
+            "ratio": 13.25,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Meridian Talent",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 15.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-btn mt-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-eyebrow",
+            "text": "Structured Talent Acquisition Workbench ",
+            "colour": "rgb(140, 79, 0)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 5.81,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Meridian — Deliberate Hiring Across Four",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 15.61,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-subtitle",
+            "text": "Replace opaque keyword filters with writ",
+            "colour": "rgb(86, 75, 88)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 7.38,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "01",
+            "colour": "rgb(245, 230, 211)",
+            "background": [
+              75,
+              29,
+              78
+            ],
+            "ratio": 10.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "02",
+            "colour": "rgb(140, 79, 0)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 6.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "EM",
+            "text": "5 days",
+            "colour": "rgb(86, 75, 88)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 7.98,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-btn mt-btn-secondary",
+            "text": "Inspect JSON brief",
+            "colour": "rgb(75, 29, 78)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 12.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Hiring Sprint Capacity Estimator (Illust",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              236,
+              230,
+              218
+            ],
+            "ratio": 14.05,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-sec-intro",
+            "text": "Configure requisition volume and seniori",
+            "colour": "rgb(86, 75, 88)",
+            "background": [
+              236,
+              230,
+              218
+            ],
+            "ratio": 6.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "advisory@meridiantalent.example",
+            "colour": "rgb(75, 29, 78)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 11.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "01Role Scoping3 days",
+          "colour": "rgb(140, 79, 0)",
+          "width": "3px",
+          "ratio": 5.81
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#main"
+          },
+          {
+            "label": "Meridian Talent",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#pipeline"
+          },
+          {
+            "label": "Conduit",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#pipeline"
+          },
+          {
+            "label": "Estimator",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#planner"
+          },
+          {
+            "label": "Rubrics",
+            "href": "#rubrics",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#rubrics"
+          },
+          {
+            "label": "Oversight",
+            "href": "#audit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#audit"
+          },
+          {
+            "label": "Live JSON",
+            "href": "#consult",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#consult"
+          },
+          {
+            "label": "Inspect JSON brief",
+            "href": "#consult",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#consult"
+          },
+          {
+            "label": "Email advisory@meridiantalent.example",
+            "href": "mailto:advisory@meridiantalent.example?subject=Meridian%20Hiring%20Consult",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:advisory@meridiantalent.example?subject=Meridian%20Hiring%20Consult"
+          },
+          {
+            "label": "advisory@meridiantalent.example",
+            "href": "mailto:advisory@meridiantalent.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:advisory@meridiantalent.example"
+          },
+          {
+            "label": "Back to conduit",
+            "href": "#pipeline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/meridian-talent/index.html#pipeline"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              75,
+              29,
+              78
+            ],
+            "ratio": 13.25,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Meridian Talent",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 15.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-btn mt-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-eyebrow",
+            "text": "Structured Talent Acquisition Workbench ",
+            "colour": "rgb(140, 79, 0)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 5.81,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Meridian — Deliberate Hiring Across Four",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 15.61,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-subtitle",
+            "text": "Replace opaque keyword filters with writ",
+            "colour": "rgb(86, 75, 88)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 7.38,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "01",
+            "colour": "rgb(245, 230, 211)",
+            "background": [
+              75,
+              29,
+              78
+            ],
+            "ratio": 10.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "02",
+            "colour": "rgb(140, 79, 0)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 6.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "EM",
+            "text": "5 days",
+            "colour": "rgb(86, 75, 88)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 7.98,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-btn mt-btn-secondary",
+            "text": "Inspect JSON brief",
+            "colour": "rgb(75, 29, 78)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 12.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Hiring Sprint Capacity Estimator (Illust",
+            "colour": "rgb(31, 23, 33)",
+            "background": [
+              236,
+              230,
+              218
+            ],
+            "ratio": 14.05,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mt-sec-intro",
+            "text": "Configure requisition volume and seniori",
+            "colour": "rgb(86, 75, 88)",
+            "background": [
+              236,
+              230,
+              218
+            ],
+            "ratio": 6.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "advisory@meridiantalent.example",
+            "colour": "rgb(75, 29, 78)",
+            "background": [
+              245,
+              242,
+              234
+            ],
+            "ratio": 11.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "01Role Scoping3 days",
+          "colour": "rgb(140, 79, 0)",
+          "width": "3px",
+          "ratio": 5.81
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "meridian-talent/assets/css/style.css",
+    "meridian-talent/assets/js/main.js",
+    "meridian-talent/CUSTOMISE.md",
+    "meridian-talent/index.html",
+    "meridian-talent/LICENCE.txt",
+    "meridian-talent/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

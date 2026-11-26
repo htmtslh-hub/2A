@@ -2,15 +2,15 @@
   "id": "t322",
   "slug": "venture-fund",
   "browser": "153.0.8010.12",
-  "date": "2026-11-11T00:44:48.060Z",
+  "date": "2026-11-25T12:58:51.976Z",
   "demo": "/demos/venture-fund/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "3bf75f2e6c9e",
-  "sha256": "3bf75f2e6c9e4ab1e9ef54b1619ea0db084f9c42827a85360a1dcf2f381e8b39",
-  "demoHtmlSha256": "643a343e474902538aac9894c6fbd4574e99dd6e6999000b1615b480101098b3",
-  "demoSha256": "e53e4f57de7383b70c891831b57c01849528cc9e019d451d1ef29c1d75ee06f8",
-  "bytes": 755361,
+  "revision": "e8798986fe80",
+  "sha256": "e8798986fe80c54af03f351e7b02588cbb9241cccfdc5a58c83b6a975fe7ab50",
+  "demoHtmlSha256": "d0bb1a6506317f4c0c1bb88dc11bb19cc5c34f0caf1dfadc8ba03bc0e0d4366d",
+  "demoSha256": "2aea395d2f6acf31eed72ff13519edcf031cb29335e3cd0696b01bc9b0e16268",
+  "bytes": 742129,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.489,
+      "seconds": 3.637,
       "action": "click",
       "selector": "#hmrStageJumpBtn"
     },
     {
-      "seconds": 4.855,
+      "seconds": 5.288,
       "action": "click",
       "selector": "#hmrStageJumpBtn"
     },

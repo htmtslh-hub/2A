@@ -23,9 +23,9 @@ At the top of `<style>`, `:root` defines the `1440×1280` frame unit `--u` and c
 :root {
   --u: calc(100vw / 1440);
   --white: #ffffff;
-  --green: #5b875c;
-  --sage-pill: rgba(173, 196, 174, .45);
-  --mint-pill: rgba(204, 218, 173, .6);
+  --green: #6C4B7A;
+  --sage-pill: rgba(150, 117, 164, .45);
+  --mint-pill: rgba(244, 231, 250, .6);
 }
 ```
 
@@ -53,8 +53,8 @@ In `<section class="hero__copy">`:
 
 ### Step 7: Customise Hero CTA Buttons (`Join us` & `Watch preview`)
 In `<div class="hero__actions">`:
-- `#heroJoin` sits at `(550, 617)` (`144×59`, `#ffffff` pill, `#5b875c` text).
-- `#heroPreview` sits at `(707, 619)` (`184×58`, `rgba(204,218,173,.6)` blur pill with rounded play triangle).
+- `#heroJoin` sits at `(550, 617)` (`144×59`, `#ffffff` pill, `#6C4B7A` text).
+- `#heroPreview` sits at `(707, 619)` (`184×58`, `rgba(244,231,250,.6)` blur pill with rounded play triangle).
 
 ### Step 8: Update the Three Chapter Cards (`378×273` at `y = 913`)
 In `<div class="chapters__track" id="chaptersTrack">`, update the three `.chapter-card` buttons (`x = 133, 531, 929`) and synchronise their titles, descriptions, and image URLs in the `CHAPTERS` array in `<script>`.
@@ -93,3 +93,6 @@ Upload `index.html` to Cloudflare Pages, Vercel, Netlify, GitHub Pages, or any s
     > "In `.modal-body` of `#chapterModal` in `index.html`, add a secondary pill button `Download Sprout Activity Sheet (PDF)` next to the chapter tabs that links to each episode's printable colouring & gardening guide."
 12. **Expand Below the 1440×1280 Hero Frame with a Full Episode Guide Grid:**
     > "Keep the `1440×1280` `.hero` frame intact in `index.html` and add a `#season-1` section below it with a 12-episode filterable grid, character gear showcase, and studio footer."
+
+
+Palette refresh: the preview button uses pale lilac `--mint-pill` with dark plum `#24132D` text and a matching `currentColor` play icon. Existing opacity, blur, illustration, and animation remain unchanged.

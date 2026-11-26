@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#e9e7df" />
+<title>olla — Stack-smart kitchenware</title>
+<meta name="description" content="Say hello to simplicity. olla Stack-smart kitchenware nests neatly in a fictional cookware collection, with an illustrative shelf-space planner." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="oll-header">
+  <nav id="nav" aria-label="Primary navigation">
+    <a href="#hero" class="logo">olla</a>
+
+    <div id="links">
+      <a href="#stack-collection" class="shop" id="ollShopLink" aria-expanded="false" aria-controls="drop">
+        <span>Shop</span>
+        <svg focusable="false" viewBox="0 0 10 10" aria-hidden="true">
+          <polyline points="1.5,3.5 5,7 8.5,3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+        </svg>
+      </a>
+      <a href="#kitchen">olla</a>
+      <a href="#evercoat-specs">olla PRO</a>
+      <a href="#space-calculator">Simply Good</a>
+      <a href="#stack-collection">Collection</a>
+      <a href="#evercoat-specs">Design Notes</a>
+    </div>
+
+    <div class="oll-nav-actions">
+      <button type="button" id="motionToggleBtn" class="oll-motion-pill" aria-pressed="false" aria-label="Toggle motion">
+        Motion: ON
+      </button>
+      <button type="button" id="search" class="nav-toggle" aria-label="Browse cookware categories" aria-controls="drop" aria-expanded="false" data-menu-pattern="drawer">
+        <svg focusable="false" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.7"></circle>
+          <line x1="13" y1="13" x2="18" y2="18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div id="drop" role="region" aria-label="Shop categories">
+    <a href="#stack-collection">
+      <svg focusable="false" viewBox="0 0 36 36" aria-hidden="true">
+        <rect x="5" y="14" width="26" height="17"></rect>
+        <path d="M3 14L6 6H30L33 14"></path>
+        <path d="M14 31V22H22V31"></path>
+        <rect x="9" y="18" width="4" height="3"></rect>
+      </svg>
+      <span>Shop All</span>
+    </a>
+    <a href="#space-calculator">
+      <svg focusable="false" viewBox="0 0 36 36" aria-hidden="true">
+        <polygon points="18,4 25,8 25,16 18,20 11,16 11,8"></polygon>
+        <path d="M11 8L18 12L25 8M18 12V20"></path>
+        <polygon points="11,20 18,24 18,32 11,28"></polygon>
+        <polygon points="25,20 18,24 18,32 25,28"></polygon>
+      </svg>
+      <span>Stack-smart™</span>
+    </a>
+    <a href="#evercoat-specs">
+      <svg focusable="false" viewBox="0 0 36 36" aria-hidden="true">
+        <path d="M8 28C8 15 18 8 30 7C29 19 21 28 8 28Z"></path>
+        <path d="M8 28C13 23 18 18 24 14"></path>
+      </svg>
+      <span>EverCoat™</span>
+    </a>
+    <a href="#stack-collection">
+      <svg focusable="false" viewBox="0 0 36 36" aria-hidden="true">
+        <circle cx="11" cy="11" r="3.5"></circle>
+        <circle cx="25" cy="11" r="3.5"></circle>
+        <circle cx="18" cy="15" r="3"></circle>
+        <path d="M5 28C5 22 17 22 17 28"></path>
+        <path d="M19 28C19 22 31 22 31 28"></path>
+        <path d="M13 31C13 26 23 26 23 31"></path>
+      </svg>
+      <span>Family Sized</span>
+    </a>
+    <a href="#evercoat-specs">
+      <svg focusable="false" viewBox="0 0 36 36" aria-hidden="true">
+        <circle cx="18" cy="18" r="14"></circle>
+        <polygon points="20,7 13,19 19,19 16,29 24,16 18,16"></polygon>
+      </svg>
+      <span>Pro Performance</span>
+    </a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- SECTION 1: TWO-PANEL BALLOON-DROP HERO -->
+  <section id="hero" aria-label="olla Stack-smart hero">
+    <div id="sky">
+      <h1 class="tag">Stack-smart<sup>™</sup><br />kitchenware</h1>
+      <div id="balloons" aria-hidden="true"></div>
+      <canvas class="grill" id="gS" aria-hidden="true"></canvas><noscript><img class="grill-static" src="assets/img/grill-still.webp" alt="Folding grill hanging below the balloons"></noscript>
+      <div class="word" aria-hidden="true">olla</div>
+    </div>
+
+    <aside id="card" aria-label="New Stack-smart cookware">
+      <span class="new">NEW</span>
+      <p>Say hello to simplicity.<br />Introducing Stack-smart<sup>™</sup><br />kitchenware.</p>
+      <video id="pots" muted loop playsinline autoplay poster="assets/img/pots-poster.webp"></video><noscript><img class="pots-static" src="assets/img/pots-poster.webp" alt="A stack of cookware"></noscript>
+      <a href="#stack-collection" class="shop" id="ollCardShopBtn">Shop Stack-smart™</a>
+    </aside>
+  </section>
+
+  <!-- SECTION 2: PHOTOGRAPHIC KITCHEN LANDING STAGE -->
+  <section id="kitchen" aria-label="Kitchen counter landing demonstration">
+    <canvas class="grill" id="gK" aria-hidden="true"></canvas>
+    <div id="ktext">
+      <h2>Cooks for your family. Fits your space.</h2>
+      <p>A stack-smart kitchenware system designed<br />to nest neatly in your cupboard.</p>
+    </div>
+  </section>
+
+  <div id="foot" aria-hidden="true"></div>
+
+  <!-- SECTION 3: INTERACTIVE CUPBOARD SPACE CALCULATOR -->
+  <section id="space-calculator" class="oll-section oll-reveal" aria-labelledby="ollCalcTitle">
+    <div class="oll-sec-head">
+      <div>
+        <span class="oll-eyebrow">Interactive Cupboard Audit</span>
+        <h2 id="ollCalcTitle" class="oll-h2">See How Much Shelf Width You Reclaim</h2>
+      </div>
+      <p class="oll-lead">Explore an illustrative model, not a measured product claim: loose width = 13 cm per pan + 12 cm per pot; one stack = 28 cm + 1.8 cm per piece (rounded), or 54 cm for two stacks above eight pieces.</p>
+    </div>
+
+    <noscript><p class="oll-lead">Static example: four pans and three pots. Enable JavaScript to adjust the planner.</p></noscript>
+    <div class="oll-calc-layout">
+      <div class="oll-range-group">
+        <div class="oll-slider-row">
+          <div style="display:flex;justify-content:space-between;font-weight:500;">
+            <label for="ollPansRange">Frying Pans &amp; Folding Grill</label>
+            <span id="ollPansVal" class="tabular-nums">4 pieces</span>
+          </div>
+          <input id="ollPansRange" type="range" min="2" max="7" value="4" />
+        </div>
+        <div class="oll-slider-row">
+          <div style="display:flex;justify-content:space-between;font-weight:500;">
+            <label for="ollPotsRange">Saucepans &amp; Dutch Ovens</label>
+            <span id="ollPotsVal" class="tabular-nums">3 pieces</span>
+          </div>
+          <input id="ollPotsRange" type="range" min="1" max="6" value="3" />
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding-top:8px;border-top:1px solid rgba(22,25,58,0.1);">
+          <span style="color:var(--muted);font-size:14px;">Illustrative Stack Width</span>
+          <strong id="ollFootprintTxt" class="tabular-nums" style="font-size:18px;">41 cm single column</strong>
+        </div>
+      </div>
+
+      <div class="oll-bars-card">
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px;">
+            <span>Conventional Cookware Width</span>
+            <span id="ollOldWidth" class="tabular-nums">88 cm</span>
+          </div>
+          <div class="oll-bar-track">
+            <div id="ollOldBar" class="oll-bar-fill" style="background:rgba(255,255,255,0.42);transform:scaleX(0.57);"></div>
+          </div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px;">
+            <span style="color:var(--card);">olla Stack-smart™ Nested Width</span>
+            <span id="ollNewWidth" class="tabular-nums" style="color:var(--card);font-weight:600;">41 cm (−53%)</span>
+          </div>
+          <div class="oll-bar-track">
+            <div id="ollNewBar" class="oll-bar-fill" style="background:var(--card);transform:scaleX(0.26);"></div>
+          </div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding-top:6px;">
+          <span id="ollSavedSummary" class="tabular-nums" style="font-size:15px;">Reclaims 47 cm of prime counter &amp; shelf space</span>
+          <button type="button" class="oll-btn" style="background:var(--white);color:var(--navy);" data-open-bundle="Complete 7-Piece Family Stack · $289">Preview Stack</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: STACK-SMART NESTING COLLECTION -->
+  <section id="stack-collection" class="oll-section oll-reveal" aria-labelledby="ollColTitle">
+    <div class="oll-sec-head">
+      <div>
+        <span class="oll-eyebrow">Sample Collection</span>
+        <h2 id="ollColTitle" class="oll-h2">Designed To Nest Neatly</h2>
+      </div>
+      <p class="oll-lead">Explore a fictional family of folding and nesting pieces, with example dimensions and prices.</p>
+    </div>
+
+    <div class="oll-prod-grid">
+      <article class="oll-prod-card">
+        <div>
+          <span class="oll-badge">Hero Piece</span>
+          <h3 style="font-size:22px;font-weight:600;margin-top:14px;">Folding Cast Grill Pan</h3>
+          <p style="color:var(--muted);margin-top:6px;line-height:1.5;">Dual-zone sear ridges fold shut to 14 cm width, parking neatly beside your toaster or air fryer.</p>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong class="tabular-nums" style="font-size:20px;">$118</strong>
+          <button type="button" class="oll-btn" data-open-bundle="Folding Cast Grill Pan · $118">Quick Add</button>
+        </div>
+      </article>
+
+      <article class="oll-prod-card">
+        <div>
+          <span class="oll-badge" style="background:var(--card);">Sample Set</span>
+          <h3 style="font-size:22px;font-weight:600;margin-top:14px;">5-Piece Stack-smart™ Set</h3>
+          <p style="color:var(--muted);margin-top:6px;line-height:1.5;">20 cm &amp; 24 cm saucepans, 26 cm sauté pan, universal glass-silicone lid, and nested straining collar.</p>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong class="tabular-nums" style="font-size:20px;">$245</strong>
+          <button type="button" class="oll-btn" data-open-bundle="5-Piece Stack-smart™ Set · $245">Quick Add</button>
+        </div>
+      </article>
+
+      <article class="oll-prod-card">
+        <div>
+          <span class="oll-badge">olla PRO</span>
+          <h3 style="font-size:22px;font-weight:600;margin-top:14px;">Family Complete 8-Piece</h3>
+          <p style="color:var(--muted);margin-top:6px;line-height:1.5;">Includes the Folding Grill Pan, 5-Piece Core Stack, 6.2 L stockpot, and magnetic beechwood trivet.</p>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <strong class="tabular-nums" style="font-size:20px;">$360</strong>
+          <button type="button" class="oll-btn" data-open-bundle="Family Complete 8-Piece · $360">Quick Add</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 5: EVERCOAT CERAMIC & INDUCTION SPECS -->
+  <section id="evercoat-specs" class="oll-section oll-reveal" aria-labelledby="ollSpecTitle">
+    <div class="oll-sec-head">
+      <div>
+        <span class="oll-eyebrow">Collection Design Notes</span>
+        <h2 id="ollSpecTitle" class="oll-h2">Small Details, Clear Choices</h2>
+      </div>
+      <p class="oll-lead">A fictional collection built around compact silhouettes and clear product choices. Material, safety and performance specifications must come from verified supplier documentation before publication.</p>
+    </div>
+
+    <div class="oll-spec-grid">
+      <article class="oll-spec-box">
+        <div class="oll-spec-val tabular-nums">01</div>
+        <h3 style="font-size:16px;font-weight:600;">Plan Your Shelf</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:4px;">Use the planner above to compare its stated sample dimensions.</p>
+      </article>
+      <article class="oll-spec-box">
+        <div class="oll-spec-val tabular-nums">02</div>
+        <h3 style="font-size:16px;font-weight:600;">Fold After Use</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:4px;">The folding-grill illustration shows the open and closed forms.</p>
+      </article>
+      <article class="oll-spec-box">
+        <div class="oll-spec-val tabular-nums">03</div>
+        <h3 style="font-size:16px;font-weight:600;">Keep Pieces Together</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:4px;">The example collection pairs pans, lids and a nesting collar.</p>
+      </article>
+      <article class="oll-spec-box">
+        <div class="oll-spec-val tabular-nums">04</div>
+        <h3 style="font-size:16px;font-weight:600;">Choose Your Set</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:4px;">Compare the three fictional sets and preview their example prices.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<div id="ollModalBackdrop" class="oll-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ollModalTitle" aria-hidden="true">
+  <div class="oll-modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <span class="oll-eyebrow" style="margin:0;">Product Preview · Demo Only</span>
+      <button type="button" id="ollModalClose" style="font-weight:600;">Close</button>
+    </div>
+    <h3 id="ollModalTitle" style="font-size:22px;font-weight:600;">5-Piece Stack-smart™ Set · $245</h3>
+    <p style="color:var(--muted);font-size:15px;">This local demo includes no checkout, stock confirmation, delivery, warranty or reservation service.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <button type="button" class="oll-btn" id="ollConfirmBagBtn" style="flex:1;">Select Demo Preview</button>
+    </div>
+    <p id="ollModalFeedback" style="font-size:14px;font-weight:500;color:var(--royal);min-height:20px;"></p>
+  </div>
+</div>
+
+<footer class="oll-footer">
+  <span><strong>olla</strong> — Stack-smart™ kitchenware · EverCoat™ mineral non-stick</span>
+  <span>Designed for real family counters · © 2026 olla Kitchen Ltd.</span>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

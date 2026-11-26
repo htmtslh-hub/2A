@@ -1,0 +1,44 @@
+{
+  "id": "t365",
+  "slug": "caliper-wrist",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T07:59:51.726Z",
+  "demo": "/demos/caliper-wrist/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "0f4fde62cb5e",
+  "sha256": "0f4fde62cb5edada65b673e31d30000e55ee1a2321aff422ca3d624028651d50",
+  "demoHtmlSha256": "f92c2e4c16b679e0d8c71bbda7cea315f5bce1ef25f3046deb7e8a27db876d26",
+  "demoSha256": "c71cd8595b41ad94ec76ba4fc241131b4cf492d471e52cf275caa5bca00f7e14",
+  "bytes": 388751,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.453,
+      "action": "click",
+      "selector": "#cwNextModeBtn"
+    },
+    {
+      "seconds": 4.834,
+      "action": "click",
+      "selector": "#cwNextModeBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\caliper-wrist-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\caliper-wrist-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\caliper-wrist-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\caliper-wrist-return.jpg"
+  ]
+}

@@ -2,15 +2,15 @@
   "id": "t67",
   "slug": "nexlayer",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T02:29:35.010Z",
+  "date": "2026-11-25T13:12:23.695Z",
   "demo": "/demos/nexlayer/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "13f9f32d8b70",
-  "sha256": "13f9f32d8b707b8017eda702a38efed2b6e84b3ddbd342d0d57704be50e50b97",
-  "demoHtmlSha256": "81a7ccfbb5e1027b2dbe5c0ec4d2a4012ea673882e2dec2c30237e763d417fe1",
-  "demoSha256": "0f7ba3a0fbe21ee6f36002a8cd14237df5ac562a71ce289e2263b19b1c08927b",
-  "bytes": 405925,
+  "revision": "721d3379e111",
+  "sha256": "721d3379e111658821bbfac41fdef8b9347c86ffdc0665618fbfb122e9bdce4e",
+  "demoHtmlSha256": "98c29cd3e7da54fd8555dca4ca187fa73dd53d31e83a32cb6f367c98ee1c2d76",
+  "demoSha256": "d043bdf4fdd5814a45d1831d6524c19ca15f7945eaaf41600248c16cd1de23c9",
+  "bytes": 414646,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.477,
+      "seconds": 2.657,
       "action": "nexlayer-hover-hero-cta"
     },
     {
-      "seconds": 4.856,
+      "seconds": 4.862,
       "action": "nexlayer-hover-nav-features"
     },
     {

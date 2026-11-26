@@ -11,3 +11,8 @@ Welcome to the **Wellness Companion** commercial website template, engineered to
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary ink, outer page gradient (`#F6F5FD` to `#DFDDF2`), focus rings (`#4B4799`), and side-card border/shadow RGB (exact `0.08`/`0.06` alphas preserved) use the updated indigo UI palette while `.wel12-side-card` remains `#FFFFFF`. Keep the iPhone mockup and `.liquid-glass` masks unchanged.

@@ -20,3 +20,8 @@ Brand, copy and links are in index.html; inline styles/scripts remain inside it 
 
 ## Terms
 See LICENCE.txt. Remote third-party media and proprietary font rights are not granted by the template code licence.
+
+
+### Current UI palette
+
+Ordinary dividers, button ink, and navigation actions use `--rule: rgba(248, 240, 245, 0.23)`, `--btn-ink: #1e0929`, and matching scoped pill/button RGB colors. Keep `--u`, planetary space artwork, and deep-space backdrop unchanged.

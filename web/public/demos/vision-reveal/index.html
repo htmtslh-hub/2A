@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Vision is a fictional visual studio. Explore original graphic studies and compose a project brief locally."
+    />
+    <title>Vision: Visible by design</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main" aria-label="Vision home"
+        >Vision<span>/ Studio</span></a
+      ><button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="navigation"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#studies">Studies</a><a href="#approach">Approach</a
+        ><a href="#brief">Make a brief</a
+        ><button id="motionToggleBtn" hidden aria-pressed="false">
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Make the<br />unseen<br />visible.</h1>
+          <p>
+            Visual identities built by questioning what belongs in the frame.
+          </p>
+          <a class="primary" href="#brief">Start a brief</a>
+        </div>
+        <figure class="comparison">
+          <div class="art-stage" id="art-stage">
+            <svg
+              focusable="false"
+              viewBox="0 0 600 680"
+              role="img"
+              aria-label="Construction study: circles, guides and the letter V"
+            >
+              <rect width="600" height="680" fill="var(--color-paper)" />
+              <g fill="none" stroke="var(--color-quiet)" stroke-width="1">
+                <path
+                  d="M50 70H550M50 610H550M80 30V650M520 30V650M300 0V680"
+                />
+                <circle cx="300" cy="340" r="220" />
+                <path d="M80 120L300 560L520 120" stroke-width="2" />
+              </g>
+              <text x="50" y="70" fill="var(--color-ink)" font-size="22">
+                A study in contrast
+              </text>
+              <text x="50" y="636" fill="var(--color-ink)" font-size="18">
+                Construction / 01
+              </text>
+            </svg>
+            <div class="after-mask">
+              <div class="after-art">
+                <svg
+                  focusable="false"
+                  viewBox="0 0 600 680"
+                  role="img"
+                  aria-label="Finished cyan poster: a bold black V above the words Visible by design"
+                >
+                  <rect width="600" height="680" fill="var(--color-accent)" />
+                  <path
+                    d="M45 112H183L300 390L417 112H555L300 596Z"
+                    fill="var(--color-ink)"
+                  />
+                  <text x="42" y="65" fill="var(--color-ink)" font-size="22">
+                    Visible by design
+                  </text>
+                  <text x="42" y="645" fill="var(--color-ink)" font-size="18">
+                    Vision / self-initiated study
+                  </text>
+                </svg>
+              </div>
+            </div>
+            <span class="divider" aria-hidden="true"></span>
+          </div>
+          <figcaption>
+            <span>Composition</span><span>Construction</span>
+          </figcaption>
+          <div class="reveal-control" hidden>
+            <label for="reveal"
+              >Reveal finished artwork
+              <output id="reveal-value" for="reveal">54%</output></label
+            ><input id="reveal" type="range" min="0" max="100" value="54" />
+          </div>
+        </figure>
+      </section>
+      <section
+        class="studies wrap"
+        id="studies"
+        aria-labelledby="studies-heading"
+      >
+        <div class="section-intro">
+          <h2 id="studies-heading">
+            Nothing hidden.<br />Everything considered.
+          </h2>
+          <p>
+            Three self-initiated studies in giving a simple idea a recognisable
+            shape. These are experiments, not client commissions.
+          </p>
+        </div>
+        <div class="study-grid">
+          <article class="study" id="study-letter">
+            <div
+              class="letter-poster"
+              aria-label="Typographic study: V as a single angular shape"
+            >
+              V<span>Visible<br />by design</span>
+            </div>
+            <h3>A letter, made louder</h3>
+            <p>
+              A single V becomes the entire identity. Compare its construction
+              with the finished poster above.
+            </p>
+            <a href="#art-stage">Inspect the construction</a>
+          </article>
+          <article class="study" id="study-sound">
+            <svg
+              focusable="false"
+              viewBox="0 0 400 500"
+              role="img"
+              aria-label="Original record sleeve study: circular sound waves cut by a vertical bar"
+            >
+              <rect width="400" height="500" fill="var(--color-ink)" />
+              <g fill="none" stroke="var(--color-accent)" stroke-width="16">
+                <circle cx="200" cy="240" r="150" />
+                <circle cx="200" cy="240" r="110" />
+                <circle cx="200" cy="240" r="70" />
+              </g>
+              <path d="M180 60H220V420H180Z" fill="var(--color-paper)" />
+              <text x="28" y="465" fill="var(--color-paper)" font-size="22">
+                Between the frequencies
+              </text>
+            </svg>
+            <h3>A sound, given a shape</h3>
+            <p>
+              Repetition sets the rhythm. One interruption turns a set of
+              circles into a record sleeve.
+            </p>
+            <a href="#brief" data-service-link="Art direction"
+              >Brief an art direction project</a
+            >
+          </article>
+          <article class="study" id="study-book">
+            <div class="book-poster">
+              <span class="book-title">A space<br />between<br />things.</span
+              ><span class="book-rule" aria-hidden="true"></span
+              ><span class="book-caption">An editorial experiment</span>
+            </div>
+            <h3>A pause, put on paper</h3>
+            <p>
+              A book jacket with room to breathe. An offset frame becomes the
+              space between two lines of thought.
+            </p>
+            <a href="#brief" data-service-link="Editorial design"
+              >Brief an editorial project</a
+            >
+          </article>
+        </div>
+      </section>
+      <section class="manifesto" aria-labelledby="manifesto-title">
+        <div class="wrap">
+          <h2 id="manifesto-title">The reveal is<br />in the decisions.</h2>
+          <div class="manifesto-body">
+            <p>
+              A mark should still say something when the effects are switched
+              off. We start with the relationship between shape, type and space,
+              then test what can be taken away.
+            </p>
+            <p>
+              Move the divider. Look at what changed. The process belongs beside
+              the finished work.
+            </p>
+            <a href="#art-stage">Return to the workbench</a>
+          </div>
+        </div>
+      </section>
+      <section
+        class="approach wrap"
+        id="approach"
+        aria-labelledby="approach-title"
+      >
+        <h2 id="approach-title">Before we make<br />anything, we ask.</h2>
+        <div class="questions">
+          <details open>
+            <summary>What needs to become clear?</summary>
+            <p>
+              Tell us what you make, who it is for, and what is difficult to
+              explain today. A useful question is a better starting point than a
+              list of effects.
+            </p>
+          </details>
+          <details>
+            <summary>What should stay recognisable?</summary>
+            <p>
+              Existing names, useful details and familiar cues may matter more
+              than a fresh start. Bring the parts people already connect with.
+            </p>
+          </details>
+          <details>
+            <summary>Where does the work need to live?</summary>
+            <p>
+              A sleeve, a small screen and a shop sign ask different things of
+              an identity. Choose the actual formats before choosing the
+              treatment.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="brief wrap" id="brief" aria-labelledby="brief-title">
+        <div>
+          <h2 id="brief-title">Bring us<br />a question.</h2>
+          <p>Start with the part you have not figured out yet.</p>
+          <p class="demo-note">
+            Demo only. This composer creates a local brief. It never sends or
+            stores your information.
+          </p>
+          <a href="mailto:hello@example.com">Email a draft instead</a>
+        </div>
+        <div class="brief-tool" hidden>
+          <form id="brief-form">
+            <label for="project">Project name <span>(optional)</span></label
+            ><input
+              id="project"
+              name="project"
+              maxlength="80"
+              autocomplete="organization"
+              placeholder="A new identity for…"
+            /><label for="service">What are you working on?</label
+            ><select id="service" name="service">
+              <option>Visual identity</option>
+              <option>Art direction</option>
+              <option>Editorial design</option></select
+            ><label for="notes"
+              >What should we know? <span>(optional)</span></label
+            ><textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              maxlength="300"
+              placeholder="Audience, formats, and the question to explore"
+            ></textarea
+            ><button class="primary" type="submit">Build my brief</button>
+          </form>
+          <div class="brief-result" hidden>
+            <h3>Your brief</h3>
+            <pre id="brief-text"></pre>
+            <div class="brief-actions">
+              <button id="copy" type="button">Copy brief</button
+              ><a id="email-brief" href="mailto:hello@example.com"
+                >Open email draft</a
+              ><a id="download" href="#brief-text" download="vision-brief.txt"
+                >Download .txt</a
+              >
+            </div>
+            <p id="brief-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <noscript
+          ><p>
+            Enable JavaScript to compose a brief here, or use the email link.
+            The artwork and approach remain available.
+          </p></noscript
+        >
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>
+        Vision is a fictional studio. All artwork is an original graphic study.
+      </p>
+      <a href="mailto:hello@example.com">hello@example.com</a
+      ><a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

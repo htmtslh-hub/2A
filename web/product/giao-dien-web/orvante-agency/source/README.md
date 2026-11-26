@@ -11,3 +11,8 @@ Welcome to the **Orvante Agency** commercial website template, engineered to the
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary page UI colors are separate from the original black project-art backing. Keep the fixed project/media backing unchanged when editing the paper UI palette.

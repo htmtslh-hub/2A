@@ -1,0 +1,102 @@
+{
+  "slug": "codercrest",
+  "status": "PASS",
+  "algorithm": "dom-ancestry-multiset-dice-v1",
+  "threshold": 0.45,
+  "limit": 15,
+  "compared": 15,
+  "comparisons": [
+    {
+      "slug": "urban-jungle",
+      "similarity": 0.2842957746478873,
+      "structural": 0.2323943661971831,
+      "classSimilarity": 0.44
+    },
+    {
+      "slug": "audio-showcase",
+      "similarity": 0.26233488733488736,
+      "structural": 0.20875420875420875,
+      "classSimilarity": 0.4230769230769231
+    },
+    {
+      "slug": "art-landing",
+      "similarity": 0.2555336524922557,
+      "structural": 0.21492537313432836,
+      "classSimilarity": 0.37735849056603776
+    },
+    {
+      "slug": "vision-reveal",
+      "similarity": 0.24624198465258068,
+      "structural": 0.2119205298013245,
+      "classSimilarity": 0.3492063492063492
+    },
+    {
+      "slug": "dreamcore-landing",
+      "similarity": 0.17139479905437355,
+      "structural": 0.19148936170212766,
+      "classSimilarity": 0.1111111111111111
+    },
+    {
+      "slug": "equilibrium",
+      "similarity": 0.0762599757113116,
+      "structural": 0.09659090909090909,
+      "classSimilarity": 0.015267175572519083
+    },
+    {
+      "slug": "storybook",
+      "similarity": 0.07504878048780489,
+      "structural": 0.096,
+      "classSimilarity": 0.012195121951219513
+    },
+    {
+      "slug": "blog-showcase",
+      "similarity": 0.07392738151900456,
+      "structural": 0.09424083769633508,
+      "classSimilarity": 0.012987012987012988
+    },
+    {
+      "slug": "building-atlas",
+      "similarity": 0.07207470090458126,
+      "structural": 0.06711409395973154,
+      "classSimilarity": 0.08695652173913043
+    },
+    {
+      "slug": "balloon-drop",
+      "similarity": 0.06237704918032787,
+      "structural": 0.07650273224043716,
+      "classSimilarity": 0.02
+    },
+    {
+      "slug": "venture-fund",
+      "similarity": 0.06091370558375634,
+      "structural": 0.08121827411167512,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "fashion-lookbook",
+      "similarity": 0.059116955459671716,
+      "structural": 0.07643312101910828,
+      "classSimilarity": 0.007168458781362007
+    },
+    {
+      "slug": "curved-reel",
+      "similarity": 0.05445544554455446,
+      "structural": 0.07260726072607261,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "clothing-rail",
+      "similarity": 0.052509487085322555,
+      "structural": 0.06683804627249357,
+      "classSimilarity": 0.009523809523809525
+    },
+    {
+      "slug": "pixel-garden",
+      "similarity": 0.04054054054054054,
+      "structural": 0.05405405405405406,
+      "classSimilarity": 0
+    }
+  ],
+  "conflicts": [],
+  "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+}

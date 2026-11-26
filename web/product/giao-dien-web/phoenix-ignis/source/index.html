@@ -21,15 +21,15 @@
       --bg: #d9cfbe;
       --bg-outer: #c7bba7;
       --surface: #d3c8b6;
-      --ink: #1d1914;
-      --ink-soft: #433a2f;
-      --ink-muted: #6f6353;
-      --rule: rgba(34, 28, 20, 0.22);
-      --rule-strong: rgba(34, 28, 20, 0.44);
-      --accent: #8e2418;
-      --accent-text: #741b11;
+      --ink: #102a2e;
+      --ink-soft: #233c41;
+      --ink-muted: #466165;
+      --rule: rgba(41, 23, 36, 0.22);
+      --rule-strong: rgba(41, 23, 36, 0.44);
+      --accent: #14535c;
+      --accent-text: #10424a;
       --accent-2: #a6782e;
-      --on-accent: #f4ede0;
+      --on-accent: #dff1f4;
       --gold: #a6782e;
       --card: rgba(244, 237, 224, 0.56);
       --font-display: "Cinzel", Georgia, serif;
@@ -42,13 +42,13 @@
       --bg: #1e1c18;
       --bg-outer: #13110e;
       --surface: #25221d;
-      --ink: #ede4d3;
-      --ink-soft: #c5b9a3;
-      --ink-muted: #8b7f6b;
-      --rule: rgba(235, 220, 195, 0.16);
-      --rule-strong: rgba(235, 220, 195, 0.34);
-      --accent: #d85a3a;
-      --accent-text: #f07b5c;
+      --ink: #edf6f5;
+      --ink-soft: #C8DEDC;
+      --ink-muted: #A6C2BF;
+      --rule: rgba(241, 214, 232, 0.16);
+      --rule-strong: rgba(241, 214, 232, 0.34);
+      --accent: #228e9f;
+      --accent-text: #29abbf;
       --gold: #d4a24c;
       --card: rgba(38, 34, 28, 0.68);
     }
@@ -530,6 +530,27 @@
     }
     @media (prefers-reduced-motion: reduce) {
       .medallion svg.ring { animation: none; }
+    }
+  
+    /* Multi-device responsive polish */
+    .ui { grid-template-columns: minmax(0, 1fr); }
+    .topbar, .plate, .bottombar, .left-col { min-width: 0; max-width: 100%; }
+    @media (max-width: 980px) {
+      .plate { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+      .left-col { max-width: 100%; }
+    }
+    @media (max-width: 600px) {
+      .frame, .ui { inset: 8px; }
+      .topbar { grid-template-columns: auto 1fr; gap: 8px; padding: 0 10px; }
+      .brand { font-size: 11px; letter-spacing: 0.12em; gap: 6px; }
+      .top-meta { gap: 6px; font-size: 9px; }
+      .archive-btn { padding: 5px 8px; font-size: 9px; letter-spacing: 0.1em; }
+      .plate { padding: 12px; }
+      .plate h1 { font-size: clamp(28px, 10vw, 44px); }
+      .plate p { max-width: 100%; }
+      .bottombar { grid-template-columns: 1fr auto; gap: 6px; padding: 0 10px; font-size: 9px; letter-spacing: 0.08em; }
+      .bottombar > *:first-child { display: none; }
+      .switch-pill { padding: 4px 8px; font-size: 9px; }
     }
   </style>
 </head>

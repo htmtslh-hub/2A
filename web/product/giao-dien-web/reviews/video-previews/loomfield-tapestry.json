@@ -1,0 +1,44 @@
+{
+  "id": "t350",
+  "slug": "loomfield-tapestry",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T00:59:42.421Z",
+  "demo": "/demos/loomfield-tapestry/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "a3063de2822e",
+  "sha256": "a3063de2822ef01534e454ca43515864c70a0b694c1d29cd30af2c7efb7fc9bd",
+  "demoHtmlSha256": "e0120cce60eb25ef6815697adf0e81a4aa7acaf730d4e4891ff830d56b4c1e5d",
+  "demoSha256": "828dabd5efae7c3378dc2992118a193268150e9d855853962875a056db59ba12",
+  "bytes": 571420,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.464,
+      "action": "click",
+      "selector": "#cycle-weave-btn"
+    },
+    {
+      "seconds": 4.828,
+      "action": "click",
+      "selector": "#cycle-weave-btn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\loomfield-tapestry-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\loomfield-tapestry-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\loomfield-tapestry-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\loomfield-tapestry-return.jpg"
+  ]
+}

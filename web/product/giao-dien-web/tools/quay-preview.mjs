@@ -61,7 +61,7 @@ if (check) {
 await mkdir(evidence, { recursive: true });
 await mkdir(resolve(evidence, 'recordings'), { recursive: true });
 await mkdir(resolve(evidence, 'screenshots'), { recursive: true });
-const mime = { '.html':'text/html', '.css':'text/css', '.js':'text/javascript', '.webp':'image/webp', '.svg':'image/svg+xml', '.png':'image/png', '.jpg':'image/jpeg', '.mp4':'video/mp4', '.json':'application/json', '.woff2':'font/woff2' };
+const mime = { '.html':'text/html', '.css':'text/css', '.js':'text/javascript', '.webp':'image/webp', '.svg':'image/svg+xml', '.png':'image/png', '.jpg':'image/jpeg', '.mp4':'video/mp4', '.wav': 'audio/wav', '.json':'application/json', '.woff2':'font/woff2' };
 const server = createServer(async (req, res) => {
   let path = decodeURIComponent(new URL(req.url, 'http://local').pathname);
   if (path.endsWith('/')) path += 'index.html';
@@ -188,6 +188,7 @@ try {
       }, null, { timeout: 45000 });
       await page.waitForTimeout(1400);
     }
+    if (slug === 'storybook') await page.waitForTimeout(3000);
     const start = Date.now();
     const at = async seconds => { const remaining = seconds * 1000 - (Date.now() - start); if (remaining > 0) await page.waitForTimeout(remaining); };
     const shot = async name => {
@@ -195,6 +196,152 @@ try {
       await page.screenshot({ path: file, type:'jpeg', quality:82 }); frames.push(file);
     };
     const next = async () => {
+      if (slug === 'faq-cta') {
+        const first = !actions.some(a => a.action === 'search-help');
+        await page.locator('#answers').scrollIntoViewIfNeeded();
+        await page.locator('#search').fill(first ? 'offline' : 'links');
+        actions.push({seconds:(Date.now()-start)/1000,action:'search-help',query:first?'offline':'links'});
+        return;
+      }
+      if (slug === 'wisa-space') {
+        const first = !actions.some(a => a.action === 'configure-shelf');
+        await page.locator('#shelf-fields').scrollIntoViewIfNeeded();
+        await page.locator('#bay-1').selectOption(first ? '900' : '600');
+        await page.locator('#height').selectOption(first ? '1800' : '1200');
+        await page.locator('#finish').selectOption(first ? 'clay' : 'charcoal');
+        actions.push({seconds:(Date.now()-start)/1000,action:'configure-shelf',height:first?1800:1200,finish:first?'clay':'charcoal'});
+        return;
+      }
+      if (slug === 'flowmate') {
+        const first = !actions.some(a => a.action === 'move-task');
+        await page.locator('#board').scrollIntoViewIfNeeded();
+        await page.locator('[data-id="task-1"] select').selectOption(first ? 'doing' : 'done');
+        actions.push({seconds:(Date.now()-start)/1000,action:'move-task',id:'task-1',stage:first?'doing':'done'});
+        return;
+      }
+      if (slug === 'codercrest') {
+        const first = !actions.some(a => a.action === 'format-json');
+        if (first) {
+          await page.locator('#source').fill('{"project":"Sample configuration","theme":{"mode":"light"},"count":9007199254740993123,"ready":true}');
+          await page.locator('#indent').selectOption('4');
+          await page.locator('button[type="submit"]').click();
+        } else await page.locator('#minify').click();
+        actions.push({seconds:(Date.now()-start)/1000,action:first?'format-json':'minify-json',selector:first?'button[type="submit"]':'#minify'});
+        return;
+      }
+      if (slug === 'hr-saas-hero') {
+        const first=!actions.some(a=>a.action==='plan-team-hours');
+        await page.locator(first?'#end-0':'#start-1').fill(first?'15:00':'11:00');
+        actions.push({seconds:(Date.now()-start)/1000,action:'plan-team-hours',field:first?'end-0':'start-1'});
+        return;
+      }
+      if (slug === 'logoisum-video-agency') {
+        const ratio=actions.some(a=>a.action==='recompose-frames')?'tall':'square';
+        await page.locator(`[data-ratio="${ratio}"]`).click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'recompose-frames',ratio});
+        return;
+      }
+      if (slug === 'beauty-categories') {
+        const first=!actions.some(a=>a.action==='build-gift-list');
+        await page.locator(first?'[data-filter="face"]':'[data-filter="body"]').click();
+        await page.locator(first?'[data-product="day-balm"]':'[data-product="body-wash"]').check();
+        actions.push({seconds:(Date.now()-start)/1000,action:'build-gift-list',category:first?'face':'body'});
+        return;
+      }
+      if (slug === 'acreage-farming') {
+        await page.locator('#planner').scrollIntoViewIfNeeded();
+        const value=actions.some(a=>a.action==='resize-plot')?'0.9':'0.4';
+        await page.locator('#path-width').fill(value);
+        actions.push({seconds:(Date.now()-start)/1000,action:'resize-plot',selector:'#path-width',value});
+        return;
+      }
+      if (slug === 'pixel-grid-hover') {
+        await page.locator('#next').click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'select-study',selector:'#next'});
+        return;
+      }
+      if (slug === 'clearinvoice-saas-hero') {
+        await page.locator('#quote').scrollIntoViewIfNeeded();
+        const value=actions.some(a=>a.action==='edit-quote')?'325.00':'280.00';
+        await page.locator('#price-1').fill(value);
+        actions.push({seconds:(Date.now()-start)/1000,action:'edit-quote',selector:'#price-1',value});
+        return;
+      }
+      if (slug === 'audio-showcase') {
+        const selector = actions.some(a => a.action === 'click' && a.selector === '#play') ? '#next' : '#play';
+        await page.locator(selector).click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector});
+        return;
+      }
+      if (slug === 'urban-jungle') {
+        await page.locator('[data-move="left"]').click();
+        await page.locator('[data-move="down"]').click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'move-planter',directions:['left','down']});
+        return;
+      }
+      if (slug === 'art-landing') {
+        await page.locator('#frame').scrollIntoViewIfNeeded();
+        const first = !actions.some(a => a.action === 'configure-frame');
+        if (first) await page.locator('#paper').selectOption('a2');
+        else {
+          await page.locator('#artwork').selectOption('counterform');
+          await page.locator('#mat').fill('65');
+        }
+        actions.push({seconds:(Date.now()-start)/1000,action:'configure-frame',paper:'a2',artwork:first?'tension':'counterform',mat:first?'30':'65'});
+        return;
+      }
+      if (slug === 'dreamcore-landing') {
+        await page.locator('#next').click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector:'#next'});
+        return;
+      }
+      if (slug === 'vision-reveal') {
+        const value = actions.filter(a => a.action === 'reveal-artwork').length === 0 ? '88' : '18';
+        await page.locator('#reveal').fill(value);
+        actions.push({seconds:(Date.now()-start)/1000,action:'reveal-artwork',selector:'#reveal',value});
+        return;
+      }
+      if (slug === 'storybook') {
+        const count = actions.filter(a=>a.action==='click').length;
+        const selector=count===0?'#llnOpenBookBtn':'[data-spread-dot="1"]';
+        await page.locator(selector).click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector});
+        return;
+      }
+      if (slug === 'blog-showcase') {
+        const count=actions.filter(a=>a.action==='click').length;
+        const selector=count===0?'[data-post-id="full-frame-vs-crop"]':count===1?'#btlModalClose':'#btlModeCrop';
+        await page.locator(selector).click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector});
+        return;
+      }
+      if (slug === 'balloon-drop') {
+        await page.locator('#search').click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector:'#search'});
+        return;
+      }
+      if (slug === 'fashion-lookbook') {
+        const count=actions.filter(a=>a.action==='click').length;
+        const selector=count===0?'#nwhNextBtn':'#nwhShopFitBtn';
+        await page.locator(selector).click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector});
+        return;
+      }
+      if (slug === 'equilibrium') {
+        const count=actions.filter(a=>a.action==='click').length;
+        const selector=count===0?'#home [data-open-auth]':'#eqbModalClose';
+        await page.locator(selector).click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector});
+        return;
+      }
+      if (slug === 'clothing-rail') {
+        const count=actions.filter(a=>a.action==='click').length;
+        const selector=count===0?'#rack .g:nth-child(4)':'#next';
+        await page.locator(selector).click();
+        actions.push({seconds:(Date.now()-start)/1000,action:'click',selector});
+        return;
+      }
+
       if (slug === 'aetheris-voyage') {
         const step = actions.filter(a => a.action.startsWith('aetheris-')).length;
         if (step === 0) {
@@ -1203,6 +1350,8 @@ try {
     await at(4.2); await shot('interaction');
     await at(4.8); await next();
     await at(6.7);
+    if(slug==='fashion-lookbook'){await page.locator('#nwhFocusClose').click();actions.push({seconds:(Date.now()-start)/1000,action:'click',selector:'#nwhFocusClose'});}
+    if(slug==='clothing-rail'){await page.locator('#close').click();await page.waitForTimeout(700);actions.push({seconds:(Date.now()-start)/1000,action:'click',selector:'#close'});}
     const scrollHeight = await page.evaluate(() => document.documentElement.scrollHeight);
     const target = slug === 'jack-3d'
       ? await page.locator('#projects').evaluate(e=>Math.max(0,e.getBoundingClientRect().top+220))
@@ -1212,7 +1361,7 @@ try {
     }
     actions.push({ seconds:6.7, action:'scroll', target });
     await at(10); await shot('scroll');
-    if (['particle-brain', 'vasari-curved-archive', 'leon-vasari', 'try-the-look', 'maison-vell', 'solaris-gate', 'monoframe', 'cyber-ronin', 'veyra', 'lumora', 'securify', 'cozypaws', 'oceanpulse', 'meadowbell', 'wander-far', 'iris', 'melli', 'cast-and-render', 'vaultra', 'lauberhorn-ridge', 'aetheris-voyage', 'digital-epoch', 'rivr'].includes(slug)) {
+    if (['particle-brain', 'vasari-curved-archive', 'leon-vasari', 'try-the-look', 'maison-vell', 'solaris-gate', 'monoframe', 'cyber-ronin', 'veyra', 'lumora', 'securify', 'cozypaws', 'oceanpulse', 'meadowbell', 'wander-far', 'iris', 'melli', 'cast-and-render', 'vaultra', 'lauberhorn-ridge', 'aetheris-voyage', 'digital-epoch', 'rivr', 'blog-showcase'].includes(slug)) {
       await next();
     }
     await at(11.5); await page.evaluate(() => window.scrollTo({ top:0, behavior:'smooth' }));

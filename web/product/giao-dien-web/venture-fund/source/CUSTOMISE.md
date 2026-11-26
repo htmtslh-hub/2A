@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary chrome, header/drawer controls, filter pills, portfolio cards, and pager use `--bg: #edf6f5`, `--ink: #102a2e`, `--accent: #1d707d`, and `--accent-text: #183236` (original alphas preserved). Keep `.hmr-stage` pastel canvas stage, `#hmrCanvas` particle sphere/crystal, and JS partner dots unchanged.

@@ -1,0 +1,587 @@
+{
+  "slug": "codercrest",
+  "version": "1.0.0",
+  "date": "2026-11-16T13:02:52.064Z",
+  "os": "win32",
+  "zipBytes": 19455,
+  "sha256": "565e9dbd81001501ff87790ae202a1bb5419d1b61af985d70c9c36a5e187cc58",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#main"
+          },
+          {
+            "label": "CoderCrestLocal JSON workbench",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#main"
+          },
+          {
+            "label": "Workbench",
+            "href": "#workbench",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#workbench"
+          },
+          {
+            "label": "What stays intact",
+            "href": "#rules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#rules"
+          },
+          {
+            "label": "Limits",
+            "href": "#limits",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#limits"
+          },
+          {
+            "label": "Download .json",
+            "href": "#output",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#output"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#main"
+          },
+          {
+            "label": "hello@example.com",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip",
+            "text": "Skip to content",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              241,
+              242,
+              236
+            ],
+            "ratio": 13.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "CoderCrestLocal JSON workbench",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              241,
+              242,
+              236
+            ],
+            "ratio": 13.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Format JSON",
+            "colour": "rgb(255, 247, 238)",
+            "background": [
+              173,
+              59,
+              32
+            ],
+            "ratio": 5.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "LABEL",
+            "text": "Your JSON",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              229,
+              232,
+              222
+            ],
+            "ratio": 12.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Formatted output",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              251,
+              252,
+              246
+            ],
+            "ratio": 14.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Readable does notmean verified.",
+            "colour": "rgb(241, 242, 236)",
+            "background": [
+              32,
+              40,
+              38
+            ],
+            "ratio": 13.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Valid means the browser accepted the JSO",
+            "colour": "rgb(241, 242, 236)",
+            "background": [
+              32,
+              40,
+              38
+            ],
+            "ratio": 13.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "2 spaces\n                  4 s",
+          "colour": "rgb(173, 59, 32)",
+          "width": "3px",
+          "ratio": 5.45
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#main"
+          },
+          {
+            "label": "CoderCrestLocal JSON workbench",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#main"
+          },
+          {
+            "label": "Workbench",
+            "href": "#workbench",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#workbench"
+          },
+          {
+            "label": "What stays intact",
+            "href": "#rules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#rules"
+          },
+          {
+            "label": "Limits",
+            "href": "#limits",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#limits"
+          },
+          {
+            "label": "Download .json",
+            "href": "#output",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#output"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/codercrest/index.html#main"
+          },
+          {
+            "label": "hello@example.com",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip",
+            "text": "Skip to content",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              241,
+              242,
+              236
+            ],
+            "ratio": 13.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "CoderCrestLocal JSON workbench",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              241,
+              242,
+              236
+            ],
+            "ratio": 13.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Format JSON",
+            "colour": "rgb(255, 247, 238)",
+            "background": [
+              173,
+              59,
+              32
+            ],
+            "ratio": 5.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "LABEL",
+            "text": "Your JSON",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              229,
+              232,
+              222
+            ],
+            "ratio": 12.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Formatted output",
+            "colour": "rgb(32, 40, 38)",
+            "background": [
+              251,
+              252,
+              246
+            ],
+            "ratio": 14.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Readable does notmean verified.",
+            "colour": "rgb(241, 242, 236)",
+            "background": [
+              32,
+              40,
+              38
+            ],
+            "ratio": 13.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Valid means the browser accepted the JSO",
+            "colour": "rgb(241, 242, 236)",
+            "background": [
+              32,
+              40,
+              38
+            ],
+            "ratio": 13.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "2 spaces\n                  4 s",
+          "colour": "rgb(173, 59, 32)",
+          "width": "3px",
+          "ratio": 5.45
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "codercrest/assets/css/style.css",
+    "codercrest/assets/js/main.js",
+    "codercrest/CUSTOMISE.md",
+    "codercrest/index.html",
+    "codercrest/LICENCE.txt",
+    "codercrest/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

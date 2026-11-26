@@ -32,11 +32,11 @@ const VIDEO_SRC =
 ### Bước 4: Đổi màu chủ đạo xanh navy (`DARK`) và ngưỡng đảo màu thanh điều hướng
 Mở `src/App.tsx`, tìm hằng số `DARK` và biến `isLight`:
 ```ts
-const DARK = '#1D3045';
+const DARK = '#1C253E';
 // ...
 const isLight = p > 0.55;
 ```
-- Khi tỷ lệ cuộn `p <= 0.55` (vùng video sáng), thanh điều hướng và chữ phân cảnh 1–2 dùng màu `DARK` (`#1D3045`).
+- Khi tỷ lệ cuộn `p <= 0.55` (vùng video sáng), thanh điều hướng và chữ phân cảnh 1–2 dùng màu `DARK` (`#1C253E`).
 - Khi `p > 0.55` (vùng video tối), thanh điều hướng tự động chuyển sang màu trắng `#FFFFFF` (`duration-500`).
 
 ### Bước 5: Tùy biến 5 liên kết trên thanh điều hướng (`NAV_LINKS`)
@@ -95,7 +95,7 @@ Sau khi hoàn tất (`✓ built`), tải toàn bộ nội dung thư mục `dist/
 2. **Thêm thanh tiến trình cuộn mảnh ở mép dưới màn hình:**
    > "Trong `src/App.tsx`, thêm một thanh tiến trình cao `2px` ở sát đáy khung `sticky` có chiều rộng bằng `${scrollProgress * 100}%` và tự động đổi màu theo `navColor`."
 3. **Thêm hộp thoại Liên hệ (`Contact Modal`) khi bấm `Contact Nordvik` hoặc `CONTACT`:**
-   > "Trong `src/App.tsx`, khi người dùng bấm nút cạnh dòng `Contact Nordvik` ở Section 3 hoặc mục `CONTACT` trong menu di động, hãy mở hộp thoại liên hệ nền `#1D3045` gồm các trường Họ tên, Email doanh nghiệp, Nội dung hợp tác và nút Gửi, hỗ trợ đóng bằng phím `Escape`."
+   > "Trong `src/App.tsx`, khi người dùng bấm nút cạnh dòng `Contact Nordvik` ở Section 3 hoặc mục `CONTACT` trong menu di động, hãy mở hộp thoại liên hệ nền `#1C253E` gồm các trường Họ tên, Email doanh nghiệp, Nội dung hợp tác và nút Gửi, hỗ trợ đóng bằng phím `Escape`."
 4. **Thêm hộp thoại Bản tin (`News Drawer`) khi bấm `NEWS`:**
    > "Trong `src/App.tsx`, khi bấm vào nút `NEWS` trên thanh điều hướng, hãy mở một ngăn kéo bên phải hiển thị 3 thông cáo báo chí mới nhất của tập đoàn kèm ngày phát hành và nút đóng."
 5. **Điều chỉnh trạng thái 3 chấm tròn ở Section 2 theo tiến độ cuộn:**
@@ -113,7 +113,7 @@ Sau khi hoàn tất (`✓ built`), tải toàn bộ nội dung thư mục `dist/
 11. **Thêm chuyển đổi đa ngôn ngữ (`EN / NO / DE`) trên thanh điều hướng:**
     > "Thêm nút chuyển đổi ngôn ngữ `EN / NO` cạnh mục `NEWS` trên thanh điều hướng trong `src/App.tsx` và tách toàn bộ câu chữ của 3 phân cảnh vào một đối tượng từ điển."
 12. **Tùy biến bảng màu sang tông Xanh Rừng Bắc Âu (`#142822`):**
-    > "Trong `src/App.tsx`, đổi hằng số `DARK` từ `'#1D3045'` sang `'#142822'` và cập nhật các giá trị `rgba(29, 48, 69, ...)` tương ứng ở Section 2 sang `rgba(20, 40, 34, ...)`."
+    > "Trong `src/App.tsx`, đổi hằng số `DARK` từ `'#1C253E'` sang `'#142822'` và cập nhật các giá trị `rgba(28, 37, 62, ...)` tương ứng ở Section 2 sang `rgba(20, 40, 34, ...)`."
 
 ---
 
@@ -125,7 +125,7 @@ Mọi chuỗi dưới đây đã được kiểm tra khớp chính xác số l�
 |---|---|---:|---|
 | `Scroll Tied Video Section` | `index.html` | `1` | Tiêu đề tab trình duyệt (`<title>`) |
 | `https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260821_114821_a8ca298f-be2c-4613-a4dd-51b69e16bbde.mp4` | `src/App.tsx` | `1` | Đường dẫn video MP4 điều khiển theo cuộn |
-| `const DARK = '#1D3045';` | `src/App.tsx` | `1` | Hằng số màu xanh navy chủ đạo |
+| `const DARK = '#1C253E';` | `src/App.tsx` | `1` | Hằng số màu xanh navy chủ đạo |
 | `'VECTRUS ENERGY'` | `src/App.tsx` | `1` | Mục điều hướng thứ 1 (đang chọn) |
 | `'VECTRUS UPSTREAM'` | `src/App.tsx` | `1` | Mục điều hướng thứ 2 |
 | `'VECTRUS MARKETS'` | `src/App.tsx` | `1` | Mục điều hướng thứ 3 |
@@ -138,3 +138,8 @@ Mọi chuỗi dưới đây đã được kiểm tra khớp chính xác số l�
 | `Halder \| Nordvik` | `src/App.tsx` | `1` | Nhãn phụ (Eyebrow) Phân cảnh 3 |
 | `shaping tomorrow.` | `src/App.tsx` | `1` | Dòng thứ hai tiêu đề Phân cảnh 3 |
 | `const LERP_TAU = 8;` | `src/useVideoScrub.ts` | `1` | Hằng số nội suy mượt khi cuộn video |
+
+
+## Current UI palette
+
+The shared dark UI ink is `#1C253E` with corresponding `rgba(28, 37, 62, ...)` values at the original alpha. White text in dark video phases, scroll thresholds, media and masks remain unchanged.

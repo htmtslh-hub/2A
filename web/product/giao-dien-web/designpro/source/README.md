@@ -1,6 +1,6 @@
 # DesignPro — Product Design Education Hero (`v1.0.0`)
 
-**DesignPro** is a full-screen (`h-screen`) hero section template built for product design academies, cohort-based courses, and leadership bootcamps. It pairs a looping full-bleed CloudFront video background on a pure black (`#000000`) canvas with a pill-shaped glassmorphic navigation bar, a two-column value & social-proof sub-header, an oversized `Inter` headline featuring a continuous Framer Motion `ShinyText` gradient sweep (`#64CEFB` → `#ffffff` at `100deg` every `3s`), and an interactive enrollment application modal.
+**DesignPro** is a full-screen (`h-screen`) hero section template built for product design academies, cohort-based courses, and leadership bootcamps. It pairs a looping full-bleed CloudFront video background on a deep navy (`#1D1E30`) canvas with a pill-shaped glassmorphic navigation bar, a two-column value & social-proof sub-header, an oversized `Inter` headline featuring a continuous Framer Motion `ShinyText` gradient sweep (`#D5E696` → `#ffffff` at `100deg` every `3s`), and an interactive enrollment application modal.
 
 ---
 
@@ -30,7 +30,7 @@
 | `package.json` / `package-lock.json` | React 18, TypeScript, Vite 6, Tailwind CSS v4, `framer-motion`, and `lucide-react` dependencies |
 | `vite.config.ts` / `tsconfig.json` | Vite bundler (`base: './'`) and strict TypeScript configuration |
 | `src/main.tsx` | React DOM root entry |
-| `src/index.css` | Tailwind CSS v4 entry and base `#000000` / `Inter` rules |
+| `src/index.css` | Tailwind CSS v4 entry and base rules and scoped deep-navy `#1D1E30` palette overrides |
 | `src/components/ShinyText.tsx` | Reusable `ShinyText` component using `framer-motion` (`useMotionValue`, `useAnimationFrame`, `useTransform`) |
 | `src/App.tsx` | Full-screen video hero, circular logo + pill navbar, mobile drawer, 2-column sub-header, center headline + CTA, and enrollment modal |
 | `built/` | Pre-compiled static production bundle (`built/index.html` + `built/assets/*`) ready for immediate static hosting |
@@ -42,8 +42,11 @@
 
 ## Key Features
 
-- **Full-Screen Looping Video Background (`#hero-video`):** Plays automatically, muted, inline, and looped (`object-cover`) over a `#000000` fallback canvas.
+- **Full-Screen Looping Video Background (`#hero-video`):** Plays automatically, muted, inline, and looped (`object-cover`) over a `#1D1E30` fallback canvas.
 - **Circular Brand Logo & Pill Navigation (`#desktop-nav`):** `2px` white circular border with an inner filled white dot + `"DesignPro"` wordmark, paired with a `rounded-full border-gray-700` pill container housing 7 links (`Home`, `About Us`, `Courses`, `Instructors`, `Testimonials`, `Blog`, `Contact us` with `ArrowUpRight` icon) and a responsive mobile navigation drawer (`< lg`).
 - **Two-Column Sub-Header (`#top-info-section`):** Left mission statement and right-aligned `"8000+ Talented Designers Launched !"` social proof (`text-white/80`, `text-sm lg:text-base`).
-- **Continuous `ShinyText` Framer Motion Headline (`#shiny-heading-text`):** Sweeps a `100deg` linear gradient from `#64CEFB` through `#ffffff` across `"Product Leader."` every `3` seconds from left to right using `backgroundClip: 'text'` and transparent text fill.
+- **Continuous `ShinyText` Framer Motion Headline (`#shiny-heading-text`):** Sweeps a `100deg` linear gradient from `#D5E696` through `#ffffff` across `"Product Leader."` every `3` seconds from left to right using `backgroundClip: 'text'` and transparent text fill.
 - **Interactive Enrollment Modal (`#enrollment-modal`):** Clicking `"Apply for Next Enrollment"` or `"Contact us"` opens an accessible enrollment modal with cohort track selection and `Escape` key support.
+
+
+Current UI colors are deep navy `#1D1E30`, lime `#D5E696`, and white. The scoped Tailwind utility overrides at the end of `src/index.css` preserve existing class spellings; ShinyText base props/defaults use the matching lime value. Preserve video, glyph clipping, animation timing and alpha when recoloring.

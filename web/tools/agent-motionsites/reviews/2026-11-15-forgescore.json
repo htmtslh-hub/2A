@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-11-15T11:49:16.631Z",
+  "standardVersion": "ForgeScore v2.0 (product-standards.md v2.0.0)",
+  "totalEvaluated": 6,
+  "averageScore": 97.5,
+  "countsByGrade": {
+    "FORGEFRAME_GOLD": 6,
+    "PASS_STANDARD": 0,
+    "NEAR_PASS": 0,
+    "NEEDS_REWORK": 0,
+    "HARD_FAIL": 0
+  },
+  "countsByProfile": {
+    "WEB-STATIC-1": 0,
+    "WEB-CRAFT-2": 6
+  },
+  "results": [
+    {
+      "slug": "storybook",
+      "profile": "WEB-CRAFT-2",
+      "zipSize": 21842,
+      "fileCount": 4,
+      "total": 97.5,
+      "grade": "FORGEFRAME_GOLD (>=95)",
+      "axes": {
+        "axis1_architecture_antislop": 25,
+        "axis2_tokens_surfaces": 20,
+        "axis3_motion_live_thing": 20,
+        "axis4_responsive_a11y": 20,
+        "axis5_packaging_docs": 12.5
+      },
+      "maxSimilarity": 1.4,
+      "mostSimilarSlug": "endas-nfts",
+      "hardFails": [],
+      "deductions": [
+        "[A5.4 -1.25đ] Thiếu ảnh bìa preview cửa hàng public/previews/storybook.webp",
+        "[A5.4 -1.25đ] Thiếu video preview cửa hàng public/previews/storybook.mp4"
+      ],
+      "warnings": []
+    },
+    {
+      "slug": "clothing-rail",
+      "profile": "WEB-CRAFT-2",
+      "zipSize": 19285,
+      "fileCount": 4,
+      "total": 97.5,
+      "grade": "FORGEFRAME_GOLD (>=95)",
+      "axes": {
+        "axis1_architecture_antislop": 25,
+        "axis2_tokens_surfaces": 20,
+        "axis3_motion_live_thing": 20,
+        "axis4_responsive_a11y": 20,
+        "axis5_packaging_docs": 12.5
+      },
+      "maxSimilarity": 1,
+      "mostSimilarSlug": "nexacore-results",
+      "hardFails": [],
+      "deductions": [
+        "[A5.4 -1.25đ] Thiếu ảnh bìa preview cửa hàng public/previews/clothing-rail.webp",
+        "[A5.4 -1.25đ] Thiếu video preview cửa hàng public/previews/clothing-rail.mp4"
+      ],
+      "warnings": []
+    },
+    {
+      "slug": "equilibrium",
+      "profile": "WEB-CRAFT-2",
+      "zipSize": 14917,
+      "fileCount": 4,
+      "total": 97.5,
+      "grade": "FORGEFRAME_GOLD (>=95)",
+      "axes": {
+        "axis1_architecture_antislop": 25,
+        "axis2_tokens_surfaces": 20,
+        "axis3_motion_live_thing": 20,
+        "axis4_responsive_a11y": 20,
+        "axis5_packaging_docs": 12.5
+      },
+      "maxSimilarity": 3.6,
+      "mostSimilarSlug": "helios-investments",
+      "hardFails": [],
+      "deductions": [
+        "[A5.4 -1.25đ] Thiếu ảnh bìa preview cửa hàng public/previews/equilibrium.webp",
+        "[A5.4 -1.25đ] Thiếu video preview cửa hàng public/previews/equilibrium.mp4"
+      ],
+      "warnings": []
+    },
+    {
+      "slug": "fashion-lookbook",
+      "profile": "WEB-CRAFT-2",
+      "zipSize": 26740,
+      "fileCount": 4,
+      "total": 97.5,
+      "grade": "FORGEFRAME_GOLD (>=95)",
+      "axes": {
+        "axis1_architecture_antislop": 25,
+        "axis2_tokens_surfaces": 20,
+        "axis3_motion_live_thing": 20,
+        "axis4_responsive_a11y": 20,
+        "axis5_packaging_docs": 12.5
+      },
+      "maxSimilarity": 0,
+      "mostSimilarSlug": "",
+      "hardFails": [],
+      "deductions": [
+        "[A5.4 -1.25đ] Thiếu ảnh bìa preview cửa hàng public/previews/fashion-lookbook.webp",
+        "[A5.4 -1.25đ] Thiếu video preview cửa hàng public/previews/fashion-lookbook.mp4"
+      ],
+      "warnings": []
+    },
+    {
+      "slug": "balloon-drop",
+      "profile": "WEB-CRAFT-2",
+      "zipSize": 17569,
+      "fileCount": 4,
+      "total": 97.5,
+      "grade": "FORGEFRAME_GOLD (>=95)",
+      "axes": {
+        "axis1_architecture_antislop": 25,
+        "axis2_tokens_surfaces": 20,
+        "axis3_motion_live_thing": 20,
+        "axis4_responsive_a11y": 20,
+        "axis5_packaging_docs": 12.5
+      },
+      "maxSimilarity": 2.5,
+      "mostSimilarSlug": "blog-showcase",
+      "hardFails": [],
+      "deductions": [
+        "[A5.4 -1.25đ] Thiếu ảnh bìa preview cửa hàng public/previews/balloon-drop.webp",
+        "[A5.4 -1.25đ] Thiếu video preview cửa hàng public/previews/balloon-drop.mp4"
+      ],
+      "warnings": []
+    },
+    {
+      "slug": "blog-showcase",
+      "profile": "WEB-CRAFT-2",
+      "zipSize": 16005,
+      "fileCount": 4,
+      "total": 97.5,
+      "grade": "FORGEFRAME_GOLD (>=95)",
+      "axes": {
+        "axis1_architecture_antislop": 25,
+        "axis2_tokens_surfaces": 20,
+        "axis3_motion_live_thing": 20,
+        "axis4_responsive_a11y": 20,
+        "axis5_packaging_docs": 12.5
+      },
+      "maxSimilarity": 2.5,
+      "mostSimilarSlug": "balloon-drop",
+      "hardFails": [],
+      "deductions": [
+        "[A5.4 -1.25đ] Thiếu ảnh bìa preview cửa hàng public/previews/blog-showcase.webp",
+        "[A5.4 -1.25đ] Thiếu video preview cửa hàng public/previews/blog-showcase.mp4"
+      ],
+      "warnings": []
+    }
+  ]
+}

@@ -2,15 +2,15 @@
   "id": "t56",
   "slug": "fennec",
   "browser": "153.0.8010.12",
-  "date": "2026-10-18T06:51:43.567Z",
+  "date": "2026-11-25T13:16:02.653Z",
   "demo": "/demos/fennec/index.html",
   "status": "recorded",
   "productVersion": "1.0.1",
-  "revision": "a8665eab1647",
-  "sha256": "a8665eab1647b158529e44d2eb4b398c4bf3113473b0403b783d251f099e4897",
-  "demoHtmlSha256": "f56e9e72e743722f3cbf805d46981e4f681b825ab1162adcc9222494bd26b395",
-  "demoSha256": "ba8afdf63df4c728d3a620f29e2bcebba8ee7856483dbe0d1ddffeba640a773c",
-  "bytes": 1429733,
+  "revision": "24b07cbda673",
+  "sha256": "24b07cbda673e07512adfb830b85dfdad2d2274ef17ab9f7a4a7d63f499f686b",
+  "demoHtmlSha256": "59d1fc7ca246a9b0f357879959a00c116b2a6d58a56704ac39a30e18511b3a87",
+  "demoSha256": "94cb0243aff93e15c4f0332380b6c24f07ead416e1baa6c6983a96aa06083c08",
+  "bytes": 921839,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 8.501,
+      "seconds": 5.779,
       "action": "click",
       "selector": ".brand__menu"
     },
     {
-      "seconds": 9.703,
+      "seconds": 13.952,
       "action": "click",
       "selector": ".brand__menu"
     },

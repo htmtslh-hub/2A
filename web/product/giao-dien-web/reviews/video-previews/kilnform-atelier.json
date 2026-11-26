@@ -1,0 +1,34 @@
+{
+  "id": "t348",
+  "slug": "kilnform-atelier",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T15:05:53.413Z",
+  "demo": "/demos/kilnform-atelier/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "dc4f2991503e",
+  "sha256": "dc4f2991503ee2ba0ebac8b69c600dae9c3578f34d707e250f06088b0bd68e7c",
+  "demoHtmlSha256": "493898b0b8cb659b97b5bb80f528d26df818745b04e8373c3645da44f3a3e19a",
+  "demoSha256": "15d04906848fee5dccd248d8cebc927bb569ce3645901a28d0e500e64f67a0a4",
+  "bytes": 428673,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1352
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kilnform-atelier-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kilnform-atelier-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kilnform-atelier-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kilnform-atelier-return.jpg"
+  ]
+}

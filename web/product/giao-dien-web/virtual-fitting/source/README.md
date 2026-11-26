@@ -11,3 +11,8 @@ Welcome to the **Virtual Fitting** commercial website template, engineered to th
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary ink and active pill UI use `--ink: #281a14`, `--muted: rgba(36, 22, 16, 0.72)` (alpha `0.72` preserved), `--on-accent: #15100c`, and sand-cream active pills (`.tab-btn.is-active`, `.rail-btn.is-active`, `.chip.is-active`). Keep the room photo fallback `--bg`, `.glass` blur/gradients, and `ITEMS` garment swatches separate from ordinary UI tokens.

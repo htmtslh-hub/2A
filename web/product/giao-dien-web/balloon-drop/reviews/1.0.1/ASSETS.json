@@ -1,0 +1,88 @@
+{
+  "rights": "Existing reference assets; redistribution not certified.",
+  "assets": [
+    {
+      "name": "SKY",
+      "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_013341_08629ffd-6ab5-44a8-bec8-f1939ab3a6cd.png&w=2048&q=88",
+      "file": "sky.webp",
+      "bytes": 31294,
+      "sha256": "a20310a44fe621471b33b7df27907c8265447e627631c59406913d6e31d5a329"
+    },
+    {
+      "name": "BALLOONS",
+      "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_013346_9a3e7023-d72b-4572-a9b2-cc7a8f57a248.png&w=1024&q=90",
+      "file": "balloons.webp",
+      "bytes": 98598,
+      "sha256": "178fc3a3f92c160ac70c4245a50af3ed9570d65d252ab25110641dd519b74a1e"
+    },
+    {
+      "name": "KITCHEN",
+      "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_015339_b6f97f82-8012-44de-a22b-fe02bd458b20.png&w=2688&q=88",
+      "file": "kitchen.webp",
+      "bytes": 83666,
+      "sha256": "073148dfbcca785523ffec8f457c543e9273508009ce99b7d16d5b4e4d12a273"
+    },
+    {
+      "name": "GRILL_CLIP",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261109_014328_9a7b4687-246e-497b-9bb9-42c285db3f47.mp4",
+      "file": "grill_clip.mp4",
+      "bytes": 5886615,
+      "sha256": "1465938f74a13f3c8e9e24d3f98efbfd297e85211574d2626932326da68c16e1"
+    },
+    {
+      "name": "POTS_CLIP",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261109_014333_8f8987d1-2b8c-4309-a5ac-8bbe9b8835d6.mp4",
+      "file": "pots_clip.mp4",
+      "bytes": 3411279,
+      "sha256": "798633f19fe87641dac969f6d64c6b22e5609e5a955765c10bec91f4899b9961"
+    }
+  ],
+  "transform": "Grill:48 frames over5.041667s,480px, original green-key rule,3 atlases of4x4 tiles,WebPq80 alpha90. Pots:640px24fps H264CRF33, no audio.",
+  "packaged": [
+    {
+      "path": "assets\\img\\balloons.webp",
+      "bytes": 98598,
+      "sha256": "178fc3a3f92c160ac70c4245a50af3ed9570d65d252ab25110641dd519b74a1e"
+    },
+    {
+      "path": "assets\\img\\grill-atlas-1.webp",
+      "bytes": 136424,
+      "sha256": "8bafa78058606facf12af14315b33fec0bc94bd3b1ad26a09f8a8e742c959517"
+    },
+    {
+      "path": "assets\\img\\grill-atlas-2.webp",
+      "bytes": 197644,
+      "sha256": "a049d174691e0278e1e535d47cf4d60ad23eae4c6abbce7aa2201fbd3363312a"
+    },
+    {
+      "path": "assets\\img\\grill-atlas-3.webp",
+      "bytes": 128196,
+      "sha256": "1dec924d74daebd1dd7e8dc6db48c8de5c76bae6d8c1af129a052a5572f95316"
+    },
+    {
+      "path": "assets\\img\\grill-still.webp",
+      "bytes": 4968,
+      "sha256": "76b113a2a03c2e8465359dbf3b5543dad276b386607038bbf9bced3d7b6b0481"
+    },
+    {
+      "path": "assets\\img\\kitchen.webp",
+      "bytes": 83666,
+      "sha256": "073148dfbcca785523ffec8f457c543e9273508009ce99b7d16d5b4e4d12a273"
+    },
+    {
+      "path": "assets\\img\\pots-poster.webp",
+      "bytes": 9554,
+      "sha256": "9b6da8eb9ad93e73023c5e2d401b491a456f4226fa23555ec92f524f3150b30d"
+    },
+    {
+      "path": "assets\\img\\sky.webp",
+      "bytes": 31294,
+      "sha256": "a20310a44fe621471b33b7df27907c8265447e627631c59406913d6e31d5a329"
+    },
+    {
+      "path": "assets\\media\\pots.mp4",
+      "bytes": 58068,
+      "sha256": "ab6fd99f81f5e8f90efa1b4d5a3053b7b295dd65b88713845fdabc628d5567e7"
+    }
+  ]
+}

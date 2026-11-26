@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary sage-tinted surfaces and emerald-keyed primary CTA use `--bg: #F6FAF2`, `--fg: #05120C`, `--muted: #314B3C`, `--blue: #146C48` (historical key retained), and `.tas10-cta-blue` (`rgba(14, 96, 61, 0.86)`). Keep the Electric Blue orb, glows, `#10b981` status, `--star` `#FF801E`, and hero video unchanged.

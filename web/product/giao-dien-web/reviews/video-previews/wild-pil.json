@@ -2,15 +2,15 @@
   "id": "t309",
   "slug": "wild-pil",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T23:48:54.693Z",
+  "date": "2026-11-25T12:57:14.332Z",
   "demo": "/demos/wild-pil/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "d085ad7a887b",
-  "sha256": "d085ad7a887b960ddb6cd53d0b65db2084dad9315ad3cbb59e419f69a9dde562",
-  "demoHtmlSha256": "a5b986df6931ec14f6d6a0f342eced070f0d1d1a842317152b5fa767dd06458a",
-  "demoSha256": "61a5d33d7b25e1e27a33e8de0a762e241396df8a83b9e3462d496a22ee83ed40",
-  "bytes": 802156,
+  "revision": "46111ec2b63c",
+  "sha256": "46111ec2b63ca1ca36942ecc63aae2c8bf04023e2975398d5ff556d701a98712",
+  "demoHtmlSha256": "0adf6bf346e78211997091dc35831ea861c51c1a7161c512b8a17f549bc1dccc",
+  "demoSha256": "e205fe8c1cc0ecd036e7ceea77442e80583f2c06837d2b759061b91b40da400d",
+  "bytes": 913268,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.595,
+      "seconds": 2.699,
       "action": "click",
       "selector": "#letsGetWildBtn"
     },
     {
-      "seconds": 4.969,
+      "seconds": 5.104,
       "action": "click",
       "selector": "#speakerBtn"
     },

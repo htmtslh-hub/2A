@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Dark menu contrast
+
+Menu index numbers and hovered links use light teal `#67bece` on the original dark overlay. Keep this scoped menu foreground separate from the dark teal `#1c7684` accent used on light surfaces; overlay alpha, blur and motion remain unchanged.

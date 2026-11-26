@@ -2,15 +2,15 @@
   "id": "t298",
   "slug": "album-flow",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T22:44:07.096Z",
+  "date": "2026-11-25T14:17:54.966Z",
   "demo": "/demos/album-flow/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "f588c8ed9006",
-  "sha256": "f588c8ed90063aa8b1cb97dda55e91721d864335b85d02a94f5bd9acb830494a",
-  "demoHtmlSha256": "e5aec4f1ef1cb9eb016e6ed6c1fba5f74b2ea4d1e438be81427b3586182c8046",
-  "demoSha256": "076da06b3ba59b58da3ae12b2dcab90b6ffca166aabb2861595f62d4e3949a62",
-  "bytes": 240632,
+  "revision": "0d76bbdddb70",
+  "sha256": "0d76bbdddb709980ed1f161cbc1cdbf3bc3cd061949d6f6c49b7a19b63c43d8b",
+  "demoHtmlSha256": "847bcb571e98828645e69722ddb1c7e2a74eb5917bd8b242e6a4875b9b176881",
+  "demoSha256": "fd81a9d66645d2ca1605f9455eb51243b51f56b066f03565a01c8994dbf8712e",
+  "bytes": 289343,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.722,
+      "seconds": 3.324,
       "action": "click",
       "selector": "#nextAlbumBtn"
     },
     {
-      "seconds": 5.11,
+      "seconds": 5.658,
       "action": "click",
       "selector": "#playToggle"
     },

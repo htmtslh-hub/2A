@@ -1,0 +1,154 @@
+[
+  {
+    "w": 1440,
+    "errors": [],
+    "idle": {
+      "pending": 0,
+      "frames": 20
+    },
+    "opened": "lln-book-open",
+    "badge": "03 / 04 · Ask Big Questions",
+    "focus": "llnCloseModalBtn",
+    "returnFocus": "Hardcover Board Book ($24)",
+    "dimensions": {
+      "w": 1440,
+      "scroll": 1440
+    },
+    "axe": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              "span[data-style=\"story-4\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #6d6d6d, background color: #050505, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 375,
+    "errors": [],
+    "idle": {
+      "pending": 0,
+      "frames": 26
+    },
+    "opened": "lln-book-open",
+    "badge": "03 / 04 · Ask Big Questions",
+    "focus": "llnCloseModalBtn",
+    "returnFocus": "Hardcover Board Book ($24)",
+    "dimensions": {
+      "w": 375,
+      "scroll": 375
+    },
+    "axe": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              "#lanternCraft > .lln-sec-head > div > .lln-eyebrow"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.29 (foreground color: #292217, background color: #050505, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "#lanternCraft > .lln-sec-head > div > .lln-h2"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.36 (foreground color: #282726, background color: #050505, font size: 21.0pt (28px), font weight: normal). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              "#lanternCraft > .lln-sec-head > .lln-lead"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.17 (foreground color: #1b1a19, background color: #050505, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(1) > .lln-spec-val"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.28 (foreground color: #292217, background color: #070706, font size: 19.5pt (26px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(1) > .lln-spec-lbl"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(1) > p"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(2) > .lln-spec-val"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.28 (foreground color: #292217, background color: #070706, font size: 19.5pt (26px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(2) > .lln-spec-lbl"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(2) > p"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(3) > .lln-spec-val"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.28 (foreground color: #292217, background color: #070706, font size: 19.5pt (26px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(3) > .lln-spec-lbl"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(3) > p"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(4) > .lln-spec-val"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.28 (foreground color: #292217, background color: #070706, font size: 19.5pt (26px), font weight: bold). Expected contrast ratio of 3:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(4) > .lln-spec-lbl"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".lln-spec-box:nth-child(4) > p"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.15 (foreground color: #1b1a19, background color: #070706, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "span[data-style=\"story-4\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.93 (foreground color: #6d6d6d, background color: #050505, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "file",
+    "errors": []
+  }
+]

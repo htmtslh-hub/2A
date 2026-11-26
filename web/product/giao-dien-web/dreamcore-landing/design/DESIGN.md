@@ -1,0 +1,5 @@
+# Dreamcore: Rooms without an address
+
+Fresh concept from the reference's atmospheric motion idea. Original source and vector architecture; no reference media. Considered a photo diary, a generic dark bento landing, and an imaginary room exhibition. Choose the exhibition: an apricot sky, green ground and impossible architectural objects. Georgia roman and Arial system typography make offline appearance stable and distinguish the previous studio workbench.
+
+Audience: visitors exploring digital art. Action: enter a room and export a local SVG postcard. No real venue, dates, tickets, social proof or fabricated telemetry. Full-width scene below the exhibition heading; room list as an annotated vertical index; postcard worktable; visitor notes and small colophon. Six sections, artwork is the product. Six-file WEB-CRAFT-2 scope. Finite transform/opacity RAF transitions with direct wrap; hidden/offscreen cancel; session pause; ON each fresh load per owner rule. sRGB tokens for compatibility with the project's contrast harness. The Hallmark custom scaffold from this batch is integrated into this file contract.

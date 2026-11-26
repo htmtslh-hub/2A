@@ -2,15 +2,15 @@
   "id": "t79",
   "slug": "securify",
   "browser": "153.0.8010.12",
-  "date": "2026-10-20T07:36:47.748Z",
+  "date": "2026-11-25T13:13:06.989Z",
   "demo": "/demos/securify/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "0e99ff5ba39e",
-  "sha256": "0e99ff5ba39e2fc9916a32cef2f46ae2ae4d6b659ca01683e936b7bf4008741a",
-  "demoHtmlSha256": "e7a1e3cf6422ad1658e56d638d7185fb88b6822a7feb191dacc1075a05556aae",
-  "demoSha256": "5cdbc8dfb215caadfe839c7f5f5825954d141d1d64a68abe18fe30e6be60e11f",
-  "bytes": 1619228,
+  "revision": "9ad5c69c2e0f",
+  "sha256": "9ad5c69c2e0f26277608390562d97436b99b7bf7b899a250f5306bf7570fe265",
+  "demoHtmlSha256": "6ea55a40557515aff6c1d3d127b6303a5bf782bfdfbed882c7d32d78ec835ae0",
+  "demoSha256": "112e6dff156a304527f1b2a636a79dc89e97ac1fc2eaf0d1c925e0262278c224",
+  "bytes": 1405907,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.492,
+      "seconds": 2.489,
       "action": "securify-open-platform"
     },
     {
-      "seconds": 4.865,
+      "seconds": 4.885,
       "action": "securify-open-get-started"
     },
     {
@@ -35,7 +31,7 @@
       "target": 0
     },
     {
-      "seconds": 10.143,
+      "seconds": 10.237,
       "action": "securify-return-hero"
     }
   ],

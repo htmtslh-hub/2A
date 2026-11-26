@@ -10,12 +10,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ffffff;
-      --surface: rgba(255, 255, 255, 0.86);
-      --text: #09090b;
-      --muted: #52525b;
+      --bg: #faf3e9;
+      --surface: rgba(239, 227, 211, 0.86);
+      --text: #281a14;
+      --muted: #6b594a;
       --forest: #1C2E1E;
-      --border: #e4e4e7;
+      --border: #e9e3df;
       --font-display: 'Space Grotesk', sans-serif;
       --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -373,11 +373,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

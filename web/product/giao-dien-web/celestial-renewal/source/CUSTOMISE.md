@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Visible action palette
+
+The existing `.cel89-btn-pill` action uses peach `#efc5a8` with dark ink `#281a14`. Edit this scoped rule in `index.html`; preserve the media, glow, alpha, geometry and semantic sound indicator.

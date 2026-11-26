@@ -1,0 +1,44 @@
+{
+  "id": "t342",
+  "slug": "hr-saas-hero",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:22.160Z",
+  "demo": "/demos/hr-saas-hero/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "19a4d81ab241",
+  "sha256": "19a4d81ab241e038d2be134cbcf3da168c39c972356430ad5f2ca989c7c16314",
+  "demoHtmlSha256": "e0c490fa2aade17e6cd4dfa57a9b62f2fa9fbb11b4fc8b165e37c559bb27c10b",
+  "demoSha256": "ff26397deae8cb6ff980467900e22019178263f9dc90341a028f799748034f4b",
+  "bytes": 400693,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.424,
+      "action": "plan-team-hours",
+      "field": "end-0"
+    },
+    {
+      "seconds": 4.848,
+      "action": "plan-team-hours",
+      "field": "start-1"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\hr-saas-hero-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\hr-saas-hero-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\hr-saas-hero-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\hr-saas-hero-return.jpg"
+  ]
+}

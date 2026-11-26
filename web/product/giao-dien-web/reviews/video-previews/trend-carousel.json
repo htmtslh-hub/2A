@@ -2,15 +2,15 @@
   "id": "t296",
   "slug": "trend-carousel",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T22:43:27.320Z",
+  "date": "2026-11-25T13:00:38.875Z",
   "demo": "/demos/trend-carousel/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "d1ac013860f0",
-  "sha256": "d1ac013860f0340284913880cddd7eb115aa1325cab3ec1972d9648b39270a75",
-  "demoHtmlSha256": "07067b804cd2cf90ef24b695c730aa76aba69515cb2ca04733412f3d3f060f1b",
-  "demoSha256": "cdb9c1588f91b92db5b6777d279a8338e967ec0e3805930a4dccc628e7bbe2ba",
-  "bytes": 584795,
+  "revision": "bfcdd51c3f9b",
+  "sha256": "bfcdd51c3f9baf6776e22b045238b5e32a3f9bb83799cd3bf3216fcf1a19a327",
+  "demoHtmlSha256": "0aa23431e8d09dfb90ba3dd20d4f817e60e321a8006cb585cafac5db5e86ea9f",
+  "demoSha256": "93c5588b8bfb660785c1c4f10b37b6112bc9b3feacb937aa428a8b36d6640a36",
+  "bytes": 552258,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.609,
+      "seconds": 3.29,
       "action": "click",
       "selector": "#next"
     },
     {
-      "seconds": 5.138,
+      "seconds": 5.562,
       "action": "click",
       "selector": "#prev"
     },

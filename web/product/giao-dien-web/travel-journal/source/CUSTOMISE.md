@@ -109,3 +109,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary stat tiles, outer radial page gradient (`#f5f9f1` to `#e4eee0`), ink, and focus UI use `--bg: #f3f7ef`, `--fg: #10231b`, `--muted: #456352`, `--border: rgba(14, 27, 10, 0.1)`, and `--accent: #0a1b11`. Keep `.tra51-side-note` / `.tra51-modal-box` `#ffffff`, the iPhone mockup frame, and `.liquid-glass` masks unchanged.

@@ -109,3 +109,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Ordinary UI palette
+
+The native open action uses rose `#e7b3ce` with dark ink `#281724`; its scoped hover color is defined alongside `.fg-open-btn`. Shared muted alpha, glass scene background, physical materials and shaders remain separate.

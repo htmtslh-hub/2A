@@ -2,15 +2,15 @@
   "id": "t66",
   "slug": "aethera",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T02:08:20.631Z",
+  "date": "2026-11-25T13:12:46.893Z",
   "demo": "/demos/aethera/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "863047d06055",
-  "sha256": "863047d06055cf78cdaf52456cc17e946b9df354f9adbb336577fe6d11b68988",
-  "demoHtmlSha256": "14201c8ddd296afc22d038e6ae549ee791623e96da341a5049696e908a81d8fa",
-  "demoSha256": "19f41913e404b86fabf7479707df46389e67899e8f7780dea1fe7ea132cb04a9",
-  "bytes": 628197,
+  "revision": "40bf9d37955f",
+  "sha256": "40bf9d37955fcd810eb8d6f468509d89ff50a3effe53f8d56b06289abd193a19",
+  "demoHtmlSha256": "985ee27d7bfdbb3a7115373ff2ab4ff77ced54aacdea63aac5c3e0432313f272",
+  "demoSha256": "9eea4199ca8ec11389e10cfbb4ddb37c45ef46d54c90e642c5212ac118e67d60",
+  "bytes": 592804,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.511,
+      "seconds": 2.504,
       "action": "open-journey",
       "selector": "main button"
     },
     {
-      "seconds": 5.5,
+      "seconds": 5.651,
       "action": "submit-and-close-journey"
     },
     {

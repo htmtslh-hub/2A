@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary paper, sheet, ink, muted, and cobalt-keyed UI use `--paper: #f5f6e9`, `--sheet: #eef1e1`, `--ink: #252a15`, `--muted: #546043`, `--rule: rgba(18, 21, 15, 0.9)`, `--on-accent: #eef2e8`, and `--cobalt: #385211` (historical key retained; `.play-ring` alpha `0.8` preserved). Keep `--d`, `--shade`, `--ws`, `.grain`, `.kanji-bg`, and SVG compositing subtrees unchanged.

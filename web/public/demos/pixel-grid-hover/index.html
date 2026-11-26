@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Square Practice: Identities in motion</title>
+    <meta
+      name="description"
+      content="A fictional independent design studio. Explore three original identity studies through a pixel-wipe project viewer."
+    />
+    <meta property="og:title" content="Square Practice" />
+    <meta
+      property="og:description"
+      content="Original identity studies, one square at a time."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main"
+        >Square Practice<span aria-hidden="true">▦</span></a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#work">Selected work</a><a href="#practice">The practice</a
+        ><a href="#contact">Contact</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="intro wrap" aria-labelledby="hero-title">
+        <h1 id="hero-title">Identity<br />in squares.</h1>
+        <div class="intro-copy">
+          <p>
+            Independent identity design, from the first square to the final
+            system.
+          </p>
+          <a class="primary" href="#work">Explore the studies</a>
+        </div>
+      </section>
+      <article
+        class="project-stage wrap"
+        id="work"
+        aria-labelledby="work-title"
+      >
+        <div class="stage-heading">
+          <h2 id="work-title">Selected studies</h2>
+          <p>Self-initiated concepts. No client commissions implied.</p>
+        </div>
+        <div class="viewer">
+          <div id="project-art">
+            <svg
+              viewBox="0 0 840 540"
+              role="img"
+              focusable="false"
+              aria-label="Fold House fictional book cover study: four interlocking red and pink geometric letterforms"
+            >
+              <rect width="840" height="540" fill="var(--art-pink)" />
+              <g fill="var(--art-red)">
+                <path d="M90 70H380V160H190V220H350V310H190V470H90Z" />
+                <path d="M450 70H550V220H650V70H750V470H650V310H550V470H450Z" />
+              </g>
+              <path d="M420 30V510" stroke="var(--art-red)" stroke-width="2" />
+            </svg>
+          </div>
+          <div id="pixel-wipe" aria-hidden="true"></div>
+          <p class="art-caption" id="art-caption">Fold House / Book imprint</p>
+        </div>
+        <div class="project-strip">
+          <div>
+            <h3 id="project-title">Fold House</h3>
+            <p id="project-kind">An identity built around the book’s fold.</p>
+          </div>
+          <p id="project-counter" aria-live="polite">01 / 03</p>
+          <div class="project-controls" hidden>
+            <button id="previous" aria-label="Previous project">Previous</button
+            ><button id="next" aria-label="Next project">Next</button>
+          </div>
+        </div>
+        <fieldset id="project-picker" hidden>
+          <legend>Choose a study</legend>
+          <button data-project="0" aria-pressed="true">Fold House</button
+          ><button data-project="1" aria-pressed="false">Turntable</button
+          ><button data-project="2" aria-pressed="false">Poolside</button>
+        </fieldset>
+        <noscript
+          ><p>
+            The interactive viewer needs JavaScript. All three studies and their
+            artwork are available in the notes below.
+          </p></noscript
+        >
+      </article>
+      <section class="study-notes wrap" aria-labelledby="notes-title">
+        <h2 id="notes-title">Behind the shapes.</h2>
+        <details>
+          <summary>Fold House / A fold becomes a letter</summary>
+          <div class="note-art">
+            <svg
+              viewBox="0 0 840 540"
+              role="img"
+              focusable="false"
+              aria-label="Fold House fictional book cover study: four interlocking red and pink geometric letterforms"
+            >
+              <rect width="840" height="540" fill="var(--art-pink)" />
+              <g fill="var(--art-red)">
+                <path d="M90 70H380V160H190V220H350V310H190V470H90Z" />
+                <path d="M450 70H550V220H650V70H750V470H650V310H550V470H450Z" />
+              </g>
+              <path d="M420 30V510" stroke="var(--art-red)" stroke-width="2" />
+            </svg>
+          </div>
+          <p>
+            Two letterforms share a vertical fold. The mark expands from a
+            spine-sized symbol into a full book cover. This is an original
+            fictional publishing identity.
+          </p>
+        </details>
+        <details>
+          <summary>Turntable / Rhythm without a photograph</summary>
+          <div class="note-art">
+            <svg
+              viewBox="0 0 840 540"
+              role="img"
+              focusable="false"
+              aria-label="Turntable fictional festival poster: concentric green circles cut by a black horizontal ribbon"
+            >
+              <rect width="840" height="540" fill="var(--art-lime)" />
+              <g fill="none" stroke="var(--art-black)" stroke-width="36">
+                <circle cx="420" cy="270" r="220" />
+                <circle cx="420" cy="270" r="140" />
+                <circle cx="420" cy="270" r="60" />
+              </g>
+              <path d="M0 244H840V296H0Z" fill="var(--art-black)" />
+            </svg>
+          </div>
+          <p>
+            Concentric circles suggest a record without imitating a record
+            label. A single cut turns them into a repeatable visual rhythm for a
+            fictional music event.
+          </p>
+        </details>
+        <details>
+          <summary>Poolside / One corner, many uses</summary>
+          <div class="note-art">
+            <svg
+              viewBox="0 0 840 540"
+              role="img"
+              focusable="false"
+              aria-label="Poolside fictional identity study: cobalt blue stepped swimming pool motif on pale blue"
+            >
+              <rect width="840" height="540" fill="var(--art-ice)" />
+              <path
+                d="M90 65H750V475H90Z M170 145V395H670V145Z"
+                fill="var(--art-blue)"
+                fill-rule="evenodd"
+              />
+              <path
+                d="M250 225H590V315H250ZM90 65L170 145M670 145L750 65M90 475L170 395M670 395L750 475"
+                fill="var(--art-blue)"
+                stroke="var(--art-blue)"
+                stroke-width="3"
+              />
+            </svg>
+          </div>
+          <p>
+            A stepped corner becomes an adaptable framing device. The same
+            geometry can crop a cover, organise a sign or surround a heading for
+            a fictional pool club.
+          </p>
+        </details>
+      </section>
+      <section class="practice" id="practice" aria-labelledby="practice-title">
+        <div class="wrap practice-grid">
+          <h2 id="practice-title">A system.<br />Not just a symbol.</h2>
+          <p>
+            Square Practice is a fictional studio for exploring how one visual
+            decision can carry an entire identity.
+          </p>
+          <dl>
+            <div>
+              <dt>Identity</dt>
+              <dd>A mark and a type system with a clear relationship.</dd>
+            </div>
+            <div>
+              <dt>Application</dt>
+              <dd>
+                Book covers, posters and digital surfaces built from the same
+                idea.
+              </dd>
+            </div>
+            <div>
+              <dt>Handover</dt>
+              <dd>Plain rules that another person can follow and extend.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section
+        class="contact wrap"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <h2 id="contact-title">What are you<br />making next?</h2>
+        <a class="primary" href="mailto:hello@example.com">Email the studio</a>
+        <p>Demo email address. Replace before publishing.</p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Square Practice</p>
+      <p>Fictional studio. Original concept work.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,527 @@
+{
+  "slug": "hr-saas-hero",
+  "version": "1.0.0",
+  "date": "2026-11-17T02:28:46.750Z",
+  "os": "win32",
+  "zipBytes": 19626,
+  "sha256": "01af0032d5260b202a88bf5a243013d0c2e5be19a0fc0a09f25654506daeda19",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#main"
+          },
+          {
+            "label": "overlap",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#main"
+          },
+          {
+            "label": "Team hours",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#planner"
+          },
+          {
+            "label": "The rules",
+            "href": "#rules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#rules"
+          },
+          {
+            "label": "Before you share",
+            "href": "#notes",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#notes"
+          },
+          {
+            "label": "Set your team hours",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#planner"
+          },
+          {
+            "label": "Email about this template",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to the planner",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#planner"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "overlap",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              246,
+              246,
+              243
+            ],
+            "ratio": 13.73,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Team hours",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              246,
+              246,
+              243
+            ],
+            "ratio": 13.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Set your team hours",
+            "colour": "rgb(254, 254, 251)",
+            "background": [
+              38,
+              40,
+              37
+            ],
+            "ratio": 14.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "One day. One time zone.",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.71,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Set your team hours",
+          "colour": "rgb(38, 40, 37)",
+          "width": "3px",
+          "ratio": 13.73
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#main"
+          },
+          {
+            "label": "overlap",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#main"
+          },
+          {
+            "label": "Team hours",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#planner"
+          },
+          {
+            "label": "The rules",
+            "href": "#rules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#rules"
+          },
+          {
+            "label": "Before you share",
+            "href": "#notes",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#notes"
+          },
+          {
+            "label": "Set your team hours",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#planner"
+          },
+          {
+            "label": "Email about this template",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to the planner",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4330/hr-saas-hero/index.html#planner"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "overlap",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              246,
+              246,
+              243
+            ],
+            "ratio": 13.73,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Team hours",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              246,
+              246,
+              243
+            ],
+            "ratio": 13.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Set your team hours",
+            "colour": "rgb(254, 254, 251)",
+            "background": [
+              38,
+              40,
+              37
+            ],
+            "ratio": 14.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "One day. One time zone.",
+            "colour": "rgb(38, 40, 37)",
+            "background": [
+              254,
+              254,
+              251
+            ],
+            "ratio": 14.71,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Set your team hours",
+          "colour": "rgb(38, 40, 37)",
+          "width": "3px",
+          "ratio": 13.73
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "hr-saas-hero/assets/css/style.css",
+    "hr-saas-hero/assets/js/main.js",
+    "hr-saas-hero/CUSTOMISE.md",
+    "hr-saas-hero/index.html",
+    "hr-saas-hero/LICENCE.txt",
+    "hr-saas-hero/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -1,0 +1,1398 @@
+{
+  "slug": "storybook",
+  "version": "1.0.1",
+  "date": "2026-11-15T12:51:25.377Z",
+  "os": "win32",
+  "zipBytes": 924799,
+  "sha256": "507455ab66849846a505563f43926f1ae2d72c03f1625888bfc6e66dc993ff60",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to Little Lantern storybook",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#main"
+          },
+          {
+            "label": "Little Lantern by Paper Moon",
+            "href": "#spreadStage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadStage"
+          },
+          {
+            "label": "Four Spreads",
+            "href": "#spreadArchive",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadArchive"
+          },
+          {
+            "label": "Lantern Lab",
+            "href": "#lanternSim",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#lanternSim"
+          },
+          {
+            "label": "Board Craft",
+            "href": "#lanternCraft",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#lanternCraft"
+          },
+          {
+            "label": "Print Editions",
+            "href": "#printEditions",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#printEditions"
+          },
+          {
+            "label": "Open Book",
+            "href": "#spreadArchive",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadArchive"
+          },
+          {
+            "label": "Open book",
+            "href": "#spreadArchive",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadArchive"
+          },
+          {
+            "label": "View Edition",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20edition",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20edition"
+          },
+          {
+            "label": "View Keepsake",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20edition",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20edition"
+          },
+          {
+            "label": "View Circle Pack",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20edition",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20edition"
+          },
+          {
+            "label": "Paper Moon — Makers of bedtime stories",
+            "href": "#spreadStage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadStage"
+          },
+          {
+            "label": "Mail it",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern"
+          },
+          {
+            "label": "Draft Email Enquiry",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20enquiry"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 980,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to Little Lantern storybook",
+            "colour": "rgb(20, 15, 8)",
+            "background": [
+              244,
+              184,
+              96
+            ],
+            "ratio": 10.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-brand-top",
+            "text": "LITTLE LANTERN",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 17.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-brand-sub",
+            "text": "big talks for small hearts",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 13.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Four Spreads",
+            "colour": "rgb(199, 191, 180)",
+            "background": [
+              6,
+              6,
+              6
+            ],
+            "ratio": 11.13,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Lantern Lab",
+            "colour": "rgb(199, 191, 180)",
+            "background": [
+              6,
+              7,
+              6
+            ],
+            "ratio": 11.09,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Board Craft",
+            "colour": "rgb(199, 191, 180)",
+            "background": [
+              6,
+              6,
+              5
+            ],
+            "ratio": 11.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-pill",
+            "text": "Motion: ON",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              15,
+              13,
+              10
+            ],
+            "ratio": 16.94,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-pill lln-pill-gold",
+            "text": "Open Book",
+            "colour": "rgb(20, 15, 8)",
+            "background": [
+              244,
+              184,
+              96
+            ],
+            "ratio": 10.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-badge tabular-nums",
+            "text": "04 / 04 · Home Is Us",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              13,
+              11,
+              8
+            ],
+            "ratio": 12.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-h1",
+            "text": "Little Lantern — Big Talks for Small Hea",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              17,
+              12,
+              8
+            ],
+            "ratio": 16.98,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Open book",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              17,
+              12,
+              8
+            ],
+            "ratio": 19.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-status",
+            "text": "Scroll or click to open the board book",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              17,
+              12,
+              8
+            ],
+            "ratio": 12.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-eyebrow",
+            "text": "Chapter Index · Four Nocturnes",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 13.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-h2",
+            "text": "Four bedtime spreads for quiet courage.",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 17.8,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-lead",
+            "text": "Four night-time stories invite small rea",
+            "colour": "rgb(158, 150, 139)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 6.98,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 01",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              75,
+              66,
+              46
+            ],
+            "ratio": 6.48,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Brave Together",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 16.55,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-verse",
+            "text": "\"Small hearts can be brave, especially w",
+            "colour": "rgb(158, 150, 139)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 6.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-jump-btn",
+            "text": "Read Spread 01",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 12.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 02",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              73,
+              64,
+              43
+            ],
+            "ratio": 6.69,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 03",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              75,
+              72,
+              60
+            ],
+            "ratio": 5.99,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 04",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              74,
+              67,
+              47
+            ],
+            "ratio": 6.43,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spec-val tabular-nums",
+            "text": "1.8 mm",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 12.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Hardcover Board Book",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 16.55,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-eyebrow",
+            "text": "Collector Keepsake",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              27,
+              22,
+              18
+            ],
+            "ratio": 11.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Linen Slipcase + Night-Light Print",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              27,
+              22,
+              18
+            ],
+            "ratio": 15.67,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-verse",
+            "text": "Numbered navy cloth slipcase, signed gic",
+            "colour": "rgb(158, 150, 139)",
+            "background": [
+              27,
+              22,
+              18
+            ],
+            "ratio": 6.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Little Lantern",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 17.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Paper Moon — Makers of bedtime stories",
+            "colour": "rgb(189, 189, 189)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 10.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "© 2026 Paper Moon",
+            "colour": "rgb(199, 191, 180)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 11.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "",
+          "colour": "rgb(247, 202, 130)",
+          "width": "2px",
+          "ratio": 12.71
+        },
+        "overImageNeedsManualCheck": [
+          "SPREAD 01",
+          "SPREAD 02",
+          "SPREAD 03",
+          "SPREAD 04"
+        ]
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to Little Lantern storybook",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#main"
+          },
+          {
+            "label": "Little Lantern by Paper Moon",
+            "href": "#spreadStage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadStage"
+          },
+          {
+            "label": "Four Spreads",
+            "href": "#spreadArchive",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadArchive"
+          },
+          {
+            "label": "Lantern Lab",
+            "href": "#lanternSim",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#lanternSim"
+          },
+          {
+            "label": "Board Craft",
+            "href": "#lanternCraft",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#lanternCraft"
+          },
+          {
+            "label": "Print Editions",
+            "href": "#printEditions",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#printEditions"
+          },
+          {
+            "label": "Open Book",
+            "href": "#spreadArchive",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadArchive"
+          },
+          {
+            "label": "Open book",
+            "href": "#spreadArchive",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadArchive"
+          },
+          {
+            "label": "View Edition",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20edition",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20edition"
+          },
+          {
+            "label": "View Keepsake",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20edition",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20edition"
+          },
+          {
+            "label": "View Circle Pack",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20edition",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20edition"
+          },
+          {
+            "label": "Paper Moon — Makers of bedtime stories",
+            "href": "#spreadStage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/storybook/index.html#spreadStage"
+          },
+          {
+            "label": "Mail it",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern"
+          },
+          {
+            "label": "Draft Email Enquiry",
+            "href": "mailto:hello@example.com?subject=Little%20Lantern%20enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com?subject=Little%20Lantern%20enquiry"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 980,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to Little Lantern storybook",
+            "colour": "rgb(20, 15, 8)",
+            "background": [
+              244,
+              184,
+              96
+            ],
+            "ratio": 10.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-brand-top",
+            "text": "LITTLE LANTERN",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              6,
+              6,
+              6
+            ],
+            "ratio": 17.69,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-brand-sub",
+            "text": "big talks for small hearts",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              6,
+              6,
+              6
+            ],
+            "ratio": 13.24,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Four Spreads",
+            "colour": "rgb(199, 191, 180)",
+            "background": [
+              7,
+              7,
+              6
+            ],
+            "ratio": 11.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Print Editions",
+            "colour": "rgb(199, 191, 180)",
+            "background": [
+              6,
+              6,
+              6
+            ],
+            "ratio": 11.13,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-pill",
+            "text": "Motion: ON",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              15,
+              13,
+              11
+            ],
+            "ratio": 16.94,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-pill lln-pill-gold",
+            "text": "Open Book",
+            "colour": "rgb(20, 15, 8)",
+            "background": [
+              244,
+              184,
+              96
+            ],
+            "ratio": 10.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-badge tabular-nums",
+            "text": "04 / 04 · Home Is Us",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              13,
+              11,
+              8
+            ],
+            "ratio": 12.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-h1",
+            "text": "Little Lantern — Big Talks for Small Hea",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              17,
+              12,
+              8
+            ],
+            "ratio": 16.98,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Open book",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              17,
+              12,
+              8
+            ],
+            "ratio": 19.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-status",
+            "text": "Scroll or click to open the board book",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              17,
+              12,
+              8
+            ],
+            "ratio": 12.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-eyebrow",
+            "text": "Chapter Index · Four Nocturnes",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 13.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-h2",
+            "text": "Four bedtime spreads for quiet courage.",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 17.8,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-lead",
+            "text": "Four night-time stories invite small rea",
+            "colour": "rgb(158, 150, 139)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 6.98,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 01",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              75,
+              66,
+              46
+            ],
+            "ratio": 6.48,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Brave Together",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 16.55,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-verse",
+            "text": "\"Small hearts can be brave, especially w",
+            "colour": "rgb(158, 150, 139)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 6.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-jump-btn",
+            "text": "Read Spread 01",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 12.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 02",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              73,
+              65,
+              45
+            ],
+            "ratio": 6.61,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 03",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              75,
+              72,
+              61
+            ],
+            "ratio": 5.98,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-num tabular-nums",
+            "text": "SPREAD 04",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              75,
+              68,
+              47
+            ],
+            "ratio": 6.33,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "lln-spec-val tabular-nums",
+            "text": "1.8 mm",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 12.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Hardcover Board Book",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              19,
+              16,
+              13
+            ],
+            "ratio": 16.55,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-eyebrow",
+            "text": "Collector Keepsake",
+            "colour": "rgb(247, 202, 130)",
+            "background": [
+              27,
+              22,
+              18
+            ],
+            "ratio": 11.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Linen Slipcase + Night-Light Print",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              27,
+              22,
+              18
+            ],
+            "ratio": 15.67,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lln-spread-verse",
+            "text": "Numbered navy cloth slipcase, signed gic",
+            "colour": "rgb(158, 150, 139)",
+            "background": [
+              27,
+              22,
+              18
+            ],
+            "ratio": 6.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Little Lantern",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 17.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Paper Moon — Makers of bedtime stories",
+            "colour": "rgb(189, 189, 189)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 10.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "© 2026 Paper Moon",
+            "colour": "rgb(199, 191, 180)",
+            "background": [
+              5,
+              5,
+              5
+            ],
+            "ratio": 11.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "",
+          "colour": "rgb(247, 202, 130)",
+          "width": "2px",
+          "ratio": 12.71
+        },
+        "overImageNeedsManualCheck": [
+          "SPREAD 01",
+          "SPREAD 02",
+          "SPREAD 03",
+          "SPREAD 04"
+        ]
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "storybook/assets/css/style.css",
+    "storybook/assets/img/story-01.webp",
+    "storybook/assets/img/story-02.webp",
+    "storybook/assets/img/story-03.webp",
+    "storybook/assets/img/story-04.webp",
+    "storybook/assets/img/story-05.webp",
+    "storybook/assets/img/story-06.webp",
+    "storybook/assets/img/story-07.webp",
+    "storybook/assets/img/story-08.webp",
+    "storybook/assets/img/story-09.webp",
+    "storybook/assets/img/story-10.webp",
+    "storybook/assets/img/story-11.webp",
+    "storybook/assets/img/story-12.webp",
+    "storybook/assets/img/story-13.webp",
+    "storybook/assets/img/story-14.webp",
+    "storybook/assets/js/main.js",
+    "storybook/assets/media/sky-1.mp4",
+    "storybook/assets/media/sky-2.mp4",
+    "storybook/assets/media/sky-3.mp4",
+    "storybook/assets/media/sky-4.mp4",
+    "storybook/assets/vendor/caveat-OFL.txt",
+    "storybook/assets/vendor/geistmono-OFL.txt",
+    "storybook/assets/vendor/newsreader-OFL.txt",
+    "storybook/assets/vendor/patrickhand-OFL.txt",
+    "storybook/assets/vendor/THIRD-PARTY-NOTICES.txt",
+    "storybook/assets/vendor/THREE-LICENSE.txt",
+    "storybook/assets/vendor/three-r160.min.js",
+    "storybook/CUSTOMISE.md",
+    "storybook/index.html",
+    "storybook/LICENCE.txt",
+    "storybook/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/img/story-01.webp",
+    "assets/img/story-02.webp",
+    "assets/img/story-03.webp",
+    "assets/img/story-04.webp",
+    "assets/img/story-05.webp",
+    "assets/img/story-06.webp",
+    "assets/img/story-07.webp",
+    "assets/img/story-08.webp",
+    "assets/img/story-09.webp",
+    "assets/img/story-10.webp",
+    "assets/img/story-11.webp",
+    "assets/img/story-12.webp",
+    "assets/img/story-13.webp",
+    "assets/img/story-14.webp",
+    "assets/js/main.js",
+    "assets/media/sky-1.mp4",
+    "assets/media/sky-2.mp4",
+    "assets/media/sky-3.mp4",
+    "assets/media/sky-4.mp4",
+    "assets/vendor/THIRD-PARTY-NOTICES.txt",
+    "assets/vendor/THREE-LICENSE.txt",
+    "assets/vendor/caveat-OFL.txt",
+    "assets/vendor/geistmono-OFL.txt",
+    "assets/vendor/newsreader-OFL.txt",
+    "assets/vendor/patrickhand-OFL.txt",
+    "assets/vendor/three-r160.min.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

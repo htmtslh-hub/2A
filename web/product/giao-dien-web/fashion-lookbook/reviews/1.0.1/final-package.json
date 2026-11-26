@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-16",
+  "scope": "Final package documentation-only delta; historical browser report is retained unchanged.",
+  "baselineZip": "E:\\DONG_PHU\\2A\\_design\\motionsites-completion\\technical-baselines\\fashion-lookbook.zip",
+  "baselineBytes": 668679,
+  "baselineSha256": "14ec557d57e49041895c58367e5595fdf165731f61c211b7a69e621a3f87d078",
+  "browserEvidence": "checks.json",
+  "finalZip": "E:\\DONG_PHU\\2A\\web\\product\\giao-dien-web\\fashion-lookbook\\fashion-lookbook.zip",
+  "finalBytes": 669125,
+  "finalSha256": "215dfae8cb0f8ec6a0d065305488894fab5f19beb73630fb6875e8a907de130f",
+  "changedFiles": [
+    "LICENCE.txt",
+    "README.md"
+  ],
+  "allOtherEntryBytesUnchanged": true,
+  "zipCrcValid": true,
+  "allFinalEntriesMatchSource": true,
+  "reviewNoticeCoversReferenceDerivedCodeAndMedia": true,
+  "browserRerun": "Not repeated for two documentation changes. Every HTML/CSS/JS/media/vendor/CUSTOMISE byte is identical to the browser-tested baseline."
+}

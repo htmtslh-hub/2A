@@ -1,0 +1,44 @@
+{
+  "id": "t329",
+  "slug": "balloon-drop",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:22.243Z",
+  "demo": "/demos/balloon-drop/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.1",
+  "revision": "82701e99f27f",
+  "sha256": "82701e99f27fa2b9ee9c32a7a968240fe7e9a0eab0807c0df776ff73150080d0",
+  "demoHtmlSha256": "0d6466c52abd5b4d72ea3ba2fea58394c49e372e28eb8007bce5c43837819b48",
+  "demoSha256": "22f8a39e82707fa5e5f064bd81c4dad4281bb71adf85cc5f506be9cc7a3bac0a",
+  "bytes": 527305,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.495,
+      "action": "click",
+      "selector": "#search"
+    },
+    {
+      "seconds": 4.85,
+      "action": "click",
+      "selector": "#search"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\balloon-drop-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\balloon-drop-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\balloon-drop-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\balloon-drop-return.jpg"
+  ]
+}

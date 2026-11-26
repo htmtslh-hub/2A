@@ -42,3 +42,8 @@ Copy one prompt below and attach your current project files (`index.html`, `pack
 | `--font-display:` | 1 | `src/styles/fonts.css` `Instrument Serif` display font variable |
 | `--font-body:` | 1 | `src/styles/fonts.css` `Inter` body font variable |
 | `@keyframes fade-rise` | 1 | `src/styles/theme.css` entrance animation keyframes (`0.8s ease-out`) |
+
+
+## Current UI palette
+
+The active UI palette is mint `#E6F0ED`, dark green `#233D37`, muted green `#4F6860`, and action green `#35594F`. Tailwind config, theme variables and the scoped overrides at the end of `src/index.css` agree. Existing utility class spellings such as `text-[#6F6F6F]` remain literal search targets; their displayed colors are remapped by those overrides. Preserve these scoped overrides when editing. Video fade alpha, timing, assets and fonts remain unchanged.

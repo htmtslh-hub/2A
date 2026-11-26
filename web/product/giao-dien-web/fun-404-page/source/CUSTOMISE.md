@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### UI and video matte
+
+Ordinary navigation and recovery controls use the forest palette. Preserve the original orange video gradient and its darken blend; these scene matte colors are separate from UI controls.

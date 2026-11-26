@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary paper, ink, rules, and button UI use `--paper: #f8f0f5`, `--ink: #281724`, `--rule: #bea1b1`, and `--btn-bg: #23181e`. Keep `#wpVideo` and `--pill-placeholder` media backing unchanged.

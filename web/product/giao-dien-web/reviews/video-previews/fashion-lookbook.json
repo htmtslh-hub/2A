@@ -1,0 +1,49 @@
+{
+  "id": "t328",
+  "slug": "fashion-lookbook",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:57:38.168Z",
+  "demo": "/demos/fashion-lookbook/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.1",
+  "revision": "8620ce98421a",
+  "sha256": "8620ce98421a9047eba20b70f9028cfca5181e83d54561ba4634068d7fda50b0",
+  "demoHtmlSha256": "77706f061750e3e037021d66dbb2e176e9e9d4553b17ec550e53b6a3a03d118d",
+  "demoSha256": "3eae1411f24b8318d5b9c7869f7ceaee36c7c934f03d602199e9c76530cc4269",
+  "bytes": 705529,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.523,
+      "action": "click",
+      "selector": "#nwhNextBtn"
+    },
+    {
+      "seconds": 4.932,
+      "action": "click",
+      "selector": "#nwhShopFitBtn"
+    },
+    {
+      "seconds": 6.794,
+      "action": "click",
+      "selector": "#nwhFocusClose"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\fashion-lookbook-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\fashion-lookbook-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\fashion-lookbook-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\fashion-lookbook-return.jpg"
+  ]
+}

@@ -2,15 +2,15 @@
   "id": "t69",
   "slug": "vectrus-energy",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T07:57:02.603Z",
+  "date": "2026-11-25T13:16:50.816Z",
   "demo": "/demos/vectrus-energy/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "26ba5048a6ea",
-  "sha256": "26ba5048a6ea0967244d387f138022ee05dceec8d17544e72d447c3a34c01115",
-  "demoHtmlSha256": "416b8d7ceea8a97ddc0b718c10a637e7614acb37f72fb9f45d80b5637d1e7a2b",
-  "demoSha256": "442de55e59197fc6f781d0943a5454bccf66b74f7fe2a057e5e2c4b2bed9b584",
-  "bytes": 525038,
+  "revision": "2a9fd8719d2f",
+  "sha256": "2a9fd8719d2ffa0c386ef844390c404528bff7672128be66aa93d673f4e91c4e",
+  "demoHtmlSha256": "73cc1951225720b8f8dac56002ab58def2ab5c32c2d23e42cc397ef25ddeb5ec",
+  "demoSha256": "cf458af2818f00c233c1289ca7c73a3227bb0d405bbdb69465bf60a5b25f5b1d",
+  "bytes": 579406,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.637,
+      "seconds": 2.517,
       "action": "vectrus-scroll-section-2"
     },
     {
-      "seconds": 4.849,
+      "seconds": 4.847,
       "action": "vectrus-scroll-section-3"
     },
     {

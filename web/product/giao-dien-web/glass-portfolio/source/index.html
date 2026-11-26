@@ -17,18 +17,18 @@
   </script>
   <style>
     :root {
-      --ink: #ffffff;
-      --fg: #ffffff;
-      --bg: #091618;
-      --surface: #0d2023;
-      --surface-elevated: #132c30;
+      --ink: #faf0ea;
+      --fg: #faf0ea;
+      --bg: #301c1b;
+      --surface: #2b1d1a;
+      --surface-elevated: #2b1d1a;
       --grey: #87999a;
-      --muted: #87999a;
-      --line: rgba(255, 255, 255, 0.13);
-      --accent: #7aeed6;
-      --accent-text: #7aeed6;
-      --accent-strong: #4bd8bc;
-      --on-accent: #061315;
+      --muted: #e1d6d4;
+      --line: rgba(250, 240, 234, 0.13);
+      --accent: #f4d3cd;
+      --accent-text: #f4d3cd;
+      --accent-strong: #d4b7ef;
+      --on-accent: #1f0c09;
       --display: "Archivo", -apple-system, BlinkMacSystemFont, sans-serif;
       --font-display: "Archivo", -apple-system, BlinkMacSystemFont, sans-serif;
       --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -270,6 +270,14 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 440px) {
+      .nav { padding: 10px 10px !important; gap: 6px !important; }
+      .nav-l { font-size: 11px !important; letter-spacing: 0.04em !important; }
+      .nav-r { gap: 4px !important; }
+      .nav-r button { padding: 4px 6px !important; font-size: 9.5px !important; }
     }
   </style>
 </head>

@@ -14,12 +14,12 @@
   <style>
     :root {
       --bg-black: #000000;
-      --bg-card: #0a0a0a;
-      --ink: #ffffff;
+      --bg-card: #0c0a08;
+      --ink: #faf3e9;
       --ink-soft: rgba(255, 255, 255, 0.72);
       --ink-mute: rgba(255, 255, 255, 0.48);
       --accent: #ffffff;
-      --accent-text: #a5f3fc;
+      --accent-text: #f6e3d4;
       --font-display: 'Space Grotesk', sans-serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -204,9 +204,9 @@
       width: 100%;
       min-height: 52px;
       border-radius: 999px;
-      background: #ffffff;
-      border: 1px solid #ffffff;
-      color: #000000;
+      background: #F2D3BD;
+      border: 1px solid #F2D3BD;
+      color: #281A14;
       font-weight: 700;
       font-size: 0.94rem;
       cursor: pointer;
@@ -215,7 +215,7 @@
       justify-content: center;
       text-decoration: none;
     }
-    .rk-cta-light:hover { background: #e5e7eb; }
+    .rk-cta-light:hover { background: #E9C4A8; }
     .rk-sep {
       height: 1px;
       background: rgba(255, 255, 255, 0.1);
@@ -249,7 +249,12 @@
     @media (max-width: 820px) {
       .rk-grid { grid-template-columns: 1fr; }
     }
-      @media (max-width: 560px) { html { font-size: 14px; } }
+    @media (max-width: 560px) {
+      html { font-size: 14px; }
+      .rk-header { padding: 18px 14px; gap: 10px; flex-wrap: wrap; }
+      .rk-nav { gap: 12px; flex-wrap: wrap; }
+      .rk-nav .rk-badge { padding: 6px 12px; }
+    }
   </style>
 </head>
 <body>

@@ -11,3 +11,8 @@ Welcome to the **Celestial Renewal** commercial website template, engineered to 
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Visible action palette
+
+The existing `.cel89-btn-pill` action uses peach `#efc5a8` with dark ink `#281a14`. Edit this scoped rule in `index.html`; preserve the media, glow, alpha, geometry and semantic sound indicator.

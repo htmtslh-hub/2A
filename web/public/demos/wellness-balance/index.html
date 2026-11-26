@@ -13,12 +13,12 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-forest: #0e1b14;
-      --ink: #ffffff;
+      --bg-forest: #1e1710;
+      --ink: #f3f7ef;
       --ink-soft: rgba(255, 255, 255, 0.85);
       --ink-mute: rgba(255, 255, 255, 0.65);
       --accent: #ffffff;
-      --accent-text: #bef264;
+      --accent-text: #b2efcd;
       --font-display: 'DM Sans', sans-serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -104,8 +104,8 @@
       min-height: 44px;
       padding: 0 22px;
       border-radius: 999px;
-      background: #ffffff;
-      color: #111827;
+      background: #E6F4EA;
+      color: #1E1710;
       font-weight: 600;
       font-size: 0.88rem;
       border: 0;
@@ -264,6 +264,13 @@
     }
     @media (max-width: 720px) {
       .te-nav { display: none; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 480px) {
+      header { padding: 10px 10px !important; gap: 6px !important; flex-wrap: wrap !important; }
+      header > div:last-child { gap: 5px !important; flex-wrap: wrap; }
+      .te-white-pill, header button, header a { padding: 6px 10px !important; min-height: 36px !important; font-size: 11px !important; white-space: nowrap; }
     }
   </style>
 </head>

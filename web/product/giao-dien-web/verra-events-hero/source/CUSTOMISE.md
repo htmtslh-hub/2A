@@ -109,3 +109,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary UI tokens and controls use `--bg: #202039`, `--fg: #f1f2fa`, `--accent: #4a43b2`, `--accent-text: #c3c0f2`, `--border: rgba(241, 242, 250, 0.09)`, `.connect`/`.cta` (`#c7c5ed`/`#202039`), and tinted `.ve-card` (exact alphas preserved). Keep `.frame` `#000000` and `<canvas id="ring">` vortex unchanged.

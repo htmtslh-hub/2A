@@ -11,15 +11,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #000000;
-      --bg-elev: #0b0b0c;
-      --fg: #f4f2ee;
-      --mute: #6f6d69;
-      --line: rgba(244, 242, 238, 0.16);
+      --bg: #202039;
+      --bg-elev: #0b0b0f;
+      --fg: #f1f2fa;
+      --mute: #d8d7e3;
+      --line: rgba(246, 241, 239, 0.16);
       --red: #ff2b2b;
-      --accent: #ff2b2b;
-      --accent-text: #ff5c5c;
-      --accent-strong: #d91e1e;
+      --accent: #7e77e2;
+      --accent-text: #908ae6;
+      --accent-strong: #ce2c64;
       --on-accent: #ffffff;
       --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
       --font-display: "Anton", Impact, sans-serif;
@@ -29,12 +29,12 @@
     }
 
     body.light {
-      --bg: #f3f2ef;
-      --bg-elev: #e8e6e1;
-      --fg: #0c0c0c;
-      --mute: #76746f;
-      --line: rgba(12, 12, 12, 0.14);
-      --accent-text: #c91818;
+      --bg: #f1f2fa;
+      --bg-elev: #ede5e0;
+      --fg: #202039;
+      --mute: #605d7b;
+      --line: rgba(12, 12, 17, 0.14);
+      --accent-text: #5a51da;
     }
 
     *, *::before, *::after {
@@ -977,6 +977,19 @@
       #ithumb, #imeta {
         display: none;
       }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 480px) {
+      header#top { padding: 0 10px !important; gap: 6px !important; }
+      .nrr-logo { font-size: 15px !important; }
+      .nrr-nav { gap: 8px !important; }
+      .nrr-nav button { font-size: 11.5px !important; }
+      .nrr-right { gap: 6px !important; }
+      .nrr-lang { display: none !important; }
+    }
+    @media (max-width: 360px) {
+      .nrr-nav { display: none !important; }
     }
   </style>
 </head>

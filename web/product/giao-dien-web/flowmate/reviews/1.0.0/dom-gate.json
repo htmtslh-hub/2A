@@ -1,0 +1,102 @@
+{
+  "slug": "flowmate",
+  "status": "PASS",
+  "algorithm": "dom-ancestry-multiset-dice-v1",
+  "threshold": 0.45,
+  "limit": 15,
+  "compared": 15,
+  "comparisons": [
+    {
+      "slug": "urban-jungle",
+      "similarity": 0.2990912330719886,
+      "structural": 0.35507246376811596,
+      "classSimilarity": 0.13114754098360656
+    },
+    {
+      "slug": "audio-showcase",
+      "similarity": 0.2729444719064096,
+      "structural": 0.33217993079584773,
+      "classSimilarity": 0.09523809523809523
+    },
+    {
+      "slug": "beauty-categories",
+      "similarity": 0.26790752351097175,
+      "structural": 0.3072100313479624,
+      "classSimilarity": 0.15
+    },
+    {
+      "slug": "faq-cta",
+      "similarity": 0.25913654121952423,
+      "structural": 0.2815884476534296,
+      "classSimilarity": 0.1917808219178082
+    },
+    {
+      "slug": "pixel-grid-hover",
+      "similarity": 0.24952580951090636,
+      "structural": 0.256198347107438,
+      "classSimilarity": 0.22950819672131148
+    },
+    {
+      "slug": "acreage-farming",
+      "similarity": 0.24241125453812018,
+      "structural": 0.2635135135135135,
+      "classSimilarity": 0.1791044776119403
+    },
+    {
+      "slug": "logoisum-video-agency",
+      "similarity": 0.23776069560834226,
+      "structural": 0.2379182156133829,
+      "classSimilarity": 0.23728813559322035
+    },
+    {
+      "slug": "hr-saas-hero",
+      "similarity": 0.23766045548654244,
+      "structural": 0.2546583850931677,
+      "classSimilarity": 0.18666666666666668
+    },
+    {
+      "slug": "wisa-space",
+      "similarity": 0.23702466598150052,
+      "structural": 0.2446043165467626,
+      "classSimilarity": 0.21428571428571427
+    },
+    {
+      "slug": "dreamcore-landing",
+      "similarity": 0.220157215047726,
+      "structural": 0.26277372262773724,
+      "classSimilarity": 0.09230769230769231
+    },
+    {
+      "slug": "vision-reveal",
+      "similarity": 0.2021511307225593,
+      "structural": 0.22448979591836735,
+      "classSimilarity": 0.13513513513513514
+    },
+    {
+      "slug": "codercrest",
+      "similarity": 0.20009603072983356,
+      "structural": 0.21830985915492956,
+      "classSimilarity": 0.14545454545454545
+    },
+    {
+      "slug": "clearinvoice-saas-hero",
+      "similarity": 0.17370249728555917,
+      "structural": 0.16938110749185667,
+      "classSimilarity": 0.18666666666666668
+    },
+    {
+      "slug": "art-landing",
+      "similarity": 0.16886467889908258,
+      "structural": 0.1834862385321101,
+      "classSimilarity": 0.125
+    },
+    {
+      "slug": "blog-showcase",
+      "similarity": 0.10632798573975046,
+      "structural": 0.13368983957219252,
+      "classSimilarity": 0.024242424242424242
+    }
+  ],
+  "conflicts": [],
+  "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+}

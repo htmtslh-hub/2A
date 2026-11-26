@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Query placeholder contrast
+
+The scoped `#mnQueryInput::placeholder` uses opaque `#6d5377` on the updated light UI surface. Edit this text RGB rule independently of input behavior, animation, opacity and layout.

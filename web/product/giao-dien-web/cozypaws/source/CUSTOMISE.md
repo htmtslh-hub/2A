@@ -1,7 +1,7 @@
 # Customising CozyPaws
 
 All styles and components live in two primary files:
-- `src/index.css` — Font family definitions (`.font-serif-display`, `Inter`), mint `#EFFDF0` canvas, 9 custom keyframe animation classes, and `.delay-100`–`.delay-1200` stagger utilities.
+- `src/index.css` — Font family definitions (`.font-serif-display`, `Inter`), original mint utility selectors and current blush `#F6E8EB` canvas overrides, 9 custom keyframe animation classes, and `.delay-100`–`.delay-1200` stagger utilities.
 - `src/App.tsx` — Header navigation, `ASSETS` dictionary, three responsive hero layouts (Desktop `lg+`, Tablet `md–lg`, Mobile `<md`), and interactive quick-shop/review modals.
 
 ---
@@ -24,10 +24,11 @@ const ASSETS = {
 
 ## 2. Changing Colours
 
-Search and replace the palette hex codes in `src/App.tsx` and `src/index.css`:
-- `#EFFDF0` — Light mint green background
-- `#1a3d1a` / `#2a5a2a` — Primary dark green & hover green
-- `#E86A10` / `#d45e0d` — Orange accent & hover orange
+Edit the scoped color overrides at the end of `src/index.css`:
+- Canvas `#F6E8EB`, main ink/action `#4B303C`, hover `#674956`.
+- Brown accent `#73513D`, hover `#5C3E2D`; normal rating star fill/stroke use the same accent.
+- Existing Tailwind utility spellings in `src/App.tsx` are preserved as selectors. Their displayed colors are remapped by the overrides; keep the selector spelling and update its value.
+- Keep existing alpha values, photo assets, typography and animations unchanged.
 
 ## 3. Adjusting Stagger Timings & Keyframes
 

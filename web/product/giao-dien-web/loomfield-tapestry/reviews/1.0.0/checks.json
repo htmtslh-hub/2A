@@ -1,0 +1,773 @@
+{
+  "slug": "loomfield-tapestry",
+  "version": "1.0.0",
+  "date": "2026-11-26T00:48:43.526Z",
+  "os": "win32",
+  "zipBytes": 20380,
+  "sha256": "9d922d1b12eca8ec86abc067ba7bce41957e3e0ab5d25d599e2ffc4f386acce4",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to tapestry stage",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#main"
+          },
+          {
+            "label": "Loomfield Studio",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#main"
+          },
+          {
+            "label": "Loom lab",
+            "href": "#tapestry-stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#tapestry-stage"
+          },
+          {
+            "label": "Thread specs",
+            "href": "#weave-ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#weave-ledger"
+          },
+          {
+            "label": "Wall editions",
+            "href": "#editions",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#editions"
+          },
+          {
+            "label": "Dye house",
+            "href": "#dye-process",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#dye-process"
+          },
+          {
+            "label": "Commission",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Commission a tapestry",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Request edition sheet",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Request edition sheet",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Request edition sheet",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Email loom@loomfield.example",
+            "href": "mailto:loom@loomfield.example?subject=Tapestry%20commission%20brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:loom@loomfield.example?subject=Tapestry%20commission%20brief"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to tapestry stage",
+            "colour": "rgb(14, 20, 32)",
+            "background": [
+              230,
+              167,
+              50
+            ],
+            "ratio": 8.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Loomfield Studio",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 16.09,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Loom lab",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 16.09,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(243, 193, 95)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eyebrow",
+            "text": "Jacquard & Natural Dye Portfolio · Woven",
+            "colour": "rgb(242, 157, 137)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 8.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "hero-copy",
+            "text": "Loomfield Studio creates architectural w",
+            "colour": "rgb(197, 209, 226)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 11.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--ghost",
+            "text": "Next weave motif",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 14.23,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "control-label",
+            "text": "1. Select woven motif",
+            "colour": "rgb(197, 209, 226)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 10.55,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Harbor Dye Study IV",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 14.23,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(243, 193, 95)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 11.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Commission a tapestry",
+          "colour": "rgb(245, 200, 105)",
+          "width": "3px",
+          "ratio": 11.71
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to tapestry stage",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#main"
+          },
+          {
+            "label": "Loomfield Studio",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#main"
+          },
+          {
+            "label": "Loom lab",
+            "href": "#tapestry-stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#tapestry-stage"
+          },
+          {
+            "label": "Thread specs",
+            "href": "#weave-ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#weave-ledger"
+          },
+          {
+            "label": "Wall editions",
+            "href": "#editions",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#editions"
+          },
+          {
+            "label": "Dye house",
+            "href": "#dye-process",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#dye-process"
+          },
+          {
+            "label": "Commission",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Commission a tapestry",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Request edition sheet",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Request edition sheet",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Request edition sheet",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#commission"
+          },
+          {
+            "label": "Email loom@loomfield.example",
+            "href": "mailto:loom@loomfield.example?subject=Tapestry%20commission%20brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:loom@loomfield.example?subject=Tapestry%20commission%20brief"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/loomfield-tapestry/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to tapestry stage",
+            "colour": "rgb(14, 20, 32)",
+            "background": [
+              230,
+              167,
+              50
+            ],
+            "ratio": 8.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Loomfield Studio",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 16.09,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Loom lab",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 16.09,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(243, 193, 95)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eyebrow",
+            "text": "Jacquard & Natural Dye Portfolio · Woven",
+            "colour": "rgb(242, 157, 137)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 8.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "hero-copy",
+            "text": "Loomfield Studio creates architectural w",
+            "colour": "rgb(197, 209, 226)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 11.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--ghost",
+            "text": "Next weave motif",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 14.23,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "control-label",
+            "text": "1. Select woven motif",
+            "colour": "rgb(197, 209, 226)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 10.55,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Harbor Dye Study IV",
+            "colour": "rgb(244, 239, 230)",
+            "background": [
+              22,
+              32,
+              51
+            ],
+            "ratio": 14.23,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(243, 193, 95)",
+            "background": [
+              14,
+              20,
+              32
+            ],
+            "ratio": 11.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Commission a tapestry",
+          "colour": "rgb(245, 200, 105)",
+          "width": "3px",
+          "ratio": 11.71
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "loomfield-tapestry/assets/css/style.css",
+    "loomfield-tapestry/assets/js/main.js",
+    "loomfield-tapestry/CUSTOMISE.md",
+    "loomfield-tapestry/index.html",
+    "loomfield-tapestry/LICENCE.txt",
+    "loomfield-tapestry/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

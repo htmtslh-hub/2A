@@ -1,0 +1,765 @@
+{
+  "slug": "cirrus-passring",
+  "version": "1.0.0",
+  "date": "2026-11-26T03:32:47.992Z",
+  "os": "win32",
+  "zipBytes": 18201,
+  "sha256": "4abc5d4036fae4d2f1b7da404d190b946b34e9b33f0660f91dada1a6c324f82e",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#main"
+          },
+          {
+            "label": "Cirrus PassRing",
+            "href": "#orbit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#orbit"
+          },
+          {
+            "label": "Pass Orbit",
+            "href": "#orbit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#orbit"
+          },
+          {
+            "label": "Directory",
+            "href": "#members",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#members"
+          },
+          {
+            "label": "Membership",
+            "href": "#tiers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#tiers"
+          },
+          {
+            "label": "Pass Lab",
+            "href": "#passlab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#passlab"
+          },
+          {
+            "label": "Configure pass",
+            "href": "#passlab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#passlab"
+          },
+          {
+            "label": "Email guild@cirruspassring.example",
+            "href": "mailto:guild@cirruspassring.example?subject=Cirrus%20PassRing%20Application",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:guild@cirruspassring.example?subject=Cirrus%20PassRing%20Application"
+          },
+          {
+            "label": "guild@cirruspassring.example",
+            "href": "mailto:guild@cirruspassring.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:guild@cirruspassring.example"
+          },
+          {
+            "label": "Back to ring",
+            "href": "#orbit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#orbit"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "cr-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(9, 21, 28)",
+            "background": [
+              46,
+              214,
+              161
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Cirrus PassRing",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 17.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Pass Orbit",
+            "colour": "rgb(182, 194, 226)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 10.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-btn",
+            "text": "Pause motion",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 15.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-eyebrow",
+            "text": "One Practice · One Portable Guild Pass (",
+            "colour": "rgb(126, 242, 203)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 13.7,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Share Craft Work on a Living Ring.",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 17.1,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-cap",
+            "text": "Illustrative guild ring; rotate the deck",
+            "colour": "rgb(182, 194, 226)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 9.35,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-kicker",
+            "text": "PASS #014 · OSLO, NORWAY",
+            "colour": "rgb(126, 242, 203)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 12.24,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Maren Solberg",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 15.27,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-kicker",
+            "text": "Studio Patron (Demo)",
+            "colour": "rgb(126, 242, 203)",
+            "background": [
+              28,
+              40,
+              74
+            ],
+            "ratio": 10.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "$14 / month",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              28,
+              40,
+              74
+            ],
+            "ratio": 13.28,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Orbital feature rotation, seasonal commi",
+            "colour": "rgb(182, 194, 226)",
+            "background": [
+              28,
+              40,
+              74
+            ],
+            "ratio": 8.13,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Previous pass",
+          "colour": "rgb(126, 242, 203)",
+          "width": "2px",
+          "ratio": 13.7
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#main"
+          },
+          {
+            "label": "Cirrus PassRing",
+            "href": "#orbit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#orbit"
+          },
+          {
+            "label": "Pass Orbit",
+            "href": "#orbit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#orbit"
+          },
+          {
+            "label": "Directory",
+            "href": "#members",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#members"
+          },
+          {
+            "label": "Membership",
+            "href": "#tiers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#tiers"
+          },
+          {
+            "label": "Pass Lab",
+            "href": "#passlab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#passlab"
+          },
+          {
+            "label": "Configure pass",
+            "href": "#passlab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#passlab"
+          },
+          {
+            "label": "Email guild@cirruspassring.example",
+            "href": "mailto:guild@cirruspassring.example?subject=Cirrus%20PassRing%20Application",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:guild@cirruspassring.example?subject=Cirrus%20PassRing%20Application"
+          },
+          {
+            "label": "guild@cirruspassring.example",
+            "href": "mailto:guild@cirruspassring.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:guild@cirruspassring.example"
+          },
+          {
+            "label": "Back to ring",
+            "href": "#orbit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cirrus-passring/index.html#orbit"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "cr-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(9, 21, 28)",
+            "background": [
+              46,
+              214,
+              161
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Cirrus PassRing",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 17.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Pass Orbit",
+            "colour": "rgb(182, 194, 226)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 10.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-btn",
+            "text": "Pause motion",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 15.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-eyebrow",
+            "text": "One Practice · One Portable Guild Pass (",
+            "colour": "rgb(126, 242, 203)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 13.7,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Share Craft Work on a Living Ring.",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              12,
+              18,
+              36
+            ],
+            "ratio": 17.1,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-cap",
+            "text": "Illustrative guild ring; rotate the deck",
+            "colour": "rgb(182, 194, 226)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 9.35,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-kicker",
+            "text": "PASS #014 · OSLO, NORWAY",
+            "colour": "rgb(126, 242, 203)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 12.24,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Maren Solberg",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              20,
+              29,
+              56
+            ],
+            "ratio": 15.27,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cr-kicker",
+            "text": "Studio Patron (Demo)",
+            "colour": "rgb(126, 242, 203)",
+            "background": [
+              28,
+              40,
+              74
+            ],
+            "ratio": 10.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "$14 / month",
+            "colour": "rgb(242, 245, 255)",
+            "background": [
+              28,
+              40,
+              74
+            ],
+            "ratio": 13.28,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Orbital feature rotation, seasonal commi",
+            "colour": "rgb(182, 194, 226)",
+            "background": [
+              28,
+              40,
+              74
+            ],
+            "ratio": 8.13,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Previous pass",
+          "colour": "rgb(126, 242, 203)",
+          "width": "2px",
+          "ratio": 13.7
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "cirrus-passring/assets/css/style.css",
+    "cirrus-passring/assets/js/main.js",
+    "cirrus-passring/CUSTOMISE.md",
+    "cirrus-passring/index.html",
+    "cirrus-passring/LICENCE.txt",
+    "cirrus-passring/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

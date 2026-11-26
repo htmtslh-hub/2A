@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#ffffff" />
+<title>Behind the Lens — Photography Journal by August Renner</title>
+<meta name="description" content="Thoughts, insights, and stories from August Renner's photography journey: sensor formats, natural light, color grading, and creative business." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="btl-topbar">
+  <nav class="btl-nav" aria-label="Photography journal navigation">
+    <a href="#journal" class="btl-brand">
+      <svg focusable="false" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <rect x="3" y="6" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+        <circle cx="12" cy="13" r="3.8" fill="none" stroke="currentColor" stroke-width="1.7"></circle>
+        <path d="M8.5 6L10 4h4l1.5 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+      </svg>
+      <span>August Renner</span>
+    </a>
+
+    <div id="btlPrimaryNav" class="btl-nav-links">
+      <a href="#journal">Journal</a>
+      <a href="#sensor-lab">Optical Simulator</a>
+      <a href="#field-kit">Camera Bag</a>
+      <a href="#dispatch">Darkroom Notes</a>
+    </div>
+
+    <button type="button" id="motionToggleBtn" class="btl-motion-btn" aria-pressed="false" aria-label="Toggle motion">
+      Motion: ON
+    </button>
+    <button type="button" id="btlMenuButton" class="nav-toggle" aria-label="Open journal navigation" aria-controls="btlPrimaryNav" aria-expanded="false">Menu</button>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- SECTION 1: BEHIND THE LENS FEATURED + 3-COLUMN BLOG SHOWCASE -->
+  <section id="journal" class="btl-wrap" aria-labelledby="btlMainHeading">
+    <span class="btl-badge-grey">Blog</span>
+    <h1 id="btlMainHeading" class="btl-h1">Behind the lens</h1>
+
+    <div class="btl-header-bottom">
+      <p class="btl-subtitle">Thoughts, insights, and stories from my photography journey. Take a peek into my creative process and recent projects.</p>
+      <div class="btl-header-actions">
+        <button type="button" id="btlViewAllBtn" class="btl-btn-black" data-next-preview>
+          <span>View all posts</span>
+          <svg focusable="false" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+            <path d="M3.5 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <p id="btlFilterStatus" role="status" style="margin:12px 0;font-size:14px">4 sample stories</p><div class="btl-filter-bar" role="group" aria-label="Filter essays by category">
+      <button type="button" class="btl-filter-btn" data-cat="All" aria-pressed="true">All Stories (4)</button>
+      <button type="button" class="btl-filter-btn" data-cat="Gear" aria-pressed="false">Gear</button>
+      <button type="button" class="btl-filter-btn" data-cat="Lighting" aria-pressed="false">Lighting</button>
+      <button type="button" class="btl-filter-btn" data-cat="Editing" aria-pressed="false">Editing</button>
+      <button type="button" class="btl-filter-btn" data-cat="Business" aria-pressed="false">Business</button>
+    </div>
+
+    <div id="btlFeaturedMount"><article data-post-card="full-frame-vs-crop" data-category="Gear"><a class="btl-featured btl-card-trigger" href="#essay-full-frame-vs-crop" data-post-id="full-frame-vs-crop" aria-label="Read essay: Full-Frame vs. Crop Sensor: Which for Photography?"><div class="btl-media-box"><video src="assets/media/story-1.mp4" poster="assets/img/story-1.webp" loop muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video><span class="btl-corner tl" aria-hidden="true"></span><span class="btl-corner tr" aria-hidden="true"></span><span class="btl-corner bl" aria-hidden="true"></span><span class="btl-corner br" aria-hidden="true"></span><div class="btl-media-overlay" aria-hidden="true"><div class="btl-plus-circle"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div></div></div><div class="btl-featured-body"><span class="btl-must-read">Must Read</span><h2 class="btl-featured-title">Full-Frame vs. Crop Sensor: Which for Photography?</h2><p class="btl-featured-desc">An honest look at the real-world differences between these camera systems to help you choose what&#x27;s actually right for your photography needs.</p><div class="btl-featured-foot"><span>By August Renner (c)</span><span class="btl-cat-pill" style="background:#7d1a4a">Gear</span></div></div></a></article></div>
+    <div id="btlGridMount" class="btl-grid"><article data-post-card="finding-natural-light" data-category="Lighting"><a class="btl-card btl-card-trigger" href="#essay-finding-natural-light" data-post-id="finding-natural-light" aria-label="Read essay: Finding Natural Light in Unexpected Places"><div class="btl-media-box"><video src="assets/media/story-2.mp4" poster="assets/img/story-2.webp" loop muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video><span class="btl-corner tl" aria-hidden="true"></span><span class="btl-corner tr" aria-hidden="true"></span><span class="btl-corner bl" aria-hidden="true"></span><span class="btl-corner br" aria-hidden="true"></span><div class="btl-media-overlay" aria-hidden="true"><div class="btl-plus-circle"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div></div></div><div class="btl-card-meta"><h3 class="btl-card-title">Finding Natural Light in Unexpected Places</h3><span class="btl-cat-pill" style="background:#2c4c34">Lighting</span></div></a></article><article data-post-card="consistent-editing-style" data-category="Editing"><a class="btl-card btl-card-trigger" href="#essay-consistent-editing-style" data-post-id="consistent-editing-style" aria-label="Read essay: My Approach to Editing: Creating a Consistent Photography Style"><div class="btl-media-box"><video src="assets/media/story-3.mp4" poster="assets/img/story-3.webp" loop muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video><span class="btl-corner tl" aria-hidden="true"></span><span class="btl-corner tr" aria-hidden="true"></span><span class="btl-corner bl" aria-hidden="true"></span><span class="btl-corner br" aria-hidden="true"></span><div class="btl-media-overlay" aria-hidden="true"><div class="btl-plus-circle"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div></div></div><div class="btl-card-meta"><h3 class="btl-card-title">My Approach to Editing: Creating a Consistent Photography Style</h3><span class="btl-cat-pill" style="background:#a63e2d">Editing</span></div></a></article><article data-post-card="pricing-your-photography" data-category="Business"><a class="btl-card btl-card-trigger" href="#essay-pricing-your-photography" data-post-id="pricing-your-photography" aria-label="Read essay: Pricing Your Photography: Strategies That Work"><div class="btl-media-box"><video src="assets/media/story-4.mp4" poster="assets/img/story-4.webp" loop muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video><span class="btl-corner tl" aria-hidden="true"></span><span class="btl-corner tr" aria-hidden="true"></span><span class="btl-corner bl" aria-hidden="true"></span><span class="btl-corner br" aria-hidden="true"></span><div class="btl-media-overlay" aria-hidden="true"><div class="btl-plus-circle"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div></div></div><div class="btl-card-meta"><h3 class="btl-card-title">Pricing Your Photography: Strategies That Work</h3><span class="btl-cat-pill" style="background:#1a2b8c">Business</span></div></a></article></div>
+  </section>
+
+  <!-- SECTION 2: INTERACTIVE FULL-FRAME VS. APS-C OPTICAL VIEWFINDER LAB -->
+  <section id="sensor-lab" class="btl-section btl-reveal" aria-labelledby="btlLabTitle">
+    <span class="btl-badge-grey">Interactive Companion to Must Read</span>
+    <h2 id="btlLabTitle" class="btl-sec-h2">Full-Frame vs. 1.5× Crop Sensor Viewfinder</h2>
+    <p style="color:var(--muted);max-width:580px;margin-top:10px;">Explore a simplified 1.5× crop model: 36 × 24 mm versus 24 × 16 mm. The diagram illustrates framing and blur; it is not a physical lens simulation. The equivalent aperture compares approximate depth of field at matched framing and does not change exposure.</p>
+
+    <noscript><p style="margin-top:12px">Static example: full-frame, 50 mm, f/1.8. Enable JavaScript to adjust the viewfinder.</p></noscript>
+    <div class="btl-lab-grid">
+      <div class="btl-viewfinder-wrap"><noscript><img src="assets/img/viewfinder.webp" alt="Static full-frame illustration at 50 mm and f/1.8 with a dashed 1.5× crop guide" style="width:100%;height:100%;object-fit:contain"></noscript>
+        <canvas id="btlSensorCanvas" width="760" height="475" aria-label="Optical sensor framing and bokeh preview"></canvas>
+      </div>
+
+      <div class="btl-controls">
+        <div class="btl-control-box">
+          <div style="display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-bottom:10px;">
+            <span>Active Sensor Format</span>
+            <span id="btlFormatReadout" class="tabular-nums" style="color:var(--cat-gear);">36 × 24 mm Full-Frame</span>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btl-filter-btn" id="btlModeFF" aria-pressed="true" style="flex:1;">Full-Frame (1.0×)</button>
+            <button type="button" class="btl-filter-btn" id="btlModeCrop" aria-pressed="false" style="flex:1;">APS-C Crop (1.5×)</button>
+          </div>
+        </div>
+
+        <div class="btl-control-box">
+          <div style="display:flex;justify-content:space-between;font-size:14px;font-weight:600;">
+            <label for="btlFocalRange">Prime Focal Length</label>
+            <span id="btlFocalVal" class="tabular-nums">50 mm</span>
+          </div>
+          <input id="btlFocalRange" type="range" min="24" max="85" step="1" value="50" />
+        </div>
+
+        <div class="btl-control-box">
+          <div style="display:flex;justify-content:space-between;font-size:14px;font-weight:600;">
+            <label for="btlApertureRange">Aperture Stop</label>
+            <span id="btlApertureVal" class="tabular-nums">f/1.8</span>
+          </div>
+          <input id="btlApertureRange" type="range" min="14" max="80" step="2" value="18" />
+        </div>
+
+        <div class="btl-control-box" style="background:var(--surface-muted);border-color:transparent;">
+          <div style="font-size:14px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;">35mm Equivalent Field &amp; DOF</div>
+          <div id="btlEquivSummary" class="tabular-nums" style="font-family:var(--font-display);font-size:20px;font-weight:600;margin-top:4px;">50 mm equiv · f/1.8 DOF comparison</div><p id="btlAngleSummary" style="font-size:14px;margin-top:8px">Horizontal angle: 39.6° · exposure aperture stays f/1.8</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: AUGUST RENNER FIELD KIT -->
+  <section id="field-kit" class="btl-section btl-reveal" aria-labelledby="btlKitTitle">
+    <span class="btl-badge-grey">In My Bag · 2026</span>
+    <h2 id="btlKitTitle" class="btl-sec-h2">Three Tools That Earn Their Weight</h2>
+
+    <div class="btl-kit-grid">
+      <article class="btl-kit-card">
+        <span class="btl-cat-pill" style="background:var(--cat-gear);">Gear</span>
+        <h3 style="font-family:var(--font-display);font-size:21px;font-weight:600;margin-top:14px;">35mm f/1.4 Aspherical Prime</h3>
+        <p style="color:var(--muted);font-size:15px;margin-top:8px;">An example focal length for environmental portraits; choose a safe working distance that suits the actual scene.</p>
+      </article>
+      <article class="btl-kit-card">
+        <span class="btl-cat-pill" style="background:var(--cat-lighting);">Lighting</span>
+        <h3 style="font-family:var(--font-display);font-size:21px;font-weight:600;margin-top:14px;">30-Inch Collapsible Scrim</h3>
+        <p style="color:var(--muted);font-size:15px;margin-top:8px;">A sample field-kit choice for shaping the direction and softness of available light.</p>
+      </article>
+      <article class="btl-kit-card">
+        <span class="btl-cat-pill" style="background:var(--cat-editing);">Editing</span>
+        <h3 style="font-family:var(--font-display);font-size:21px;font-weight:600;margin-top:14px;"> Kodachrome-Warm Split Curve</h3>
+        <p style="color:var(--muted);font-size:15px;margin-top:8px;">A sample editing approach: start with balanced exposure and compare colour across the whole series.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 4: DARKROOM DISPATCH NEWSLETTER -->
+  <section id="dispatch" class="btl-section btl-reveal" aria-labelledby="btlDispatchTitle">
+    <div style="background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;">
+      <div style="max-width:520px;">
+        <span class="btl-badge-grey">Monthly Contact Sheet</span>
+        <h2 id="btlDispatchTitle" class="btl-sec-h2">One Field Essay Every First Sunday</h2>
+        <p style="color:var(--muted);margin-top:8px;">Demo only — preview a fictional journal signup form. No mailing service is connected; no address is stored or sent.</p>
+      </div>
+      <form id="btlSubForm" style="display:flex;flex-wrap:wrap;gap:10px;flex:1;min-width:260px;max-width:430px;">
+        <label for="btlSubEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Email address</label>
+        <input id="btlSubEmail" type="email" required placeholder="you@studio.com" style="flex:1;min-height:46px;padding:0 18px;border-radius:40px;border:1px solid var(--border-strong);background:var(--bg);" />
+        <button type="submit" class="btl-btn-black">Preview Form</button>
+        <p id="btlSubMsg" style="width:100%;font-size:14px;font-weight:500;color:var(--cat-lighting);min-height:18px;"></p>
+      </form>
+    </div>
+  </section>
+<section class="btl-static-essays btl-section" aria-label="Sample essays"><article id="essay-full-frame-vs-crop" style="margin-bottom:40px"><h2 class="btl-sec-h2">Full-Frame vs. Crop Sensor: Which for Photography?</h2><p style="margin-top:14px">This sample essay explores framing with a simplified full-frame and 1.5× crop model. Camera choice also depends on the actual body, lens, working distance and the photograph you want to make.</p><p style="margin-top:14px">In this interface model a 50 mm lens on the 1.5× crop format gives the same horizontal angle of view as a 75 mm lens on the full-frame model. Exposure aperture remains a lens setting; the equivalent-aperture readout is only an approximate depth-of-field comparison at matched framing.</p><p style="margin-top:14px">Use the viewfinder below to explore the arithmetic. Its drawn subject and background blur are illustrations, not a physical lens simulation or a prediction of camera image quality.</p></article><article id="essay-finding-natural-light" style="margin-bottom:40px"><h2 class="btl-sec-h2">Finding Natural Light in Unexpected Places</h2><p style="margin-top:14px">Good natural light is less about golden hour and more about subtracting overhead spill. Whenever noon sun flattens a street, step three paces inside a concrete threshold or covered arcade.</p><p style="margin-top:14px">Observe how the colour and direction of reflected light change across the doorway. This fictional journal example encourages looking at the scene rather than relying on a fixed daylight colour temperature.</p></article><article id="essay-consistent-editing-style" style="margin-bottom:40px"><h2 class="btl-sec-h2">My Approach to Editing: Creating a Consistent Photography Style</h2><p style="margin-top:14px">Presets fail when photographers pile color shifts onto unbalanced exposures. Consistency starts by neutralizing white balance off mid-grey fabric before touching split-toning.</p><p style="margin-top:14px">Once skin sits cleanly on the vectorscope line, a gentle S-curve with lifted matte blacks at 4% unifies indoor tungsten frames and outdoor dusk portraits into one cohesive story.</p></article><article id="essay-pricing-your-photography" style="margin-bottom:40px"><h2 class="btl-sec-h2">Pricing Your Photography: Strategies That Work</h2><p style="margin-top:14px">Hourly rates punish you for getting faster and more decisive. Instead, structure every commercial estimate into three transparent lines: Creative Production Fee, Post-Processing &amp; Retouching, and Licensing Term.</p><p style="margin-top:14px">A local bakery using images on Instagram for twelve months shouldn&#x27;t pay the same buyout as a national outdoor campaign—itemized licensing protects both budgets.</p></article></section>
+</main>
+
+<!-- ESSAY READER MODAL -->
+<div id="btlModalBackdrop" class="btl-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="btlModalTitle" aria-hidden="true">
+  <div class="btl-modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+      <span id="btlModalBadge" class="btl-cat-pill" style="background:var(--cat-gear);">Gear</span>
+      <button type="button" id="btlModalClose" class="btl-motion-btn">Close Essay</button>
+    </div>
+    <h3 id="btlModalTitle" style="font-family:var(--font-display);font-size:clamp(24px,3vw,34px);font-weight:500;letter-spacing:-1px;line-height:1.15;"></h3>
+    <div id="btlModalAuthor" style="font-size:14px;color:var(--muted);font-weight:500;"></div>
+    <div id="btlModalBody" style="display:flex;flex-direction:column;gap:14px;color:#333;font-size:16px;line-height:1.7;"></div>
+  </div>
+</div>
+
+<footer class="btl-footer">
+  <span><strong>Behind the Lens</strong> · Photography Journal by August Renner (c)</span>
+  <span>All essays &amp; motion studies © 2026 August Renner Studio</span>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

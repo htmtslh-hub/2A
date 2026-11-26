@@ -1,0 +1,817 @@
+{
+  "slug": "solstice-colophon",
+  "version": "1.0.0",
+  "date": "2026-11-26T06:30:30.083Z",
+  "os": "win32",
+  "zipBytes": 17192,
+  "sha256": "952bc11fd9130c88b103bd4dc29f5d2c127dd47c84ecd7e7c79e1ba6ec1d0537",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#main"
+          },
+          {
+            "label": "Solstice Colophon",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          },
+          {
+            "label": "Solar Arc",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          },
+          {
+            "label": "Studio Hub",
+            "href": "#directory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#directory"
+          },
+          {
+            "label": "Scopes",
+            "href": "#engagements",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#engagements"
+          },
+          {
+            "label": "Contact Card",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#desk"
+          },
+          {
+            "label": "Book a studio call",
+            "href": "mailto:hello@solsticefoundry.example?subject=Studio%20Call%20Request",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example?subject=Studio%20Call%20Request"
+          },
+          {
+            "label": "Email hello@solsticefoundry.example",
+            "href": "mailto:hello@solsticefoundry.example?subject=Project%20Discovery%20Call",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example?subject=Project%20Discovery%20Call"
+          },
+          {
+            "label": "Solar Desk Horizon",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          },
+          {
+            "label": "Engagement Scopes",
+            "href": "#engagements",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#engagements"
+          },
+          {
+            "label": "Studio Contact Card",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#desk"
+          },
+          {
+            "label": "Operating Facts",
+            "href": "#facts",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#facts"
+          },
+          {
+            "label": "Demo Notice & Terms",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#desk"
+          },
+          {
+            "label": "Accessibility Policy",
+            "href": "#facts",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#facts"
+          },
+          {
+            "label": "Direct Email Desk",
+            "href": "mailto:hello@solsticefoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example"
+          },
+          {
+            "label": "Write directly",
+            "href": "mailto:hello@solsticefoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example"
+          },
+          {
+            "label": "hello@solsticefoundry.example",
+            "href": "mailto:hello@solsticefoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "sf-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              166,
+              61,
+              20
+            ],
+            "ratio": 6.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Solstice Colophon",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 15.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Solar Arc",
+            "colour": "rgb(79, 82, 76)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 7.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-btn",
+            "text": "Pause motion",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-kicker",
+            "text": "Brand & Wayfinding Studio Directory (Dem",
+            "colour": "rgb(140, 49, 13)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 7.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "One Architectural Hub Across Four Desks.",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 15.48,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-mono",
+            "text": "UTC+00 · 09:00 – 18:00 · Architecture & ",
+            "colour": "rgb(28, 59, 50)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 12.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-cap",
+            "text": "Illustrative solar-arc desk selector; sw",
+            "colour": "rgb(79, 82, 76)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.94,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-kicker",
+            "text": "Direct Partner Desk",
+            "colour": "rgb(140, 49, 13)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 8.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Build an Enduring Identity Without Agenc",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Shift solar arc",
+          "colour": "rgb(140, 49, 13)",
+          "width": "2px",
+          "ratio": 7.27
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#main"
+          },
+          {
+            "label": "Solstice Colophon",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          },
+          {
+            "label": "Solar Arc",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          },
+          {
+            "label": "Studio Hub",
+            "href": "#directory",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#directory"
+          },
+          {
+            "label": "Scopes",
+            "href": "#engagements",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#engagements"
+          },
+          {
+            "label": "Contact Card",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#desk"
+          },
+          {
+            "label": "Book a studio call",
+            "href": "mailto:hello@solsticefoundry.example?subject=Studio%20Call%20Request",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example?subject=Studio%20Call%20Request"
+          },
+          {
+            "label": "Email hello@solsticefoundry.example",
+            "href": "mailto:hello@solsticefoundry.example?subject=Project%20Discovery%20Call",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example?subject=Project%20Discovery%20Call"
+          },
+          {
+            "label": "Solar Desk Horizon",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          },
+          {
+            "label": "Engagement Scopes",
+            "href": "#engagements",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#engagements"
+          },
+          {
+            "label": "Studio Contact Card",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#desk"
+          },
+          {
+            "label": "Operating Facts",
+            "href": "#facts",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#facts"
+          },
+          {
+            "label": "Demo Notice & Terms",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#desk"
+          },
+          {
+            "label": "Accessibility Policy",
+            "href": "#facts",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#facts"
+          },
+          {
+            "label": "Direct Email Desk",
+            "href": "mailto:hello@solsticefoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example"
+          },
+          {
+            "label": "Write directly",
+            "href": "mailto:hello@solsticefoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example"
+          },
+          {
+            "label": "hello@solsticefoundry.example",
+            "href": "mailto:hello@solsticefoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@solsticefoundry.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#horizon",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/solstice-colophon/index.html#horizon"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "sf-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              166,
+              61,
+              20
+            ],
+            "ratio": 6.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Solstice Colophon",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 15.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Solar Arc",
+            "colour": "rgb(79, 82, 76)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 7.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-btn",
+            "text": "Pause motion",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-kicker",
+            "text": "Brand & Wayfinding Studio Directory (Dem",
+            "colour": "rgb(140, 49, 13)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 7.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "One Architectural Hub Across Four Desks.",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              244,
+              241,
+              234
+            ],
+            "ratio": 15.48,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-mono",
+            "text": "UTC+00 · 09:00 – 18:00 · Architecture & ",
+            "colour": "rgb(28, 59, 50)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 12.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-cap",
+            "text": "Illustrative solar-arc desk selector; sw",
+            "colour": "rgb(79, 82, 76)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.94,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sf-kicker",
+            "text": "Direct Partner Desk",
+            "colour": "rgb(140, 49, 13)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 8.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Build an Enduring Identity Without Agenc",
+            "colour": "rgb(25, 26, 24)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Shift solar arc",
+          "colour": "rgb(140, 49, 13)",
+          "width": "2px",
+          "ratio": 7.27
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "solstice-colophon/assets/css/style.css",
+    "solstice-colophon/assets/js/main.js",
+    "solstice-colophon/CUSTOMISE.md",
+    "solstice-colophon/index.html",
+    "solstice-colophon/LICENCE.txt",
+    "solstice-colophon/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

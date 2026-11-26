@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26f",
+  "date": "2026-11-26",
+  "shift": "F",
+  "deployment": {
+    "id": "dpl_9LBoSR49A6K69Y6bhnJrqPCihWuV",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": false
+  },
+  "templates": [
+    {
+      "catalogId": "t365",
+      "slug": "caliper-wrist",
+      "accessTier": "free",
+      "category": "commerce",
+      "sourcePromptId": "wellness-device",
+      "version": "1.0.0",
+      "zipBytes": 17663,
+      "zipSha256": "99bcf2b893cef3e066195b882b93b6c28c149b7a36f6e5dd991ce67d1f062fa5",
+      "domSimilarityMax": 0.4224,
+      "forgeScore": 97,
+      "mp4Bytes": 388751,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "0f4fde62cb5e",
+      "liveUrl": "https://forgezone.store/?mau=t365"
+    },
+    {
+      "catalogId": "t366",
+      "slug": "meridian-talent",
+      "accessTier": "premium",
+      "category": "communication",
+      "sourcePromptId": "grow-ai-hero",
+      "version": "1.0.0",
+      "zipBytes": 18421,
+      "zipSha256": "11e4de040923419e5384690f2648bd963a32d3d5a1e1cbe108b2c05cf011f98f",
+      "domSimilarityMax": 0.3843,
+      "forgeScore": 97,
+      "mp4Bytes": 481175,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "f17f1370dd67",
+      "liveUrl": "https://forgezone.store/?mau=t366"
+    },
+    {
+      "catalogId": "t367",
+      "slug": "courtline-pro",
+      "accessTier": "premium",
+      "category": "commerce",
+      "sourcePromptId": "slam-dunk-hero",
+      "version": "1.0.0",
+      "zipBytes": 17854,
+      "zipSha256": "a1444a8ceeaa79406fef892b235a63ab3a4e4473c5e8c0541c81adcdb82d3fa4",
+      "domSimilarityMax": 0.4396,
+      "forgeScore": 98.5,
+      "mp4Bytes": 491820,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "1cafc972e17a",
+      "liveUrl": "https://forgezone.store/?mau=t367"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 303,
+    "driveSyncedTotal": 304,
+    "membershipChecks": 2390,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t366/t367"
+    ]
+  }
+}

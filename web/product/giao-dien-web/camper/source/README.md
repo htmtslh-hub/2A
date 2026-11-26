@@ -21,3 +21,8 @@ Open `index.html` directly in any modern browser or serve the directory over a s
 ```bash
 npx serve .
 ```
+
+
+### Visible action palette
+
+The visible `a.explore` action uses mint `#bdd7c2`, forest ink `#10231b`, and hover `#d3e8d7`. These scoped rules are independent of the original orange scene/effect tokens. The page fallback uses `--night: #10231b`; preserve the video, alpha, geometry and existing focus behavior.

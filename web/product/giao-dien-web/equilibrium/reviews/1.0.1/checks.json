@@ -1,0 +1,1655 @@
+{
+  "slug": "equilibrium",
+  "version": "1.0.1",
+  "date": "2026-11-15T13:12:41.539Z",
+  "os": "win32",
+  "zipBytes": 107445,
+  "sha256": "84bef71a015b36030a8c135d95afceda62d9597055c59571b3d64b96177416a9",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#main"
+          },
+          {
+            "label": "Equilibrium",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          },
+          {
+            "label": "Home",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          },
+          {
+            "label": "Routine",
+            "href": "#routine",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#routine"
+          },
+          {
+            "label": "Approach",
+            "href": "#our-team",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#our-team"
+          },
+          {
+            "label": "Log in",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Begin Now",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Coherent Breath Pacer A gentle timed breathing preview",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Circadian Habit Loops Light, movement, and wind-down anchors",
+            "href": "#routine",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#routine"
+          },
+          {
+            "label": "Daily Routine Preview Plan your day at a comfortable pace",
+            "href": "#membership",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#membership"
+          },
+          {
+            "label": "Home",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          },
+          {
+            "label": "Wellness",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Routine",
+            "href": "#routine",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#routine"
+          },
+          {
+            "label": "Approach",
+            "href": "#our-team",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#our-team"
+          },
+          {
+            "label": "Log in",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Begin Now",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Start Today",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Discover How",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Save This Routine",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Begin Now",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Back to Top",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Equilibrium",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 18.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-nav-item is-active",
+            "text": "Home",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              51,
+              55,
+              61
+            ],
+            "ratio": 11.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Wellness",
+            "colour": "rgba(255, 255, 255, 0.72)",
+            "background": [
+              15,
+              21,
+              27
+            ],
+            "ratio": 9.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-nav-item",
+            "text": "Routine",
+            "colour": "rgba(255, 255, 255, 0.72)",
+            "background": [
+              15,
+              22,
+              29
+            ],
+            "ratio": 9.75,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-nav-item",
+            "text": "Approach",
+            "colour": "rgba(255, 255, 255, 0.72)",
+            "background": [
+              16,
+              22,
+              31
+            ],
+            "ratio": 9.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn",
+            "text": "Motion: ON",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              23,
+              21,
+              23
+            ],
+            "ratio": 18.16,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn eqb-desktop-only",
+            "text": "Log in",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              21,
+              20,
+              23
+            ],
+            "ratio": 18.35,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Coherent Breath Pacer",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              12,
+              22,
+              25
+            ],
+            "ratio": 18.4,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "A gentle timed breathing preview",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              12,
+              22,
+              25
+            ],
+            "ratio": 8.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-h1",
+            "text": "Live Better, Feel Whole Every Day",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              24,
+              25,
+              30
+            ],
+            "ratio": 17.55,
+            "threshold": 3,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-hero-lead",
+            "text": "Take charge of how you feel with a compa",
+            "colour": "rgba(255, 255, 255, 0.62)",
+            "background": [
+              15,
+              18,
+              22
+            ],
+            "ratio": 7.61,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-btn-white eqb-cta-lg",
+            "text": "Start Today",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn eqb-cta-lg",
+            "text": "Discover How",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              14,
+              18,
+              22
+            ],
+            "ratio": 18.8,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-eyebrow",
+            "text": "01 · Nervous System Regulation",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 14.46,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-h2",
+            "text": "Find a Comfortable Rhythm",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 18.78,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-sub",
+            "text": "Explore a sixty-second breathing timer a",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 8.26,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Protocol Cadence",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              17,
+              28,
+              31
+            ],
+            "ratio": 7.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "INHALE · 5.0s",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              17,
+              28,
+              31
+            ],
+            "ratio": 13.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Coherent Resonance",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              32,
+              52,
+              51
+            ],
+            "ratio": 13.16,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "5s inhale · 5s exhale",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              32,
+              52,
+              51
+            ],
+            "ratio": 6.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "6.0 bpm",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              32,
+              52,
+              51
+            ],
+            "ratio": 10.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Evening Downshift",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              24,
+              35,
+              38
+            ],
+            "ratio": 16.09,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "4s inhale · 7s hold · 8s exhale",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              24,
+              35,
+              38
+            ],
+            "ratio": 7.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn",
+            "text": "Reset Session",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              19,
+              30,
+              33
+            ],
+            "ratio": 17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-eyebrow",
+            "text": "Routine Coverage",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              28,
+              46,
+              45
+            ],
+            "ratio": 10.94,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "3 of 4 sample activities selected.",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              25,
+              41,
+              41
+            ],
+            "ratio": 7.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Planned Activity Time",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              22,
+              36,
+              37
+            ],
+            "ratio": 7.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "28 min",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              19,
+              32,
+              34
+            ],
+            "ratio": 16.7,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-btn-white",
+            "text": "Save This Routine",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Make Room for Daylight",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              17,
+              28,
+              31
+            ],
+            "ratio": 17.36,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-eyebrow",
+            "text": "Begin With Clarity",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              24,
+              31,
+              33
+            ],
+            "ratio": 12.87,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-h2",
+            "text": "Your Steadier Days Start Tonight",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              23,
+              31,
+              32
+            ],
+            "ratio": 16.76,
+            "threshold": 3,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Explore the interface preview. No accoun",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              23,
+              31,
+              32
+            ],
+            "ratio": 7.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn eqb-cta-lg",
+            "text": "Back to Top",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              19,
+              27,
+              29
+            ],
+            "ratio": 17.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Equilibrium — Mindful routines & circadi",
+            "colour": "rgba(255, 255, 255, 0.62)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 7.6,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Start Today",
+          "colour": "rgb(139, 226, 200)",
+          "width": "2px",
+          "ratio": 12.35
+        },
+        "overImageNeedsManualCheck": [
+          "Live Better, Feel Whole Every Day",
+          "Take charge of how you feel with a compa",
+          "Start Today",
+          "Discover How"
+        ]
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#main"
+          },
+          {
+            "label": "Equilibrium",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          },
+          {
+            "label": "Home",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          },
+          {
+            "label": "Routine",
+            "href": "#routine",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#routine"
+          },
+          {
+            "label": "Approach",
+            "href": "#our-team",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#our-team"
+          },
+          {
+            "label": "Log in",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Begin Now",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Coherent Breath Pacer A gentle timed breathing preview",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Circadian Habit Loops Light, movement, and wind-down anchors",
+            "href": "#routine",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#routine"
+          },
+          {
+            "label": "Daily Routine Preview Plan your day at a comfortable pace",
+            "href": "#membership",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#membership"
+          },
+          {
+            "label": "Home",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          },
+          {
+            "label": "Wellness",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Routine",
+            "href": "#routine",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#routine"
+          },
+          {
+            "label": "Approach",
+            "href": "#our-team",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#our-team"
+          },
+          {
+            "label": "Log in",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Begin Now",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Start Today",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Discover How",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Save This Routine",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Begin Now",
+            "href": "#wellness",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#wellness"
+          },
+          {
+            "label": "Back to Top",
+            "href": "#home",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/equilibrium/index.html#home"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Equilibrium",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 18.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-nav-item is-active",
+            "text": "Home",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              51,
+              55,
+              60
+            ],
+            "ratio": 11.98,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Wellness",
+            "colour": "rgba(255, 255, 255, 0.72)",
+            "background": [
+              16,
+              22,
+              28
+            ],
+            "ratio": 9.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-nav-item",
+            "text": "Routine",
+            "colour": "rgba(255, 255, 255, 0.72)",
+            "background": [
+              17,
+              23,
+              30
+            ],
+            "ratio": 9.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-nav-item",
+            "text": "Approach",
+            "colour": "rgba(255, 255, 255, 0.72)",
+            "background": [
+              18,
+              23,
+              32
+            ],
+            "ratio": 9.66,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn",
+            "text": "Motion: ON",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              25,
+              23,
+              26
+            ],
+            "ratio": 17.81,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn eqb-desktop-only",
+            "text": "Log in",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              20,
+              20,
+              23
+            ],
+            "ratio": 18.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Coherent Breath Pacer",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              12,
+              22,
+              25
+            ],
+            "ratio": 18.4,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "A gentle timed breathing preview",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              12,
+              22,
+              25
+            ],
+            "ratio": 8.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-h1",
+            "text": "Live Better, Feel Whole Every Day",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              26,
+              26,
+              31
+            ],
+            "ratio": 17.33,
+            "threshold": 3,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-hero-lead",
+            "text": "Take charge of how you feel with a compa",
+            "colour": "rgba(255, 255, 255, 0.62)",
+            "background": [
+              15,
+              19,
+              24
+            ],
+            "ratio": 7.58,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-btn-white eqb-cta-lg",
+            "text": "Start Today",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn eqb-cta-lg",
+            "text": "Discover How",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              15,
+              18,
+              22
+            ],
+            "ratio": 18.78,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-eyebrow",
+            "text": "01 · Nervous System Regulation",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 14.46,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-h2",
+            "text": "Find a Comfortable Rhythm",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 18.78,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-sub",
+            "text": "Explore a sixty-second breathing timer a",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 8.26,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Protocol Cadence",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              17,
+              28,
+              31
+            ],
+            "ratio": 7.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "INHALE · 5.0s",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              17,
+              28,
+              31
+            ],
+            "ratio": 13.37,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Coherent Resonance",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              32,
+              52,
+              51
+            ],
+            "ratio": 13.16,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "5s inhale · 5s exhale",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              32,
+              52,
+              51
+            ],
+            "ratio": 6.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "6.0 bpm",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              32,
+              52,
+              51
+            ],
+            "ratio": 10.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Evening Downshift",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              24,
+              35,
+              38
+            ],
+            "ratio": 16.09,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "4s inhale · 7s hold · 8s exhale",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              24,
+              35,
+              38
+            ],
+            "ratio": 7.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn",
+            "text": "Reset Session",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              19,
+              30,
+              33
+            ],
+            "ratio": 17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-eyebrow",
+            "text": "Routine Coverage",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              30,
+              48,
+              47
+            ],
+            "ratio": 10.65,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "3 of 4 sample activities selected.",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              26,
+              43,
+              42
+            ],
+            "ratio": 7.08,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Planned Activity Time",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              22,
+              36,
+              38
+            ],
+            "ratio": 7.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "28 min",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              19,
+              33,
+              35
+            ],
+            "ratio": 16.54,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-btn-white",
+            "text": "Save This Routine",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Make Room for Daylight",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              17,
+              28,
+              31
+            ],
+            "ratio": 17.36,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "eqb-eyebrow",
+            "text": "Begin With Clarity",
+            "colour": "rgb(169, 240, 219)",
+            "background": [
+              25,
+              32,
+              34
+            ],
+            "ratio": 12.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "eqb-h2",
+            "text": "Your Steadier Days Start Tonight",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              25,
+              32,
+              34
+            ],
+            "ratio": 16.52,
+            "threshold": 3,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Explore the interface preview. No accoun",
+            "colour": "rgba(255, 255, 255, 0.65)",
+            "background": [
+              24,
+              31,
+              33
+            ],
+            "ratio": 7.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "liquid-glass eqb-glass-btn eqb-cta-lg",
+            "text": "Back to Top",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              20,
+              28,
+              30
+            ],
+            "ratio": 17.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Equilibrium — Mindful routines & circadi",
+            "colour": "rgba(255, 255, 255, 0.62)",
+            "background": [
+              11,
+              19,
+              21
+            ],
+            "ratio": 7.6,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "",
+          "colour": "rgb(139, 226, 200)",
+          "width": "2px",
+          "ratio": 12.35
+        },
+        "overImageNeedsManualCheck": [
+          "Live Better, Feel Whole Every Day",
+          "Take charge of how you feel with a compa",
+          "Start Today",
+          "Discover How"
+        ]
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "equilibrium/assets/css/style.css",
+    "equilibrium/assets/img/wellness-poster.webp",
+    "equilibrium/assets/js/main.js",
+    "equilibrium/assets/media/wellness.mp4",
+    "equilibrium/assets/vendor/geist-OFL.txt",
+    "equilibrium/assets/vendor/geistmono-OFL.txt",
+    "equilibrium/CUSTOMISE.md",
+    "equilibrium/index.html",
+    "equilibrium/LICENCE.txt",
+    "equilibrium/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/img/wellness-poster.webp",
+    "assets/js/main.js",
+    "assets/media/wellness.mp4",
+    "assets/vendor/geist-OFL.txt",
+    "assets/vendor/geistmono-OFL.txt",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

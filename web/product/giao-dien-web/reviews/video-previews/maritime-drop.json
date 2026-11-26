@@ -1,0 +1,44 @@
+{
+  "id": "t363",
+  "slug": "maritime-drop",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T06:35:15.043Z",
+  "demo": "/demos/maritime-drop/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "be76d3fefa99",
+  "sha256": "be76d3fefa9940d03bc8b6652912abaaea11ff50926090687445788d5824227d",
+  "demoHtmlSha256": "b6edab0c8b1dda1703b6386c62f2eebaf6d60eb2a22c0869e9b555007cb9d571",
+  "demoSha256": "3f714637843c66ab54fb4872cd68734381f24d9dc9fcab0b3b0d2fdfa907c80d",
+  "bytes": 451497,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.462,
+      "action": "click",
+      "selector": "#twNextLotBtn"
+    },
+    {
+      "seconds": 4.843,
+      "action": "click",
+      "selector": "#twNextLotBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 915
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\maritime-drop-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\maritime-drop-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\maritime-drop-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\maritime-drop-return.jpg"
+  ]
+}

@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary outer UI uses `--bg: #2a1f32`, `--accent: #d59cea`, `--accent-text: #f2e1f9`, `--border: rgba(248, 241, 234, 0.25)`, and tinted `.ret33-glass-pill` (`rgba(229, 201, 236, 0.2)` / hover `0.3`, original alphas preserved). Keep the `.ret33-hero` near-black video backing and media opacity/masks unchanged.

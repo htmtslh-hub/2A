@@ -1,0 +1,799 @@
+{
+  "slug": "solgrid-dispatch",
+  "version": "1.0.0",
+  "date": "2026-11-25T15:00:46.065Z",
+  "os": "win32",
+  "zipBytes": 19949,
+  "sha256": "5dc339f4dce8b5bfef09f79f7c131e271f034c08fc0d662b4bca96bf68a7955c",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to dispatch bay",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#main"
+          },
+          {
+            "label": "Solgrid Dispatch",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#main"
+          },
+          {
+            "label": "Schematic bay",
+            "href": "#schematic",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#schematic"
+          },
+          {
+            "label": "Dispatch table",
+            "href": "#ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#ledger"
+          },
+          {
+            "label": "System notes",
+            "href": "#notes",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#notes"
+          },
+          {
+            "label": "Simulate dispatch",
+            "href": "#schematic",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#schematic"
+          },
+          {
+            "label": "Inspect 4-window ledger",
+            "href": "#ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#ledger"
+          },
+          {
+            "label": "Email dispatch@solgrid.example",
+            "href": "mailto:dispatch@solgrid.example?subject=Microgrid%20review",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:dispatch@solgrid.example?subject=Microgrid%20review"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to dispatch bay",
+            "colour": "rgb(20, 17, 15)",
+            "background": [
+              228,
+              145,
+              47
+            ],
+            "ratio": 7.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Solgrid Dispatch",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 16.59,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Schematic bay",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 16.59,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(106, 212, 205)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 9.58,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bus-tag",
+            "text": "Illustrative Local Microgrid Model · DC/",
+            "colour": "rgb(106, 212, 205)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 10.67,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "banner-sub",
+            "text": "Test four operating profiles, tune rooft",
+            "colour": "rgb(207, 197, 184)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 11.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--slate",
+            "text": "Inspect 4-window ledger",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 14.89,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kpi-label",
+            "text": "Solar output",
+            "colour": "rgb(207, 197, 184)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "11.4 kW",
+            "colour": "rgb(228, 145, 47)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 6.74,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mode-btn",
+            "text": "Evening Tariff Surge",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              25,
+              21,
+              18
+            ],
+            "ratio": 16.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "stepper-name",
+            "text": "PV array capacity",
+            "colour": "rgb(207, 197, 184)",
+            "background": [
+              25,
+              21,
+              18
+            ],
+            "ratio": 10.66,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "schematic-status",
+            "text": "Midday Solar Peak · 12 kW array charging",
+            "colour": "rgb(106, 212, 205)",
+            "background": [
+              25,
+              21,
+              18
+            ],
+            "ratio": 10.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(228, 145, 47)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 7.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Simulate dispatch",
+          "colour": "rgb(255, 246, 232)",
+          "width": "3px",
+          "ratio": 17.55
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to dispatch bay",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#main"
+          },
+          {
+            "label": "Solgrid Dispatch",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#main"
+          },
+          {
+            "label": "Schematic bay",
+            "href": "#schematic",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#schematic"
+          },
+          {
+            "label": "Dispatch table",
+            "href": "#ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#ledger"
+          },
+          {
+            "label": "System notes",
+            "href": "#notes",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#notes"
+          },
+          {
+            "label": "Simulate dispatch",
+            "href": "#schematic",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#schematic"
+          },
+          {
+            "label": "Inspect 4-window ledger",
+            "href": "#ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#ledger"
+          },
+          {
+            "label": "Email dispatch@solgrid.example",
+            "href": "mailto:dispatch@solgrid.example?subject=Microgrid%20review",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:dispatch@solgrid.example?subject=Microgrid%20review"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4333/solgrid-dispatch/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to dispatch bay",
+            "colour": "rgb(20, 17, 15)",
+            "background": [
+              228,
+              145,
+              47
+            ],
+            "ratio": 7.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Solgrid Dispatch",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 16.59,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Schematic bay",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 16.59,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(106, 212, 205)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 9.58,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bus-tag",
+            "text": "Illustrative Local Microgrid Model · DC/",
+            "colour": "rgb(106, 212, 205)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 10.67,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "banner-sub",
+            "text": "Test four operating profiles, tune rooft",
+            "colour": "rgb(207, 197, 184)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 11.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--slate",
+            "text": "Inspect 4-window ledger",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 14.89,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kpi-label",
+            "text": "Solar output",
+            "colour": "rgb(207, 197, 184)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "11.4 kW",
+            "colour": "rgb(228, 145, 47)",
+            "background": [
+              33,
+              28,
+              24
+            ],
+            "ratio": 6.74,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "mode-btn",
+            "text": "Evening Tariff Surge",
+            "colour": "rgb(246, 240, 230)",
+            "background": [
+              25,
+              21,
+              18
+            ],
+            "ratio": 16.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "stepper-name",
+            "text": "PV array capacity",
+            "colour": "rgb(207, 197, 184)",
+            "background": [
+              25,
+              21,
+              18
+            ],
+            "ratio": 10.66,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "schematic-status",
+            "text": "Midday Solar Peak · 12 kW array charging",
+            "colour": "rgb(106, 212, 205)",
+            "background": [
+              25,
+              21,
+              18
+            ],
+            "ratio": 10.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(228, 145, 47)",
+            "background": [
+              20,
+              17,
+              15
+            ],
+            "ratio": 7.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Simulate dispatch",
+          "colour": "rgb(255, 246, 232)",
+          "width": "3px",
+          "ratio": 17.55
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "solgrid-dispatch/assets/css/style.css",
+    "solgrid-dispatch/assets/js/main.js",
+    "solgrid-dispatch/CUSTOMISE.md",
+    "solgrid-dispatch/index.html",
+    "solgrid-dispatch/LICENCE.txt",
+    "solgrid-dispatch/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

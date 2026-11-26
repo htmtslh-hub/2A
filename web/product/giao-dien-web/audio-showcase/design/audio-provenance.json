@@ -1,0 +1,25 @@
+{
+  "method": "Original deterministic additive/FM synthesis, no sampled recordings",
+  "durationSeconds": 4,
+  "sampleRate": 22050,
+  "channels": 1,
+  "bitDepth": 16,
+  "peakScale": 0.42,
+  "tracks": [
+    {
+      "file": "tidal-chord.wav",
+      "title": "Tidal chord",
+      "description": "A slow chord with a soft edge."
+    },
+    {
+      "file": "glass-pulse.wav",
+      "title": "Glass pulse",
+      "description": "Four bright notes, allowed to ring."
+    },
+    {
+      "file": "low-orbit.wav",
+      "title": "Low orbit",
+      "description": "Two low tones crossing in a steady swell."
+    }
+  ]
+}

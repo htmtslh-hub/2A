@@ -2,15 +2,15 @@
   "id": "t216",
   "slug": "place-saver",
   "browser": "153.0.8010.12",
-  "date": "2026-11-02T23:03:31.879Z",
+  "date": "2026-11-25T13:07:58.555Z",
   "demo": "/demos/place-saver/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "e758d41217d4",
-  "sha256": "e758d41217d4db6a5347f0dfa962d94c406be9e2a842ed5c800c5004494b7d49",
-  "demoHtmlSha256": "1fe4fae354617ece3edc980d18b88ffa894688f4189b4b544bd2e7e26df4bf33",
-  "demoSha256": "3bfc65cf10d030710121ad6ee7c9959237a8e5681d0be5b783c49829e9ef38b5",
-  "bytes": 1107977,
+  "revision": "bca331338f09",
+  "sha256": "bca331338f098cc83bd0b300ca2f17987e03cb1944c62d03ad2e75eb00fbd75b",
+  "demoHtmlSha256": "66f9f2b426d3ccf6504ffc983c78b1e9aee2c23fec3185cb92f8a7b4a9694606",
+  "demoSha256": "7da7a18e7e641bf06984c71f98abcba7a251d8bbbef4dbc5e5c87112c5259591",
+  "bytes": 1175066,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.623,
+      "seconds": 2.57,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.995,
+      "seconds": 5.222,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

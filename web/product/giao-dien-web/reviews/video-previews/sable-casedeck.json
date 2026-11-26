@@ -1,0 +1,44 @@
+{
+  "id": "t357",
+  "slug": "sable-casedeck",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T02:38:18.396Z",
+  "demo": "/demos/sable-casedeck/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "da6cebf847d8",
+  "sha256": "da6cebf847d863cd2149901c634cd28598ed6c3214c86492aca20e3c017e4635",
+  "demoHtmlSha256": "815945d036a8eb7c657a1ac347ba3aecd1685e3baacd3780608662900b894b74",
+  "demoSha256": "6fac2de72d0cdbbfa39512a3d0cfeeef978bc5b349edb04cb7e581e32509c207",
+  "bytes": 617411,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.473,
+      "action": "click",
+      "selector": "#cdNextBtn"
+    },
+    {
+      "seconds": 4.855,
+      "action": "click",
+      "selector": "#cdNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1559
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sable-casedeck-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sable-casedeck-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sable-casedeck-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sable-casedeck-return.jpg"
+  ]
+}

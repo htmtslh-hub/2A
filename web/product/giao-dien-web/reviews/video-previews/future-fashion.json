@@ -2,15 +2,15 @@
   "id": "t293",
   "slug": "future-fashion",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T13:31:19.236Z",
+  "date": "2026-11-25T13:07:06.108Z",
   "demo": "/demos/future-fashion/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "a88636e3634f",
-  "sha256": "a88636e3634f3731e5d0210656e6011da22421661d5ea91474c83241ed297b70",
-  "demoHtmlSha256": "3a23784b4a47f16b2aaf5a87bc1684e588a08502d0e5b89612dcccd2001701bd",
-  "demoSha256": "9fef1660dffdc83661a7b26331d6bce71f831e39d2722fa09f499065ee666b3a",
-  "bytes": 1061215,
+  "revision": "08e4081ce710",
+  "sha256": "08e4081ce7100a4d461c66cecbb12e2620969aee6266bb559e48e0fa51984a07",
+  "demoHtmlSha256": "811ca274d7122520e11cf4b2808c571d41b2b10b707ade958faa904597779e4b",
+  "demoSha256": "5b74048c50c1d8e524ba2f2b4c65cfea2f9ce32d3ed3c4863ee4aa38ecbfacb0",
+  "bytes": 1084705,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 7.922,
+      "seconds": 10.467,
       "action": "click",
       "selector": "#discoverBtn"
     },
     {
-      "seconds": 13.948,
+      "seconds": 17.981,
       "action": "click",
       "selector": "#menuBtn"
     },

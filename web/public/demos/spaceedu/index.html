@@ -1,6 +1,5 @@
 <!doctype html>
-<html lang="en"><head>
-  <base href="/demos/spaceedu/">
+<html lang="en"><head><base href="/demos/spaceedu/">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SpaceEdu — Explore the planets</title><meta name="description" content="Discover Earth, Venus and Mars in an immersive planetary learning experience.">
 <meta property="og:title" content="SpaceEdu — Explore the planets"><meta property="og:description" content="A cinematic journey through three extraordinary worlds."><meta property="og:type" content="website">
@@ -15,8 +14,8 @@
   --u:max(min(.72px, calc(100vh / 700)), min(calc(100vw / 1353), calc(100vh / 1163)));
   --dh-px:calc(1163 * var(--u));
   --vshift:calc(max(0px, (100vh - var(--dh-px))) * .42);
-  --ink:#ffffff; --cyan:#79dce8; --cyan-logo:#5fd0e1;
-  --rule:rgba(255,255,255,.23); --btn-ink:#071227;
+  --ink:#ffffff; --cyan:#D9A7F0; --cyan-logo:#C88CE8;
+  --rule:rgba(248, 240, 245, 0.23); --btn-ink:#1e0929;
 }
 @supports (height:100dvh){
   :root{
@@ -87,7 +86,7 @@ body{background:#04101f; color:var(--ink); font-family:var(--font-body);
   align-items:center; justify-content:center; font-size:calc(17 * var(--u));
   font-weight:600; letter-spacing:calc(-0.75 * var(--u)); line-height:1;
   color:var(--btn-ink); text-decoration:none; padding-top:calc(2 * var(--u));
-  background:linear-gradient(180deg,#ffffff 0%,#d8ecfe 9%,#dceefe 72%,#f4f9ff 100%);
+  background:linear-gradient(180deg,#FAF5FD 0%,#E8D6F7 9%,#EBD9FA 72%,#F7EFFC 100%);
   box-shadow:0 calc(3 * var(--u)) calc(14 * var(--u)) rgba(255,255,255,.22),
              inset 0 0 0 calc(1.5 * var(--u)) rgba(255,255,255,.92);
   flex:none}
@@ -109,7 +108,7 @@ p.lede{top:calc(433.2 * var(--u)); font-size:calc(18.36 * var(--u)); font-weight
   width:calc(216 * var(--u)); height:calc(66 * var(--u)); border-radius:calc(33 * var(--u));
   font-size:calc(17 * var(--u)); font-weight:700; letter-spacing:0; text-indent:0;
   line-height:1; color:var(--btn-ink); text-decoration:none; padding-top:calc(2 * var(--u));
-  background:linear-gradient(180deg,#ffffff 0%,#d6e8f8 4%,#d9ecfe 72%,#ffffff 100%);
+  background:linear-gradient(180deg,#FAF5FD 0%,#E6D3F6 4%,#EAD8F9 72%,#FAF5FD 100%);
   box-shadow:0 calc(10 * var(--u)) calc(18 * var(--u)) calc(-8 * var(--u)) rgba(255,255,255,.50),
              0 0 calc(26 * var(--u)) rgba(255,255,255,.18),
              inset 0 0 0 calc(2 * var(--u)) rgba(255,255,255,.9)}
@@ -264,7 +263,7 @@ p.lede{top:calc(433.2 * var(--u)); font-size:calc(18.36 * var(--u)); font-weight
 .anim.play .cta a{--rise:calc(8 * var(--u));animation:ent-settle .7s var(--e-quint) 1.14s both}
 .anim.play .scroll{--rise:calc(8 * var(--u));animation:ent-settle .6s var(--e-quint) 1.42s both}
 .sky{background-image:url("https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260827_202133_508c64b8-a31e-4290-bdfc-1187df70e0a6.png")}
-.motion-play{position:absolute;z-index:8;right:calc(24 * var(--u));bottom:calc(24 * var(--u));padding:calc(12 * var(--u)) calc(20 * var(--u));border:calc(1 * var(--u)) solid var(--cyan);border-radius:calc(24 * var(--u));background:#071227;color:white;font:500 calc(16 * var(--u)) var(--font-body);cursor:pointer}
+.motion-play{position:absolute;z-index:8;right:calc(24 * var(--u));bottom:calc(24 * var(--u));padding:calc(12 * var(--u)) calc(20 * var(--u));border:calc(1 * var(--u)) solid var(--cyan);border-radius:calc(24 * var(--u));background:#1E0929;color:white;font:500 calc(16 * var(--u)) var(--font-body);cursor:pointer}
 .motion-play[hidden]{display:none}.motion-play:focus-visible{outline:calc(2 * var(--u)) solid var(--cyan);outline-offset:calc(3 * var(--u))}
 </style></head><body>
 <div class="stage"><div class="sky">

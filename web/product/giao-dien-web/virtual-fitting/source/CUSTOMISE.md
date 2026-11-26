@@ -107,3 +107,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary ink and active pill UI use `--ink: #281a14`, `--muted: rgba(36, 22, 16, 0.72)` (alpha `0.72` preserved), `--on-accent: #15100c`, and sand-cream active pills (`.tab-btn.is-active`, `.rail-btn.is-active`, `.chip.is-active`). Keep the room photo fallback `--bg`, `.glass` blur/gradients, and `ITEMS` garment swatches separate from ordinary UI tokens.

@@ -2,15 +2,15 @@
   "id": "t100",
   "slug": "lumina",
   "browser": "153.0.8010.12",
-  "date": "2026-10-25T00:06:21.756Z",
+  "date": "2026-11-25T13:12:14.376Z",
   "demo": "/demos/lumina/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "a709627410af",
-  "sha256": "a709627410af644044fbd80523a3e323e3898e232413bbcce87bd944d965848e",
-  "demoHtmlSha256": "9f0a3865882944d037c93e3bcffb13cf5bcd093cd6bca8a5f622afaa06191713",
-  "demoSha256": "a3206928c50b54558fbb5a7de97032c790fdadd4882d8c5a89a20b53887f6973",
-  "bytes": 753345,
+  "revision": "d9dc3e77173a",
+  "sha256": "d9dc3e77173a8b2189c6d91ebf661df0e133ba1d9d5a140cbea7de1057388d38",
+  "demoHtmlSha256": "14966ebb6d0a00a357c1188488e901e4d534718a211901c62dd7cc231ef7a991",
+  "demoSha256": "104b913da72a430cf3a39ccbfd73d68a134e4c5b05e98cefd68bec02c339f543",
+  "bytes": 769695,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,23 +18,19 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.458,
+      "seconds": 2.565,
       "action": "click",
       "selector": "#navTouchBtn"
     },
     {
-      "seconds": 4.919,
+      "seconds": 5.068,
       "action": "click",
       "selector": "#navTouchBtn"
     },
     {
       "seconds": 6.7,
       "action": "scroll",
-      "target": 316
+      "target": 331
     }
   ],
   "errors": [],

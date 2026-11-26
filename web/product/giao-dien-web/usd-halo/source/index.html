@@ -10,10 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #F5F5F5;
-      --fg: #0a0a0a;
-      --muted: rgba(0,0,0,0.65);
-      --plum: #2B2644;
+      --bg: #faf0ea;
+      --fg: #301c1b;
+      --muted: rgba(42,22,20,0.65);
+      --plum: #3d2120;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { background: var(--bg); color: var(--fg); font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; overflow-x: clip; scroll-behavior: smooth; }
@@ -23,17 +23,17 @@
       display: flex; align-items: center; justify-content: space-between; padding: 20px 0; z-index: 20;
     }
     .usd97-btn-black {
-      display: inline-flex; align-items: center; gap: 12px; background: #000; color: #fff;
+      display: inline-flex; align-items: center; gap: 12px; background: #301c1b; color: #fff;
       font-size: 15px; font-weight: 500; padding: 10px 26px; border-radius: 999px; border: none; cursor: pointer;
       transition: background 0.2s;
     }
-    .usd97-btn-black:hover { background: #262626; }
+    .usd97-btn-black:hover { background: #4a2b29; }
     .usd97-btn-join {
-      display: inline-flex; align-items: center; gap: 12px; background: #000; color: #fff;
+      display: inline-flex; align-items: center; gap: 12px; background: #301c1b; color: #fff;
       font-size: 16px; font-weight: 500; padding: 8px 8px 8px 28px; border-radius: 999px; border: none; cursor: pointer;
     }
     .usd97-arrow-circle {
-      width: 36px; height: 36px; border-radius: 50%; background: #fff; color: #000;
+      width: 36px; height: 36px; border-radius: 50%; background: #fff; color: #301c1b;
       display: inline-flex; align-items: center; justify-content: center; font-weight: 700;
     }
 
@@ -66,7 +66,7 @@
     }
     .usd97-card-bloom {
       min-height: 320px; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
-      background: radial-gradient(circle at 75% 30%, #c7d2fe 0%, #e0e7ff 45%, #dbeafe 100%);
+      background: radial-gradient(circle at 75% 30%, #eccfca 0%, #f5e2da 45%, #f0ded5 100%);
       border: 1px solid rgba(0,0,0,0.06);
     }
     .usd97-card-plum {
@@ -87,6 +87,14 @@
     .usd97-seamless-overlay { position: fixed; inset: 0; z-index: 900; background: rgba(0,0,0,0.65); backdrop-filter: blur(16px); display: none; align-items: center; justify-content: center; padding: 20px; }
     .usd97-seamless-overlay.is-open { display: flex; }
     .usd97-seamless-box { max-width: 520px; width: 100%; border-radius: 24px; background: #fff; padding: 32px; color: #000; }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 820px) {
+      .usd97-nav { left: 12px !important; right: 12px !important; width: auto !important; padding: 10px 12px !important; gap: 8px !important; }
+      .usd97-nav nav { display: none !important; }
+      .usd97-nav > div:last-child { gap: 6px !important; }
+      .usd97-nav button, .usd97-nav a { padding: 6px 10px !important; font-size: 11.5px !important; white-space: nowrap; }
+    }
   </style>
 </head>
 <body>
@@ -310,11 +318,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

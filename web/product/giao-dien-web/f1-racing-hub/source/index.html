@@ -10,16 +10,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0a0e1c;
-      --surface: #12172a;
-      --surface-elevated: #192038;
-      --fg: #ffffff;
-      --muted: #b4bfd6;
-      --border: rgba(255, 255, 255, 0.14);
-      --accent: #edb40b;
-      --accent-text: #f6c93e;
-      --accent-strong: #e10600;
-      --on-accent: #0a0e1c;
+      --bg: #202039;
+      --surface: #1f1e31;
+      --surface-elevated: #1f1e31;
+      --fg: #f1f2fa;
+      --muted: #d8d7e3;
+      --border: rgba(241, 242, 250, 0.14);
+      --accent: #bbb7f0;
+      --accent-text: #cdcaf4;
+      --accent-strong: #d02c61;
+      --on-accent: #0d0c21;
       --f1-red: #e10600;
       --f1-dark: #292929;
       --font-display: 'Albert Sans', sans-serif;
@@ -378,6 +378,15 @@
     @media (max-width: 640px) {
       .f1r80-nav-links { display: none; }
       .f1r80-phone-frame { width: min(88vw, 340px); }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 640px) {
+      .f1r80-top-bar { padding: 10px 12px !important; gap: 6px !important; }
+      .f1r80-brand { font-size: 12px !important; min-width: 0; }
+      .f1r80-brand span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 120px; display: inline-block; }
+      .f1r80-top-actions { gap: 6px !important; flex-shrink: 0; }
+      .f1r80-btn-gold, .f1r80-top-actions button { padding: 7px 10px !important; font-size: 11px !important; white-space: nowrap; }
     }
   </style>
 </head>

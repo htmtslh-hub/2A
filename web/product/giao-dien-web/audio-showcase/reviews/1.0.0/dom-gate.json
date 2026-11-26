@@ -1,0 +1,102 @@
+{
+  "slug": "audio-showcase",
+  "status": "PASS",
+  "algorithm": "dom-ancestry-multiset-dice-v1",
+  "threshold": 0.45,
+  "limit": 15,
+  "compared": 15,
+  "comparisons": [
+    {
+      "slug": "urban-jungle",
+      "similarity": 0.44081851807660183,
+      "structural": 0.44982698961937717,
+      "classSimilarity": 0.41379310344827586
+    },
+    {
+      "slug": "vision-reveal",
+      "similarity": 0.41618112584300593,
+      "structural": 0.4234527687296417,
+      "classSimilarity": 0.39436619718309857
+    },
+    {
+      "slug": "dreamcore-landing",
+      "similarity": 0.31164999438012814,
+      "structural": 0.3832752613240418,
+      "classSimilarity": 0.0967741935483871
+    },
+    {
+      "slug": "art-landing",
+      "similarity": 0.3063404050144648,
+      "structural": 0.28823529411764703,
+      "classSimilarity": 0.36065573770491804
+    },
+    {
+      "slug": "codercrest",
+      "similarity": 0.26233488733488736,
+      "structural": 0.20875420875420875,
+      "classSimilarity": 0.4230769230769231
+    },
+    {
+      "slug": "clothing-rail",
+      "similarity": 0.1621920551390118,
+      "structural": 0.2131979695431472,
+      "classSimilarity": 0.009174311926605505
+    },
+    {
+      "slug": "storybook",
+      "similarity": 0.1608017135862913,
+      "structural": 0.21052631578947367,
+      "classSimilarity": 0.011627906976744186
+    },
+    {
+      "slug": "balloon-drop",
+      "similarity": 0.15826844364580211,
+      "structural": 0.20485175202156333,
+      "classSimilarity": 0.018518518518518517
+    },
+    {
+      "slug": "equilibrium",
+      "similarity": 0.15065594583157005,
+      "structural": 0.19607843137254902,
+      "classSimilarity": 0.014388489208633094
+    },
+    {
+      "slug": "blog-showcase",
+      "similarity": 0.1464972724662647,
+      "structural": 0.19121447028423771,
+      "classSimilarity": 0.012345679012345678
+    },
+    {
+      "slug": "pixel-garden",
+      "similarity": 0.10963455149501662,
+      "structural": 0.1461794019933555,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "fashion-lookbook",
+      "similarity": 0.10888501742160278,
+      "structural": 0.14285714285714285,
+      "classSimilarity": 0.006968641114982578
+    },
+    {
+      "slug": "venture-fund",
+      "similarity": 0.09774436090225563,
+      "structural": 0.13032581453634084,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "curved-reel",
+      "similarity": 0.09253246753246754,
+      "structural": 0.12337662337662338,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "building-atlas",
+      "similarity": 0.07478064879658698,
+      "structural": 0.07260726072607261,
+      "classSimilarity": 0.08130081300813008
+    }
+  ],
+  "conflicts": [],
+  "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+}

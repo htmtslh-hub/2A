@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary olive-linen surfaces and accents use `--accent: #38550f` (preserving WCAG AA contrast on `#nexaActiveStage` and SLA panels over `--surface: #e8ebd5`). Keep media and layout structure unchanged.

@@ -22,12 +22,12 @@ The main `.onboarding-shell` uses `grid-template-columns: minmax(0, 1fr) max(cal
 
 ### Step 3 — Customise the Botanical & Sage Colour Palette (`:root`)
 Update the CSS custom properties in `:root` to re-theme the page:
-- `--bg-page: #FDFEFD` (off-white page & cut-out background)
-- `--ink: #101A20` (primary heading & tool name ink)
-- `--text-secondary: #6E767C` and `--text-muted: #8A9196`
-- `--line: #DCE0DD` (unselected `1u` card border)
+- `--bg-page: #f3f7ef` (off-white page & cut-out background)
+- `--ink: #10231b` (primary heading & tool name ink)
+- `--text-secondary: #456352` and `--text-muted: #456352`
+- `--line: #d5e2db` (unselected `1u` card border)
 - `--forest: #1F4D37` (wordmark & log-in link) and `--forest-selected: #1D4A35` (selected `2u` border & checkbox)
-- `--btn-bg: #20513A` and `--btn-hover: #2A6247` (`Create account` pill button)
+- `--btn-bg: #5c4424` and `--btn-hover: #6f5230` (`Create account` pill button)
 - `--sage-tint: #ECF2EC` (selected tool card background)
 
 ### Step 4 — Swap the Font Family (`Inter`)

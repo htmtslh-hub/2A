@@ -2,15 +2,15 @@
   "id": "t243",
   "slug": "rocket-cta",
   "browser": "153.0.8010.12",
-  "date": "2026-11-05T14:42:11.214Z",
+  "date": "2026-11-25T13:07:35.483Z",
   "demo": "/demos/rocket-cta/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "093fde893997",
-  "sha256": "093fde893997db465cc758570993dccc5e714cc2ca092a2141d7f437c18122d0",
-  "demoHtmlSha256": "cc2c052e35eb47e55f4995e1207279f5642679cb964e01c8b8b9daf80bbc911e",
-  "demoSha256": "249497acb6120fa7ec90255d99643f85c4b5ac7c03cb5c73032c678a83e0d970",
-  "bytes": 551592,
+  "revision": "b3bdc363f64a",
+  "sha256": "b3bdc363f64a533e3da9eb87779d71170b4ae2e8281fface6b26a89eed79ce03",
+  "demoHtmlSha256": "057a009917e4aa8df290fe07b9f59bdbf54646bc1568f050784e107577d66f6e",
+  "demoSha256": "75242e73cb2e08ec14d0aae159dd8801ff60a9ed9073aeb92bc46dbae5fe680b",
+  "bytes": 725675,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.465,
+      "seconds": 2.579,
       "action": "click",
       "selector": "#promptDemoBtn"
     },
     {
-      "seconds": 4.845,
+      "seconds": 4.935,
       "action": "click",
       "selector": "#promptDemoBtn"
     },

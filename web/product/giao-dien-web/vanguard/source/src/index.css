@@ -93,3 +93,11 @@
     animation: scale-in 0.8s ease-out 0s forwards;
   }
 }
+
+/* Palette refresh: scoped ordinary UI paint; gradients, backdrop operands and original compiled alpha F2 reserved. */
+section.relative.h-screen.w-full.overflow-hidden.bg-black.font-inter { background-color: #1C2927; }
+#see-our-work-btn { background-color: #1C2927; }
+#see-our-work-btn:hover { background-color: #283B37; }
+#vanguard-dossier-modal > .bg-neutral-950\/95 { background-color: #141F1DF2; }
+#vanguard-dossier-modal .bg-white.text-black { background-color: #EDC29A; color: #20312D; }
+#submit-brief-btn:hover { background-color: #F5D9BD; }

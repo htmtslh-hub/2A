@@ -1,0 +1,44 @@
+{
+  "id": "t354",
+  "slug": "trackline-dossier",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T01:30:41.363Z",
+  "demo": "/demos/trackline-dossier/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "cfb1f1543b4f",
+  "sha256": "cfb1f1543b4f032c42d1d83d98c19325e49514a3eca14f792c5f8023725b5214",
+  "demoHtmlSha256": "883509601ed0d62515ac5c57f2ff6c2920a1c28cca233d3092b916554d2e1c07",
+  "demoSha256": "00c8095522efa48310b94b36d19e9c2deadfcb544f10c9fb0a7b0e302454db7c",
+  "bytes": 461440,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.477,
+      "action": "click",
+      "selector": "#next-event-btn"
+    },
+    {
+      "seconds": 4.84,
+      "action": "click",
+      "selector": "#next-event-btn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\trackline-dossier-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\trackline-dossier-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\trackline-dossier-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\trackline-dossier-return.jpg"
+  ]
+}

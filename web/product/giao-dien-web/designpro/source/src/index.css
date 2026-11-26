@@ -11,3 +11,10 @@
     overflow-x: hidden;
   }
 }
+
+/* Palette refresh: exact UI role overrides, same version; masks/media/blend operators unchanged. */
+body { background-color: #1D1E30; color: #FFFFFF; }
+.bg-black { background-color: #1D1E30; }
+.bg-\[\#64CEFB\] { background-color: #D5E696; }
+.focus\:border-\[\#64CEFB\]:focus { border-color: #D5E696; }
+.text-\[\#64CEFB\] { color: #D5E696; }

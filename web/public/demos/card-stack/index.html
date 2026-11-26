@@ -17,19 +17,19 @@
   </script>
   <style>
     :root {
-      --bg: #fafafa;
-      --ink: #141414;
-      --mute: #a9a9a9;
-      --line: rgba(0, 0, 0, 0.08);
-      --surface: #f2f2f1;
-      --surface-elevated: #ffffff;
-      --fg: #141414;
-      --muted: #6e6e6e;
-      --accent: #141414;
-      --accent-text: #141414;
-      --accent-strong: #000000;
-      --on-accent: #fafafa;
-      --border: rgba(0, 0, 0, 0.08);
+      --bg: #faf0ea;
+      --ink: #301c1b;
+      --mute: #735550;
+      --line: rgba(48, 28, 27, 0.08);
+      --surface: #f0ded5;
+      --surface-elevated: #f0ded5;
+      --fg: #301c1b;
+      --muted: #735550;
+      --accent: #1c1110;
+      --accent-text: #1c1110;
+      --accent-strong: #301c1b;
+      --on-accent: #fcfaf9;
+      --border: rgba(48, 28, 27, 0.08);
       --font-display: "Inter", "Helvetica Neue", Arial, sans-serif;
       --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
       --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -238,7 +238,7 @@
       font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.02em;
-      color: var(--mute);
+      color: #a9a9a9;
       text-align: left;
       cursor: pointer;
       transition: color 0.2s ease, transform 0.2s var(--ease-out);
@@ -395,6 +395,14 @@
       .nav-tile { width: 76px; }
       .nav-tile:first-child { width: 120px; }
       #index { width: 80vw; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 480px) {
+      header.chrome.nav-bar { left: 6px !important; right: 6px !important; width: auto !important; gap: 4px !important; }
+      .nav-tile { flex: 1 1 0 !important; width: auto !important; min-width: 0 !important; padding: 0 6px !important; font-size: 10.5px !important; }
+      .nav-tile:first-child { flex: 1.4 1 0 !important; width: auto !important; }
+      .nav-tile span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     }
   </style>
 </head>

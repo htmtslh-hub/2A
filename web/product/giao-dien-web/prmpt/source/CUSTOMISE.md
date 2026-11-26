@@ -117,3 +117,8 @@ Mọi chuỗi dưới đây đã được kiểm tra khớp chính xác số l�
 | `$97,33` | `src/App.tsx` | `1` | Giá hiển thị ở `#outro-info` |
 | `PRMPT (R) 2026` | `src/App.tsx` | `1` | Bản quyền ở chân trang `#outro-footer` |
 | `PRIVACY POLICY` | `src/App.tsx` | `1` | Liên kết chính sách ở chân trang `#outro-footer` |
+
+
+## Bảng màu giấy giao diện
+
+Nền giấy giao diện dùng `#F8FBF6`, chỉnh chỉ tại rule `#outro-overlay` ở cuối `src/index.css`. Giữ nguyên màu trắng/đen của logo, con trỏ và các lớp dùng `mix-blend-exclusion`; giữ video, bảng đen, matte, opacity và công thức cuộn. `#scroll-spacer` giữ nền trắng để khớp phần trắng có sẵn trong video trên điện thoại. Màu RGB sau phép đảo trên giấy mới thay đổi có chủ đích; toán tử blend và alpha không đổi.

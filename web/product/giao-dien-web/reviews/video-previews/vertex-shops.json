@@ -2,15 +2,15 @@
   "id": "t63",
   "slug": "vertex-shops",
   "browser": "153.0.8010.12",
-  "date": "2026-10-18T14:16:24.843Z",
+  "date": "2026-11-25T13:13:36.429Z",
   "demo": "/demos/vertex-shops/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "81303c817dd8",
-  "sha256": "81303c817dd8b4fe548555bbbf2f67a889d34ea4842589ee1980839a33e04d4d",
-  "demoHtmlSha256": "c6e5519b7daa73fcccf8d799b484e9158368d4f312fcb489928a85ff1c400e7b",
-  "demoSha256": "aa2f93c2e29b0f2c603b6842fcc70a15e06a9575f95f63f70aa44365967321c3",
-  "bytes": 460596,
+  "revision": "06f8759d5c15",
+  "sha256": "06f8759d5c1588135956b044f996770631ccc7f889dd91f9facc91e3fa8c4504",
+  "demoHtmlSha256": "917a186b67ca2191abbe765f29197a0916a69475a0e2e63a190bbdc78aa07764",
+  "demoSha256": "71e813d5434354b7504c073535d862fac6dd729c29e00aa3801afc44f4ea67a0",
+  "bytes": 442949,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.515,
+      "seconds": 2.626,
       "action": "hover CTA; 37-card ring rotates"
     },
     {
-      "seconds": 4.911,
+      "seconds": 4.99,
       "action": "hover CTA; 37-card ring rotates"
     },
     {

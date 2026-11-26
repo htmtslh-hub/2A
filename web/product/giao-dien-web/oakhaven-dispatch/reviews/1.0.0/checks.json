@@ -1,0 +1,795 @@
+{
+  "slug": "oakhaven-dispatch",
+  "version": "1.0.0",
+  "date": "2026-11-26T03:28:17.644Z",
+  "os": "win32",
+  "zipBytes": 17529,
+  "sha256": "8de19b67dd950d377dec748e239dab39e1eeb46e1d16f93a0b168f360a0df170",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#main"
+          },
+          {
+            "label": "Oakhaven Dispatch",
+            "href": "#corridor",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#corridor"
+          },
+          {
+            "label": "Corridor Map",
+            "href": "#corridor",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#corridor"
+          },
+          {
+            "label": "Shift Estimator",
+            "href": "#estimator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#estimator"
+          },
+          {
+            "label": "Safety Standards",
+            "href": "#standards",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#standards"
+          },
+          {
+            "label": "Callout Desk",
+            "href": "#callout",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#callout"
+          },
+          {
+            "label": "Draft callout sheet",
+            "href": "#callout",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#callout"
+          },
+          {
+            "label": "Email ops@oakhavendispatch.example",
+            "href": "mailto:ops@oakhavendispatch.example?subject=Rail%20Crew%20Callout%20Request",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@oakhavendispatch.example?subject=Rail%20Crew%20Callout%20Request"
+          },
+          {
+            "label": "ops@oakhavendispatch.example",
+            "href": "mailto:ops@oakhavendispatch.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@oakhavendispatch.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#corridor",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#corridor"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "od-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              23,
+              92,
+              67
+            ],
+            "ratio": 7.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Oakhaven Dispatch",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 15.18,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Corridor Map",
+            "colour": "rgb(69, 82, 75)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 7.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-btn",
+            "text": "Pause motion",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-eyebrow",
+            "text": "Regional Rail & Civil Crew Network (Demo",
+            "colour": "rgb(138, 82, 0)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 5.67,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Certified Field Crews, Routed on Schedul",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 15.18,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-kicker",
+            "text": "Active Corridor Zone",
+            "colour": "rgb(138, 82, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 6.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-mono",
+            "text": "ETA 45 min · Track Block A",
+            "colour": "rgb(19, 77, 56)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-cap",
+            "text": "Illustrative vector corridor diagram; cl",
+            "colour": "rgb(69, 82, 75)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 8.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-kicker",
+            "text": "Total Roster Hours",
+            "colour": "rgb(138, 82, 0)",
+            "background": [
+              233,
+              226,
+              211
+            ],
+            "ratio": 4.95,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-big-num",
+            "text": "64 hrs",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              233,
+              226,
+              211
+            ],
+            "ratio": 13.27,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Pre-Shift Ticket Audit",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.11,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "ops@oakhavendispatch.example",
+            "colour": "rgb(19, 77, 56)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 8.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Advance dispatch",
+          "colour": "rgb(19, 77, 56)",
+          "width": "2px",
+          "ratio": 8.68
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#main"
+          },
+          {
+            "label": "Oakhaven Dispatch",
+            "href": "#corridor",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#corridor"
+          },
+          {
+            "label": "Corridor Map",
+            "href": "#corridor",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#corridor"
+          },
+          {
+            "label": "Shift Estimator",
+            "href": "#estimator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#estimator"
+          },
+          {
+            "label": "Safety Standards",
+            "href": "#standards",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#standards"
+          },
+          {
+            "label": "Callout Desk",
+            "href": "#callout",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#callout"
+          },
+          {
+            "label": "Draft callout sheet",
+            "href": "#callout",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#callout"
+          },
+          {
+            "label": "Email ops@oakhavendispatch.example",
+            "href": "mailto:ops@oakhavendispatch.example?subject=Rail%20Crew%20Callout%20Request",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@oakhavendispatch.example?subject=Rail%20Crew%20Callout%20Request"
+          },
+          {
+            "label": "ops@oakhavendispatch.example",
+            "href": "mailto:ops@oakhavendispatch.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:ops@oakhavendispatch.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#corridor",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/oakhaven-dispatch/index.html#corridor"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "od-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              23,
+              92,
+              67
+            ],
+            "ratio": 7.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Oakhaven Dispatch",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 15.18,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Corridor Map",
+            "colour": "rgb(69, 82, 75)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 7.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-btn",
+            "text": "Pause motion",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-eyebrow",
+            "text": "Regional Rail & Civil Crew Network (Demo",
+            "colour": "rgb(138, 82, 0)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 5.67,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Certified Field Crews, Routed on Schedul",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 15.18,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-kicker",
+            "text": "Active Corridor Zone",
+            "colour": "rgb(138, 82, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 6.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-mono",
+            "text": "ETA 45 min · Track Block A",
+            "colour": "rgb(19, 77, 56)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-cap",
+            "text": "Illustrative vector corridor diagram; cl",
+            "colour": "rgb(69, 82, 75)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 8.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-kicker",
+            "text": "Total Roster Hours",
+            "colour": "rgb(138, 82, 0)",
+            "background": [
+              233,
+              226,
+              211
+            ],
+            "ratio": 4.95,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "od-big-num",
+            "text": "64 hrs",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              233,
+              226,
+              211
+            ],
+            "ratio": 13.27,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Pre-Shift Ticket Audit",
+            "colour": "rgb(23, 29, 26)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.11,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "ops@oakhavendispatch.example",
+            "colour": "rgb(19, 77, 56)",
+            "background": [
+              245,
+              241,
+              232
+            ],
+            "ratio": 8.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Advance dispatch",
+          "colour": "rgb(19, 77, 56)",
+          "width": "2px",
+          "ratio": 8.68
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "oakhaven-dispatch/assets/css/style.css",
+    "oakhaven-dispatch/assets/js/main.js",
+    "oakhaven-dispatch/CUSTOMISE.md",
+    "oakhaven-dispatch/index.html",
+    "oakhaven-dispatch/LICENCE.txt",
+    "oakhaven-dispatch/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

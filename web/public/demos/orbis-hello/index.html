@@ -15,12 +15,12 @@
   <style>
     :root {
       --bg: #010828;
-      --surface: #06103a;
+      --surface: #271e18;
       --surface-elevated: #0c1b54;
       --glass: rgba(6, 16, 58, 0.78);
       --fg: #eff4ff;
-      --muted: #9eb0d9;
-      --border: rgba(239, 244, 255, 0.16);
+      --muted: #d8beb0;
+      --border: rgba(252, 241, 244, 0.16);
       --accent: #6fff00;
       --accent-text: #8aff33;
       --accent-strong: #54cc00;
@@ -102,7 +102,7 @@
       font-family: var(--font-display);
       font-size: clamp(4.2rem, 11vw, 9.6rem);
       font-weight: 400; line-height: 0.9; letter-spacing: -0.02em;
-      text-transform: uppercase; color: var(--fg); position: relative;
+      text-transform: uppercase; color: #fff2e8; position: relative;
     }
     .orb21-orbis-script {
       font-family: var(--font-script);
@@ -406,11 +406,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

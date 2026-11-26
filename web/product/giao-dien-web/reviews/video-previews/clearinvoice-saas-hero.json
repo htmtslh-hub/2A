@@ -1,0 +1,46 @@
+{
+  "id": "t339",
+  "slug": "clearinvoice-saas-hero",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:46.380Z",
+  "demo": "/demos/clearinvoice-saas-hero/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "aface8cf0b02",
+  "sha256": "aface8cf0b02c5c70437cda66eb55bad076f5dd282086b98cbe663431b8a7032",
+  "demoHtmlSha256": "39cc17cf7fc49d62c212b33f42272df1e3a98040307f96f1bc9fa01641e89ca8",
+  "demoSha256": "227813ecd9546d0100900daa9e6682e458a0f9afc8b44d2d16485dc1455dff9e",
+  "bytes": 438100,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.576,
+      "action": "edit-quote",
+      "selector": "#price-1",
+      "value": "280.00"
+    },
+    {
+      "seconds": 4.862,
+      "action": "edit-quote",
+      "selector": "#price-1",
+      "value": "325.00"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clearinvoice-saas-hero-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clearinvoice-saas-hero-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clearinvoice-saas-hero-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clearinvoice-saas-hero-return.jpg"
+  ]
+}

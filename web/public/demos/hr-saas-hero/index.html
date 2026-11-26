@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Overlap: Find a shared hour</title>
+    <meta
+      name="description"
+      content="A local same-day availability planner for three people. Calculate a shared window in integer minutes, check meeting fit and keep a text plan."
+    />
+    <meta property="og:title" content="Overlap team hours" />
+    <meta
+      property="og:description"
+      content="Three calendars, one shared window. No account or timezone conversion."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main"
+        ><svg viewBox="0 0 40 28" aria-hidden="true" focusable="false">
+          <path
+            d="M1 1H25V27H1Z M15 1H39V27H15Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          /></svg
+        >overlap</a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#planner">Team hours</a><a href="#rules">The rules</a
+        ><a href="#notes">Before you share</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section class="intro" aria-labelledby="hero-title">
+        <h1 id="hero-title">Find a<br />shared hour.</h1>
+        <div>
+          <p>
+            Compare three availability windows. Keep the overlap, skip the
+            guesswork.
+          </p>
+          <a class="primary" href="#planner">Set your team hours</a>
+        </div>
+      </section>
+      <article
+        class="planner"
+        id="planner"
+        data-ui
+        aria-labelledby="planner-title"
+      >
+        <div class="planner-top">
+          <div>
+            <h2 id="planner-title">One day. One time zone.</h2>
+            <p>All times use a 24-hour clock in the same chosen time zone.</p>
+          </div>
+          <label for="duration"
+            >Meeting length<select id="duration" disabled>
+              <option value="15">15 minutes</option>
+              <option value="30" selected>30 minutes</option>
+              <option value="45">45 minutes</option>
+              <option value="60">60 minutes</option>
+              <option value="90">90 minutes</option>
+              <option value="120">120 minutes</option>
+            </select></label
+          >
+        </div>
+        <div class="answer" aria-live="polite">
+          <p>Shared window<strong id="shared-window">10:00 to 16:00</strong></p>
+          <div>
+            <p id="window-duration">6 hours together</p>
+            <p id="first-slot">First possible slot: 10:00 to 10:30</p>
+            <p id="slot-count">12 consecutive 30-minute slots fit.</p>
+          </div>
+        </div>
+        <div
+          class="timeline-scroll"
+          tabindex="0"
+          aria-label="Availability timeline, from midnight to the end of the day. Scroll horizontally on a narrow screen."
+        >
+          <div class="timeline">
+            <div class="timeline-axis">
+              <span>Same day</span>
+              <div>
+                <span>00:00</span><span>06:00</span><span>12:00</span
+                ><span>18:00</span><span>24:00</span>
+              </div>
+            </div>
+            <div class="timeline-row">
+              <div>
+                <strong data-row-name>Ari</strong
+                ><span data-row-time>09:00 to 17:00</span>
+              </div>
+              <div class="day-track">
+                <span class="availability-bar bar-0" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="timeline-row">
+              <div>
+                <strong data-row-name>Bea</strong
+                ><span data-row-time>10:00 to 18:00</span>
+              </div>
+              <div class="day-track">
+                <span class="availability-bar bar-1" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="timeline-row">
+              <div>
+                <strong data-row-name>Chen</strong
+                ><span data-row-time>08:30 to 16:00</span>
+              </div>
+              <div class="day-track">
+                <span class="availability-bar bar-2" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="timeline-row shared-row">
+              <div>
+                <strong>All three</strong
+                ><span id="shared-row-time">10:00 to 16:00</span>
+              </div>
+              <div class="day-track">
+                <span id="shared-bar" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="small">
+          The full-day axis stays fixed. On a narrow screen, scroll the timeline
+          horizontally.
+        </p>
+        <div class="editor">
+          <h3>Availability</h3>
+          <fieldset id="availability-fields" disabled>
+            <legend class="sr-only">Three availability windows</legend>
+            <fieldset class="member">
+              <legend>Person 1</legend>
+              <label for="name-0"
+                >Name<input
+                  id="name-0"
+                  data-name
+                  value="Ari"
+                  maxlength="40"
+                  autocomplete="off" /></label
+              ><label for="start-0"
+                >From<input
+                  id="start-0"
+                  data-start
+                  value="09:00"
+                  inputmode="text"
+                  maxlength="5"
+                  aria-describedby="time-help" /></label
+              ><label for="end-0"
+                >To<input
+                  id="end-0"
+                  data-end
+                  value="17:00"
+                  inputmode="text"
+                  maxlength="5"
+                  aria-describedby="time-help"
+              /></label>
+            </fieldset>
+            <fieldset class="member">
+              <legend>Person 2</legend>
+              <label for="name-1"
+                >Name<input
+                  id="name-1"
+                  data-name
+                  value="Bea"
+                  maxlength="40"
+                  autocomplete="off" /></label
+              ><label for="start-1"
+                >From<input
+                  id="start-1"
+                  data-start
+                  value="10:00"
+                  inputmode="text"
+                  maxlength="5"
+                  aria-describedby="time-help" /></label
+              ><label for="end-1"
+                >To<input
+                  id="end-1"
+                  data-end
+                  value="18:00"
+                  inputmode="text"
+                  maxlength="5"
+                  aria-describedby="time-help"
+              /></label>
+            </fieldset>
+            <fieldset class="member">
+              <legend>Person 3</legend>
+              <label for="name-2"
+                >Name<input
+                  id="name-2"
+                  data-name
+                  value="Chen"
+                  maxlength="40"
+                  autocomplete="off" /></label
+              ><label for="start-2"
+                >From<input
+                  id="start-2"
+                  data-start
+                  value="08:30"
+                  inputmode="text"
+                  maxlength="5"
+                  aria-describedby="time-help" /></label
+              ><label for="end-2"
+                >To<input
+                  id="end-2"
+                  data-end
+                  value="16:00"
+                  inputmode="text"
+                  maxlength="5"
+                  aria-describedby="time-help"
+              /></label>
+            </fieldset>
+          </fieldset>
+          <p id="time-help" class="small">
+            Use HH:MM. From 00:00 to 23:59; end may be 24:00. Each end must
+            follow its start. Overnight windows are not supported.
+          </p>
+          <p id="planner-feedback" role="status">
+            Enable JavaScript to edit and download a plan. The sample timeline
+            remains readable.
+          </p>
+          <div class="planner-actions" hidden>
+            <button class="primary" id="download-plan">
+              Download text plan</button
+            ><button id="reset-plan">Reset sample</button>
+          </div>
+        </div>
+        <noscript
+          ><p>
+            The sample above is static. JavaScript is needed to recalculate or
+            download a plan.
+          </p></noscript
+        >
+      </article>
+      <section class="rules" id="rules" aria-labelledby="rules-title">
+        <h2 id="rules-title">A small, clear<br />set of rules.</h2>
+        <dl>
+          <div>
+            <dt>Only the shared part.</dt>
+            <dd>
+              The latest start and earliest end define the shared window. A
+              meeting fits only if that window is at least as long as the
+              selected meeting length.
+            </dd>
+          </div>
+          <div>
+            <dt>Every minute counts.</dt>
+            <dd>
+              Times are whole minutes. The slot count divides the shared window
+              into consecutive, non-overlapping meetings; it does not count
+              every possible sliding start time.
+            </dd>
+          </div>
+          <div>
+            <dt>No hidden conversion.</dt>
+            <dd>
+              All three people must already be using the same day and time zone.
+              This tool does not calculate dates, travel, daylight saving or
+              timezone changes.
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <aside class="notes" id="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">A plan,<br />not an invitation.</h2>
+        <div>
+          <p>
+            The text file includes each availability window, the common interval
+            and the first meeting that fits. Nothing is booked, emailed or
+            uploaded.
+          </p>
+          <p>
+            Names and times are fictional sample data. Refreshing resets the
+            page. Keep the text file and confirm the day and time zone with your
+            team yourself.
+          </p>
+          <a href="mailto:hello@example.com">Email about this template</a><!-- taste-skill-ignore: documented demo contact; the owner replaces it before publishing. -->
+          <p class="small">Demo email address. Replace before publishing.</p>
+        </div>
+      </aside>
+    </main>
+    <footer class="wrap">
+      <p>overlap / Local team hours</p>
+      <a href="#planner">Back to the planner</a>
+      <p>No account. No calendar connection.</p>
+    </footer>
+  </body>
+</html>

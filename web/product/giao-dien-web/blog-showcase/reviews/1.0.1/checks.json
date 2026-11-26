@@ -1,0 +1,849 @@
+{
+  "slug": "blog-showcase",
+  "version": "1.0.1",
+  "date": "2026-11-16T00:04:15.603Z",
+  "os": "win32",
+  "zipBytes": 301053,
+  "sha256": "92edbf4bb21778649a8d12ab588497931b38358384be8af406cfe1a1ef06483d",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#main"
+          },
+          {
+            "label": "August Renner",
+            "href": "#journal",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#journal"
+          },
+          {
+            "label": "Journal",
+            "href": "#journal",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#journal"
+          },
+          {
+            "label": "Optical Simulator",
+            "href": "#sensor-lab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#sensor-lab"
+          },
+          {
+            "label": "Camera Bag",
+            "href": "#field-kit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#field-kit"
+          },
+          {
+            "label": "Darkroom Notes",
+            "href": "#dispatch",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#dispatch"
+          },
+          {
+            "label": "Read essay: Full-Frame vs. Crop Sensor: Which for Photography?",
+            "href": "#essay-full-frame-vs-crop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-full-frame-vs-crop"
+          },
+          {
+            "label": "Read essay: Finding Natural Light in Unexpected Places",
+            "href": "#essay-finding-natural-light",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-finding-natural-light"
+          },
+          {
+            "label": "Read essay: My Approach to Editing: Creating a Consistent Photography Style",
+            "href": "#essay-consistent-editing-style",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-consistent-editing-style"
+          },
+          {
+            "label": "Read essay: Pricing Your Photography: Strategies That Work",
+            "href": "#essay-pricing-your-photography",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-pricing-your-photography"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              17,
+              17,
+              17
+            ],
+            "ratio": 18.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "August Renner",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 18.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Journal",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 5.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-motion-btn",
+            "text": "Motion: ON",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              244,
+              244,
+              244
+            ],
+            "ratio": 17.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-h1",
+            "text": "Behind the lens",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 18.88,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-filter-btn",
+            "text": "Gear",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              244,
+              244,
+              244
+            ],
+            "ratio": 5.22,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-featured-title",
+            "text": "Full-Frame vs. Crop Sensor: Which for Ph",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              252,
+              252,
+              252
+            ],
+            "ratio": 18.41,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-featured-desc",
+            "text": "An honest look at the real-world differe",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              252,
+              252,
+              252
+            ],
+            "ratio": 5.6,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Gear",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              125,
+              26,
+              74
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Lighting",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              44,
+              76,
+              52
+            ],
+            "ratio": 9.59,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Editing",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              166,
+              62,
+              45
+            ],
+            "ratio": 6.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Business",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              26,
+              43,
+              140
+            ],
+            "ratio": 11.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "36 × 24 mm Full-Frame",
+            "colour": "rgb(125, 26, 74)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "35mm f/1.4 Aspherical Prime",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              252,
+              252,
+              252
+            ],
+            "ratio": 18.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "View all posts",
+          "colour": "rgb(17, 17, 17)",
+          "width": "2px",
+          "ratio": 18.88
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#main"
+          },
+          {
+            "label": "August Renner",
+            "href": "#journal",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#journal"
+          },
+          {
+            "label": "Journal",
+            "href": "#journal",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#journal"
+          },
+          {
+            "label": "Optical Simulator",
+            "href": "#sensor-lab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#sensor-lab"
+          },
+          {
+            "label": "Camera Bag",
+            "href": "#field-kit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#field-kit"
+          },
+          {
+            "label": "Darkroom Notes",
+            "href": "#dispatch",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#dispatch"
+          },
+          {
+            "label": "Read essay: Full-Frame vs. Crop Sensor: Which for Photography?",
+            "href": "#essay-full-frame-vs-crop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-full-frame-vs-crop"
+          },
+          {
+            "label": "Read essay: Finding Natural Light in Unexpected Places",
+            "href": "#essay-finding-natural-light",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-finding-natural-light"
+          },
+          {
+            "label": "Read essay: My Approach to Editing: Creating a Consistent Photography Style",
+            "href": "#essay-consistent-editing-style",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-consistent-editing-style"
+          },
+          {
+            "label": "Read essay: Pricing Your Photography: Strategies That Work",
+            "href": "#essay-pricing-your-photography",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/blog-showcase/index.html#essay-pricing-your-photography"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              17,
+              17,
+              17
+            ],
+            "ratio": 18.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "August Renner",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 18.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Journal",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 5.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-motion-btn",
+            "text": "Motion: ON",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              244,
+              244,
+              244
+            ],
+            "ratio": 17.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-h1",
+            "text": "Behind the lens",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 18.88,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-filter-btn",
+            "text": "Gear",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              244,
+              244,
+              244
+            ],
+            "ratio": 5.22,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-featured-title",
+            "text": "Full-Frame vs. Crop Sensor: Which for Ph",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              252,
+              252,
+              252
+            ],
+            "ratio": 18.41,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-featured-desc",
+            "text": "An honest look at the real-world differe",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              252,
+              252,
+              252
+            ],
+            "ratio": 5.6,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Gear",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              125,
+              26,
+              74
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Lighting",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              44,
+              76,
+              52
+            ],
+            "ratio": 9.59,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Editing",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              166,
+              62,
+              45
+            ],
+            "ratio": 6.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btl-cat-pill",
+            "text": "Business",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              26,
+              43,
+              140
+            ],
+            "ratio": 11.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "36 × 24 mm Full-Frame",
+            "colour": "rgb(125, 26, 74)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 9.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "35mm f/1.4 Aspherical Prime",
+            "colour": "rgb(17, 17, 17)",
+            "background": [
+              252,
+              252,
+              252
+            ],
+            "ratio": 18.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "View all posts",
+          "colour": "rgb(17, 17, 17)",
+          "width": "2px",
+          "ratio": 18.88
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "blog-showcase/assets/css/style.css",
+    "blog-showcase/assets/img/story-1.webp",
+    "blog-showcase/assets/img/story-2.webp",
+    "blog-showcase/assets/img/story-3.webp",
+    "blog-showcase/assets/img/story-4.webp",
+    "blog-showcase/assets/img/viewfinder.webp",
+    "blog-showcase/assets/js/main.js",
+    "blog-showcase/assets/media/story-1.mp4",
+    "blog-showcase/assets/media/story-2.mp4",
+    "blog-showcase/assets/media/story-3.mp4",
+    "blog-showcase/assets/media/story-4.mp4",
+    "blog-showcase/assets/vendor/geistmono-OFL.txt",
+    "blog-showcase/assets/vendor/inter-OFL.txt",
+    "blog-showcase/assets/vendor/outfit-OFL.txt",
+    "blog-showcase/CUSTOMISE.md",
+    "blog-showcase/index.html",
+    "blog-showcase/LICENCE.txt",
+    "blog-showcase/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/img/story-1.webp",
+    "assets/img/story-2.webp",
+    "assets/img/story-3.webp",
+    "assets/img/story-4.webp",
+    "assets/img/viewfinder.webp",
+    "assets/js/main.js",
+    "assets/media/story-1.mp4",
+    "assets/media/story-2.mp4",
+    "assets/media/story-3.mp4",
+    "assets/media/story-4.mp4",
+    "assets/vendor/geistmono-OFL.txt",
+    "assets/vendor/inter-OFL.txt",
+    "assets/vendor/outfit-OFL.txt",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

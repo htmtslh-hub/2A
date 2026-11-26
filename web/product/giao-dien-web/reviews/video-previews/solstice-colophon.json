@@ -1,0 +1,44 @@
+{
+  "id": "t362",
+  "slug": "solstice-colophon",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T06:34:55.851Z",
+  "demo": "/demos/solstice-colophon/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "b71ad705e7ad",
+  "sha256": "b71ad705e7add4a89d7f4d17529218c101087cdc6a4172c09abe236f27cbdbc7",
+  "demoHtmlSha256": "82d1d77bcb38b89dbbb61d1a147f257c59dff8a771f8629f3744d4f339afdec3",
+  "demoSha256": "4cc1779862cbd13854cb107ca593d83e25530b09d9448f0e8e2c6a10fbb46e71",
+  "bytes": 495902,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.458,
+      "action": "click",
+      "selector": "#sfNextDeskBtn"
+    },
+    {
+      "seconds": 4.839,
+      "action": "click",
+      "selector": "#sfNextDeskBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1042
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solstice-colophon-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solstice-colophon-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solstice-colophon-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\solstice-colophon-return.jpg"
+  ]
+}

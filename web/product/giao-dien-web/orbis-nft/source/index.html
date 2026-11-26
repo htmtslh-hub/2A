@@ -28,7 +28,7 @@
     @media (min-width: 768px) { .orb56-nav-links { display: flex; } }
     .orb56-nav-links a { color: #fff; text-decoration: none; font-size: 15px; font-weight: 500; }
     .orb56-nav-links a.active { color: #6FFF00; font-weight: 700; }
-    .orb56-neon-btn { background: #6FFF00; color: #010828; border: none; border-radius: 999px; padding: 10px 24px; font-weight: 700; font-size: 14px; cursor: pointer; box-shadow: 0 0 24px rgba(111,255,0,0.45); }
+    .orb56-neon-btn { background: #dceb96; color: #252a15; border: none; border-radius: 999px; padding: 10px 24px; font-weight: 700; font-size: 14px; cursor: pointer; box-shadow: 0 0 24px rgba(111,255,0,0.45); }
 
     .orb56-title-stage { position: relative; text-align: center; margin: 12px auto 18px; }
     .orb56-anton { font-family: 'Anton', sans-serif; font-size: clamp(64px, 11vw, 152px); line-height: 0.92; letter-spacing: 0.04em; text-transform: uppercase; color: #fff; }
@@ -262,11 +262,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

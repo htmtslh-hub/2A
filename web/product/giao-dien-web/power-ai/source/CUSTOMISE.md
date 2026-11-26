@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+The ordinary `.pow64-btn-indigo` action uses `#D6E6B9` with dark ink `#252A15`; hover uses `#E6F0CF`. The historical selector name is retained; video backing and original 0.70 secondary-text alpha remain separate.

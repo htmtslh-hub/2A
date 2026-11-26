@@ -11,3 +11,8 @@ Welcome to the **EngineTech — Proven Advanced Propulsion Technology & Stark Mi
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary oxblood-espresso grounds (`#241615`/`#301C1B`), muted text (`rgba(250, 240, 234, 0.72)` and `--text-subtle: rgba(250, 240, 234, 0.56)`), `--accent: #A43828`, and `--accent-text: #fae8e5` preserve all original alphas. Keep `.footer-dots` mask and `.site-footer__mark-wave` clip-path unchanged.

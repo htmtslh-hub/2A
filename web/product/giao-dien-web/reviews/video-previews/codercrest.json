@@ -1,0 +1,44 @@
+{
+  "id": "t337",
+  "slug": "codercrest",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:21.933Z",
+  "demo": "/demos/codercrest/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "22f84daf5017",
+  "sha256": "22f84daf5017b9d111f0bf9796635d472b2cd867b063d831c6181e00f5494616",
+  "demoHtmlSha256": "0b5a16537a1af292290143190be3c29726e61fcc63ad0a39d1b5f71015eec50c",
+  "demoSha256": "f9ac3becb4d16b56282f3aac4189974d7b0270996be2ec8ebdbbbab1ab5899df",
+  "bytes": 386932,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.548,
+      "action": "format-json",
+      "selector": "button[type=\"submit\"]"
+    },
+    {
+      "seconds": 4.933,
+      "action": "minify-json",
+      "selector": "#minify"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\codercrest-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\codercrest-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\codercrest-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\codercrest-return.jpg"
+  ]
+}

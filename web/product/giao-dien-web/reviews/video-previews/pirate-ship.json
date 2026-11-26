@@ -2,15 +2,15 @@
   "id": "t318",
   "slug": "pirate-ship",
   "browser": "153.0.8010.12",
-  "date": "2026-11-10T09:10:00.103Z",
+  "date": "2026-11-25T13:00:40.232Z",
   "demo": "/demos/pirate-ship/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "01b103afce3f",
-  "sha256": "01b103afce3fb3fde3665b5f171d7e60fbed1196343a03c759a1bc93a1d31c97",
-  "demoHtmlSha256": "221763a4e2736d8ec0313f26f0668114414b765037461ee9c848cfa685fa6f04",
-  "demoSha256": "23e4c16385f149310c7d4ec37b0b0e70804b6291ddaf0623a5b3daa994015da7",
-  "bytes": 744818,
+  "revision": "b346c94b0ea8",
+  "sha256": "b346c94b0ea8aae39cb709c08c8a4a15f08134217baca1461061e38a05788cb3",
+  "demoHtmlSha256": "ba88ff5970dfecc83251c36d4c10f4147f03d7257791bbbb13a5899f87facbd4",
+  "demoSha256": "94bfdd102b9a3c487dfdfc9415285a87c0066423c1754b5b861fd69b37c32d68",
+  "bytes": 747357,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.564,
+      "seconds": 2.588,
       "action": "click",
       "selector": "#wheelBtn"
     },
     {
-      "seconds": 5.217,
+      "seconds": 5.509,
       "action": "click",
       "selector": "#wheelBtn"
     },

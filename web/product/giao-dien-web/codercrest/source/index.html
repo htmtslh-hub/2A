@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CoderCrest: A local JSON workbench</title>
+    <meta
+      name="description"
+      content="Format, syntax-check, minify and download JSON locally. This independent static demo preserves numeric literals, key order and string escapes."
+    />
+    <meta property="og:title" content="CoderCrest JSON workbench" />
+    <meta
+      property="og:description"
+      content="An actual local formatter with safe text output and useful syntax errors."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap">
+      <a class="brand" href="#main"
+        >CoderCrest<span>Local JSON workbench</span></a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#workbench">Workbench</a><a href="#rules">What stays intact</a
+        ><a href="#limits">Limits</a
+        ><button id="motionToggleBtn" hidden aria-pressed="false">
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="title">
+        <h1 id="title">Untangle your JSON.</h1>
+        <p class="hero-description">
+          Format, inspect and export JSON without handing it to a server.
+        </p>
+        <form id="formatter">
+          <div class="toolbar" id="workbench">
+            <div class="tool-actions" hidden>
+              <label for="indent"
+                >Indent<select id="indent">
+                  <option value="2">2 spaces</option>
+                  <option value="4">4 spaces</option>
+                </select></label
+              ><button class="primary" type="submit">Format JSON</button
+              ><button id="minify" type="button">Minify</button
+              ><button id="reset" type="button">Reset example</button>
+            </div>
+            <span>Syntax only. No schema validation.</span>
+          </div>
+          <div class="workspace" data-ui>
+            <div class="editor">
+              <label for="source">Your JSON</label
+              ><textarea
+                id="source"
+                maxlength="12000"
+                spellcheck="false"
+                readonly
+                aria-describedby="input-help error"
+              >
+{"project":"Sample configuration","theme":{"accent":"#c54b2a"},"features":["format","minify","export"]}</textarea
+              >
+              <p id="input-help">
+                Up to 12,000 characters and 24 nesting levels. Ctrl/Cmd + Enter
+                formats.
+              </p>
+              <p id="error" role="alert" hidden></p>
+            </div>
+            <div class="result">
+              <h2 id="output-title">Formatted output</h2>
+              <pre id="output" tabindex="0" aria-labelledby="output-title">
+{
+  "project": "Sample configuration",
+  "theme": {
+    "accent": "#c54b2a"
+  },
+  "features": [
+    "format",
+    "minify",
+    "export"
+  ]
+}</pre
+              >
+              <div class="result-actions" hidden>
+                <button id="copy" type="button">Copy JSON</button
+                ><a
+                  id="download"
+                  href="#output"
+                  download="codercrest-output.json"
+                  >Download .json</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="metrics" hidden>
+            <span>Input <output id="input-bytes">0</output> bytes</span
+            ><span>Output <output id="output-bytes">0</output> bytes</span>
+          </div>
+          <p id="status" role="status" aria-live="polite">
+            The example is shown below. With JavaScript enabled you can format
+            your own JSON here.
+          </p>
+          <noscript
+            ><p>
+              JavaScript is off. The example and reading notes remain available;
+              the source field is read-only.
+            </p></noscript
+          >
+        </form>
+      </section>
+      <section
+        class="case-library wrap"
+        id="rules"
+        aria-labelledby="rules-title"
+      >
+        <h2 id="rules-title">Try the awkward cases.</h2>
+        <p>
+          Formatting changes whitespace, not the original tokens. Load an
+          example and inspect the result.
+        </p>
+        <ul>
+          <li>
+            <h3>Numbers keep their spelling.</h3>
+            <pre><code id="case-numbers">{&quot;count&quot;:9007199254740993123,&quot;gain&quot;:1e400,&quot;offset&quot;:-0}</code></pre>
+            <p>
+              Large integers, exponents and negative zero remain exactly as
+              written.
+            </p>
+            <button type="button" data-load-case="case-numbers" disabled>
+              Load numbers example
+            </button>
+          </li>
+          <li>
+            <h3>Key order stays put.</h3>
+            <pre><code id="case-keys">{&quot;tag&quot;:&quot;first&quot;,&quot;tag&quot;:&quot;second&quot;,&quot;10&quot;:1,&quot;2&quot;:2}</code></pre>
+            <p>
+              Duplicates are retained. Your receiving application decides what
+              they mean.
+            </p>
+            <button type="button" data-load-case="case-keys" disabled>
+              Load keys example
+            </button>
+          </li>
+          <li>
+            <h3>Escapes stay escaped.</h3>
+            <pre><code id="case-unicode">{&quot;message&quot;:&quot;Cây &amp; 树&quot;,&quot;escape&quot;:&quot;\u00d7&quot;}</code></pre>
+            <p>
+              UTF-8 byte counts reflect the actual text, including multibyte
+              characters.
+            </p>
+            <button type="button" data-load-case="case-unicode" disabled>
+              Load unicode example
+            </button>
+          </li>
+          <li>
+            <h3>Strings stay text.</h3>
+            <pre><code id="case-strings">{&quot;text&quot;:&quot;{ brackets, : colons }&quot;,&quot;markup&quot;:&quot;&lt;strong&gt;text&lt;/strong&gt;&quot;}</code></pre>
+            <p>
+              Delimiters inside strings are not formatting instructions. HTML is
+              never rendered.
+            </p>
+            <button type="button" data-load-case="case-strings" disabled>
+              Load strings example
+            </button>
+          </li>
+        </ul>
+      </section>
+      <section class="syntax-note">
+        <div class="wrap">
+          <h2>Readable does not<br />mean verified.</h2>
+          <p>
+            Valid means the browser accepted the JSON syntax. It does not check
+            a schema, unique keys, numeric range or business rules. The
+            formatter preserves number tokens; another application can still
+            interpret them differently.
+          </p>
+          <p>
+            Demo only. Text is processed on this device. There is no account,
+            API, analytics or upload service connected.
+          </p>
+        </div>
+      </section>
+      <aside class="limits wrap" id="limits" aria-labelledby="limits-title">
+        <h2 id="limits-title">A small workbench,<br />with clear limits.</h2>
+        <table>
+          <caption>
+            Processing limits
+          </caption>
+          <tbody>
+            <tr>
+              <th scope="row">Input</th>
+              <td>12,000 UTF-16 code units</td>
+            </tr>
+            <tr>
+              <th scope="row">Nesting</th>
+              <td>24 levels</td>
+            </tr>
+            <tr>
+              <th scope="row">Output</th>
+              <td>200,000 UTF-16 code units</td>
+            </tr>
+            <tr>
+              <th scope="row">Byte counters</th>
+              <td>Actual UTF-8 encoding size</td>
+            </tr>
+          </tbody>
+        </table>
+        <details>
+          <summary>When input changes</summary>
+          <p>
+            The old result and download are cleared. Format again to create
+            current output. Keep a backup of important data.
+          </p>
+        </details>
+        <details>
+          <summary>Keyboard and fallback</summary>
+          <p>
+            Ctrl/Cmd + Enter formats in the source field. If clipboard access is
+            blocked, select the output or download .json. Without JavaScript,
+            the sample stays readable and the processing controls are
+            unavailable.
+          </p>
+        </details>
+      </aside>
+    </main>
+    <footer class="wrap">
+      <p>
+        CoderCrest is an independent demo workbench. No account, API or cloud
+        service is connected.
+      </p>
+      <a href="#main">Back to top</a
+      ><a href="mailto:hello@example.com">hello@example.com</a>
+    </footer>
+  </body>
+</html>

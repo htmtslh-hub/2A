@@ -2,15 +2,15 @@
   "id": "t295",
   "slug": "work-ribbon",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T13:33:21.532Z",
+  "date": "2026-11-25T13:06:14.658Z",
   "demo": "/demos/work-ribbon/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "917e2e04931e",
-  "sha256": "917e2e04931ee224a7533844217927db986c69d837b4980d8b96eaf4660bc976",
-  "demoHtmlSha256": "c42c9135358e6f830ad25b1e166aaa8c7fed37d0829e28b0f04d88383369cc04",
-  "demoSha256": "2cabb1ec4856be949db44d86c76e0da5740b7919f17991b4950dcaee49c9d8f9",
-  "bytes": 1289677,
+  "revision": "99a0605ed5eb",
+  "sha256": "99a0605ed5ebf34cf579b16d9c40a3759f500daa0c5074e3b9c38ff9636b973d",
+  "demoHtmlSha256": "cde2576d96c300c31ce91ab230b8d26711be0e9e0ec5bba7abde09ac6c81bc26",
+  "demoSha256": "8ea7cf2df5e4d7dd1280bafb4930361ee0f1fd56031c7aa5c3fa697f7dccf454",
+  "bytes": 1176028,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 4.078,
+      "seconds": 5.376,
       "action": "click",
       "selector": "#brandLink"
     },
     {
-      "seconds": 6.498,
+      "seconds": 9.703,
       "action": "click",
       "selector": "#profileBtn"
     },

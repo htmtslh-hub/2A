@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary UI controls and muted copy use `--mute: #456352`, refreshed `--chip`, `--accent`, `#nav button.on`, `#hl`, and `#cta`. Keep `--bg` (`#e2e4e8`, required by the `#cv` JS chroma-key for the 360-degree jacket video), `--card`, `--ink`, `--line`, and `#info-clip`/`#buy-clip` unchanged.

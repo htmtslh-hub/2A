@@ -2,15 +2,15 @@
   "id": "t119",
   "slug": "skyelite-private-jets",
   "browser": "153.0.8010.12",
-  "date": "2026-10-26T22:20:00.983Z",
+  "date": "2026-11-25T13:12:17.737Z",
   "demo": "/demos/skyelite-private-jets/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "72330887a6a3",
-  "sha256": "72330887a6a3775c5b475d7e064d863fb8eb443a874f32026359f15b8ec6c1f8",
-  "demoHtmlSha256": "0d90832f2ca2284974152b57ecea43d67177a2e9022c406f23efc904311a46ab",
-  "demoSha256": "22e752c2759f5fc5f6db1595033f5f1fa0c31d9a2b774f67019abb11f3c523a8",
-  "bytes": 857541,
+  "revision": "e7a2a48601d9",
+  "sha256": "e7a2a48601d91c73296a308a72469a98eeaa5443cf1e56f59b3a3f5703813379",
+  "demoHtmlSha256": "b592ced1477cf6e8d807820323a50265d227b292c8c6300c4d3f2beadca6c469",
+  "demoSha256": "07ba4712fe930385ea1ff925ce37c917edfc7496aeedfd6425870ff68ef7da8f",
+  "bytes": 976823,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.49,
+      "seconds": 2.595,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.89,
+      "seconds": 5.096,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

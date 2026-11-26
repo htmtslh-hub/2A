@@ -2,15 +2,15 @@
   "id": "t291",
   "slug": "outfit-drop",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T13:13:41.234Z",
+  "date": "2026-11-25T13:06:05.861Z",
   "demo": "/demos/outfit-drop/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "b279e681f6ce",
-  "sha256": "b279e681f6ce21c6c8d698a11bb28b39ddc069e1cc8e6b38471791e4f815d1e3",
-  "demoHtmlSha256": "93d991bd7d7c6e068368955a1c086db85f28bfb52f65558cdde8da5c72e14bbb",
-  "demoSha256": "5f15e528708a72116f5a46d3fbc8848c1eabe9b8e14dabb8afd3b30937851a72",
-  "bytes": 210803,
+  "revision": "7551ef900d23",
+  "sha256": "7551ef900d236cdbb62ab54d0aafe87c76056c8de3472c43ee53d4e60a0fe242",
+  "demoHtmlSha256": "d9cb076b8bf86817b3444dfb57363b7667ed9459172255ca15d30ac7e9bf067d",
+  "demoSha256": "5f59199924e6f2431b7dfab49d92f65e2fb63559dff5639d4494d3fd73f62429",
+  "bytes": 239613,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.44,
+      "seconds": 2.528,
       "action": "click",
       "selector": "#next"
     },
     {
-      "seconds": 4.818,
+      "seconds": 4.836,
       "action": "click",
       "selector": "#prev"
     },

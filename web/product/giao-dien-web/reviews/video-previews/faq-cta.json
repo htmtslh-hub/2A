@@ -1,0 +1,44 @@
+{
+  "id": "t344",
+  "slug": "faq-cta",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:55:58.874Z",
+  "demo": "/demos/faq-cta/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "ff1b02dca0cd",
+  "sha256": "ff1b02dca0cd8104e20e973b7760a0185f54e4848a1b24efd8918371eeed5d16",
+  "demoHtmlSha256": "c3e75bf04d64c2ad3f53c2eb19cc0727c9788522e45797c4af7a498bb0fa0baa",
+  "demoSha256": "b7b1aa2967606d3472339db5dda0df153996173f125e076711fc3e17c9bd5d88",
+  "bytes": 254670,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.473,
+      "action": "search-help",
+      "query": "offline"
+    },
+    {
+      "seconds": 4.836,
+      "action": "search-help",
+      "query": "links"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1321
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\faq-cta-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\faq-cta-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\faq-cta-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\faq-cta-return.jpg"
+  ]
+}

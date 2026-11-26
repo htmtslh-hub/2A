@@ -10,13 +10,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #07090e;
-      --surface: #111520;
+      --bg: #2a1f32;
+      --surface: #281b2d;
       --fg: #ffffff;
-      --muted: #cbd5e1;
-      --accent: #38bdf8;
-      --accent-text: #7dd3fc;
-      --on-accent: #061018;
+      --muted: #D8CCE2;
+      --accent: #d59cea;
+      --accent-text: #e2bbf1;
+      --on-accent: #19081f;
       --font-display: 'Instrument Serif', serif;
       --font-brand: 'Syne', sans-serif;
       --font-sans: 'Plus Jakarta Sans', sans-serif;
@@ -229,7 +229,7 @@
     .mvs-modal-backdrop.open { display: flex; }
     .mvs-modal {
       background: var(--surface);
-      border: 1px solid rgba(125, 211, 252, 0.4);
+      border: 1px solid rgba(226, 187, 241, 0.4);
       border-radius: 26px;
       max-width: 500px;
       width: 100%;
@@ -242,6 +242,13 @@
     }
     @media (max-width: 560px) {
       .mvs-header { padding: 16px 18px; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 640px) {
+      .mvs-header { padding: 12px 12px !important; }
+      .mvs-nav { flex-wrap: wrap; gap: 8px !important; }
+      .mvs-cta-btn, .mvs-header button { padding: 7px 11px !important; font-size: 11.5px !important; white-space: nowrap; }
     }
   </style>
 </head>

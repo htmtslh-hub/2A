@@ -127,3 +127,8 @@ I am editing SpaceEdu. Use the current files I provide, not a remembered old ver
 ## Final checklist
 
 Keep a backup. Check real copy/links, licensed imagery/fonts, responsive layout, video playback, keyboard focus and all documented demo limitations before publication. Do not send passwords, OTPs or API keys to an AI chat.
+
+
+### Current UI palette
+
+Ordinary dividers, button ink, and navigation actions use `--rule: rgba(248, 240, 245, 0.23)`, `--btn-ink: #1e0929`, and matching scoped pill/button RGB colors. Keep `--u`, planetary space artwork, and deep-space backdrop unchanged.

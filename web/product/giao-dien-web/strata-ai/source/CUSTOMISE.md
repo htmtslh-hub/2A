@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary dark emerald surfaces and accents use grounds `#07110C` / `#091510`, `--text-secondary: rgba(243, 247, 239, 0.72)` (alpha preserved), `--accent: #166B3D`, `--accent-text: #cef5df`, `--accent-teal: #e8e690`, and `--accent-mint: #f3edc4`. Keep decoupled data bars (`.bar-fill-teal`, `.bar-fill-purple`), `.pulse-dot` status, and preserved `.45`-alpha `--text-muted` independent.

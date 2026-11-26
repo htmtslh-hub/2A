@@ -2,15 +2,15 @@
   "id": "t230",
   "slug": "f1-racing-hub",
   "browser": "153.0.8010.12",
-  "date": "2026-11-04T13:41:23.839Z",
+  "date": "2026-11-25T14:17:57.642Z",
   "demo": "/demos/f1-racing-hub/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "9589ca2e9607",
-  "sha256": "9589ca2e96077d475a9219446215ba5f1304111d02f78164ccefff2172eeb8a7",
-  "demoHtmlSha256": "79dafb720032ae9e82ca0f24406ab3ddc4b2c2e423a1f5ff3614f855f8a0476d",
-  "demoSha256": "55c2648e051ece20d582a7dd3c8305986b9976e86a4507680340d8c2d374526d",
-  "bytes": 355080,
+  "revision": "a8a65aea9dff",
+  "sha256": "a8a65aea9dffc7d19106dbc2d1a565dd58a25e4cfca7d8c69710a0558320bbcf",
+  "demoHtmlSha256": "4c71e2afc00618c4c1a130a9aa6162645e208ce9ff23c0addb3b2f13e86e7b44",
+  "demoSha256": "32369513c35df6622ae4d24f0aa7d9cc5d057134d0e752fe796f1a2a30cd9b06",
+  "bytes": 369316,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.461,
+      "seconds": 2.582,
       "action": "click",
       "selector": "#recountStatsBtn"
     },
     {
-      "seconds": 4.842,
+      "seconds": 5.072,
       "action": "click",
       "selector": "#recountStatsBtn"
     },

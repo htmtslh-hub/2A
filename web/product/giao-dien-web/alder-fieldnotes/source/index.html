@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alder Fieldnotes — Acoustic Architecture &amp; Field Recording Profile</title>
+  <meta name="description" content="Nocturnal slate and brass bento profile for independent acoustic architect Soren Vane, with an inline SVG oscilloscope, fjord contour map and local brief export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="fn-skip" href="#main">Skip to main content</a>
+
+  <div class="fn-frame">
+    <header class="fn-topbar">
+      <a class="fn-brand" href="#intro">
+        <svg class="fn-mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#162231" stroke="#f0b443" stroke-width="1.5"/>
+          <path d="M7 16h3l2.5-7 3.5 14 3-9 2 2h4" fill="none" stroke="#5eead4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="fn-brand-name">Alder Fieldnotes</span>
+      </a>
+
+      <nav class="fn-nav-wrap" aria-label="Primary navigation">
+        <menu class="fn-nav" id="fnNavList">
+          <li><a href="#intro">Profile</a></li>
+          <li><a href="#bento">Field Bento</a></li>
+          <li><a href="#rig">Acoustic Rig</a></li>
+          <li><a href="#contact">Commission</a></li>
+        </menu>
+      </nav>
+
+      <div class="fn-actions">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="fn-btn fn-btn--ghost" aria-pressed="false">Pause motion</button>
+        <button type="button" id="fnMenuBtn" class="fn-btn fn-btn--menu menu-toggle" aria-expanded="false" aria-controls="fnNavList" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="intro" class="fn-intro" aria-labelledby="fnHeroHeading">
+        <div class="fn-intro-copy">
+          <div class="fn-identity">
+            <svg class="fn-crest" width="76" height="76" viewBox="0 0 76 76" role="img" focusable="false" aria-label="Alder Fieldnotes acoustic emblem">
+              <rect x="2" y="2" width="72" height="72" rx="14" fill="#1d2d40" stroke="#f0b443" stroke-width="2"/>
+              <circle cx="38" cy="38" r="22" fill="none" stroke="#5eead4" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <circle cx="38" cy="38" r="12" fill="none" stroke="#f0b443" stroke-width="2"/>
+              <path d="M38 14v10M38 52v10M14 38h10M52 38h10" stroke="#ffd073" stroke-width="1.75" stroke-linecap="round"/>
+              <circle cx="38" cy="38" r="4" fill="#f0b443"/>
+            </svg>
+            <div class="fn-status-stack">
+              <span class="fn-pill"><span class="fn-dot" aria-hidden="true"></span>Available for Q2 Acoustic Commissions</span>
+              <p class="fn-eyebrow">Bergen, Norway · Independent Sound Practice</p>
+            </div>
+          </div>
+
+          <hgroup class="fn-hgroup">
+            <h1 id="fnHeroHeading">Soren Vane — Acoustic Architect at Alder Fieldnotes.</h1>
+            <p class="fn-subtitle">Shaping timber listening rooms, architectural reverberation models and calibrated Nordic field archives.</p>
+          </hgroup>
+
+          <div class="fn-hero-cta">
+            <a class="fn-btn fn-btn--primary" href="#contact">Draft project brief</a>
+            <button type="button" class="fn-btn fn-btn--outline" id="fnNextTakeBtn" data-next>Next field take</button>
+          </div>
+        </div>
+
+        <figure class="fn-scope" aria-labelledby="fnScopeCap">
+          <div class="fn-scope-head">
+            <div>
+              <span class="fn-kicker">Live Take Monitor (Demo)</span>
+              <strong id="fnTakeTitle">01 · Fjord Dawn Impulse</strong>
+            </div>
+            <span class="fn-readout" id="fnTakeMeta">RT60 1.42s · -14.2 dBFS</span>
+          </div>
+
+          <svg id="fnWaveSvg" class="fn-wave-svg" viewBox="0 0 560 176" role="img" focusable="false" aria-label="Animated sixteen band acoustic frequency oscilloscope">
+            <rect x="1" y="1" width="558" height="174" rx="10" fill="#0b121b" stroke="#314761" stroke-width="1.5"/>
+            <line x1="20" y1="88" x2="540" y2="88" stroke="#25384f" stroke-width="1" stroke-dasharray="5 5"/>
+            <line x1="20" y1="44" x2="540" y2="44" stroke="#1b2b3e" stroke-width="1"/>
+            <line x1="20" y1="132" x2="540" y2="132" stroke="#1b2b3e" stroke-width="1"/>
+            <g id="fnBarsGroup" fill="#f0b443">
+              <rect x="28" y="64" width="18" height="48" rx="4"/>
+              <rect x="60" y="50" width="18" height="76" rx="4"/>
+              <rect x="92" y="34" width="18" height="108" rx="4"/>
+              <rect x="124" y="54" width="18" height="68" rx="4"/>
+              <rect x="156" y="28" width="18" height="120" rx="4"/>
+              <rect x="188" y="44" width="18" height="88" rx="4"/>
+              <rect x="220" y="32" width="18" height="112" rx="4"/>
+              <rect x="252" y="58" width="18" height="60" rx="4"/>
+              <rect x="284" y="30" width="18" height="116" rx="4"/>
+              <rect x="316" y="46" width="18" height="84" rx="4"/>
+              <rect x="348" y="26" width="18" height="124" rx="4"/>
+              <rect x="380" y="52" width="18" height="72" rx="4"/>
+              <rect x="412" y="38" width="18" height="100" rx="4"/>
+              <rect x="444" y="56" width="18" height="64" rx="4"/>
+              <rect x="476" y="44" width="18" height="88" rx="4"/>
+              <rect x="508" y="66" width="18" height="44" rx="4"/>
+            </g>
+            <line id="fnPlayhead" x1="120" y1="14" x2="120" y2="162" stroke="#5eead4" stroke-width="2"/>
+            <circle id="fnPlayDot" cx="120" cy="18" r="4" fill="#5eead4"/>
+            <text x="24" y="164" class="fn-svg-lbl">60 Hz</text>
+            <text x="252" y="164" class="fn-svg-lbl">1.2 kHz</text>
+            <text x="486" y="164" class="fn-svg-lbl">16 kHz</text>
+          </svg>
+
+          <div class="fn-take-row" role="group" aria-label="Select acoustic field take">
+            <button type="button" class="fn-chip is-active" data-take="0" aria-pressed="true">Fjord Dawn</button>
+            <button type="button" class="fn-chip" data-take="1" aria-pressed="false">Timber Hall</button>
+            <button type="button" class="fn-chip" data-take="2" aria-pressed="false">Rain Atrium</button>
+            <button type="button" class="fn-chip" data-take="3" aria-pressed="false">Harbor Fog</button>
+          </div>
+          <figcaption id="fnScopeCap" class="fn-cap">Visual spectrum preview only; switch takes or press Next field take to inspect calibrated impulse curves.</figcaption>
+        </figure>
+      </section>
+
+      <section id="bento" class="fn-bento" aria-labelledby="fnBentoHeading">
+        <div class="fn-section-head">
+          <h2 id="fnBentoHeading">Field Bento Dossier</h2>
+          <p>Career milestones, active acoustic tape telemetry, monograph notes, Bergen survey coordinates and four-step workflow.</p>
+        </div>
+
+        <div class="fn-bento-grid">
+          <article class="fn-tile fn-tile--chronicle">
+            <span class="fn-tile-tag">Experience</span>
+            <h3>Practice Timeline</h3>
+            <ol class="fn-timeline">
+              <li>
+                <strong>Principal Acoustic Architect</strong>
+                <span>Alder Fieldnotes · 2024 – Present</span>
+              </li>
+              <li>
+                <strong>Senior Room Acoustics Lead</strong>
+                <span>Nordholm Timber Lab · 2021 – 2024</span>
+              </li>
+              <li>
+                <strong>Spatial Audio Consultant</strong>
+                <span>Bergen Civic Halls · 2019 – 2021</span>
+              </li>
+              <li>
+                <strong>Field Systems Engineer</strong>
+                <span>Kyst Acoustic Research · 2017 – 2019</span>
+              </li>
+            </ol>
+          </article>
+
+          <article class="fn-tile fn-tile--tape">
+            <span class="fn-tile-tag">Active Field Tape</span>
+            <div class="fn-tape-layout">
+              <svg class="fn-reel-svg" width="112" height="112" viewBox="0 0 112 112" role="img" focusable="false" aria-label="Stylised acoustic calibration reel">
+                <rect x="2" y="2" width="108" height="108" rx="14" fill="#0f1722" stroke="#314761" stroke-width="1.5"/>
+                <circle cx="56" cy="56" r="40" fill="none" stroke="#f0b443" stroke-width="3"/>
+                <circle cx="56" cy="56" r="27" fill="none" stroke="#5eead4" stroke-width="1.5" stroke-dasharray="6 4"/>
+                <g id="fnReelHub">
+                  <circle cx="56" cy="56" r="10" fill="#f0b443"/>
+                  <line x1="56" y1="24" x2="56" y2="42" stroke="#ffd073" stroke-width="2.5" stroke-linecap="round"/>
+                  <line x1="28" y1="72" x2="43" y2="63" stroke="#ffd073" stroke-width="2.5" stroke-linecap="round"/>
+                  <line x1="84" y1="72" x2="69" y2="63" stroke="#ffd073" stroke-width="2.5" stroke-linecap="round"/>
+                </g>
+              </svg>
+              <div class="fn-tape-info">
+                <h3 id="fnTapeName">Fjord Dawn Impulse</h3>
+                <p id="fnTapeNote">Open water reflection profile captured at dawn across calm basalt shelves.</p>
+                <div class="fn-meter-row">
+                  <label for="fnDecayMeter">Decay index</label>
+                  <meter id="fnDecayMeter" min="0" max="3" value="1.42">1.42 s</meter>
+                  <span id="fnTapeDur" class="fn-mono">04:18</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="fn-tile fn-tile--book">
+            <span class="fn-tile-tag">Reading Desk</span>
+            <div class="fn-book-layout">
+              <svg class="fn-book-svg" width="84" height="114" viewBox="0 0 84 114" role="img" focusable="false" aria-label="Monograph cover illustration for Quiet Geometry">
+                <rect x="4" y="4" width="76" height="106" rx="6" fill="#2b455e" stroke="#f0b443" stroke-width="2"/>
+                <rect x="14" y="4" width="4" height="106" fill="#162231"/>
+                <circle cx="48" cy="54" r="18" fill="none" stroke="#ffd073" stroke-width="1.8"/>
+                <circle cx="48" cy="54" r="9" fill="#5eead4" opacity="0.28"/>
+                <line x1="26" y1="88" x2="68" y2="88" stroke="#f3f6fa" stroke-width="2"/>
+                <line x1="26" y1="96" x2="54" y2="96" stroke="#b6c5d6" stroke-width="1.5"/>
+              </svg>
+              <div>
+                <h3>Quiet Geometry</h3>
+                <p class="fn-author">H. Lindholm (Demo Monograph)</p>
+                <p>Reference notes on slatted spruce diffusers, standing-wave damping and natural daylight baffles.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="fn-tile fn-tile--map">
+            <span class="fn-tile-tag">Survey Coordinates</span>
+            <h3>Bergen Fjord Stations</h3>
+            <figure class="fn-map-fig">
+              <svg class="fn-map-svg" viewBox="0 0 360 154" role="img" focusable="false" aria-label="Topographic fjord map showing four acoustic recording stations">
+                <rect x="1" y="1" width="358" height="152" rx="10" fill="#0d1622" stroke="#314761" stroke-width="1.5"/>
+                <path d="M0 120 C70 94, 130 134, 210 100 C275 72, 315 95, 360 66" fill="none" stroke="#243a52" stroke-width="1.5"/>
+                <path d="M0 84 C88 60, 145 102, 232 68 C288 46, 326 60, 360 36" fill="none" stroke="#2a435e" stroke-width="1.5"/>
+                <path d="M0 48 C96 28, 152 62, 240 34 C295 16, 330 28, 360 14" fill="none" stroke="#1f3247" stroke-width="1.5"/>
+                <g fill="#7390ad">
+                  <circle cx="72" cy="54" r="4"/>
+                  <circle cx="158" cy="96" r="4"/>
+                  <circle cx="238" cy="58" r="4"/>
+                  <circle cx="302" cy="108" r="4"/>
+                </g>
+                <g id="fnMapPin" transform="translate(72, 54)">
+                  <circle cx="0" cy="0" r="13" fill="#f0b443" opacity="0.24"/>
+                  <circle cx="0" cy="0" r="6" fill="#f0b443" stroke="#0d1622" stroke-width="2"/>
+                </g>
+                <text x="16" y="138" fill="#ffd073" font-size="12" font-family="ui-monospace, monospace" id="fnMapCoord">N60.391 · E05.322 · Fjord</text>
+              </svg>
+            </figure>
+          </article>
+
+          <article class="fn-tile fn-tile--method">
+            <span class="fn-tile-tag">How I Work</span>
+            <h3 id="fnStepTitle">01 · Site Listening &amp; Baseline</h3>
+            <p id="fnStepBody">Before sketching a single baffle, we record ambient floor noise, HVAC hum and structural flutter across twenty-four room coordinates.</p>
+            <div class="fn-progress-track" aria-hidden="true">
+              <div class="fn-progress-fill" id="fnStepBar"></div>
+            </div>
+            <div class="fn-step-tabs" role="tablist" aria-label="Four-stage studio method">
+              <button type="button" role="tab" aria-selected="true" class="fn-tab is-active" data-step="0">Step 01</button>
+              <button type="button" role="tab" aria-selected="false" class="fn-tab" data-step="1">Step 02</button>
+              <button type="button" role="tab" aria-selected="false" class="fn-tab" data-step="2">Step 03</button>
+              <button type="button" role="tab" aria-selected="false" class="fn-tab" data-step="3">Step 04</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="rig" class="fn-specs" aria-labelledby="fnRigHeading">
+        <div class="fn-section-head">
+          <h2 id="fnRigHeading">Acoustic Rig &amp; Deliverables</h2>
+          <p>Sample technical profile included for buyer customisation — replace with your verified studio specifications.</p>
+        </div>
+
+        <dl class="fn-rig">
+          <div>
+            <dt>Measurement Array</dt>
+            <dd>Matched omnidirectional condenser pair, dodecahedron sweep source and 96 kHz field recorder.</dd>
+          </div>
+          <div>
+            <dt>Target RT60 Envelope</dt>
+            <dd>0.45 s – 1.45 s tailored to speech clarity, intimate chamber ensembles or timber exhibition rooms.</dd>
+          </div>
+          <div>
+            <dt>Client Handover Pack</dt>
+            <dd>3D acoustic ray-trace report, joinery slat schedules, absorption BOM and post-build verification log.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="contact" class="fn-commission" aria-labelledby="fnContactHeading">
+        <div class="fn-commission-card">
+          <div>
+            <span class="fn-kicker">Local Brief Builder (No Server)</span>
+            <h2 id="fnContactHeading">Prepare an Acoustic Project Note</h2>
+            <p>Select a room typology below to update the local brief preview, download a plain-text summary or open your email client directly.</p>
+          </div>
+
+          <fieldset class="fn-scope-picker">
+            <legend>Project typology</legend>
+            <div class="fn-chip-grid">
+              <button type="button" class="fn-chip is-active" data-room="Concert Room" aria-pressed="true">Concert Room</button>
+              <button type="button" class="fn-chip" data-room="Listening Bar" aria-pressed="false">Listening Bar</button>
+              <button type="button" class="fn-chip" data-room="Gallery Atrium" aria-pressed="false">Gallery Atrium</button>
+              <button type="button" class="fn-chip" data-room="Field Archive" aria-pressed="false">Field Archive</button>
+            </div>
+          </fieldset>
+
+          <p class="fn-brief-line" id="fnBriefSummary">Selected brief: Concert Room · Reference take: Fjord Dawn Impulse · Method focus: 01 Site Listening &amp; Baseline.</p>
+
+          <div class="fn-commission-actions">
+            <a class="fn-btn fn-btn--primary" href="mailto:soren@alderfieldnotes.example?subject=Acoustic%20Commission%20Brief">Email soren@alderfieldnotes.example</a>
+            <button type="button" class="fn-btn fn-btn--outline" id="fnDownloadBriefBtn">Download Brief (.txt)</button>
+          </div>
+          <p class="fn-live-note" id="fnStatusMsg" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="fn-colophon">
+      <p><strong>Alder Fieldnotes</strong> — Fictional demo profile by Soren Vane (<a href="mailto:soren@alderfieldnotes.example">soren@alderfieldnotes.example</a>). Replace all sample details before publishing.</p>
+      <a href="#intro">Back to top</a>
+    </footer>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

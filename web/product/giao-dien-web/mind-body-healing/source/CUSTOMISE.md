@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary below-hero `body` uses `#10231b`, `.modal-sanctuary-box` uses `#15231c`, `.cta-journey-btn` uses `#ffffff` text with `rgba(16, 35, 27, 0.04)` fill, and `.nav-pill-item.is-active` uses `rgba(16, 35, 27, 0.2)` with `#ffffff` text (preserving exact `0.04` and `0.2` glass alphas). Keep the hero pink/video matte, secondary/muted text alphas (`0.9` / `0.8`), border gradients, and liquid-glass mask operators unchanged.

@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary primary actions use `.btn-white-pill` and `.send-btn-28` (`#F1D1B9` with `#301C1B` text), plus `--accent: #9B4235` and `--accent-text: #fae8e5`. Keep shared white video foregrounds, dark body gradient, video shading, and liquid-glass masks unchanged.

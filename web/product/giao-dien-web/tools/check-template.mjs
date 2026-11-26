@@ -23,6 +23,7 @@ const slug = args.find((a, i) => !a.startsWith('--') && !['--version', '--out'].
 const version = valueOf('--version');
 const outDir = valueOf('--out'); // tuỳ chọn: thư mục con, tránh ghi đè bằng chứng cũ của cùng phiên bản
 const allowException = args.includes('--ngoai-le');
+const motionDefaultOn = args.includes('--motion-default-on'); // Owner policy 2026-10-05, opt-in for revised templates.
 if (!slug || !version) {
   console.error('Dùng: node web/product/giao-dien-web/tools/check-template.mjs <slug> --version <x.y.z> [--ngoai-le] [--out <thư-mục-con>]');
   process.exit(1);
@@ -119,7 +120,7 @@ assert(!/<form\b/i.test(html) || /Demo only/i.test(html), 'Q03: có <form> nhưn
 
 // ---- 3. Trình duyệt ------------------------------------------------------
 mkdirSync(resolve(evidence, 'screenshots'), { recursive: true });
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.wav': 'audio/wav' };
 const server = createServer((req, res) => {
   const file = resolve(extractRoot, '.' + decodeURIComponent(new URL(req.url, 'http://x').pathname));
   if (!file.startsWith(extractRoot)) { res.writeHead(403).end(); return; }
@@ -333,7 +334,13 @@ try {
       c.menu.linkCloses = await toggle.getAttribute('aria-expanded') === 'false' && !await nav.isVisible();
       await page.evaluate(() => scrollTo(0, 0)); await toggle.click();
       await page.setViewportSize({ width: bp + 10, height: 900 }); await page.waitForTimeout(200);
-      c.menu.resetOnDesktop = await toggle.getAttribute('aria-expanded') === 'false' && await nav.isVisible();
+      const desktopId = await toggle.getAttribute('data-desktop-controls');
+      const desktopNav = desktopId ? page.locator('#' + desktopId) : nav;
+      const drawerPattern = await toggle.getAttribute('data-menu-pattern') === 'drawer';
+      c.menu.pattern = drawerPattern ? 'persistent-drawer' : 'responsive-navigation';
+      c.menu.resetOnDesktop = await toggle.getAttribute('aria-expanded') === 'false' && (drawerPattern
+        ? await toggle.isVisible() && !await nav.isVisible() && await nav.evaluate(el=>el.inert)
+        : await desktopNav.count() === 1 && await desktopNav.isVisible() && await desktopNav.locator('a[href]').count() > 0);
       await page.setViewportSize({ width: bp, height: 900 }); await page.waitForTimeout(200);
       c.menu.closedBackOnMobile = !await nav.isVisible() && await toggle.getAttribute('aria-expanded') === 'false';
       const menuFail = Object.entries(c.menu).filter(([k, v]) => typeof v === 'boolean' && !v).map(([k]) => k);
@@ -380,11 +387,19 @@ try {
     const reduced = await browser.newContext({ reducedMotion: 'reduce', viewport: { width: 1440, height: 900 } });
     const rp = await reduced.newPage(); await rp.goto(URL_HTTP); await settle(rp);
     c.fallbacks.reducedMotion = { allVisible: await allVisible(rp), runningAnimations: await rp.evaluate(() => document.getAnimations().filter(a => a.playState === 'running' && (a.effect?.getTiming().duration || 0) > 1).length) };
+    if (motionDefaultOn) {
+      c.fallbacks.reducedMotion.policy = 'owner-default-on-2026-10-05';
+      c.fallbacks.reducedMotion.defaultOn = await rp.locator('#motionToggleBtn').getAttribute('aria-pressed') === 'false';
+      await rp.locator('#motionToggleBtn').click(); await rp.waitForTimeout(800);
+      c.fallbacks.reducedMotion.manualPause = await rp.evaluate(() => document.getAnimations().filter(a => a.playState === 'running' && (a.effect?.getTiming().duration || 0) > 1).length === 0);
+      assert(c.fallbacks.reducedMotion.allVisible && c.fallbacks.reducedMotion.defaultOn && c.fallbacks.reducedMotion.manualPause, `Q07/${name}: owner default-on and explicit pause ${JSON.stringify(c.fallbacks.reducedMotion)}`);
+    } else {
     assert(c.fallbacks.reducedMotion.allVisible && !c.fallbacks.reducedMotion.runningAnimations, `Q07/${name}: giảm chuyển động ${JSON.stringify(c.fallbacks.reducedMotion)}`);
+    }
     await reduced.close();
     await page.waitForTimeout(5200);
     c.fallbacks.motionAfter5s = await page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').map(a => a.animationName || a.transitionProperty || 'animation'));
-    assert(!c.fallbacks.motionAfter5s.length, `Q07/${name}: chuyển động còn chạy sau 5 giây ${c.fallbacks.motionAfter5s}`);
+    if (!motionDefaultOn) assert(!c.fallbacks.motionAfter5s.length, `Q07/${name}: chuyển động còn chạy sau 5 giây ${c.fallbacks.motionAfter5s}`);
     await page.goto(pathToFileURL(resolve(site, 'index.html')).href); await settle(page); await revealAll(page);
     c.fallbacks.file = { ...(await dims(page)), allVisible: await allVisible(page), styled: await page.evaluate(() => getComputedStyle(document.body).fontSize === '16px' || getComputedStyle(document.body).backgroundColor !== 'rgba(0, 0, 0, 0)') };
     assert(c.fallbacks.file.allVisible && c.fallbacks.file.styled, `Q07/${name}: file:// ${JSON.stringify(c.fallbacks.file)}`);

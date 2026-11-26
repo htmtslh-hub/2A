@@ -1,0 +1,795 @@
+{
+  "slug": "almanac-twelve",
+  "version": "1.0.0",
+  "date": "2026-11-26T03:30:40.463Z",
+  "os": "win32",
+  "zipBytes": 18444,
+  "sha256": "ab49a4dfb5a2d4e881f926d54c0960a2ecd03c0a52577c0d9f6d451035512556",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#main"
+          },
+          {
+            "label": "Almanac Twelve",
+            "href": "#recap",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#recap"
+          },
+          {
+            "label": "Timeline",
+            "href": "#recap",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#recap"
+          },
+          {
+            "label": "Six Chapters",
+            "href": "#months",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#months"
+          },
+          {
+            "label": "Year Tally",
+            "href": "#tally",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#tally"
+          },
+          {
+            "label": "Reading List",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#edition"
+          },
+          {
+            "label": "Export reading list",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#edition"
+          },
+          {
+            "label": "Email editor@almanactwelve.example",
+            "href": "mailto:editor@almanactwelve.example?subject=Almanac%20Twelve%20Print%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:editor@almanactwelve.example?subject=Almanac%20Twelve%20Print%20Enquiry"
+          },
+          {
+            "label": "editor@almanactwelve.example",
+            "href": "mailto:editor@almanactwelve.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:editor@almanactwelve.example"
+          },
+          {
+            "label": "Back to masthead",
+            "href": "#recap",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#recap"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "at-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              122,
+              28,
+              56
+            ],
+            "ratio": 10.24,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Almanac Twelve",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 15.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Timeline",
+            "colour": "rgb(82, 74, 70)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 7.75,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-btn",
+            "text": "Pause motion",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 17.55,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-issue",
+            "text": "ALMANAC VOL. 26 · CULTURAL YEAR RECAP (D",
+            "colour": "rgb(110, 23, 49)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 10.28,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Six Seasons of Objects, Sound & Print.",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 15.96,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-mono",
+            "text": "Gallery North · Sound & Kiln",
+            "colour": "rgb(29, 58, 76)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 11.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-range-lbl",
+            "text": "Timeline scrubber",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              234,
+              227,
+              213
+            ],
+            "ratio": 13.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-mono",
+            "text": "Chapter 1 / 6",
+            "colour": "rgb(29, 58, 76)",
+            "background": [
+              234,
+              227,
+              213
+            ],
+            "ratio": 9.34,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-cap",
+            "text": "Illustrative halftone exhibition strip; ",
+            "colour": "rgb(82, 74, 70)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 8.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-month-tag",
+            "text": "JANUARY · 01",
+            "colour": "rgb(110, 23, 49)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 11.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Ceramic Echo",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 17.55,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-mono",
+            "text": "06",
+            "colour": "rgb(110, 23, 49)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 11.3,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Next chapter",
+          "colour": "rgb(110, 23, 49)",
+          "width": "2px",
+          "ratio": 10.28
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#main"
+          },
+          {
+            "label": "Almanac Twelve",
+            "href": "#recap",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#recap"
+          },
+          {
+            "label": "Timeline",
+            "href": "#recap",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#recap"
+          },
+          {
+            "label": "Six Chapters",
+            "href": "#months",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#months"
+          },
+          {
+            "label": "Year Tally",
+            "href": "#tally",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#tally"
+          },
+          {
+            "label": "Reading List",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#edition"
+          },
+          {
+            "label": "Export reading list",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#edition"
+          },
+          {
+            "label": "Email editor@almanactwelve.example",
+            "href": "mailto:editor@almanactwelve.example?subject=Almanac%20Twelve%20Print%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:editor@almanactwelve.example?subject=Almanac%20Twelve%20Print%20Enquiry"
+          },
+          {
+            "label": "editor@almanactwelve.example",
+            "href": "mailto:editor@almanactwelve.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:editor@almanactwelve.example"
+          },
+          {
+            "label": "Back to masthead",
+            "href": "#recap",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/almanac-twelve/index.html#recap"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "at-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              122,
+              28,
+              56
+            ],
+            "ratio": 10.24,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Almanac Twelve",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 15.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Timeline",
+            "colour": "rgb(82, 74, 70)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 7.75,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-btn",
+            "text": "Pause motion",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 17.55,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-issue",
+            "text": "ALMANAC VOL. 26 · CULTURAL YEAR RECAP (D",
+            "colour": "rgb(110, 23, 49)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 10.28,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Six Seasons of Objects, Sound & Print.",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              246,
+              242,
+              234
+            ],
+            "ratio": 15.96,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-mono",
+            "text": "Gallery North · Sound & Kiln",
+            "colour": "rgb(29, 58, 76)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 11.73,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-range-lbl",
+            "text": "Timeline scrubber",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              234,
+              227,
+              213
+            ],
+            "ratio": 13.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-mono",
+            "text": "Chapter 1 / 6",
+            "colour": "rgb(29, 58, 76)",
+            "background": [
+              234,
+              227,
+              213
+            ],
+            "ratio": 9.34,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-cap",
+            "text": "Illustrative halftone exhibition strip; ",
+            "colour": "rgb(82, 74, 70)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 8.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-month-tag",
+            "text": "JANUARY · 01",
+            "colour": "rgb(110, 23, 49)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 11.3,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Ceramic Echo",
+            "colour": "rgb(26, 23, 22)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 17.55,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "at-mono",
+            "text": "06",
+            "colour": "rgb(110, 23, 49)",
+            "background": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 11.3,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Next chapter",
+          "colour": "rgb(110, 23, 49)",
+          "width": "2px",
+          "ratio": 10.28
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "almanac-twelve/assets/css/style.css",
+    "almanac-twelve/assets/js/main.js",
+    "almanac-twelve/CUSTOMISE.md",
+    "almanac-twelve/index.html",
+    "almanac-twelve/LICENCE.txt",
+    "almanac-twelve/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

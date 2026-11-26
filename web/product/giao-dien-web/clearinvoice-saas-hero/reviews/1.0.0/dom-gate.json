@@ -1,0 +1,102 @@
+{
+  "slug": "clearinvoice-saas-hero",
+  "status": "PASS",
+  "algorithm": "dom-ancestry-multiset-dice-v1",
+  "threshold": 0.45,
+  "limit": 15,
+  "compared": 15,
+  "comparisons": [
+    {
+      "slug": "urban-jungle",
+      "similarity": 0.28866914844113545,
+      "structural": 0.28013029315960913,
+      "classSimilarity": 0.3142857142857143
+    },
+    {
+      "slug": "audio-showcase",
+      "similarity": 0.22638888888888892,
+      "structural": 0.2,
+      "classSimilarity": 0.3055555555555556
+    },
+    {
+      "slug": "acreage-farming",
+      "similarity": 0.22513278609367454,
+      "structural": 0.17737003058103976,
+      "classSimilarity": 0.3684210526315789
+    },
+    {
+      "slug": "pixel-grid-hover",
+      "similarity": 0.22307692307692306,
+      "structural": 0.18315018315018314,
+      "classSimilarity": 0.34285714285714286
+    },
+    {
+      "slug": "vision-reveal",
+      "similarity": 0.22139017608897127,
+      "structural": 0.19076923076923077,
+      "classSimilarity": 0.3132530120481928
+    },
+    {
+      "slug": "art-landing",
+      "similarity": 0.2109512512435907,
+      "structural": 0.18994413407821228,
+      "classSimilarity": 0.273972602739726
+    },
+    {
+      "slug": "codercrest",
+      "similarity": 0.2097470238095238,
+      "structural": 0.16507936507936508,
+      "classSimilarity": 0.34375
+    },
+    {
+      "slug": "dreamcore-landing",
+      "similarity": 0.15305715551617188,
+      "structural": 0.17704918032786884,
+      "classSimilarity": 0.08108108108108109
+    },
+    {
+      "slug": "storybook",
+      "similarity": 0.09860443521957614,
+      "structural": 0.12060301507537688,
+      "classSimilarity": 0.03260869565217391
+    },
+    {
+      "slug": "clothing-rail",
+      "similarity": 0.08808569016462643,
+      "structural": 0.11165048543689321,
+      "classSimilarity": 0.017391304347826087
+    },
+    {
+      "slug": "blog-showcase",
+      "similarity": 0.08352490421455938,
+      "structural": 0.1037037037037037,
+      "classSimilarity": 0.022988505747126436
+    },
+    {
+      "slug": "equilibrium",
+      "similarity": 0.0826225165562914,
+      "structural": 0.10133333333333333,
+      "classSimilarity": 0.026490066225165563
+    },
+    {
+      "slug": "curved-reel",
+      "similarity": 0.0777179925575782,
+      "structural": 0.09815950920245399,
+      "classSimilarity": 0.01639344262295082
+    },
+    {
+      "slug": "balloon-drop",
+      "similarity": 0.07388603256212511,
+      "structural": 0.08740359897172237,
+      "classSimilarity": 0.03333333333333333
+    },
+    {
+      "slug": "fashion-lookbook",
+      "similarity": 0.05496391480373174,
+      "structural": 0.06882591093117409,
+      "classSimilarity": 0.013377926421404682
+    }
+  ],
+  "conflicts": [],
+  "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+}

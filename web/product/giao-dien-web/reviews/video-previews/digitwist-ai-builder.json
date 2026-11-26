@@ -2,15 +2,15 @@
   "id": "t165",
   "slug": "digitwist-ai-builder",
   "browser": "153.0.8010.12",
-  "date": "2026-10-29T00:29:17.621Z",
+  "date": "2026-11-25T14:19:42.742Z",
   "demo": "/demos/digitwist-ai-builder/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "6b1f71d720e6",
-  "sha256": "6b1f71d720e65f4142aeeb0401c85d34ba8fee051129b2c811b87edd63b37528",
-  "demoHtmlSha256": "743dae4ea74560ee0e745bebe96e212189c8ba280d93bb723bc6e5251b64ad2e",
-  "demoSha256": "34d5c6155a019d0102c15d68ba3e441a6595a77c18fc64039751d6123a6231ef",
-  "bytes": 374486,
+  "revision": "6952a6e5f73e",
+  "sha256": "6952a6e5f73ebfe6d1ebdf8566e79fa2464c0ad935c970411cdcc01eefbf66ac",
+  "demoHtmlSha256": "3095d0f448ec1873262b20652aa6e8f852d8ea62fe75a44e3f7783b6bb20466e",
+  "demoSha256": "eddd835cf209e80c58411de61885814a8fe2212831d6cc3579150fa0bda52e75",
+  "bytes": 355273,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.472,
+      "seconds": 2.628,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.906,
+      "seconds": 5.234,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

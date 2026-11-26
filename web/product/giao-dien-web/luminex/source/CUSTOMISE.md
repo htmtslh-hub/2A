@@ -109,3 +109,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+The ordinary `.lum12-btn-primary` action uses rose `#e7b3ce` with dark ink `#281724`. Keep the loaded-video backing and its original 78% matte separate from this button rule.

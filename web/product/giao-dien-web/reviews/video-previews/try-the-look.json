@@ -2,15 +2,15 @@
   "id": "t280",
   "slug": "try-the-look",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T01:11:07.599Z",
+  "date": "2026-11-25T13:04:58.321Z",
   "demo": "/demos/try-the-look/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "b2897eedd62b",
-  "sha256": "b2897eedd62b14ef3d94c0fa631abd846fdba5c254d62f6f8db248447b427c06",
-  "demoHtmlSha256": "b4d900328f787b3ee85219b1c907f843820d2a49fa82eb2d2ce2ce808a17f170",
-  "demoSha256": "d322daae71eaf0069d6114ed1d4e511c6c646ff425bae79b76ae463b68f28a9d",
-  "bytes": 208332,
+  "revision": "5531d79dbf28",
+  "sha256": "5531d79dbf281972a9c088c83cb10d870940eec317e94da6a42a541cde230197",
+  "demoHtmlSha256": "f59e06da9a93686df36061cdf8432f1093e0873ee715a49e1c34760431afc2b3",
+  "demoSha256": "3fd55a9acdb9403f7d9c1b66001ae8678b42550472982c947b979e0d277884b7",
+  "bytes": 314947,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.679,
+      "seconds": 3.07,
       "action": "click",
       "selector": "[data-rw-next]"
     },
     {
-      "seconds": 5.219,
+      "seconds": 5.467,
       "action": "click",
       "selector": "[data-rw-add] + [data-rw-confirm]"
     },
@@ -33,7 +33,7 @@
       "target": 0
     },
     {
-      "seconds": 10.064,
+      "seconds": 10.732,
       "action": "click",
       "selector": ".rw__hero.is-on [data-rw-zoom]"
     }

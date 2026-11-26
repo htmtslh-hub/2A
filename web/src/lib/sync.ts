@@ -124,6 +124,7 @@ export function syncDom(st: State) {
     island.style.boxShadow = open
       ? 'inset 0 1px 0 rgba(255,255,255,.2), 0 26px 60px rgba(0,0,0,.6)'
       : 'inset 0 1px 0 rgba(255,255,255,.16), 0 18px 44px rgba(0,0,0,.5)';
+    window.dispatchEvent(new CustomEvent('forge:island-change', { detail: { open } }));
   }
 
   /* --- pill tab đang chọn --- */
@@ -333,32 +334,110 @@ export function syncPreviews() {
 export function startBot(el: HTMLElement) {
   let flip = 1;
   let botX = 0;
-  const hop = () => { if (el.dataset.botPaused === '1') return;
-    const island = document.querySelector('[data-island]');
-    const w = island ? island.getBoundingClientRect().width : 320;
-    const rx = Math.min(w / 2 + 60, window.innerWidth / 2 - 40);
-    const x = (Math.random() * 2 - 1) * rx;
-    const edge = Math.abs(x) > rx * 0.55;
+  let zone: 'right' | 'bottom-right' | 'bottom-left' | 'left' = 'right';
+  let islandOpen = false;
+  let settleTimer: number | null = null;
+  let initialized = false;
 
-    // Màn hình hẹp không có chỗ trống hai bên thanh nav, nên nếu để robot bay
-    // xuống dải +68…+88 nó sẽ đè lên chữ của phần hero. Trên mobile giữ nó bám
-    // sát thanh nav; desktop vẫn bay rộng như thiết kế gốc.
-    const narrow = (document.documentElement.clientWidth || window.innerWidth) < 720;
-    const y = narrow
-      ? -26 + Math.random() * 30
-      : edge
-        ? -22 + Math.random() * 104
-        : Math.random() < 0.5
-          ? -22 + Math.random() * 12
-          : 68 + Math.random() * 20;
+  const hop = (immediate = false) => {
+    if (!immediate && el.dataset.botPaused === '1') return;
+    const vw = document.documentElement.clientWidth || window.innerWidth;
+    const island = document.querySelector('[data-island]') as HTMLElement | null;
+    const rect = island ? island.getBoundingClientRect() : null;
+    const measuredW = rect && rect.width > 40 ? rect.width : 170;
+    const estimatedW = islandOpen ? Math.min(vw - 24, 920) : Math.min(measuredW, 240);
+    const w = immediate ? Math.max(measuredW, estimatedW) : measuredW;
+    const h = rect && rect.height > 20 ? rect.height : 56;
+    const botW = el.getBoundingClientRect().width || (vw <= 767 ? 42 : 52);
+    const half = botW / 2;
+
+    // Vùng an toàn nằm hoàn toàn ngoài hộp chữ của Dynamic Island và trong khung nhìn.
+    const safeX = w / 2 + half + 12;
+    const maxX = Math.max(half + 8, vw / 2 - half - 10);
+    const safeBelowY = h / 2 + half + 12;
+    const compact = vw < 980;
+
+    let x: number;
+    let y: number;
+
+    if (safeX > maxX) {
+      // Đảo đang mở rộng gần hết chiều ngang (mobile/tablet): đậu gọn phía dưới góc phải đảo
+      // để tuyệt đối không che chữ trên thanh điều hướng hay nút Đăng nhập.
+      zone = 'bottom-right';
+      const rightEdge = Math.min(w / 2 - half - 4, maxX);
+      const jitterX = immediate ? 0 : (Math.random() * 2 - 1) * 14;
+      x = Math.max(-maxX, Math.min(maxX, rightEdge + jitterX));
+      y = safeBelowY + (immediate ? 2 : Math.random() * 8);
+    } else if (compact) {
+      // Tablet & mobile khi đảo thu gọn: giữ robot bay nhẹ bên cạnh phải đảo,
+      // không băng ngang qua chữ trên thanh nav.
+      zone = 'right';
+      const extra = Math.min(18, Math.max(0, maxX - safeX));
+      x = safeX + (immediate ? Math.min(6, extra) : Math.random() * extra);
+      y = immediate ? 0 : -6 + Math.random() * 14;
+    } else {
+      // Desktop rộng: bay theo chu vi 4 góc (right <-> bottom-right <-> bottom-left <-> left)
+      // để cả điểm dừng lẫn đoạn bay giữa chừng đều nằm ngoài hộp chữ Dynamic Island.
+      const extra = Math.min(54, Math.max(0, maxX - safeX));
+      if (immediate) {
+        zone = 'right';
+      } else if (zone === 'right') {
+        zone = Math.random() < 0.55 ? 'right' : 'bottom-right';
+      } else if (zone === 'bottom-right') {
+        const pick = Math.random();
+        zone = pick < 0.45 ? 'right' : pick < 0.85 ? 'bottom-left' : 'bottom-right';
+      } else if (zone === 'bottom-left') {
+        const pick = Math.random();
+        zone = pick < 0.45 ? 'left' : pick < 0.85 ? 'bottom-right' : 'bottom-left';
+      } else {
+        zone = Math.random() < 0.55 ? 'left' : 'bottom-left';
+      }
+
+      if (zone === 'right') {
+        x = safeX + (immediate ? Math.min(10, extra) : Math.random() * extra);
+        y = immediate ? 0 : -6 + Math.random() * 32;
+      } else if (zone === 'bottom-right') {
+        x = safeX + Math.random() * Math.min(28, extra);
+        y = safeBelowY + 4 + Math.random() * 14;
+      } else if (zone === 'bottom-left') {
+        x = -(safeX + Math.random() * Math.min(28, extra));
+        y = safeBelowY + 4 + Math.random() * 14;
+      } else {
+        x = -(safeX + Math.random() * extra);
+        y = -6 + Math.random() * 32;
+      }
+    }
+
     const next = x < botX ? -1 : 1;
     if (next !== flip) flip = next;
     botX = x;
-    el.style.transitionDuration = (1.9 + Math.random() * 1.6).toFixed(2) + 's';
+    el.style.transitionDuration = !initialized ? '0s' : immediate ? '0.45s' : (1.9 + Math.random() * 1.4).toFixed(2) + 's';
+    initialized = true;
     el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
     const fl = el.querySelector('[data-bot-flip]') as HTMLElement | null;
     if (fl) fl.style.transform = 'scaleX(' + flip + ')';
   };
-  hop();
-  return window.setInterval(hop, 2600);
+
+  const onIslandChange = (e: Event) => {
+    const detail = (e as CustomEvent<{ open?: boolean }>).detail;
+    const nextOpen = Boolean(detail?.open);
+    if (nextOpen === islandOpen) return;
+    islandOpen = nextOpen;
+    hop(true);
+    if (settleTimer !== null) window.clearTimeout(settleTimer);
+    settleTimer = window.setTimeout(() => hop(true), 420);
+  };
+  const onResize = () => hop(true);
+
+  hop(true);
+  const timer = window.setInterval(() => hop(false), 2600);
+  window.addEventListener('forge:island-change', onIslandChange);
+  window.addEventListener('resize', onResize);
+
+  return () => {
+    window.clearInterval(timer);
+    if (settleTimer !== null) window.clearTimeout(settleTimer);
+    window.removeEventListener('forge:island-change', onIslandChange);
+    window.removeEventListener('resize', onResize);
+  };
 }

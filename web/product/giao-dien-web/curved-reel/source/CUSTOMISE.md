@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current theme colors
+
+Dark UI canvas uses `#202039`, light UI canvas `#f1f2fa`. Light-theme secondary text uses `#605d7b`, separately from dark-theme `#d8d7e3`; keep the `body.light` selector when editing. Media, curved masks, blending, theme behavior and original alpha values remain separate.

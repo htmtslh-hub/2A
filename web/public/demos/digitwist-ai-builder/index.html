@@ -10,16 +10,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #03050a;
-      --surface: #0b101e;
-      --surface-elevated: #131b31;
-      --glass: rgba(11, 16, 30, 0.78);
-      --fg: #f8fafc;
-      --muted: #94a3b8;
-      --border: rgba(180, 192, 255, 0.16);
-      --accent: #3054ff;
-      --accent-text: #b4c0ff;
-      --accent-strong: #2040e0;
+      --bg: #252a15;
+      --surface: #1d2215;
+      --surface-elevated: #1d2215;
+      --glass: rgba(20, 16, 7, 0.78);
+      --fg: #ffffff;
+      --muted: #fbfbfb;
+      --border: rgba(219, 195, 84, 0.16);
+      --accent: #4f7419;
+      --accent-text: #97d53a;
+      --accent-strong: #645615;
       --on-accent: #ffffff;
       --font-display: 'Instrument Serif', Georgia, serif;
       --font-sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
@@ -226,6 +226,14 @@
       .dig48-nav-links { display: none; }
       .dig48-bento-grid, .dig48-stories-grid, .dig48-pricing-grid { grid-template-columns: 1fr; }
       .dig48-hero { padding-top: 116px; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 640px) {
+      .dig48-nav-container { padding: 10px 12px !important; gap: 8px !important; flex-wrap: wrap !important; }
+      .dig48-brand { font-size: 15px !important; gap: 6px !important; }
+      .dig48-nav-actions { gap: 5px !important; flex-wrap: wrap !important; justify-content: flex-end; }
+      .dig48-nav-actions button, .dig48-pill-ghost, .dig48-btn-get-started { padding: 6px 9px !important; font-size: 11px !important; white-space: nowrap; }
     }
   </style>
 </head>
@@ -581,11 +589,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

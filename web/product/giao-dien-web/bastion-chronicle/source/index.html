@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bastion Chronicle — Five-Act Illustrated Alpine Folktale Almanac</title>
+  <meta name="description" content="Glacier ivory and ironwood slate five-act illustrated story showcase featuring an engraved alpine bridge SVG with rotating crest medallion, reader progress log and local TXT export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="bc-skip" href="#main">Skip to main content</a>
+
+  <header class="bc-head">
+    <div class="bc-head-in">
+      <a class="bc-brand" href="#chronicle">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="26" height="26" rx="6" fill="#22354a"/>
+          <path d="M6 21 L12 10 L18 17 L24 9" fill="none" stroke="#f3f5f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="15" cy="21" r="2.5" fill="#70d6c7"/>
+        </svg>
+        <span>Bastion Chronicle</span>
+      </a>
+
+      <nav class="bc-nav-wrap" aria-label="Main navigation">
+        <menu class="bc-menu" id="bcNavMenu">
+          <li><a href="#chronicle">Five Acts</a></li>
+          <li><a href="#gazetteer">Gazetteer</a></li>
+          <li><a href="#maplog">Reading Log</a></li>
+          <li><a href="#edition">Lore Notes</a></li>
+        </menu>
+      </nav>
+
+      <div class="bc-tools">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="bc-btn" aria-pressed="false">Pause motion</button>
+        <button type="button" id="bcMenuBtn" class="bc-btn bc-menu-btn menu-toggle" aria-expanded="false" aria-controls="bcNavMenu" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="bc-page">
+    <section id="chronicle" class="bc-stage" aria-labelledby="bcHeroTitle">
+      <div class="bc-title-block">
+        <p class="bc-super">THE CHRONICLE OF IRONBRIDGE · FIVE-ACT ALMANAC (DEMO)</p>
+        <h1 id="bcHeroTitle">Five Chapters, One Arch — The High Pass Still Holds.</h1>
+        <p class="bc-sub">Explore an illustrated alpine legend in five acts, spin the engraved chapter medallion and track your tabletop reading progress offline.</p>
+        <div class="bc-cta-row">
+          <button type="button" class="bc-btn bc-btn--slate" id="bcNextActBtn" data-next>Turn chapter</button>
+          <a class="bc-btn" href="#edition">Export lore notes</a>
+        </div>
+      </div>
+
+      <figure class="bc-plate" aria-labelledby="bcPlateCap">
+        <div class="bc-plate-top">
+          <strong id="bcActHeading">Act I · The Iron Span</strong>
+          <span class="bc-mono" id="bcActYear">YEAR 412 · NORTH GORGE</span>
+        </div>
+
+        <svg id="bcCitadelSvg" class="bc-svg" viewBox="0 0 680 310" role="img" focusable="false" aria-label="Engraved alpine gorge and iron bridge illustration with a rotating five-act heraldic medallion">
+          <rect x="1" y="1" width="678" height="308" rx="14" fill="#e7edf3" stroke="#b9c5d2" stroke-width="1.5"/>
+          <polygon id="bcBeacon" points="340,84 184,24 496,24" fill="#135e54" opacity="0.14"/>
+
+          <polygon points="12,268 156,96 292,268" fill="#c7d3df"/>
+          <polygon points="388,268 524,84 668,268" fill="#c7d3df"/>
+          <polygon points="108,268 242,132 368,268" fill="#9fb2c5"/>
+          <polygon points="312,268 446,124 584,268" fill="#9fb2c5"/>
+
+          <path d="M96 230 H584" stroke="#22354a" stroke-width="7"/>
+          <path d="M168 230 Q340 156 512 230" fill="none" stroke="#22354a" stroke-width="6"/>
+          <rect x="150" y="186" width="28" height="82" fill="#22354a"/>
+          <rect x="502" y="186" width="28" height="82" fill="#22354a"/>
+          <polygon points="146,186 164,162 182,186" fill="#135e54"/>
+          <polygon points="498,186 516,162 534,186" fill="#135e54"/>
+
+          <g id="bcCrestWheel" transform="translate(340, 118) rotate(0)">
+            <circle cx="0" cy="0" r="54" fill="#ffffff" stroke="#22354a" stroke-width="2.5"/>
+            <circle cx="0" cy="0" r="40" fill="none" stroke="#135e54" stroke-width="1.6" stroke-dasharray="6 4"/>
+            <line x1="0" y1="-46" x2="0" y2="46" stroke="#22354a" stroke-width="2"/>
+            <line x1="-46" y1="0" x2="46" y2="0" stroke="#22354a" stroke-width="2"/>
+            <polygon points="0,-24 14,0 0,24 -14,0" fill="#135e54"/>
+            <circle cx="0" cy="0" r="6" fill="#ffffff"/>
+          </g>
+
+          <line x1="20" y1="268" x2="660" y2="268" stroke="#22354a" stroke-width="2"/>
+          <text x="24" y="294" class="bc-svg-meta" id="bcSvgStatus">ACT I · THE IRON SPAN · AZIMUTH 000°</text>
+          <text x="530" y="294" class="bc-svg-tag">FOLIO PLATE 01/05</text>
+        </svg>
+
+        <div class="bc-act-bar" role="group" aria-label="Select chronicle act">
+          <button type="button" class="bc-chip is-active" data-act="0" aria-pressed="true">Act I</button>
+          <button type="button" class="bc-chip" data-act="1" aria-pressed="false">Act II</button>
+          <button type="button" class="bc-chip" data-act="2" aria-pressed="false">Act III</button>
+          <button type="button" class="bc-chip" data-act="3" aria-pressed="false">Act IV</button>
+          <button type="button" class="bc-chip" data-act="4" aria-pressed="false">Act V</button>
+        </div>
+
+        <blockquote class="bc-excerpt">
+          <p id="bcExcerptText">“Before the first toll bell rang in the North Gorge, masons anchored six riveted arches directly into granite frost-line.”</p>
+          <footer id="bcExcerptFoot">— Folio I, Mason’s Ledger (Fictional Demo Copy)</footer>
+        </blockquote>
+        <figcaption id="bcPlateCap" class="bc-cap">Original woodcut-style vector plate; select any Roman act or press Turn chapter to rotate the crest medallion.</figcaption>
+      </figure>
+    </section>
+
+    <section id="gazetteer" class="bc-lore" aria-labelledby="bcLoreHeading">
+      <div class="bc-sec-head">
+        <h2 id="bcLoreHeading">Alpine Gazetteer &amp; Archival Notes</h2>
+        <p>Sample world-building glossary for tabletop campaigns, indie books or studio lore hubs—replace with your verified narrative copy.</p>
+      </div>
+
+      <dl class="bc-relics">
+        <div>
+          <dt>The Six-Arch Span</dt>
+          <dd>Twin basalt piers joined by cold-forged tie beams spanning eighty metres above meltwater rapids.</dd>
+        </div>
+        <div>
+          <dt>Lantern Wardens</dt>
+          <dd>Winter keepers who signal caravan clearance across fog banks using rotating shuttered green lenses.</dd>
+        </div>
+        <div>
+          <dt>Foundry Folio</dt>
+          <dd>Linen-bound annual codex recording snowfall depths, bell repairs and safe passage dispatches.</dd>
+        </div>
+      </dl>
+
+      <div class="bc-folio-grid">
+        <details class="bc-folio">
+          <summary>How is this almanac structured for custom stories?</summary>
+          <p>Every chapter title, date stamp, excerpt and medallion angle is stored in <code>CHRONICLE_ACTS</code> inside <code>assets/js/main.js</code> for quick editing.</p>
+        </details>
+        <details class="bc-folio">
+          <summary>Does the reading log save to a remote account?</summary>
+          <p>No. Progress runs locally in your browser during the open session and exports cleanly to plain text without tracking or accounts.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="maplog" class="bc-acts" aria-labelledby="bcLogHeading">
+      <div class="bc-sec-head">
+        <h2 id="bcLogHeading">Five-Act Reading Progress</h2>
+        <p>Mark completed chapters as you explore the chronicle to update the progress gauge and include them in your exported lore notes.</p>
+      </div>
+
+      <div class="bc-log-card">
+        <div class="bc-prog-row">
+          <label for="bcProgress">Chapters logged</label>
+          <progress id="bcProgress" max="5" value="1">1 of 5</progress>
+          <span class="bc-mono" id="bcProgCount">1 / 5 read</span>
+        </div>
+
+        <fieldset class="bc-checks">
+          <legend>Mark chapters completed</legend>
+          <label class="bc-check"><input type="checkbox" data-read="Act I · The Iron Span" checked><span>Act I · The Iron Span</span></label>
+          <label class="bc-check"><input type="checkbox" data-read="Act II · Fog Watch"><span>Act II · Fog Watch</span></label>
+          <label class="bc-check"><input type="checkbox" data-read="Act III · Bell Foundry"><span>Act III · Bell Foundry</span></label>
+          <label class="bc-check"><input type="checkbox" data-read="Act IV · Winter Siege"><span>Act IV · Winter Siege</span></label>
+          <label class="bc-check"><input type="checkbox" data-read="Act V · The Open Pass"><span>Act V · The Open Pass</span></label>
+        </fieldset>
+      </div>
+    </section>
+
+    <section id="edition" class="bc-edition" aria-labelledby="bcEdHeading">
+      <div class="bc-ed-box">
+        <div>
+          <span class="bc-super">Local Almanac Export (No Server)</span>
+          <h2 id="bcEdHeading">Save Your Chronicle Field Notes</h2>
+          <p id="bcExportSummary">Active chapter: Act I · The Iron Span · Chapters marked read: 1 / 5.</p>
+        </div>
+        <div class="bc-cta-row">
+          <button type="button" class="bc-btn bc-btn--slate" id="bcExportBtn">Download Lore Notes (.txt)</button>
+          <a class="bc-btn" href="mailto:lore@ironbridgechronicle.example?subject=Bastion%20Chronicle%20Edition%20Enquiry">Email lore@ironbridgechronicle.example</a>
+        </div>
+        <p class="bc-status" id="bcStatusMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bc-end">
+    <div class="bc-end-in">
+      <p><strong>Bastion Chronicle</strong> — Fictional alpine folktale demo (<a href="mailto:lore@ironbridgechronicle.example">lore@ironbridgechronicle.example</a>). Replace demo acts and lore before launch.</p>
+      <a href="#chronicle">Return to summit</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

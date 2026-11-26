@@ -1,0 +1,632 @@
+{
+  "date": "2026-11-15",
+  "scope": "Static DOM gate only; no release approval",
+  "reports": [
+    {
+      "slug": "storybook",
+      "status": "FAIL",
+      "algorithm": "dom-ancestry-multiset-dice-v1",
+      "threshold": 0.45,
+      "limit": 15,
+      "compared": 15,
+      "comparisons": [
+        {
+          "slug": "clothing-rail",
+          "similarity": 0.47994730679156905,
+          "structural": 0.6071428571428571,
+          "classSimilarity": 0.09836065573770492
+        },
+        {
+          "slug": "balloon-drop",
+          "similarity": 0.33714781372794916,
+          "structural": 0.40632054176072235,
+          "classSimilarity": 0.12962962962962962
+        },
+        {
+          "slug": "blog-showcase",
+          "similarity": 0.296588660414695,
+          "structural": 0.3785310734463277,
+          "classSimilarity": 0.050761421319796954
+        },
+        {
+          "slug": "fashion-lookbook",
+          "similarity": 0.2944078947368421,
+          "structural": 0.35964912280701755,
+          "classSimilarity": 0.09868421052631579
+        },
+        {
+          "slug": "halo-prism",
+          "similarity": 0.27577519379844967,
+          "structural": 0.35658914728682173,
+          "classSimilarity": 0.03333333333333333
+        },
+        {
+          "slug": "equilibrium",
+          "similarity": 0.2621697610160454,
+          "structural": 0.32779097387173395,
+          "classSimilarity": 0.0653061224489796
+        },
+        {
+          "slug": "pixel-garden",
+          "similarity": 0.25579527595451607,
+          "structural": 0.3324396782841823,
+          "classSimilarity": 0.02586206896551724
+        },
+        {
+          "slug": "bookshop",
+          "similarity": 0.2433218101822753,
+          "structural": 0.2972972972972973,
+          "classSimilarity": 0.08139534883720931
+        },
+        {
+          "slug": "pirate-ship",
+          "similarity": 0.20469658864733928,
+          "structural": 0.24924012158054712,
+          "classSimilarity": 0.07106598984771574
+        },
+        {
+          "slug": "venture-fund",
+          "similarity": 0.17005613411706894,
+          "structural": 0.2208067940552017,
+          "classSimilarity": 0.017804154302670624
+        },
+        {
+          "slug": "halftone-faq",
+          "similarity": 0.1366883116883117,
+          "structural": 0.17272727272727273,
+          "classSimilarity": 0.02857142857142857
+        },
+        {
+          "slug": "curved-reel",
+          "similarity": 0.13668589281422733,
+          "structural": 0.15789473684210525,
+          "classSimilarity": 0.0730593607305936
+        },
+        {
+          "slug": "building-atlas",
+          "similarity": 0.13386206896551722,
+          "structural": 0.144,
+          "classSimilarity": 0.10344827586206896
+        },
+        {
+          "slug": "phoenix-ignis",
+          "similarity": 0.10449894932653554,
+          "structural": 0.1220159151193634,
+          "classSimilarity": 0.05194805194805195
+        },
+        {
+          "slug": "mars-trips",
+          "similarity": 0.07533955857385399,
+          "structural": 0.07894736842105263,
+          "classSimilarity": 0.06451612903225806
+        }
+      ],
+      "conflicts": [
+        {
+          "slug": "clothing-rail",
+          "similarity": 0.47994730679156905,
+          "structural": 0.6071428571428571,
+          "classSimilarity": 0.09836065573770492
+        }
+      ],
+      "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+    },
+    {
+      "slug": "clothing-rail",
+      "status": "FAIL",
+      "algorithm": "dom-ancestry-multiset-dice-v1",
+      "threshold": 0.45,
+      "limit": 15,
+      "compared": 15,
+      "comparisons": [
+        {
+          "slug": "storybook",
+          "similarity": 0.47994730679156905,
+          "structural": 0.6071428571428571,
+          "classSimilarity": 0.09836065573770492
+        },
+        {
+          "slug": "balloon-drop",
+          "similarity": 0.3734074408881607,
+          "structural": 0.45758354755784064,
+          "classSimilarity": 0.12087912087912088
+        },
+        {
+          "slug": "blog-showcase",
+          "similarity": 0.36533742331288344,
+          "structural": 0.4666666666666667,
+          "classSimilarity": 0.06134969325153374
+        },
+        {
+          "slug": "fashion-lookbook",
+          "similarity": 0.35245992260917636,
+          "structural": 0.4427860696517413,
+          "classSimilarity": 0.08148148148148149
+        },
+        {
+          "slug": "equilibrium",
+          "similarity": 0.33367124242932966,
+          "structural": 0.4196185286103542,
+          "classSimilarity": 0.07582938388625593
+        },
+        {
+          "slug": "pixel-garden",
+          "similarity": 0.32985022640195055,
+          "structural": 0.4263322884012539,
+          "classSimilarity": 0.04040404040404041
+        },
+        {
+          "slug": "halo-prism",
+          "similarity": 0.2529519811073209,
+          "structural": 0.32432432432432434,
+          "classSimilarity": 0.038834951456310676
+        },
+        {
+          "slug": "bookshop",
+          "similarity": 0.2113127320637202,
+          "structural": 0.24793388429752067,
+          "classSimilarity": 0.10144927536231885
+        },
+        {
+          "slug": "curved-reel",
+          "similarity": 0.17098325319184215,
+          "structural": 0.15950920245398773,
+          "classSimilarity": 0.20540540540540542
+        },
+        {
+          "slug": "pirate-ship",
+          "similarity": 0.16874511991076407,
+          "structural": 0.19636363636363635,
+          "classSimilarity": 0.08588957055214724
+        },
+        {
+          "slug": "halftone-faq",
+          "similarity": 0.16007713141780497,
+          "structural": 0.20207253886010362,
+          "classSimilarity": 0.03409090909090909
+        },
+        {
+          "slug": "venture-fund",
+          "similarity": 0.1341501056580478,
+          "structural": 0.16786570743405277,
+          "classSimilarity": 0.033003300330033
+        },
+        {
+          "slug": "phoenix-ignis",
+          "similarity": 0.13386556866935928,
+          "structural": 0.15479876160990713,
+          "classSimilarity": 0.07106598984771574
+        },
+        {
+          "slug": "building-atlas",
+          "similarity": 0.11441517983574058,
+          "structural": 0.11214953271028037,
+          "classSimilarity": 0.12121212121212122
+        },
+        {
+          "slug": "mars-trips",
+          "similarity": 0.08666115702479339,
+          "structural": 0.088,
+          "classSimilarity": 0.08264462809917356
+        }
+      ],
+      "conflicts": [
+        {
+          "slug": "storybook",
+          "similarity": 0.47994730679156905,
+          "structural": 0.6071428571428571,
+          "classSimilarity": 0.09836065573770492
+        }
+      ],
+      "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+    },
+    {
+      "slug": "equilibrium",
+      "status": "PASS",
+      "algorithm": "dom-ancestry-multiset-dice-v1",
+      "threshold": 0.45,
+      "limit": 15,
+      "compared": 15,
+      "comparisons": [
+        {
+          "slug": "blog-showcase",
+          "similarity": 0.4346967899770183,
+          "structural": 0.5592705167173252,
+          "classSimilarity": 0.06097560975609756
+        },
+        {
+          "slug": "balloon-drop",
+          "similarity": 0.37353256464559315,
+          "structural": 0.4688995215311005,
+          "classSimilarity": 0.08743169398907104
+        },
+        {
+          "slug": "clothing-rail",
+          "similarity": 0.33367124242932966,
+          "structural": 0.4196185286103542,
+          "classSimilarity": 0.07582938388625593
+        },
+        {
+          "slug": "pixel-garden",
+          "similarity": 0.27046872292496965,
+          "structural": 0.3505747126436782,
+          "classSimilarity": 0.03015075376884422
+        },
+        {
+          "slug": "fashion-lookbook",
+          "similarity": 0.2653401940051883,
+          "structural": 0.33410672853828305,
+          "classSimilarity": 0.05904059040590406
+        },
+        {
+          "slug": "storybook",
+          "similarity": 0.2621697610160454,
+          "structural": 0.32779097387173395,
+          "classSimilarity": 0.0653061224489796
+        },
+        {
+          "slug": "bookshop",
+          "similarity": 0.2078366826833736,
+          "structural": 0.24354243542435425,
+          "classSimilarity": 0.10071942446043165
+        },
+        {
+          "slug": "halo-prism",
+          "similarity": 0.1754076921023834,
+          "structural": 0.22099447513812154,
+          "classSimilarity": 0.03864734299516908
+        },
+        {
+          "slug": "halftone-faq",
+          "similarity": 0.1747396365121503,
+          "structural": 0.2216867469879518,
+          "classSimilarity": 0.03389830508474576
+        },
+        {
+          "slug": "pirate-ship",
+          "similarity": 0.14963093709884467,
+          "structural": 0.17105263157894737,
+          "classSimilarity": 0.08536585365853659
+        },
+        {
+          "slug": "curved-reel",
+          "similarity": 0.13558988338633954,
+          "structural": 0.15211267605633802,
+          "classSimilarity": 0.08602150537634409
+        },
+        {
+          "slug": "venture-fund",
+          "similarity": 0.1159207576115176,
+          "structural": 0.14798206278026907,
+          "classSimilarity": 0.019736842105263157
+        },
+        {
+          "slug": "building-atlas",
+          "similarity": 0.1040416367552046,
+          "structural": 0.10857142857142857,
+          "classSimilarity": 0.09045226130653267
+        },
+        {
+          "slug": "phoenix-ignis",
+          "similarity": 0.08333333333333333,
+          "structural": 0.09090909090909091,
+          "classSimilarity": 0.06060606060606061
+        },
+        {
+          "slug": "mars-trips",
+          "similarity": 0.06887890005288207,
+          "structural": 0.06451612903225806,
+          "classSimilarity": 0.08196721311475409
+        }
+      ],
+      "conflicts": [],
+      "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+    },
+    {
+      "slug": "fashion-lookbook",
+      "status": "PASS",
+      "algorithm": "dom-ancestry-multiset-dice-v1",
+      "threshold": 0.45,
+      "limit": 15,
+      "compared": 15,
+      "comparisons": [
+        {
+          "slug": "clothing-rail",
+          "similarity": 0.35245992260917636,
+          "structural": 0.4427860696517413,
+          "classSimilarity": 0.08148148148148149
+        },
+        {
+          "slug": "balloon-drop",
+          "similarity": 0.3269388648678233,
+          "structural": 0.3973509933774834,
+          "classSimilarity": 0.11570247933884298
+        },
+        {
+          "slug": "pixel-garden",
+          "similarity": 0.30738053312283686,
+          "structural": 0.402088772845953,
+          "classSimilarity": 0.023255813953488372
+        },
+        {
+          "slug": "blog-showcase",
+          "similarity": 0.29967230079337703,
+          "structural": 0.38461538461538464,
+          "classSimilarity": 0.04484304932735426
+        },
+        {
+          "slug": "storybook",
+          "similarity": 0.2944078947368421,
+          "structural": 0.35964912280701755,
+          "classSimilarity": 0.09868421052631579
+        },
+        {
+          "slug": "equilibrium",
+          "similarity": 0.2653401940051883,
+          "structural": 0.33410672853828305,
+          "classSimilarity": 0.05904059040590406
+        },
+        {
+          "slug": "halo-prism",
+          "similarity": 0.2039923486297608,
+          "structural": 0.2619647355163728,
+          "classSimilarity": 0.03007518796992481
+        },
+        {
+          "slug": "bookshop",
+          "similarity": 0.20395127748068925,
+          "structural": 0.24836601307189543,
+          "classSimilarity": 0.0707070707070707
+        },
+        {
+          "slug": "pirate-ship",
+          "similarity": 0.15728798761855628,
+          "structural": 0.1887905604719764,
+          "classSimilarity": 0.06278026905829596
+        },
+        {
+          "slug": "halftone-faq",
+          "similarity": 0.12968926553672316,
+          "structural": 0.16444444444444445,
+          "classSimilarity": 0.025423728813559324
+        },
+        {
+          "slug": "curved-reel",
+          "similarity": 0.12401883830455258,
+          "structural": 0.14358974358974358,
+          "classSimilarity": 0.0653061224489796
+        },
+        {
+          "slug": "building-atlas",
+          "similarity": 0.11482432296385785,
+          "structural": 0.12467532467532468,
+          "classSimilarity": 0.08527131782945736
+        },
+        {
+          "slug": "venture-fund",
+          "similarity": 0.11327984055256783,
+          "structural": 0.14553014553014554,
+          "classSimilarity": 0.01652892561983471
+        },
+        {
+          "slug": "phoenix-ignis",
+          "similarity": 0.09694446958043013,
+          "structural": 0.11369509043927649,
+          "classSimilarity": 0.04669260700389105
+        },
+        {
+          "slug": "mars-trips",
+          "similarity": 0.06635992539676955,
+          "structural": 0.07006369426751592,
+          "classSimilarity": 0.055248618784530384
+        }
+      ],
+      "conflicts": [],
+      "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+    },
+    {
+      "slug": "balloon-drop",
+      "status": "PASS",
+      "algorithm": "dom-ancestry-multiset-dice-v1",
+      "threshold": 0.45,
+      "limit": 15,
+      "compared": 15,
+      "comparisons": [
+        {
+          "slug": "equilibrium",
+          "similarity": 0.37353256464559315,
+          "structural": 0.4688995215311005,
+          "classSimilarity": 0.08743169398907104
+        },
+        {
+          "slug": "clothing-rail",
+          "similarity": 0.3734074408881607,
+          "structural": 0.45758354755784064,
+          "classSimilarity": 0.12087912087912088
+        },
+        {
+          "slug": "blog-showcase",
+          "similarity": 0.36467236467236464,
+          "structural": 0.46153846153846156,
+          "classSimilarity": 0.07407407407407407
+        },
+        {
+          "slug": "storybook",
+          "similarity": 0.33714781372794916,
+          "structural": 0.40632054176072235,
+          "classSimilarity": 0.12962962962962962
+        },
+        {
+          "slug": "fashion-lookbook",
+          "similarity": 0.3269388648678233,
+          "structural": 0.3973509933774834,
+          "classSimilarity": 0.11570247933884298
+        },
+        {
+          "slug": "pixel-garden",
+          "similarity": 0.31693163751987286,
+          "structural": 0.41081081081081083,
+          "classSimilarity": 0.03529411764705882
+        },
+        {
+          "slug": "halo-prism",
+          "similarity": 0.2963922050561798,
+          "structural": 0.3802083333333333,
+          "classSimilarity": 0.0449438202247191
+        },
+        {
+          "slug": "bookshop",
+          "similarity": 0.21611852311511015,
+          "structural": 0.24573378839590443,
+          "classSimilarity": 0.12727272727272726
+        },
+        {
+          "slug": "pirate-ship",
+          "similarity": 0.18696887071120202,
+          "structural": 0.2147239263803681,
+          "classSimilarity": 0.1037037037037037
+        },
+        {
+          "slug": "halftone-faq",
+          "similarity": 0.1645973776980642,
+          "structural": 0.20594965675057209,
+          "classSimilarity": 0.04054054054054054
+        },
+        {
+          "slug": "building-atlas",
+          "similarity": 0.15735294117647058,
+          "structural": 0.16666666666666666,
+          "classSimilarity": 0.12941176470588237
+        },
+        {
+          "slug": "curved-reel",
+          "similarity": 0.1249472030275896,
+          "structural": 0.13262599469496023,
+          "classSimilarity": 0.10191082802547771
+        },
+        {
+          "slug": "venture-fund",
+          "similarity": 0.12404428904428905,
+          "structural": 0.1581196581196581,
+          "classSimilarity": 0.02181818181818182
+        },
+        {
+          "slug": "mars-trips",
+          "similarity": 0.08209195155931841,
+          "structural": 0.0664451827242525,
+          "classSimilarity": 0.12903225806451613
+        },
+        {
+          "slug": "phoenix-ignis",
+          "similarity": 0.08192260228459322,
+          "structural": 0.0855614973262032,
+          "classSimilarity": 0.07100591715976332
+        }
+      ],
+      "conflicts": [],
+      "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+    },
+    {
+      "slug": "blog-showcase",
+      "status": "PASS",
+      "algorithm": "dom-ancestry-multiset-dice-v1",
+      "threshold": 0.45,
+      "limit": 15,
+      "compared": 15,
+      "comparisons": [
+        {
+          "slug": "equilibrium",
+          "similarity": 0.4346967899770183,
+          "structural": 0.5592705167173252,
+          "classSimilarity": 0.06097560975609756
+        },
+        {
+          "slug": "clothing-rail",
+          "similarity": 0.36533742331288344,
+          "structural": 0.4666666666666667,
+          "classSimilarity": 0.06134969325153374
+        },
+        {
+          "slug": "balloon-drop",
+          "similarity": 0.36467236467236464,
+          "structural": 0.46153846153846156,
+          "classSimilarity": 0.07407407407407407
+        },
+        {
+          "slug": "fashion-lookbook",
+          "similarity": 0.29967230079337703,
+          "structural": 0.38461538461538464,
+          "classSimilarity": 0.04484304932735426
+        },
+        {
+          "slug": "storybook",
+          "similarity": 0.296588660414695,
+          "structural": 0.3785310734463277,
+          "classSimilarity": 0.050761421319796954
+        },
+        {
+          "slug": "pixel-garden",
+          "similarity": 0.2928519243006293,
+          "structural": 0.37722419928825623,
+          "classSimilarity": 0.039735099337748346
+        },
+        {
+          "slug": "bookshop",
+          "similarity": 0.2407078215901745,
+          "structural": 0.28431372549019607,
+          "classSimilarity": 0.10989010989010989
+        },
+        {
+          "slug": "pirate-ship",
+          "similarity": 0.20509602793539938,
+          "structural": 0.24472573839662448,
+          "classSimilarity": 0.08620689655172414
+        },
+        {
+          "slug": "halo-prism",
+          "similarity": 0.20071420957254021,
+          "structural": 0.25084745762711863,
+          "classSimilarity": 0.050314465408805034
+        },
+        {
+          "slug": "halftone-faq",
+          "similarity": 0.15817963111467523,
+          "structural": 0.19540229885057472,
+          "classSimilarity": 0.046511627906976744
+        },
+        {
+          "slug": "curved-reel",
+          "similarity": 0.15353260869565216,
+          "structural": 0.18055555555555555,
+          "classSimilarity": 0.07246376811594203
+        },
+        {
+          "slug": "building-atlas",
+          "similarity": 0.13846441859920905,
+          "structural": 0.1625441696113074,
+          "classSimilarity": 0.06622516556291391
+        },
+        {
+          "slug": "venture-fund",
+          "similarity": 0.11271953331134565,
+          "structural": 0.1424802110817942,
+          "classSimilarity": 0.0234375
+        },
+        {
+          "slug": "mars-trips",
+          "similarity": 0.10453850076491587,
+          "structural": 0.09433962264150944,
+          "classSimilarity": 0.13513513513513514
+        },
+        {
+          "slug": "phoenix-ignis",
+          "similarity": 0.07456140350877193,
+          "structural": 0.07719298245614035,
+          "classSimilarity": 0.06666666666666667
+        }
+      ],
+      "conflicts": [],
+      "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Clear Desk: Your site, explained</title>
+    <meta
+      name="description"
+      content="A searchable local help index for a static website template. Browse eight example answers, filter by topic and download the matching text."
+    />
+    <meta property="og:title" content="Clear Desk help index" />
+    <meta
+      property="og:description"
+      content="Practical answers for opening, editing and keeping your static website."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main"
+        ><svg viewBox="0 0 36 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 2H15L18 6L21 2H34V29H21L18 25L15 29H2ZM18 6V25"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          /></svg
+        >Clear Desk</a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#answers">Answers</a><a href="#quickstart">Quick start</a
+        ><a href="#contact-us">Contact</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="intro wrap" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">Your site.<br />Explained.</h1>
+          <p>
+            Open, edit and keep your static website with a little less
+            guesswork.
+          </p>
+          <a class="primary" href="#answers">Browse the answers</a>
+        </div>
+        <div class="question-mark" aria-hidden="true">?</div>
+      </section>
+      <section
+        class="answer-index wrap"
+        id="answers"
+        aria-labelledby="answers-title"
+      >
+        <div class="index-heading">
+          <h2 id="answers-title">A useful place<br />to start.</h2>
+          <p>Eight example answers for this delivered template.</p>
+        </div>
+        <div id="search-tools" data-ui hidden>
+          <label for="search"
+            >Search the answers<input
+              id="search"
+              type="search"
+              maxlength="120"
+              placeholder="Try colours, offline or links"
+              autocomplete="off"
+              aria-describedby="search-help"
+          /></label>
+          <p id="search-help" class="small">
+            All entered words must match. Search ignores case and accents.
+          </p>
+          <div class="filter-row">
+            <div class="topics" role="group" aria-label="Question topic">
+              <button data-topic-filter="all" aria-pressed="true">
+                All topics</button
+              ><button data-topic-filter="setup" aria-pressed="false">
+                Setup</button
+              ><button data-topic-filter="files" aria-pressed="false">
+                Files</button
+              ><button data-topic-filter="privacy" aria-pressed="false">
+                Privacy
+              </button>
+            </div>
+            <button id="download-answers">Download answers</button>
+          </div>
+        </div>
+        <div class="results-heading">
+          <p id="result-count" role="status">8 of 8 questions</p>
+          <button id="reset-search" hidden>Reset filters</button>
+        </div>
+        <div class="answers-list">
+          <details id="open-template" data-topic="setup" open>
+            <summary>How do I open the website?</summary>
+            <div class="answer-copy">
+              <p>
+                Extract the entire ZIP, then open index.html in your browser.
+                Keep the assets folder beside it. Opening only the HTML file
+                from inside the ZIP may leave the page without its styles or
+                behaviour.
+              </p>
+            </div>
+            <a class="answer-link" href="#open-template">Link to this answer</a>
+          </details>
+          <details id="change-colours" data-topic="setup">
+            <summary>Where can I change the colours?</summary>
+            <div class="answer-copy">
+              <p>
+                Open assets/css/style.css and find the :root block at the top.
+                It contains the page colours, font stacks and spacing tokens.
+                Keep a backup and recheck contrast after changing a colour.
+              </p>
+            </div>
+            <a class="answer-link" href="#change-colours"
+              >Link to this answer</a
+            >
+          </details>
+          <details id="mobile-layout" data-topic="setup">
+            <summary>Can I use it on a phone?</summary>
+            <div class="answer-copy">
+              <p>
+                The layout adapts to small screens and uses native controls.
+                Test your edited version on the browsers and devices you plan to
+                support; a responsive layout is not a promise about every
+                device.
+              </p>
+            </div>
+            <a class="answer-link" href="#mobile-layout">Link to this answer</a>
+          </details>
+          <details id="offline" data-topic="files">
+            <summary>Does the example need internet access?</summary>
+            <div class="answer-copy">
+              <p>
+                This delivered example uses local HTML, CSS and JavaScript,
+                inline vector artwork and system fonts. Its content, search and
+                downloads work offline. Any external service you add later has
+                its own requirements.
+              </p>
+            </div>
+            <a class="answer-link" href="#offline">Link to this answer</a>
+          </details>
+          <details id="save-answers" data-topic="files">
+            <summary>What does Download answers include?</summary>
+            <div class="answer-copy">
+              <p>
+                The text file contains all answers matching the current words
+                and topic, whether or not their details are open. It is a local
+                reference copy. When no answers match, the download control is
+                disabled.
+              </p>
+            </div>
+            <a class="answer-link" href="#save-answers">Link to this answer</a>
+          </details>
+          <details id="answer-links" data-topic="files">
+            <summary>Can I link to one answer?</summary>
+            <div class="answer-copy">
+              <p>
+                Yes. Each answer has a permanent fragment link, such as
+                #open-template. Opening a recognised answer link clears the
+                current filters and opens that answer. A local file address only
+                works on the computer where that file exists.
+              </p>
+            </div>
+            <a class="answer-link" href="#answer-links">Link to this answer</a>
+          </details>
+          <details id="private-search" data-topic="privacy">
+            <summary>Where does my search go?</summary>
+            <div class="answer-copy">
+              <p>
+                Search runs in this page against the included questions and
+                answers. No search query is sent to a server, saved in browser
+                storage or processed by an AI service. Clearing the page
+                restores the default index.
+              </p>
+            </div>
+            <a class="answer-link" href="#private-search"
+              >Link to this answer</a
+            >
+          </details>
+          <details id="contact" data-topic="privacy">
+            <summary>Will this send an email for me?</summary>
+            <div class="answer-copy">
+              <p>
+                No. The contact link opens your own email application if one is
+                configured. The example address must be replaced before
+                publication. No form, account, mailing list or email delivery
+                service is included.
+              </p>
+            </div>
+            <a class="answer-link" href="#contact">Link to this answer</a>
+          </details>
+        </div>
+        <div class="empty-state" id="empty-state" hidden>
+          <h3>No matching answers.</h3>
+          <p>Try fewer words or choose another topic.</p>
+          <button id="empty-reset">Show all answers</button>
+        </div>
+        <noscript
+          ><p>
+            All eight answers are available through the native expandable
+            questions. Search and text download need JavaScript.
+          </p></noscript
+        >
+      </section>
+      <section
+        class="quickstart"
+        id="quickstart"
+        aria-labelledby="quickstart-title"
+      >
+        <div class="wrap folder-layout">
+          <div>
+            <h2 id="quickstart-title">Keep the<br />whole folder.</h2>
+            <p>
+              The HTML, styles and behaviour belong together. Start with an
+              untouched copy before making your changes.
+            </p>
+            <a href="#open-template">Read the opening guide</a>
+          </div>
+          <pre aria-label="The six files in the delivered package">
+index.html
+assets/
+  css/style.css
+  js/main.js
+CUSTOMISE.md
+README.md
+LICENCE.txt</pre
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap" id="contact-us">
+      <div>
+        <h2>Still have<br />a question?</h2>
+        <a class="primary" href="mailto:hello@example.com"
+          >Open your email app</a
+        >
+        <p class="small">Demo address. Replace before publishing.</p>
+      </div>
+      <div>
+        <p>Clear Desk / A fictional help index</p>
+        <p>
+          These are example answers for the delivered static template. Adapt
+          them to your actual product and support policy.
+        </p>
+        <a href="#answers">Back to the index</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "id": "t369",
+  "slug": "foliodeck-stage",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T09:03:28.530Z",
+  "demo": "/demos/foliodeck-stage/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "a7331cebced3",
+  "sha256": "a7331cebced35a34af1e63ad7ded82a5d1c86ac1cde60531e8a93a36d73007e8",
+  "demoHtmlSha256": "860e4e44e99a8bb53a500e716e81e5fc793346c214d59256a4a8e0e90bbdc845",
+  "demoSha256": "5b05b3856871ecacdb5ace42906d2b951a0cb0ad22ed2964c7cde1c7567ebae4",
+  "bytes": 521729,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.472,
+      "action": "click",
+      "selector": "#fdNextBtn"
+    },
+    {
+      "seconds": 4.835,
+      "action": "click",
+      "selector": "#fdNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1436
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\foliodeck-stage-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\foliodeck-stage-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\foliodeck-stage-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\foliodeck-stage-return.jpg"
+  ]
+}

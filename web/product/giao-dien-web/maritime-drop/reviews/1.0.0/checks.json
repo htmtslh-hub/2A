@@ -1,0 +1,795 @@
+{
+  "slug": "maritime-drop",
+  "version": "1.0.0",
+  "date": "2026-11-26T06:31:39.849Z",
+  "os": "win32",
+  "zipBytes": 17981,
+  "sha256": "6ef51df78216807b9da5b5f5f776d594d84efac24e41af66169834d140b1883f",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#main"
+          },
+          {
+            "label": "Maritime Drop",
+            "href": "#drop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#drop"
+          },
+          {
+            "label": "Archive Ring",
+            "href": "#drop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#drop"
+          },
+          {
+            "label": "Four Pieces",
+            "href": "#pieces",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#pieces"
+          },
+          {
+            "label": "Measurements",
+            "href": "#sizing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#sizing"
+          },
+          {
+            "label": "Enquiry Note",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#reserve"
+          },
+          {
+            "label": "Draft reservation note",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#reserve"
+          },
+          {
+            "label": "Email archive@tideweavegoods.example",
+            "href": "mailto:archive@tideweavegoods.example?subject=Maritime%20Drop%20Archive%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:archive@tideweavegoods.example?subject=Maritime%20Drop%20Archive%20Enquiry"
+          },
+          {
+            "label": "archive@tideweavegoods.example",
+            "href": "mailto:archive@tideweavegoods.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:archive@tideweavegoods.example"
+          },
+          {
+            "label": "Back to ring",
+            "href": "#drop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#drop"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "tw-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(18, 23, 18)",
+            "background": [
+              232,
+              164,
+              39
+            ],
+            "ratio": 8.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Maritime Drop",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 15.79,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Archive Ring",
+            "colour": "rgb(188, 196, 188)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 9.99,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-btn",
+            "text": "Pause motion",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 14.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-tag",
+            "text": "72-HOUR ARCHIVE WINDOW (DEMO)",
+            "colour": "rgb(255, 156, 130)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 7.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-mono",
+            "text": "LOT 01 / 04",
+            "colour": "rgb(247, 197, 92)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 9.94,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-cap",
+            "text": "Vector flat-pattern illustration; rotate",
+            "colour": "rgb(188, 196, 188)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 8.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-kicker",
+            "text": "Tideweave Archive · Limited Mill Surplus",
+            "colour": "rgb(255, 156, 130)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 8.77,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Harbour Storm Parka",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 15.79,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-disc",
+            "text": "35% Archive Cut",
+            "colour": "rgb(255, 156, 130)",
+            "background": [
+              36,
+              48,
+              40
+            ],
+            "ratio": 6.76,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-fit-readout",
+            "text": "Size M spec: Chest 118 cm · Back length ",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              36,
+              48,
+              40
+            ],
+            "ratio": 12.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Harbour Storm Parka",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 14.11,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "archive@tideweavegoods.example",
+            "colour": "rgb(247, 197, 92)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 11.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "S",
+          "colour": "rgb(247, 197, 92)",
+          "width": "2px",
+          "ratio": 11.12
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#main"
+          },
+          {
+            "label": "Maritime Drop",
+            "href": "#drop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#drop"
+          },
+          {
+            "label": "Archive Ring",
+            "href": "#drop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#drop"
+          },
+          {
+            "label": "Four Pieces",
+            "href": "#pieces",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#pieces"
+          },
+          {
+            "label": "Measurements",
+            "href": "#sizing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#sizing"
+          },
+          {
+            "label": "Enquiry Note",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#reserve"
+          },
+          {
+            "label": "Draft reservation note",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#reserve"
+          },
+          {
+            "label": "Email archive@tideweavegoods.example",
+            "href": "mailto:archive@tideweavegoods.example?subject=Maritime%20Drop%20Archive%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:archive@tideweavegoods.example?subject=Maritime%20Drop%20Archive%20Enquiry"
+          },
+          {
+            "label": "archive@tideweavegoods.example",
+            "href": "mailto:archive@tideweavegoods.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:archive@tideweavegoods.example"
+          },
+          {
+            "label": "Back to ring",
+            "href": "#drop",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/maritime-drop/index.html#drop"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "tw-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(18, 23, 18)",
+            "background": [
+              232,
+              164,
+              39
+            ],
+            "ratio": 8.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Maritime Drop",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 15.79,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Archive Ring",
+            "colour": "rgb(188, 196, 188)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 9.99,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-btn",
+            "text": "Pause motion",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 14.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-tag",
+            "text": "72-HOUR ARCHIVE WINDOW (DEMO)",
+            "colour": "rgb(255, 156, 130)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 7.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-mono",
+            "text": "LOT 01 / 04",
+            "colour": "rgb(247, 197, 92)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 9.94,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-cap",
+            "text": "Vector flat-pattern illustration; rotate",
+            "colour": "rgb(188, 196, 188)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 8.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-kicker",
+            "text": "Tideweave Archive · Limited Mill Surplus",
+            "colour": "rgb(255, 156, 130)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 8.77,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Harbour Storm Parka",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 15.79,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-disc",
+            "text": "35% Archive Cut",
+            "colour": "rgb(255, 156, 130)",
+            "background": [
+              36,
+              48,
+              40
+            ],
+            "ratio": 6.76,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tw-fit-readout",
+            "text": "Size M spec: Chest 118 cm · Back length ",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              36,
+              48,
+              40
+            ],
+            "ratio": 12.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Harbour Storm Parka",
+            "colour": "rgb(244, 241, 232)",
+            "background": [
+              27,
+              36,
+              30
+            ],
+            "ratio": 14.11,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "archive@tideweavegoods.example",
+            "colour": "rgb(247, 197, 92)",
+            "background": [
+              19,
+              25,
+              21
+            ],
+            "ratio": 11.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "S",
+          "colour": "rgb(247, 197, 92)",
+          "width": "2px",
+          "ratio": 11.12
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "maritime-drop/assets/css/style.css",
+    "maritime-drop/assets/js/main.js",
+    "maritime-drop/CUSTOMISE.md",
+    "maritime-drop/index.html",
+    "maritime-drop/LICENCE.txt",
+    "maritime-drop/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

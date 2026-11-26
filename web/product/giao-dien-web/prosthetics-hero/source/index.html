@@ -10,14 +10,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #F0F0EE;
-      --surface: #FFFFFF;
-      --surface-2: #EDEDED;
-      --text: #111827;
-      --muted: #52525B;
-      --accent: #2563EB;
-      --accent-text: #1D4ED8;
-      --border: rgba(17, 24, 39, 0.1);
+      --bg: #f5f6e9;
+      --surface: #e8ebd5;
+      --surface-2: #ebeee7;
+      --text: #252a15;
+      --muted: #62664c;
+      --accent: #527819;
+      --accent-text: #456515;
+      --border: rgba(29, 23, 13, 0.1);
       --radius-card: 20px;
       --font-display: 'Space Grotesk', 'Inter', sans-serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -509,11 +509,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

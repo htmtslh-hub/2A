@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary UI ink and muted labels use the updated plum-ink palette (`--mid`/`--dim: #6d5377`) while rendered `html, body, .page` remain `#ffffff`. Keep the clothing photo atlas, models, SVG crops, physical shadows, and product/cart data unchanged.

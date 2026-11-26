@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Offcut — 3D Streetwear Drop Rail</title>
+  <meta name="description" content="Offcut Capsule 04: ten heavyweight streetwear garments hanging edge-on in real CSS 3D on a polished chrome rail. Limited run, no restocks.">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to Offcut rail</a>
+
+  <header class="ofc-topbar">
+    <span class="ui dim" data-style="offcut-1">Capsule 04 · 10 Pieces</span>
+    <nav class="ofc-nav" aria-label="Offcut primary navigation">
+<button type="button" class="nav-toggle ofc-motion-pill" aria-controls="ofcNavLinks" aria-expanded="false">Menu</button><div id="ofcNavLinks" class="ofc-nav-links">
+      <a href="#dropLedger" class="ui">Archive</a>
+      <a href="#fitMatrix" class="ui">Sizing</a>
+      <a href="#millSpecs" class="ui">Mill</a>
+      <a href="#stockistVault" class="ui">Stockists</a>
+      </div><button type="button" id="motionToggleBtn" class="ofc-motion-pill" aria-pressed="false">Motion: ON</button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="railHero" class="ofc-hero-shell" aria-label="Offcut 3D Clothing Rail">
+      <img class="ofc-rail-fallback" src="assets/img/garment-sheet.webp" width="2048" height="1360" alt="Ten Offcut garments: heavyweight tees, long sleeves, hoodies and a varsity jacket">
+      <div id="art">
+        <h1 id="logo" class="dim">Offcut</h1>
+        <div id="rail" class="dim" aria-hidden="true"></div>
+        <div id="rack" class="dim" role="group" aria-label="Ten hanging garments"></div>
+        <div id="cap" class="dimmer"><b id="capName">Winged Skull Tee</b><span id="capPrice" class="tabular-nums">€48</span></div>
+        <button type="button" id="avail" class="pill ui dim dimmer">See availability</button>
+        <div id="band" class="dimmer" aria-hidden="true">
+          <div class="ofc-band-track" id="ofcBandTrack"></div>
+        </div>
+
+        <div id="det" hidden role="dialog" aria-modal="false" aria-label="Selected garment detail">
+          <div class="hit" id="detHit"></div>
+          <div id="big2" aria-hidden="true"></div>
+          <div id="big"></div>
+          <button type="button" class="arr" id="prev" aria-label="Previous garment">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+              <path d="M15 5L8 12L15 19" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+          <button type="button" class="arr" id="next" data-next-preview aria-label="Next garment">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+              <path d="M9 5L16 12L9 19" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+          <div id="info">
+            <div id="num" class="tabular-nums">01 / 10</div>
+            <h2 id="name">Winged Skull Tee</h2>
+            <div id="price" class="tabular-nums">€48</div>
+            <button type="button" class="pill ui" id="detAvailBtn">See availability</button>
+          </div>
+          <button type="button" class="ui" id="close">Close</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="dropLedger" class="ofc-section ofc-reveal">
+      <div class="ofc-sec-head">
+        <div>
+          <span class="ofc-eyebrow">Drop 04 Manifest · Strictly Numbered</span>
+          <h2 class="ofc-h2">Ten silhouettes. Zero restocks.</h2>
+        </div>
+        <p class="ofc-lead">Hover across the chrome rail above to turn any garment from -74 degrees edge-on to full front view, or lift any piece straight from the ledger below.</p>
+      </div>
+      <ol class="ofc-ledger" id="ofcLedgerRows">
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#01</span><h3 class="ofc-row-title">Winged Skull Tee</h3><span class="ofc-row-spec">310 GSM · Discharge Print</span><strong class="tabular-nums">€48</strong><a class="pill ui" href="#railHero" data-inspect="0">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#02</span><h3 class="ofc-row-title">Heavy Blank Tee — Black</h3><span class="ofc-row-spec">310 GSM · Pigment Dyed</span><strong class="tabular-nums">€38</strong><a class="pill ui" href="#railHero" data-inspect="1">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#03</span><h3 class="ofc-row-title">Heavy Blank Tee — White</h3><span class="ofc-row-spec">310 GSM · Optic Chalk</span><strong class="tabular-nums">€38</strong><a class="pill ui" href="#railHero" data-inspect="2">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#04</span><h3 class="ofc-row-title">Offcut Longsleeve</h3><span class="ofc-row-spec">320 GSM · Ribbed Cuff</span><strong class="tabular-nums">€55</strong><a class="pill ui" href="#railHero" data-inspect="3">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#05</span><h3 class="ofc-row-title">Rose &amp; Chain Tee</h3><span class="ofc-row-spec">310 GSM · 6-Screen Front</span><strong class="tabular-nums">€52</strong><a class="pill ui" href="#railHero" data-inspect="4">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#06</span><h3 class="ofc-row-title">Varsity Jacket</h3><span class="ofc-row-spec">Melton Wool · Calf Sleeves</span><strong class="tabular-nums">€240</strong><a class="pill ui" href="#railHero" data-inspect="5">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#07</span><h3 class="ofc-row-title">No Restocks Longsleeve</h3><span class="ofc-row-spec">320 GSM · Sleeve Hit</span><strong class="tabular-nums">€58</strong><a class="pill ui" href="#railHero" data-inspect="6">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#08</span><h3 class="ofc-row-title">Arch Logo Hoodie</h3><span class="ofc-row-spec">520 GSM · Puff Applique</span><strong class="tabular-nums">€95</strong><a class="pill ui" href="#railHero" data-inspect="7">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#09</span><h3 class="ofc-row-title">Barbed Heart Tee</h3><span class="ofc-row-spec">310 GSM · Crackle Ink</span><strong class="tabular-nums">€48</strong><a class="pill ui" href="#railHero" data-inspect="8">Lift on Rail</a></li>
+<li class="ofc-ledger-row"><span class="ofc-row-idx tabular-nums">#10</span><h3 class="ofc-row-title">Black Zip Hoodie</h3><span class="ofc-row-spec">520 GSM · Two-Way Nickel Zip</span><strong class="tabular-nums">€98</strong><a class="pill ui" href="#railHero" data-inspect="9">Lift on Rail</a></li>
+</ol>
+    </section>
+
+    <section id="fitMatrix" class="ofc-section ofc-reveal">
+      <div class="ofc-sec-head">
+        <div>
+          <span class="ofc-eyebrow">Block Grading Calculator</span>
+          <h2 class="ofc-h2">Dial your boxy studio drape.</h2>
+        </div>
+        <p class="ofc-lead">Try the sample size chart for a boxy cut. This illustrative recommendation uses height and fit preference; check actual garment measurements before ordering.</p>
+      </div>
+      <div class="ofc-fit-grid">
+        <div>
+          <label for="ofcHeightRange" class="ui" data-style="offcut-2">
+            <span>Wearer Height</span>
+            <strong class="tabular-nums" id="ofcHeightVal">178 cm</strong>
+          </label>
+          <input type="range" id="ofcHeightRange" min="158" max="198" value="178" data-style="offcut-3">
+          <span class="ui" data-style="offcut-4">Drape Preference</span>
+          <div class="ofc-chip-row" role="group" aria-label="Drape preference">
+            <button type="button" class="ofc-cut-btn" data-drape="cropped" aria-pressed="false">Cropped Boxy</button>
+            <button type="button" class="ofc-cut-btn" data-drape="studio" aria-pressed="true">Standard Studio</button>
+            <button type="button" class="ofc-cut-btn" data-drape="oversized" aria-pressed="false">Heavy Oversized</button>
+          </div>
+        </div>
+        <div class="ofc-fit-output">
+          <div data-style="offcut-5">
+            <div>
+              <span class="ofc-eyebrow">Recommended Tag Size</span>
+              <div class="ofc-size-big" id="ofcRecSize">Size L</div>
+            </div>
+            <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true" focusable="false">
+              <path d="M24 14L10 26L17 36L23 31V58H49V31L55 36L62 26L48 14C45 18 41 20 36 20C31 20 27 18 24 14Z" stroke="#f1efec" stroke-width="1.5" stroke-linejoin="round"></path>
+              <line x1="23" y1="40" x2="49" y2="40" stroke="#b3121b" stroke-width="1.5" stroke-dasharray="3 3"></line>
+            </svg>
+          </div>
+          <div data-style="offcut-6" class="tabular-nums ui">
+            <span>Chest: <strong id="ofcChestSpec" data-style="offcut-7">63 cm</strong></span>
+            <span>Length: <strong id="ofcLenSpec" data-style="offcut-8">71 cm</strong></span>
+            <span>Shoulder: <strong id="ofcShSpec" data-style="offcut-9">58 cm</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="millSpecs" class="ofc-section ofc-reveal">
+      <div class="ofc-sec-head">
+        <div>
+          <span class="ofc-eyebrow">Barcelos Mill Standards</span>
+          <h2 class="ofc-h2">Cut from heavy dry-hand cotton.</h2>
+        </div>
+      </div>
+      <div class="ofc-mill-grid">
+        <article class="ofc-mill-card">
+          <span class="ofc-mill-val tabular-nums">310 gsm</span>
+          <h3>Open-End Jersey</h3>
+          <p>Carded dry-touch single jersey knitted tight in northern Portugal for crisp sleeve structure.</p>
+        </article>
+        <article class="ofc-mill-card">
+          <span class="ofc-mill-val tabular-nums">520 gsm</span>
+          <h3>Uncut Loopback</h3>
+          <p>Heavyweight French terry hoodies with double-lined hoods and antique nickel two-way zips.</p>
+        </article>
+        <article class="ofc-mill-card">
+          <span class="ofc-mill-val tabular-nums">6-Screen</span>
+          <h3>Discharge Ink</h3>
+          <p>Water-based discharge and high-build plastisol prints cured to age naturally with the fabric.</p>
+        </article>
+        <article class="ofc-mill-card">
+          <span class="ofc-mill-val tabular-nums">150 pcs</span>
+          <h3>Edition Ceiling</h3>
+          <p>Once a rack sells through, screens are reclaimed and patterns enter the permanent archive.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stockistVault" class="ofc-section ofc-reveal">
+      <div class="ofc-sec-head">
+        <div>
+          <span class="ofc-eyebrow">Physical Rail Installations</span>
+          <h2 class="ofc-h2">Private showroom rails.</h2>
+        </div>
+      </div>
+      <div class="ofc-cities-grid">
+        <article class="ofc-city-card">
+          <span class="ofc-eyebrow">01 · London Soho</span>
+          <h3 data-style="offcut-10"> Berwick St Basement Rail</h3>
+          <p class="ofc-lead">Ten-piece chrome rail installation with archival varsity fittings. Thu–Sun 12:00–19:00.</p>
+          <button type="button" class="pill ui" data-pass-city="London Soho Showroom" data-style="offcut-11">Book Rail Slot</button>
+        </article>
+        <article class="ofc-city-card">
+          <span class="ofc-eyebrow">02 · Berlin Mitte</span>
+          <h3 data-style="offcut-12">Mulackstrasse Vault</h3>
+          <p class="ofc-lead">Numbered hoodie and heavyweight blank allocation. Appointment pass required.</p>
+          <button type="button" class="pill ui" data-pass-city="Berlin Mitte Vault" data-style="offcut-13">Book Rail Slot</button>
+        </article>
+        <article class="ofc-city-card">
+          <span class="ofc-eyebrow">03 · Tokyo Jingumae</span>
+          <h3 data-style="offcut-14">Backstreet Pop-Up Rack</h3>
+          <p class="ofc-lead">Exclusive Rose &amp; Chain and Varsity numbered run. Limited daily wrist-tags.</p>
+          <button type="button" class="pill ui" data-pass-city="Tokyo Jingumae Rack" data-style="offcut-15">Book Rail Slot</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ofc-footer">
+    <span>Offcut Studio · Limited Run · No Restocks</span>
+    <span class="tabular-nums">© 2026 Offcut Archive</span>
+  </footer>
+
+  <div class="ofc-modal-backdrop" id="ofcModal" role="dialog" aria-modal="true" aria-labelledby="ofcModalTitle">
+    <div class="ofc-modal">
+      <div data-style="offcut-16">
+        <span class="ofc-eyebrow" data-style="offcut-17">Capsule 04 Allocation</span>
+        <button type="button" class="pill ui" id="ofcModalClose" data-style="offcut-18">Close</button>
+      </div>
+      <h2 id="ofcModalTitle" data-style="offcut-19">Winged Skull Tee — €48</h2>
+      <p data-style="offcut-20">Demo only. No stock is checked and no order or appointment is submitted. The enquiry link opens an email draft; replace the example address before publishing.</p>
+      <a class="pill ui" id="ofcModalConfirm" href="mailto:hello@example.com?subject=Offcut%20enquiry" data-style="offcut-21">Draft Email Enquiry</a>
+    </div>
+  </div>
+
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>

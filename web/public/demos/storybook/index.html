@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Little Lantern — 3D Interactive Board Book</title>
+  <meta name="description" content="Little Lantern: a real-time 3D illustrated children's board book by Paper Moon with four night-sky spreads about big talks for small hearts.">
+  <meta name="theme-color" content="#050505">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Geist+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<noscript><style>.lln-stage-track{height:100svh}.lln-lab-controls,.lln-arrow,.lln-dots-bar,#motionToggleBtn{display:none}.lln-cover-fallback{visibility:visible}.lln-reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to Little Lantern storybook</a>
+
+  <header class="lln-header">
+    <a href="#spreadStage" class="lln-brand" aria-label="Little Lantern by Paper Moon">
+      <span class="lln-brand-top">LITTLE LANTERN</span>
+      <span class="lln-brand-sub">big talks for small hearts</span>
+      <svg class="lln-brand-rule" viewBox="0 0 158 6" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false">
+        <path d="M1 3.6 C 30 2.2, 70 1.6, 110 2.4 S 150 3.4, 157 3.1" stroke="#f4efe6" stroke-width="2.1" stroke-linecap="round"></path>
+      </svg>
+    </a>
+    <nav class="lln-nav" aria-label="Storybook navigation">
+      <button type="button" class="nav-toggle lln-pill" aria-controls="llnNavLinks" aria-expanded="false">Menu</button>
+      <ul class="lln-nav-links" id="llnNavLinks">
+        <li><a href="#spreadArchive">Four Spreads</a></li>
+        <li><a href="#lanternSim">Lantern Lab</a></li>
+        <li><a href="#lanternCraft">Board Craft</a></li>
+        <li><a href="#printEditions">Print Editions</a></li>
+      </ul>
+      <button type="button" id="motionToggleBtn" class="lln-pill" aria-pressed="false">Motion: ON</button>
+      <a href="#spreadArchive" id="llnHeaderOpenBtn" class="lln-pill lln-pill-gold">Open Book</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="spreadStage" class="lln-stage-track" aria-label="Interactive 3D Board Book">
+      <div class="lln-stage-sticky">
+        <div id="wood" aria-hidden="true"></div>
+        <div id="stage" role="region" aria-label="3D Little Lantern board book stage" tabindex="0">
+          <img class="lln-cover-fallback" src="assets/img/story-02.webp" alt="Little Lantern illustrated board book cover" width="800" height="1000">
+          <canvas id="llnBookCanvas" aria-hidden="true"></canvas>
+        </div>
+
+        <button type="button" class="lln-arrow prev" id="llnPrevBtn" aria-label="Previous page">
+          <svg width="68" height="30" viewBox="0 0 68 30" fill="none" aria-hidden="true" focusable="false">
+            <path d="M11 22.5 C 24 15.5, 44 12.5, 59 21.8" stroke="#f4efe6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M11.2 22.4 L 23.6 8.6" stroke="#f4efe6" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M11 22.6 C 18 25, 27 27.4, 37.6 29.4" stroke="#f4efe6" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="lln-arrow next" id="llnNextBtn" data-next-preview aria-label="Next page">
+          <svg width="68" height="30" viewBox="0 0 68 30" fill="none" data-style="story-1" aria-hidden="true" focusable="false">
+            <path d="M11 22.5 C 24 15.5, 44 12.5, 59 21.8" stroke="#f4efe6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M11.2 22.4 L 23.6 8.6" stroke="#f4efe6" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M11 22.6 C 18 25, 27 27.4, 37.6 29.4" stroke="#f4efe6" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </button>
+
+        <div class="lln-dots-bar" role="navigation" aria-label="Spread selector">
+          <button type="button" class="lln-dot" data-spread-dot="0" aria-label="Spread 1: Brave Together" aria-current="page"></button>
+          <button type="button" class="lln-dot" data-spread-dot="1" aria-label="Spread 2: Share the Light"></button>
+          <button type="button" class="lln-dot" data-spread-dot="2" aria-label="Spread 3: Ask Big Questions"></button>
+          <button type="button" class="lln-dot" data-spread-dot="3" aria-label="Spread 4: Home Is Us"></button>
+          <span class="lln-spread-badge tabular-nums" id="llnSpreadBadge">01 / 04 · Brave Together</span>
+        </div>
+
+        <div class="lln-mobile-cap" id="llnMobileCap">
+          <h2 id="llnCapTitle">Brave Together</h2>
+          <p id="llnCapBody">Small hearts can be brave, especially when they face the unknown together.</p>
+        </div>
+
+        <div class="lln-pretext" id="llnPretext">
+          <h1 class="lln-h1">Little Lantern — Big Talks for Small Hearts</h1>
+          <a href="#spreadArchive" class="lln-open-btn" id="llnOpenBookBtn">
+            <svg width="20" height="16" viewBox="0 0 20 16" fill="none" aria-hidden="true" focusable="false">
+              <path d="M10 3.2 C 7 1.4, 3.6 1.2, 1 2v11.6c2.6-.8 6-.6 9 1.2 3-1.8 6.4-2 9-1.2V2c-2.6-.8-6-.6-9 1.2z" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"></path>
+              <path d="M10 3.2v11.6" stroke="#ffffff" stroke-width="1.4"></path>
+            </svg>
+            <span>Open book</span>
+            <svg class="lln-open-ring" viewBox="0 0 200 58" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false">
+              <path d="M30 6 C 80 0, 160 2, 190 16 C 204 26, 196 46, 160 52 C 110 59, 40 57, 14 46 C -4 37, 4 14, 38 6 C 60 2, 90 3, 104 5" stroke="rgba(255,255,255,0.78)" stroke-width="1.15"></path>
+            </svg>
+          </a>
+          <div class="lln-dedic">
+            <div class="lln-dedic-for">For:</div>
+            <div class="lln-dedic-who">every small explorer</div>
+            <div class="lln-dedic-wish">May your lantern always find a friend.</div>
+          </div>
+          <p class="lln-status" id="llnStatusText">Scroll or click to open the board book</p>
+        </div>
+
+        <div class="sr-only" aria-live="polite" id="llnLiveRegion">Spread 1: Brave Together. Small hearts can be brave, especially when they face the unknown together.</div>
+      </div>
+    </section>
+
+    <section id="spreadArchive" class="lln-section lln-reveal">
+      <div class="lln-sec-head">
+        <div>
+          <span class="lln-eyebrow">Chapter Index · Four Nocturnes</span>
+          <h2 class="lln-h2">Four bedtime spreads for quiet courage.</h2>
+        </div>
+        <p class="lln-lead">Four night-time stories invite small readers to share a light, ask a question and find courage together.</p>
+      </div>
+      <div class="lln-spreads-grid">
+        <article class="lln-spread-card">
+          <div class="lln-spread-art" data-thumb-idx="0"><img src="assets/img/story-03.webp" alt="" width="400" height="258" loading="lazy"><span class="lln-spread-num tabular-nums">SPREAD 01</span></div>
+          <h3>Brave Together</h3>
+          <p class="lln-spread-verse">"Small hearts can be brave, especially when they face the unknown together."</p>
+          <button type="button" class="lln-jump-btn" data-jump-spread="0">Read Spread 01</button>
+        </article>
+        <article class="lln-spread-card">
+          <div class="lln-spread-art" data-thumb-idx="1"><img src="assets/img/story-04.webp" alt="" width="400" height="258" loading="lazy"><span class="lln-spread-num tabular-nums">SPREAD 02</span></div>
+          <h3>Share the Light</h3>
+          <p class="lln-spread-verse">"A little light grows bigger every time you pass it on to a friend."</p>
+          <button type="button" class="lln-jump-btn" data-jump-spread="1">Read Spread 02</button>
+        </article>
+        <article class="lln-spread-card">
+          <div class="lln-spread-art" data-thumb-idx="2"><img src="assets/img/story-05.webp" alt="" width="400" height="258" loading="lazy"><span class="lln-spread-num tabular-nums">SPREAD 03</span></div>
+          <h3>Ask Big Questions</h3>
+          <p class="lln-spread-verse">"Every question is a small lantern that helps us see each other a little more clearly."</p>
+          <button type="button" class="lln-jump-btn" data-jump-spread="2">Read Spread 03</button>
+        </article>
+        <article class="lln-spread-card">
+          <div class="lln-spread-art" data-thumb-idx="3"><img src="assets/img/story-06.webp" alt="" width="400" height="258" loading="lazy"><span class="lln-spread-num tabular-nums">SPREAD 04</span></div>
+          <h3>Home Is Us</h3>
+          <p class="lln-spread-verse">"Home is not a place we keep, it is the people we make room for around the fire."</p>
+          <button type="button" class="lln-jump-btn" data-jump-spread="3">Read Spread 04</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="lanternSim" class="lln-section lln-reveal">
+      <div class="lln-sec-head">
+        <div>
+          <span class="lln-eyebrow">Interactive Depth Inspector</span>
+          <h2 class="lln-h2">Multi-plane lantern &amp; starfield optics.</h2>
+        </div>
+        <p class="lln-lead">Bring a little lantern closer, choose its warmth and watch the night open up around it.</p>
+      </div>
+      <div class="lln-lab-wrap">
+        <div class="lln-lab-canvas-box">
+          <canvas id="llnParallaxCanvas" width="720" height="450" aria-hidden="true"></canvas>
+        </div>
+        <div class="lln-lab-controls">
+          <div>
+            <span class="lln-eyebrow">Lantern Colour Temperature</span>
+            <div class="lln-temp-row" role="group" aria-label="Lantern warmth">
+              <button type="button" class="lln-temp-chip" data-kelvin="candle" aria-pressed="true">2200K Amber Wick</button>
+              <button type="button" class="lln-temp-chip" data-kelvin="hearth" aria-pressed="false">2700K Campfire</button>
+              <button type="button" class="lln-temp-chip" data-kelvin="moon" aria-pressed="false">4100K Full Moon</button>
+            </div>
+          </div>
+          <div class="lln-slider-row">
+            <label for="llnDepthRange"><span>Foreground Parallax Separation</span><strong class="tabular-nums" id="llnDepthVal">2.4x</strong></label>
+            <input type="range" id="llnDepthRange" min="10" max="40" value="24">
+          </div>
+          <p class="lln-lead" data-style="story-2">Move your pointer across the canvas or adjust separation to inspect how the foreground island shifts 2.4 times faster than the distant constellation plate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lanternCraft" class="lln-section lln-reveal">
+      <div class="lln-sec-head">
+        <div>
+          <span class="lln-eyebrow">Physical Production</span>
+          <h2 class="lln-h2">Built for small hands and hundredth readings.</h2>
+        </div>
+        <p class="lln-lead">Heavyweight cream board, smooth rounded corners and midnight-coloured inks, designed for unhurried evening reading.</p>
+      </div>
+      <div class="lln-specs-strip">
+        <article class="lln-spec-box">
+          <strong class="lln-spec-val tabular-nums">1.8 mm</strong>
+          <span class="lln-spec-lbl">Birch Core Board</span>
+          <p>Stiff museum-grade leaves engineered to arc cleanly across the spine without creasing.</p>
+        </article>
+        <article class="lln-spec-box">
+          <strong class="lln-spec-val tabular-nums">8.0 mm</strong>
+          <span class="lln-spec-lbl">Die-Cut Outer Radius</span>
+          <p>Smooth outer corners paired with a reinforced navy cloth spine that opens 180 degrees flat.</p>
+        </article>
+        <article class="lln-spec-box">
+          <strong class="lln-spec-val tabular-nums">4 Spreads</strong>
+          <span class="lln-spec-lbl">Panoramic 1.55 : 1</span>
+          <p>Continuous double-page nocturnal paintings with zero gutter loss across the centre hinge.</p>
+        </article>
+        <article class="lln-spec-box">
+          <strong class="lln-spec-val tabular-nums">Ages 3–8</strong>
+          <span class="lln-spec-lbl">Bedtime Cadence</span>
+          <p>Twelve lines to share slowly before lights-out.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="printEditions" class="lln-section lln-reveal">
+      <div class="lln-sec-head">
+        <div>
+          <span class="lln-eyebrow">Paper Moon Press · First Printing</span>
+          <h2 class="lln-h2">Bring Little Lantern to the bedside table.</h2>
+        </div>
+      </div>
+      <div class="lln-editions-grid">
+        <article class="lln-edition-card">
+          <span class="lln-eyebrow">Standard Board Edition</span>
+          <h3>Hardcover Board Book</h3>
+          <strong class="lln-price tabular-nums">$24</strong>
+          <p class="lln-spread-verse">Full 220 x 142 mm rounded board book with matte soy varnish and embossed foil lantern cover.</p>
+          <a href="mailto:hello@example.com?subject=Little%20Lantern%20edition" class="lln-pill" data-edition="Hardcover Board Book ($24)">View Edition</a>
+        </article>
+        <article class="lln-edition-card featured">
+          <span class="lln-eyebrow">Collector Keepsake</span>
+          <h3>Linen Slipcase + Night-Light Print</h3>
+          <strong class="lln-price tabular-nums">$42</strong>
+          <p class="lln-spread-verse">Numbered navy cloth slipcase, signed giclee Bear &amp; Fox lantern print, and parent conversation booklet.</p>
+          <a href="mailto:hello@example.com?subject=Little%20Lantern%20edition" class="lln-pill lln-pill-gold" data-edition="Collector Linen Slipcase ($42)">View Keepsake</a>
+        </article>
+        <article class="lln-edition-card">
+          <span class="lln-eyebrow">Reading Circle Pack</span>
+          <h3>Classroom &amp; Library 5-Pack</h3>
+          <strong class="lln-price tabular-nums">$96</strong>
+          <p class="lln-spread-verse">Five reinforced library copies plus printable constellation cards for group story circles.</p>
+          <a href="mailto:hello@example.com?subject=Little%20Lantern%20edition" class="lln-pill" data-edition="Classroom 5-Pack ($96)">View Circle Pack</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lln-footer">
+    <div>
+      <strong data-style="story-3">Little Lantern</strong>
+      <span data-style="story-4"> by </span>
+      <a href="#spreadStage" data-style="story-5">Paper Moon — Makers of bedtime stories</a>
+    </div>
+    <div class="lln-foot-links">
+      <button type="button" id="llnCopyUrlBtn">Copy URL</button>
+      <a href="mailto:hello@example.com?subject=Little%20Lantern">Mail it</a>
+      <span class="tabular-nums">© 2026 Paper Moon</span>
+    </div>
+  </footer>
+
+  <div class="lln-modal-backdrop" id="llnModal" role="dialog" aria-modal="true" aria-labelledby="llnModalTitle">
+    <div class="lln-modal">
+      <div data-style="story-6">
+        <span class="lln-eyebrow" data-style="story-7">Demo Edition Enquiry</span>
+        <button type="button" class="lln-pill" id="llnCloseModalBtn">Close</button>
+      </div>
+      <h2 id="llnModalTitle" data-style="story-8">Hardcover Board Book ($24)</h2>
+      <p data-style="story-9">Demo only. This template does not take orders or reserve books. The email link opens your mail app; replace the example address before publishing.</p>
+      <div data-style="story-10">
+        <a class="lln-pill lln-pill-gold" id="llnConfirmModalBtn" href="mailto:hello@example.com?subject=Little%20Lantern%20enquiry">Draft Email Enquiry</a>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="assets/vendor/three-r160.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>

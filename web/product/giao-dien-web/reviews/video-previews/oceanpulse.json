@@ -2,15 +2,15 @@
   "id": "t82",
   "slug": "oceanpulse",
   "browser": "153.0.8010.12",
-  "date": "2026-10-22T01:14:31.975Z",
+  "date": "2026-11-25T13:16:32.027Z",
   "demo": "/demos/oceanpulse/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "5b62f431fec2",
-  "sha256": "5b62f431fec2574bbd3876175d577464b36389f1424f85fd12e1b8439fa2613f",
-  "demoHtmlSha256": "63e5d6888da877932a4cedd8ef93d8cd098e285d96ad3d4f17d8357197541a36",
-  "demoSha256": "00d6316d1bfdbc45a17fc09feb5ed90e83c54405faf2b43040c46961c457a466",
-  "bytes": 518084,
+  "revision": "783d8ef0ad60",
+  "sha256": "783d8ef0ad60f47b635ef265a10de8469a96331a96bb4fb7973d32cb030d4597",
+  "demoHtmlSha256": "f52b4394983006b1ac4012b8bcff273b735dfebd24482d979ed1f1c87cd7d2a7",
+  "demoSha256": "2abf88f83a50949cff6cd2034a7834ee8c9afcb944dd18e9cd523bcfd0b2dfd4",
+  "bytes": 497949,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 3.404,
+      "seconds": 3.402,
       "action": "oceanpulse-open-navsheet-and-hover-mission"
     },
     {
-      "seconds": 5.382,
+      "seconds": 5.398,
       "action": "oceanpulse-hover-programs-and-cta"
     },
     {
@@ -35,7 +31,7 @@
       "target": 0
     },
     {
-      "seconds": 10.722,
+      "seconds": 10.755,
       "action": "oceanpulse-close-navsheet-and-hover-hero-cta"
     }
   ],

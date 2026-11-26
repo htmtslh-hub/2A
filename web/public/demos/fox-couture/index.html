@@ -10,19 +10,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #e9e6e1;
-      --surface: #f2efeb;
-      --surface-elevated: #ffffff;
-      --ink: #0b0b0b;
-      --fg: #0b0b0b;
-      --mute: #77736d;
-      --muted: #77736d;
-      --pill: rgba(255, 255, 255, 0.42);
-      --pill-b: rgba(11, 11, 11, 0.14);
-      --line: rgba(11, 11, 11, 0.14);
-      --accent: #ff5a1f;
-      --accent-text: #c43b08;
-      --accent-strong: #e0440c;
+      --bg: #edf6f5;
+      --surface: #dbeceb;
+      --surface-elevated: #dbeceb;
+      --ink: #102a2e;
+      --fg: #102a2e;
+      --mute: #466165;
+      --muted: #466165;
+      --pill: rgba(237, 246, 245, 0.42);
+      --pill-b: rgba(8, 12, 12, 0.14);
+      --line: rgba(8, 12, 12, 0.14);
+      --accent: #1c7684;
+      --accent-text: #1c7684;
+      --accent-strong: #d02ed3;
       --on-accent: #ffffff;
       --display: "Archivo", -apple-system, BlinkMacSystemFont, sans-serif;
       --font-display: "Archivo", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -417,9 +417,9 @@
     }
     .menu-links a span {
       font-family: var(--sans); font-size: 12px; font-weight: 600;
-      letter-spacing: 0.16em; color: var(--accent);
+      letter-spacing: 0.16em; color: #67bece;
     }
-    .menu-links a:hover { transform: translateX(14px); color: var(--accent); }
+    .menu-links a:hover { transform: translateX(14px); color: #67bece; }
 
     .modal {
       position: fixed; inset: 0; z-index: 70;
@@ -453,6 +453,15 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 600px) {
+      .bar.top { padding: 10px 10px !important; gap: 6px !important; flex-wrap: wrap !important; }
+      .top-r { gap: 4px !important; flex-wrap: wrap; min-width: 0; }
+      .fox-btn { width: 32px !important; height: 32px !important; }
+      .bar.top .pill { padding: 5px 8px !important; font-size: 9.5px !important; letter-spacing: 0.04em !important; white-space: nowrap; }
+      .hero { padding-top: 96px !important; padding-left: 16px !important; padding-right: 16px !important; }
     }
   </style>
 </head>

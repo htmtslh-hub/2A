@@ -2,15 +2,15 @@
   "id": "t87",
   "slug": "iris",
   "browser": "153.0.8010.12",
-  "date": "2026-10-22T01:47:41.604Z",
+  "date": "2026-11-25T13:16:10.887Z",
   "demo": "/demos/iris/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "d8dbcb522022",
-  "sha256": "d8dbcb52202278f29e35367d416200bf4093ab2c53a14cb43eec43cd700beb87",
-  "demoHtmlSha256": "0dc5ea247fa061da8adb46d915906f9b584f1f9d9d7c59fc2d9ab6cd996587d7",
-  "demoSha256": "873bb8506626402cd52ff142818e80c3e78367e3cfe7cdd62db5fa3e2ceeeed7",
-  "bytes": 345389,
+  "revision": "504c50908e37",
+  "sha256": "504c50908e3773b9aa16e2023b23856c69457597a2dfbd47ed561edfafb65360",
+  "demoHtmlSha256": "d79600d7e991421552d2f79c05ef5742629bfc927163744937a4522514347eb3",
+  "demoSha256": "119264a22fecdec10919373085fb4380924c0c8b34ad2688856146a9fac4a43a",
+  "bytes": 295726,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 6.925,
+      "seconds": 11.742,
       "action": "iris-look-left-and-wave-emote"
     },
     {
-      "seconds": 8.99,
+      "seconds": 18.055,
       "action": "iris-open-modal-and-test-prompt"
     },
     {
@@ -35,7 +31,7 @@
       "target": 0
     },
     {
-      "seconds": 16.472,
+      "seconds": 34.369,
       "action": "iris-close-modal-and-track-right"
     }
   ],

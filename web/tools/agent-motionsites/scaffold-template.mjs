@@ -5,6 +5,13 @@ import { fileURLToPath } from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, '../../../');
 
+// These sources are maintained as split HTML/CSS/JS with local assets and
+// template-specific customer guides. Legacy generators must not overwrite them.
+const maintainedTemplates = new Set(['faq-cta', 'wisa-space', 'flowmate', 'storybook', 'clothing-rail', 'equilibrium', 'fashion-lookbook', 'balloon-drop', 'blog-showcase', 'vision-reveal', 'dreamcore-landing', 'art-landing', 'audio-showcase', 'urban-jungle', 'codercrest', 'pixel-grid-hover', 'clearinvoice-saas-hero', 'acreage-farming', 'beauty-categories', 'hr-saas-hero', 'logoisum-video-agency']);
+export function assertGeneratedWritesAllowed(slug) {
+  if (maintainedTemplates.has(slug)) throw new Error(`Template ${slug} has maintained source and documentation. Edit product/giao-dien-web/${slug}/source directly; the legacy generator cannot rebuild it.`);
+}
+
 export function getNextCatalogId(slug = '') {
   const catalogPath = resolve(root, 'web/src/lib/real-templates.ts');
   const content = readFileSync(catalogPath, 'utf8');
@@ -19,6 +26,7 @@ export function getNextCatalogId(slug = '') {
 }
 
 export function syncCustomiseGuide(slug, brandTitle, candidateLiterals = []) {
+  assertGeneratedWritesAllowed(slug);
   const productDir = resolve(root, `web/product/giao-dien-web/${slug}`);
   const sourceDir = resolve(productDir, 'source');
   const htmlPath = resolve(sourceDir, 'index.html');
@@ -168,6 +176,7 @@ Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transiti
 }
 
 export function scaffoldTemplate(slug, options = {}) {
+  assertGeneratedWritesAllowed(slug);
   const dataPath = resolve(__dirname, `data/${slug}.json`);
   if (!existsSync(dataPath)) {
     throw new Error(`Data file not found: ${dataPath}`);

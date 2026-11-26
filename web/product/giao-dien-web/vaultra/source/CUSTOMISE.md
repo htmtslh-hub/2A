@@ -18,7 +18,7 @@ In the `<style>` block of `index.html`, `--u` scales all desktop dimensions prop
 ```css
 --u: clamp(0.66px, min(calc(100vw / 1440), calc(100dvh / 900)), 2.2px);
 ```
-Update `--pink-edge` (`#f59cd4`), `--lilac-edge` (`#deb6ff`), `--blue-glow` (`#3b5bff`), `--magenta-glow` (`#d926a9`), and `--red-glow` (`#ef3b5d`) in `:root` to re-theme the accent highlights.
+Update `--pink-edge` (`#e6c8a0`), `--lilac-edge` (`#dfd0ee`), `--blue-glow` (`#3b5bff`), `--magenta-glow` (`#d926a9`), and `--red-glow` (`#ef3b5d`) in `:root` to re-theme the accent highlights.
 
 ### Step 3 — Replace the Dotted Particle Globe Still & Video (`.globe-plate`)
 Inside `<div class="globe-plate" id="globePlate">`:
@@ -101,3 +101,8 @@ In the `<script>` block at the bottom of `index.html`, replace the `openModal(..
 | `Communit` | 3 | Desktop nav `#navLinks`, `#mobileDrawer` & JS modal copy |
 | `For business` | 2 | Desktop nav `#navLinks` & `#mobileDrawer` |
 | `Membership` | 4 | Desktop nav `#navLinks`, `#mobileDrawer` & modal tab |
+
+
+### Current UI palette
+
+Ordinary nav/popover/drawer/modal surfaces, `--ink-dark: #2a1f32`, `--pink-edge: #e6c8a0`, `--lilac-edge: #dfd0ee`, sand CTAs (`#e6cfa8` / `#2a1f32`), and `.modal-input::placeholder` (`#c2b6ce`) use the updated plum/sand UI palette while preserving exact original alphas. Keep the `#000000` hero/globe plate, feathered `mask-image`, and hero glow effects unchanged.

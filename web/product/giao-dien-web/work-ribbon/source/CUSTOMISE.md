@@ -109,3 +109,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary corner `nav.ui` links/buttons, `.skip-link`, `:focus-visible`, and `.loader i` use pistachio `#EBF8C6`, while `nav.ui .bl span` retains `#ffffff` at exact `0.5` opacity for contrast over the dark WebGL canvas. Keep the `#000000` WebGL stage, shaders, canvas, and mobile `.veil` unchanged.

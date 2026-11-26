@@ -10,12 +10,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0a0a0a;
+      --bg: #202039;
       --card: #131313;
       --teal: #324444;
       --fg: #ffffff;
-      --muted: #8a8a8a;
-      --border: #262626;
+      --muted: #fbfbfb;
+      --border: #252434;
       --green: #51c72b;
       --gold: #f5c518;
     }
@@ -344,11 +344,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

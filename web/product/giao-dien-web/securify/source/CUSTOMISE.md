@@ -2,7 +2,7 @@
 
 All styles and components live in two primary files:
 - `src/index.css` — Global font (`Readex Pro`), black canvas background, and `.hero-title` typography metric rules.
-- `src/App.tsx` — Background video, floating pill navbar, staggered lowercase `<h1>` headlines, diagonal stat counters, and interactive monochrome modals.
+- `src/App.tsx` — Background video, floating pill navbar, staggered lowercase `<h1>` headlines, diagonal stat counters, and interactive modals with the scoped navy/gold palette.
 
 ---
 
@@ -44,3 +44,8 @@ The three stat blocks (`+65k / startups use`, `+1.5b / gb data was protected`, `
 ## 4. Customising Navigation & Modal Content
 
 Edit the `NAV_ITEMS` array at the top of `src/App.tsx` to change the copy, metrics, and bullet points displayed when clicking `platform`, `solutions`, `company`, or `support`.
+
+
+## Current scoped UI palette
+
+Navigation and dialog paint use navy `#1E2637` at the existing alpha. Primary controls use pale gold `#E7CB8E`, dark ink `#262C38`, and hover gold `#F2DFB7`. Edit the scoped selectors at the end of `src/index.css`; existing Tailwind class spellings remain lookup keys. Preserve the white SVG logo, white video foreground text, video gradient, backdrop alpha and media.

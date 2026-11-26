@@ -1,0 +1,102 @@
+{
+  "slug": "wisa-space",
+  "status": "PASS",
+  "algorithm": "dom-ancestry-multiset-dice-v1",
+  "threshold": 0.45,
+  "limit": 15,
+  "compared": 15,
+  "comparisons": [
+    {
+      "slug": "logoisum-video-agency",
+      "similarity": 0.40300474433315764,
+      "structural": 0.34686346863468637,
+      "classSimilarity": 0.5714285714285714
+    },
+    {
+      "slug": "codercrest",
+      "similarity": 0.35236985236985235,
+      "structural": 0.32167832167832167,
+      "classSimilarity": 0.4444444444444444
+    },
+    {
+      "slug": "acreage-farming",
+      "similarity": 0.3480219003885553,
+      "structural": 0.28859060402684567,
+      "classSimilarity": 0.5263157894736842
+    },
+    {
+      "slug": "pixel-grid-hover",
+      "similarity": 0.33281099324975894,
+      "structural": 0.28688524590163933,
+      "classSimilarity": 0.47058823529411764
+    },
+    {
+      "slug": "audio-showcase",
+      "similarity": 0.3254230694417428,
+      "structural": 0.29553264604810997,
+      "classSimilarity": 0.41509433962264153
+    },
+    {
+      "slug": "vision-reveal",
+      "similarity": 0.29645270270270274,
+      "structural": 0.2702702702702703,
+      "classSimilarity": 0.375
+    },
+    {
+      "slug": "art-landing",
+      "similarity": 0.2933412135539795,
+      "structural": 0.2553191489361702,
+      "classSimilarity": 0.4074074074074074
+    },
+    {
+      "slug": "urban-jungle",
+      "similarity": 0.2859006912117365,
+      "structural": 0.23741007194244604,
+      "classSimilarity": 0.43137254901960786
+    },
+    {
+      "slug": "faq-cta",
+      "similarity": 0.2780337941628264,
+      "structural": 0.24372759856630824,
+      "classSimilarity": 0.38095238095238093
+    },
+    {
+      "slug": "beauty-categories",
+      "similarity": 0.27289719626168224,
+      "structural": 0.23052959501557632,
+      "classSimilarity": 0.4
+    },
+    {
+      "slug": "clearinvoice-saas-hero",
+      "similarity": 0.26788648244958924,
+      "structural": 0.21359223300970873,
+      "classSimilarity": 0.4307692307692308
+    },
+    {
+      "slug": "hr-saas-hero",
+      "similarity": 0.2559116809116809,
+      "structural": 0.22839506172839505,
+      "classSimilarity": 0.3384615384615385
+    },
+    {
+      "slug": "flowmate",
+      "similarity": 0.23702466598150052,
+      "structural": 0.2446043165467626,
+      "classSimilarity": 0.21428571428571427
+    },
+    {
+      "slug": "dreamcore-landing",
+      "similarity": 0.23379446640316207,
+      "structural": 0.2753623188405797,
+      "classSimilarity": 0.10909090909090909
+    },
+    {
+      "slug": "blog-showcase",
+      "similarity": 0.09820693205216198,
+      "structural": 0.12234042553191489,
+      "classSimilarity": 0.025806451612903226
+    }
+  ],
+  "conflicts": [],
+  "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+}

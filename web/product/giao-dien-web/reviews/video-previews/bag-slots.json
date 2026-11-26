@@ -2,15 +2,15 @@
   "id": "t292",
   "slug": "bag-slots",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T13:14:15.147Z",
+  "date": "2026-11-25T13:04:18.581Z",
   "demo": "/demos/bag-slots/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "1027c93a0471",
-  "sha256": "1027c93a0471348fe60540ee1c51044ebb5176be32f1c63676c1a4bcb692ab75",
-  "demoHtmlSha256": "b4e5812a6d91e03c7d2c96b923dc3b45d6f227738bb6306f2f3aebd8f37241ce",
-  "demoSha256": "a53af75b1d3c5664bbb8f6a1fd53788c5b1f493e030af0098b59f986ddd6392d",
-  "bytes": 335687,
+  "revision": "6ac606ad272a",
+  "sha256": "6ac606ad272a194658c1bd1d7267f97a78deb7bc8d1b99a91705bee1191a2bb3",
+  "demoHtmlSha256": "405ae8ecf498ebfc5a62010fba981de97493b8ac177bf3bcffc36412d6bfd115",
+  "demoSha256": "87ca470d6fd97a5bf46d85dc18b797361109e85facf13714eadeb13a1451a42a",
+  "bytes": 279185,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.433,
+      "seconds": 2.969,
       "action": "click",
       "selector": "#panel"
     },
     {
-      "seconds": 4.82,
+      "seconds": 4.922,
       "action": "click",
       "selector": "#spinBtnHud"
     },

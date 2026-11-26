@@ -15,12 +15,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-page: #f9fafb;
-      --surface-white: #ffffff;
-      --ink-heading: #0a1b33;
-      --ink-dark-btn: #0a152d;
-      --ink-muted: #64748b;
-      --border-soft: rgba(226, 232, 240, 0.6);
+      --bg-page: #f8f0f5;
+      --surface-white: #f8f0f5;
+      --ink-heading: #290d3c;
+      --ink-dark-btn: #240a2e;
+      --ink-muted: #755166;
+      --border-soft: rgba(236, 229, 241, 0.6);
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --font-display: 'Outfit', 'Inter', sans-serif;
       --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -609,6 +609,14 @@
       font-size: 14px;
       color: var(--ink-heading);
       background: #f8fafc;
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 420px) {
+      .floating-nav-wrap { max-width: calc(100% - 12px) !important; width: calc(100% - 12px); }
+      .floating-nav { justify-content: space-between; gap: 3px !important; padding: 4px !important; overflow-x: auto; max-width: 100%; }
+      .floating-nav a, .floating-nav button { padding: 7px 9px !important; font-size: 11.5px !important; white-space: nowrap; flex-shrink: 0; }
+      .nav-star-btn { width: 30px !important; height: 30px !important; padding: 0 !important; }
     }
   </style>
 </head>

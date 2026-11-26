@@ -2,15 +2,15 @@
   "id": "t315",
   "slug": "kindred-dot-hands-hero",
   "browser": "153.0.8010.12",
-  "date": "2026-11-10T08:59:19.088Z",
+  "date": "2026-11-25T13:01:10.409Z",
   "demo": "/demos/kindred-dot-hands-hero/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "a551b962a33b",
-  "sha256": "a551b962a33b4aa8f9f37f931c8f80a7fdbac172a4bcb11eadd3a81fa4f95a3b",
-  "demoHtmlSha256": "bdf62fcd358c89c309e6aa6f8eb999cbf61f9be87e99088ee53669f6c0166809",
-  "demoSha256": "66f863d29102d689f8e752d69e275ec7b44372aad57c6531cccb1987b12a0282",
-  "bytes": 1205695,
+  "revision": "e50064f7d98b",
+  "sha256": "e50064f7d98b44e716bcc32baff0a356871ebe8f37cf9efb71d069f59f9a50f2",
+  "demoHtmlSha256": "686e37e2a039592b86d57905b8ed933f9ad467fe8ef3ba1998f5d4bd4d812ff0",
+  "demoSha256": "9a1f37b9a529cbf68ff25aafc337215f779697d30779400bbed047dff58d20be",
+  "bytes": 1170544,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.565,
+      "seconds": 3.089,
       "action": "click",
       "selector": "#pulseSpectrumBtn"
     },
     {
-      "seconds": 4.965,
+      "seconds": 5.818,
       "action": "click",
       "selector": "#pulseSpectrumBtn"
     },

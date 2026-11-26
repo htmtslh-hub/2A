@@ -2,15 +2,15 @@
   "id": "t244",
   "slug": "stark-minimal-footer",
   "browser": "153.0.8010.12",
-  "date": "2026-11-05T14:42:30.754Z",
+  "date": "2026-11-25T14:17:29.772Z",
   "demo": "/demos/stark-minimal-footer/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "e897c6616e7f",
-  "sha256": "e897c6616e7f4e9211bfcccb43a3043bb323888abb82638dce39c0061fe6a92d",
-  "demoHtmlSha256": "a5c80874c6de527359597f34608c466ed2e6e8effac223a667d93b5de5ebf573",
-  "demoSha256": "99277a384210e6b40bf4791ff487eb9081be1342a46bc62da3957989bc0b87a6",
-  "bytes": 528387,
+  "revision": "9a5638e9ae37",
+  "sha256": "9a5638e9ae374257090114b6d2821b1ec4c1f8160cd1a8833ce603abc2f4c8d9",
+  "demoHtmlSha256": "3e132795c61ee845a660f969b05136df7304b4a0ebdaeee7f6515244d163dcd8",
+  "demoSha256": "29fe87f1d3498e329f2a2224890a5af736a4d0e3e00ba99bbf753180577c3743",
+  "bytes": 520126,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.475,
+      "seconds": 3.141,
       "action": "click",
       "selector": "<button type=\"button\" class=\"stark-btn\" data-thruster=\"hall\" data-next=\"\">ET-900 Hall Thruster</button>"
     },
     {
-      "seconds": 4.854,
+      "seconds": 4.894,
       "action": "click",
       "selector": "<button type=\"button\" class=\"stark-btn is-active\" data-thruster=\"hall\" data-next=\"\">ET-900 Hall Thruster</button>"
     },

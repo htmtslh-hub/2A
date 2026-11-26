@@ -1,0 +1,49 @@
+{
+  "id": "t330",
+  "slug": "blog-showcase",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:47.515Z",
+  "demo": "/demos/blog-showcase/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.1",
+  "revision": "d5fe81a8040e",
+  "sha256": "d5fe81a8040ebe94cf3b2ffe0655f3c685018ac6222c4858e47a68a2ef06964b",
+  "demoHtmlSha256": "380bcb5704b72887ca07f2dfff6b1de2d880d04a686031fb110d4f8c5149b15c",
+  "demoSha256": "a1350b05fcb08f52ed5a5e49c6b64a670218d13d3e279e9271f0e1721eddb100",
+  "bytes": 562249,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.537,
+      "action": "click",
+      "selector": "[data-post-id=\"full-frame-vs-crop\"]"
+    },
+    {
+      "seconds": 4.976,
+      "action": "click",
+      "selector": "#btlModalClose"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    },
+    {
+      "seconds": 10.335,
+      "action": "click",
+      "selector": "#btlModeCrop"
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\blog-showcase-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\blog-showcase-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\blog-showcase-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\blog-showcase-return.jpg"
+  ]
+}

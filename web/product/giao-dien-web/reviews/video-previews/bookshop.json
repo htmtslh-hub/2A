@@ -2,15 +2,15 @@
   "id": "t316",
   "slug": "bookshop",
   "browser": "153.0.8010.12",
-  "date": "2026-11-10T09:00:01.097Z",
+  "date": "2026-11-25T13:03:09.207Z",
   "demo": "/demos/bookshop/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "f47fa82d0038",
-  "sha256": "f47fa82d0038c3551e915cfe7fc2f77328b773c3a3743fab3c15a8152dc94c82",
-  "demoHtmlSha256": "4c61d50996e79c41916987e1fac5aa8b4c52cc5206f3298249ba42a2f97fce88",
-  "demoSha256": "d3fae36a83ae0a4906dafe78803285211874bc705216332ecf8cde887d329c94",
-  "bytes": 1413137,
+  "revision": "806e318b0ff5",
+  "sha256": "806e318b0ff51b854c486db861ba05ca1b8980edcabe52589f0334d288a6f002",
+  "demoHtmlSha256": "0e77fbbdd435cc33fa94bec16c7fbfd253f7831c24eb3924eca69d649939beb9",
+  "demoSha256": "1b63a3617b995520b9b9e9825d86454f1dbe4a1516eac4fac9a8a3a525995d00",
+  "bytes": 962623,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.985,
+      "seconds": 6.763,
       "action": "click",
       "selector": "#waveRippleBtn"
     },
     {
-      "seconds": 6.46,
+      "seconds": 13.028,
       "action": "click",
       "selector": "#waveRippleBtn"
     },

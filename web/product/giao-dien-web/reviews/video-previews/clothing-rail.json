@@ -1,0 +1,49 @@
+{
+  "id": "t327",
+  "slug": "clothing-rail",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:57:08.912Z",
+  "demo": "/demos/clothing-rail/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.1",
+  "revision": "bfc34cb48336",
+  "sha256": "bfc34cb483368bee6b1c478d7863f6965269ef36fc914830b32b24c3162d6dd0",
+  "demoHtmlSha256": "dbdbfcb3822e570f6c787c51bcab0bd80c464262ce4e57f14e319f6ca1cf8f71",
+  "demoSha256": "5a80a618b6ccc366bb0ae99323125c932b77609116db000ecc6fbb777f7e0f62",
+  "bytes": 535796,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.783,
+      "action": "click",
+      "selector": "#rack .g:nth-child(4)"
+    },
+    {
+      "seconds": 4.925,
+      "action": "click",
+      "selector": "#next"
+    },
+    {
+      "seconds": 7.509,
+      "action": "click",
+      "selector": "#close"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clothing-rail-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clothing-rail-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clothing-rail-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\clothing-rail-return.jpg"
+  ]
+}

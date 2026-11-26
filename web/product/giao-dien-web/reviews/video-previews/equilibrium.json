@@ -1,0 +1,44 @@
+{
+  "id": "t331",
+  "slug": "equilibrium",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:46.574Z",
+  "demo": "/demos/equilibrium/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.1",
+  "revision": "b6801f1b33ac",
+  "sha256": "b6801f1b33ac987c41c6d577b6dd450738eaa02a26e8a7ef13ef086c137bf59f",
+  "demoHtmlSha256": "c0a83b83d1aa7b2c40c6947e2efe9617b203a2a75ee9c7cdb0533e424d6e8449",
+  "demoSha256": "02b9378e715559a1052a8a1f99149dc75e398e5846dc44868c8cbb6bfb985746",
+  "bytes": 596286,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.558,
+      "action": "click",
+      "selector": "#home [data-open-auth]"
+    },
+    {
+      "seconds": 4.868,
+      "action": "click",
+      "selector": "#eqbModalClose"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\equilibrium-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\equilibrium-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\equilibrium-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\equilibrium-return.jpg"
+  ]
+}

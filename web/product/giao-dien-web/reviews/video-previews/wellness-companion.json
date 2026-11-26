@@ -2,15 +2,15 @@
   "id": "t204",
   "slug": "wellness-companion",
   "browser": "153.0.8010.12",
-  "date": "2026-11-02T00:08:49.834Z",
+  "date": "2026-11-25T13:08:18.974Z",
   "demo": "/demos/wellness-companion/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "ae5db6665f64",
-  "sha256": "ae5db6665f64d03841c9cb9be55afcd06f27da5fd51ee156a83446a40ad8820a",
-  "demoHtmlSha256": "354e6fac4eaa06b1c5312d82a56f1648fce3bed1ae74a176da649af4602ff948",
-  "demoSha256": "755cb7b627ad06be400bb5071c1f538ac31edb8e4fd6bda74c6f924fa1434e21",
-  "bytes": 163075,
+  "revision": "4909c08cf260",
+  "sha256": "4909c08cf260344c2bd7078c56c6896bee6a3f4585134982497a1fee44f357e4",
+  "demoHtmlSha256": "aaaacd90bc78d6b553e934ac8d5a7b707d1ebc01356e185b4ce508818a213d87",
+  "demoSha256": "1de66af3afb137f22cb87b487fdebfcb3b8834cc97b4be6644c20e458d941948",
+  "bytes": 177646,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.457,
+      "seconds": 2.503,
       "action": "click",
       "selector": "<button type=\"button\" class=\"wel12-quiz-card vita-opt-btn is-selected liquid-glass-selected\" data-next-preview=\"true\" data-label=\"Sleep quality\" aria-pressed=\"true\">\n              "
     },
     {
-      "seconds": 4.837,
+      "seconds": 4.871,
       "action": "click",
       "selector": "<button type=\"button\" class=\"wel12-quiz-card vita-opt-btn liquid-glass\" data-next-preview=\"true\" data-label=\"Sleep quality\" aria-pressed=\"false\">\n                  <span style=\"fon"
     },

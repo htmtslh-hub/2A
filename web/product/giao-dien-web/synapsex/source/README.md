@@ -37,3 +37,8 @@ npm run build
 ## Customisation
 
 See [CUSTOMISE.md](./CUSTOMISE.md) for instructions on replacing the 5 CloudFront video URLs, tuning the `ScrambleIn` / `ScrambleText` speed, or editing the metrics and architecture sections.
+
+
+## Current UI palette
+
+Ordinary section canvases use `#291E2A`; navbar action uses `#B9DDD0` with `#2A2330` ink, and its existing hover paint uses `#CCE6DB`. Edit the scoped block at the end of `src/index.css` and the matching hover literal in `src/App.tsx`. White SVG/currentColor logos, media, gradients and translucent surfaces remain separate.

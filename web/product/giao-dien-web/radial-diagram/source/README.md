@@ -11,3 +11,8 @@ Welcome to the **Alex West — Comprehensive Branding Approach & Interactive Rad
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary canvas and metric panels use `--bg-primary: #10231b`, `--bg-surface: #15231c`, `--text-primary: #f3f7ef`, `--text-secondary: #ccdcd3`, `--text-muted: #ccdcd3`, `--border-subtle: #1c2922`, `--accent: #21663F`, and `--accent-text: #cef5df`. Keep the white data diagram SVG strokes and metric datasets independent.

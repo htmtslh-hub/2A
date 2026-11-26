@@ -107,3 +107,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary supporting copy uses `--mid: #426D67`, `--line: #d4e8e0`, and inactive `.btns button` uses `rgba(228, 225, 246, 0.75)` with `#28213E` text (original `0.75` alpha preserved). Keep the scene backing, `--ink` live load/arm data color, status paints, and WebGL/Three.js materials unchanged.

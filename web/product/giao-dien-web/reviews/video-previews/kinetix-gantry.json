@@ -1,0 +1,44 @@
+{
+  "id": "t370",
+  "slug": "kinetix-gantry",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T09:03:47.776Z",
+  "demo": "/demos/kinetix-gantry/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "ded1278675a5",
+  "sha256": "ded1278675a55409cbde6db79a9debfa5c80d21e3e1393fc8604c5e411ab999a",
+  "demoHtmlSha256": "92e67a3e62ef876350f682ff93934c06455b5a952a48b6c01bed9568024c6e77",
+  "demoSha256": "6d91e286e95f6cf44826945444b71706c9790dab50a79f026eb3593076484974",
+  "bytes": 428486,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.454,
+      "action": "click",
+      "selector": "#kgNextProgBtn"
+    },
+    {
+      "seconds": 4.835,
+      "action": "click",
+      "selector": "#kgNextProgBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1558
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kinetix-gantry-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kinetix-gantry-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kinetix-gantry-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\kinetix-gantry-return.jpg"
+  ]
+}

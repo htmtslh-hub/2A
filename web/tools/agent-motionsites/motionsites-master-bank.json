@@ -1,13 +1,175 @@
 {
-  "generatedAt": "2026-11-08T03:05:47.186Z",
-  "totalTemplates": 734,
+  "generatedAt": "2026-11-26T01:35:40.669Z",
+  "totalTemplates": 748,
   "summary": {
-    "total": 734,
-    "alreadyUsedIn2A": 144,
-    "queuedUnusedFreeWithPrompt": 159,
-    "queuedUnusedPremiumWithPreview": 431
+    "total": 748,
+    "alreadyUsedIn2A": 237,
+    "queuedUnusedFreeWithPrompt": 100,
+    "queuedUnusedPremiumWithPreview": 411,
+    "statusCounts": {
+      "built_in_2A": 81,
+      "already_used_in_2A": 150,
+      "queued_unused": 511,
+      "processed_in_2A": 6
+    }
   },
   "items": [
+    {
+      "id": "floor-picker",
+      "title": "Floor Picker",
+      "slug": "floor-picker",
+      "isFreeOnMotionsites": false,
+      "isNewlyAdded": true,
+      "promptSource": "visual_architectural_spec",
+      "category": "Real Estate",
+      "type": "hero",
+      "createdAtOnMotionsites": "2026-11-08T03:43:29.878391+00:00",
+      "status": "built_in_2A",
+      "matched2ASlug": "veranda-levels",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26",
+      "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/tower-floors.mp4",
+      "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_032632_4215b96b-905f-45fd-902f-2f1471dc3128.png&w=1280&q=85",
+      "githubUrl": null,
+      "promptHash": "d615e7b1cabd9574cf63a7944989c10b5eec1066cbb9a041c97ea62262fc5ed0",
+      "promptLength": 708,
+      "prompt_text": "Create an original, high-craft web template inspired by \"Floor Picker\" (Real Estate / hero).\n- Template ID: floor-picker\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/tower-floors.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_032632_4215b96b-905f-45fd-902f-2f1471dc3128.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-08T03:43:29.878391+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source.",
+      "sections": [
+        {
+          "title": "Floor Picker — Visual Architectural Spec",
+          "content": "Create an original, high-craft web template inspired by \"Floor Picker\" (Real Estate / hero).\n- Template ID: floor-picker\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/tower-floors.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_032632_4215b96b-905f-45fd-902f-2f1471dc3128.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-08T03:43:29.878391+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source."
+        }
+      ]
+    },
+    {
+      "id": "card-story",
+      "title": "Card Story",
+      "slug": "card-story",
+      "isFreeOnMotionsites": false,
+      "isNewlyAdded": true,
+      "promptSource": "visual_architectural_spec",
+      "category": "Interactive",
+      "type": "hero",
+      "createdAtOnMotionsites": "2026-11-08T04:29:05.595321+00:00",
+      "status": "built_in_2A",
+      "matched2ASlug": "vellum-storyboard",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26c",
+      "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/kinestra-card-story-v2.mp4",
+      "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_020030_b8d50a01-c927-44a4-ad51-ab48c283c9d5.png&w=1280&q=85",
+      "githubUrl": null,
+      "promptHash": "ebc04875c1778e4079302c4da4a92730bae5c339e4216b2cb24f4ee2cbf432e1",
+      "promptLength": 714,
+      "prompt_text": "Create an original, high-craft web template inspired by \"Card Story\" (Interactive / hero).\n- Template ID: card-story\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/kinestra-card-story-v2.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_020030_b8d50a01-c927-44a4-ad51-ab48c283c9d5.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-08T04:29:05.595321+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source.",
+      "sections": [
+        {
+          "title": "Card Story — Visual Architectural Spec",
+          "content": "Create an original, high-craft web template inspired by \"Card Story\" (Interactive / hero).\n- Template ID: card-story\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/kinestra-card-story-v2.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_020030_b8d50a01-c927-44a4-ad51-ab48c283c9d5.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-08T04:29:05.595321+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source."
+        }
+      ]
+    },
+    {
+      "id": "work-stack",
+      "title": "Work Stack",
+      "slug": "work-stack",
+      "isFreeOnMotionsites": false,
+      "isNewlyAdded": true,
+      "promptSource": "visual_architectural_spec",
+      "category": "Agency",
+      "type": "hero",
+      "createdAtOnMotionsites": "2026-11-08T05:21:25.576077+00:00",
+      "status": "built_in_2A",
+      "matched2ASlug": "sable-casedeck",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26c",
+      "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/work-stack.mp4",
+      "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_051617_960ce2c0-cae2-4455-a0ca-0096995eb3a6.png&w=1280&q=85",
+      "githubUrl": null,
+      "promptHash": "9edeb672e1efd6957e92da74f116c660964dd8da711b079e00bc8407652acad7",
+      "promptLength": 697,
+      "prompt_text": "Create an original, high-craft web template inspired by \"Work Stack\" (Agency / hero).\n- Template ID: work-stack\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/work-stack.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_051617_960ce2c0-cae2-4455-a0ca-0096995eb3a6.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-08T05:21:25.576077+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source.",
+      "sections": [
+        {
+          "title": "Work Stack — Visual Architectural Spec",
+          "content": "Create an original, high-craft web template inspired by \"Work Stack\" (Agency / hero).\n- Template ID: work-stack\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/work-stack.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_051617_960ce2c0-cae2-4455-a0ca-0096995eb3a6.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-08T05:21:25.576077+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source."
+        }
+      ]
+    },
+    {
+      "id": "crystal-scroll",
+      "title": "Crystal Scroll",
+      "slug": "crystal-scroll",
+      "isFreeOnMotionsites": false,
+      "isNewlyAdded": true,
+      "promptSource": "visual_architectural_spec",
+      "category": "Fintech",
+      "type": "hero",
+      "createdAtOnMotionsites": "2026-11-09T05:20:42.119756+00:00",
+      "status": "built_in_2A",
+      "matched2ASlug": "quartz-treasury",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26b",
+      "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/crystal-scroll.mp4",
+      "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_051357_d6b4c917-4366-4ba7-8404-1c810640efa2.png&w=1280&q=85",
+      "githubUrl": null,
+      "promptHash": "6d2ba293c3e4387edfc882e4f2d32f3789455b17d9323a7f702ed84fee97be58",
+      "promptLength": 710,
+      "prompt_text": "Create an original, high-craft web template inspired by \"Crystal Scroll\" (Fintech / hero).\n- Template ID: crystal-scroll\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/crystal-scroll.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_051357_d6b4c917-4366-4ba7-8404-1c810640efa2.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-09T05:20:42.119756+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source.",
+      "sections": [
+        {
+          "title": "Crystal Scroll — Visual Architectural Spec",
+          "content": "Create an original, high-craft web template inspired by \"Crystal Scroll\" (Fintech / hero).\n- Template ID: crystal-scroll\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/crystal-scroll.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_051357_d6b4c917-4366-4ba7-8404-1c810640efa2.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-09T05:20:42.119756+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source."
+        }
+      ]
+    },
+    {
+      "id": "film-discs",
+      "title": "Film Discs",
+      "slug": "film-discs",
+      "isFreeOnMotionsites": false,
+      "isNewlyAdded": true,
+      "promptSource": "visual_architectural_spec",
+      "category": "Entertainment",
+      "type": "hero",
+      "createdAtOnMotionsites": "2026-11-09T06:03:52.315503+00:00",
+      "status": "built_in_2A",
+      "matched2ASlug": "cinevault-reels",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26",
+      "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/film-discs.mp4",
+      "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_054520_a4083a62-aa88-400e-b479-7c208f546fb8.png&w=1280&q=85",
+      "githubUrl": null,
+      "promptHash": "e7cebe2d01d1a9ee0f3b94d04abd4a6b1e0a54efdf9c7b5101077f6f55ae3609",
+      "promptLength": 704,
+      "prompt_text": "Create an original, high-craft web template inspired by \"Film Discs\" (Entertainment / hero).\n- Template ID: film-discs\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/film-discs.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_054520_a4083a62-aa88-400e-b479-7c208f546fb8.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-09T06:03:52.315503+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source.",
+      "sections": [
+        {
+          "title": "Film Discs — Visual Architectural Spec",
+          "content": "Create an original, high-craft web template inspired by \"Film Discs\" (Entertainment / hero).\n- Template ID: film-discs\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/film-discs.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_054520_a4083a62-aa88-400e-b479-7c208f546fb8.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-09T06:03:52.315503+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source."
+        }
+      ]
+    },
+    {
+      "id": "athlete-profile",
+      "title": "Athlete Profile",
+      "slug": "athlete-profile",
+      "isFreeOnMotionsites": false,
+      "isNewlyAdded": true,
+      "promptSource": "visual_architectural_spec",
+      "category": "Sports",
+      "type": "hero",
+      "createdAtOnMotionsites": "2026-11-09T06:47:25.944874+00:00",
+      "status": "built_in_2A",
+      "matched2ASlug": "trackline-dossier",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26b",
+      "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/jiho-kang-hero.mp4",
+      "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_063157_bc11fd2d-7655-45d6-8a22-8d3ad057828f.png&w=1280&q=85",
+      "githubUrl": null,
+      "promptHash": "c71c942b2768ad99698864b9a8b8048b927278ff4ba546cbd2a6d4e2d75026c2",
+      "promptLength": 711,
+      "prompt_text": "Create an original, high-craft web template inspired by \"Athlete Profile\" (Sports / hero).\n- Template ID: athlete-profile\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/jiho-kang-hero.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_063157_bc11fd2d-7655-45d6-8a22-8d3ad057828f.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-09T06:47:25.944874+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source.",
+      "sections": [
+        {
+          "title": "Athlete Profile — Visual Architectural Spec",
+          "content": "Create an original, high-craft web template inspired by \"Athlete Profile\" (Sports / hero).\n- Template ID: athlete-profile\n- Reference Video Preview: https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/jiho-kang-hero.mp4\n- Reference Poster: https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_063157_bc11fd2d-7655-45d6-8a22-8d3ad057828f.png&w=1280&q=85\n- Added from live MotionSites catalog on 2026-11-26 (original created_at: 2026-11-09T06:47:25.944874+00:00).\n- Forge Zone transformation policy: transform palette, focal visual object, and >=15-20% layout/interaction architecture into independent original source."
+        }
+      ]
+    },
     {
       "id": "dreamcore-landing",
       "title": "Dreamcore Landing",
@@ -16,9 +178,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Landing Page",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "dreamcore-landing",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/animated%20(22).webp",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260715_233544_ca678d16-640c-4f90-bf47-26559c8bec4a.png&w=1280&q=85",
       "githubUrl": null,
@@ -31,7 +193,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"Dreamcore Landing\"** in the **Landing Page** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `dreamcore-landing`\n- **Category:** Landing Page (hero)\n- **Reference Video / Motion Preview:** https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/animated%20(22).webp\n- **High-Res Reference Poster (1280px):** https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260715_233544_ca678d16-640c-4f90-bf47-26559c8bec4a.png&w=1280&q=85\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#38BDF8`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"Dreamcore Landing\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/animated%20(22).webp) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"Dreamcore Landing\"** (Landing Page) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"Dreamcore Landing\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-16T10:15:50.625Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "bold-studio",
@@ -141,9 +305,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Landing Page",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "art-landing",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/a/mezzanine%20(1).mp4",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -156,7 +320,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"Art Landing\"** in the **Landing Page** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `art-landing`\n- **Category:** Landing Page (hero)\n- **Reference Video / Motion Preview:** https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/a/mezzanine%20(1).mp4\n- **High-Res Reference Poster (1280px):** https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/a/mezzanine%20(1).mp4\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#38BDF8`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"Art Landing\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/a/mezzanine%20(1).mp4) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"Art Landing\"** (Landing Page) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"Art Landing\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-16T10:15:50.625Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "velorah-hero",
@@ -191,9 +357,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Web3",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "solgrid-dispatch",
+      "matchReason": "independent original color+object transformation built 2026-11-25",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-web3-eos-poster-DF0_WdVS.png",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-web3-eos-poster-DF0_WdVS.png",
       "githubUrl": null,
@@ -206,7 +372,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"Web3 EOS Hero\"** in the **Web3** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `9`\n- **Category:** Web3 (hero)\n- **Reference Video / Motion Preview:** https://motionsites.ai/assets/hero-web3-eos-poster-DF0_WdVS.png\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-web3-eos-poster-DF0_WdVS.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#10B981`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"Web3 EOS Hero\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://motionsites.ai/assets/hero-web3-eos-poster-DF0_WdVS.png) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"Web3 EOS Hero\"** (Web3) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"Web3 EOS Hero\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-25T15:04:35.870Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "aetheris-voyage-hero",
@@ -241,9 +409,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "SaaS",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "codercrest",
+      "matchReason": "Independent working lexical JSON formatter and case library; prompt conceptual guidance, no reference media.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/codercrest-hero-CoycO52t.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/codercrest-hero-B-d2p-pC.png",
       "githubUrl": null,
@@ -256,7 +424,10 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"CoderCrest\"** in the **SaaS** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `codercrest-hero`\n- **Category:** SaaS (hero)\n- **Reference Video / Motion Preview:** https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/codercrest-hero-CoycO52t.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/codercrest-hero-B-d2p-pC.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#6366F1`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"CoderCrest\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/codercrest-hero-CoycO52t.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"CoderCrest\"** (SaaS) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"CoderCrest\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-16T13:10:43.572Z",
+      "productVersion": "1.0.0",
+      "deploymentId": "dpl_CPL2SYYTmELuXZfXErPBv2qzeNbi"
     },
     {
       "id": "vex-ventures-hero",
@@ -316,9 +487,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Landing Page",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "urban-jungle",
+      "matchReason": "Independent room planner and original botanical/room SVG diagrams; prompt conceptual guidance.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/uploaded/urbanjungleArea.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260715_021124_b20d7db2-0adb-43dc-b502-1b7226d75b69.png&w=1280&q=85",
       "githubUrl": null,
@@ -331,7 +502,10 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"Urban Jungle\"** in the **Landing Page** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `urban-jungle-hero`\n- **Category:** Landing Page (hero)\n- **Reference Video / Motion Preview:** https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/uploaded/urbanjungleArea.mp4\n- **High-Res Reference Poster (1280px):** https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260715_021124_b20d7db2-0adb-43dc-b502-1b7226d75b69.png&w=1280&q=85\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#38BDF8`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"Urban Jungle\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/uploaded/urbanjungleArea.mp4) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"Urban Jungle\"** (Landing Page) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"Urban Jungle\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-16T13:10:43.572Z",
+      "productVersion": "1.0.0",
+      "deploymentId": "dpl_CPL2SYYTmELuXZfXErPBv2qzeNbi"
     },
     {
       "id": "reveal-hero",
@@ -391,9 +565,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Landing Page",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "kilnform-atelier",
+      "matchReason": "independent original color+object transformation built 2026-11-25",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-liquid-glass-agency-preview-Cr5Q9-lc.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-liquid-glass-agency-poster-BvnVaqJh.png",
       "githubUrl": null,
@@ -406,7 +580,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"Liquid Glass Agency\"** in the **Landing Page** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `liquid-glass-agency`\n- **Category:** Landing Page (hero)\n- **Reference Video / Motion Preview:** https://motionsites.ai/assets/hero-liquid-glass-agency-preview-Cr5Q9-lc.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-liquid-glass-agency-poster-BvnVaqJh.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#F8F7F4`\n- **Elevated Card / Module Surface:** `#EFECE6`\n- **Primary Typography Ink:** `#141413`\n- **Primary Accent & Interactive Highlight:** `#38BDF8`\n- **Border & Hairline Token:** `1px solid rgba(20,20,19,0.10)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"Liquid Glass Agency\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://motionsites.ai/assets/hero-liquid-glass-agency-preview-Cr5Q9-lc.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"Liquid Glass Agency\"** (Landing Page) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"Liquid Glass Agency\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-25T15:04:35.870Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "luxury-editorial-ecommerce-design",
@@ -441,9 +617,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "SaaS",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "meridian-talent",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26f",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-grow-ai-preview-BlQ8tAQ-.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-grow-ai-poster-B-kSCKSN.png",
       "githubUrl": null,
@@ -541,9 +717,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Agency",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "logoisum-video-agency",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-logoisum-preview-yhpSc7Yy.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-logoisum-poster-B5ln5VHb.png",
       "githubUrl": null,
@@ -556,7 +732,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"Logoisum Video Agency\"** in the **Agency** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `14`\n- **Category:** Agency (hero)\n- **Reference Video / Motion Preview:** https://motionsites.ai/assets/hero-logoisum-preview-yhpSc7Yy.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-logoisum-poster-B5ln5VHb.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#F8F7F4`\n- **Elevated Card / Module Surface:** `#EFECE6`\n- **Primary Typography Ink:** `#141413`\n- **Primary Accent & Interactive Highlight:** `#FF5656`\n- **Border & Hairline Token:** `1px solid rgba(20,20,19,0.10)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"Logoisum Video Agency\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://motionsites.ai/assets/hero-logoisum-preview-yhpSc7Yy.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"Logoisum Video Agency\"** (Agency) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"Logoisum Video Agency\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T09:01:01.696Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "innovation-landing",
@@ -691,9 +869,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "SaaS",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "hr-saas-hero",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-hr-saas-preview-Cf365Y1O.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-hr-saas-poster-Bj2hU3_c.png",
       "githubUrl": null,
@@ -706,7 +884,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"HR SaaS Hero\"** in the **SaaS** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `16`\n- **Category:** SaaS (hero)\n- **Reference Video / Motion Preview:** https://motionsites.ai/assets/hero-hr-saas-preview-Cf365Y1O.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-hr-saas-poster-Bj2hU3_c.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#6366F1`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"HR SaaS Hero\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://motionsites.ai/assets/hero-hr-saas-preview-Cf365Y1O.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"HR SaaS Hero\"** (SaaS) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"HR SaaS Hero\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T09:01:01.696Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "securify-hero",
@@ -916,9 +1096,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "SaaS",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "clearinvoice-saas-hero",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-clearinvoice-preview-l3q8sam6.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-clearinvoice-poster-D9rl57xj.png",
       "githubUrl": null,
@@ -931,7 +1111,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"ClearInvoice SaaS Hero\"** in the **SaaS** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `3`\n- **Category:** SaaS (hero)\n- **Reference Video / Motion Preview:** https://motionsites.ai/assets/hero-clearinvoice-preview-l3q8sam6.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-clearinvoice-poster-D9rl57xj.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#6366F1`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"ClearInvoice SaaS Hero\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://motionsites.ai/assets/hero-clearinvoice-preview-l3q8sam6.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"ClearInvoice SaaS Hero\"** (SaaS) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"ClearInvoice SaaS Hero\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T00:43:31.222Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "rivr-hero",
@@ -966,9 +1148,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Hero Section",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "wisa-space",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-wisa-space-preview-CAIFtU8c.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-wisa-space-poster-CWyENdkI.png",
       "githubUrl": null,
@@ -981,7 +1163,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"WISA Space\"** in the **Hero Section** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `wisa-space-hero`\n- **Category:** Hero Section (hero)\n- **Reference Video / Motion Preview:** https://motionsites.ai/assets/hero-wisa-space-preview-CAIFtU8c.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-wisa-space-poster-CWyENdkI.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#38BDF8`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"WISA Space\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://motionsites.ai/assets/hero-wisa-space-preview-CAIFtU8c.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"WISA Space\"** (Hero Section) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"WISA Space\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T10:19:19.721Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "vortex-studio-hero",
@@ -1066,9 +1250,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Landing Page",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "acreage-farming",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/hero-acreage-farming-preview-DY4bc7ni.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-acreage-farming-poster-DA8kFOg1.png",
       "githubUrl": null,
@@ -1081,7 +1265,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"Acreage Farming\"** in the **Landing Page** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `acreage-farming-hero`\n- **Category:** Landing Page (hero)\n- **Reference Video / Motion Preview:** https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/hero-acreage-farming-preview-DY4bc7ni.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-acreage-farming-poster-DA8kFOg1.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#38BDF8`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"Acreage Farming\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/hero-acreage-farming-preview-DY4bc7ni.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"Acreage Farming\"** (Landing Page) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"Acreage Farming\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T00:43:31.222Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "power-ai-hero",
@@ -1166,9 +1352,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Landing Page",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "flowmate",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-flowmate-preview-BmYI3ZvH.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-flowmate-poster-DDfS_CZz.png",
       "githubUrl": null,
@@ -1181,7 +1367,9 @@
           "content": "Create a high-craft, production-ready full-page web template for **\"FlowMate\"** in the **Landing Page** category.\n\n### 1. Visual Direction & Reference Assets\n- **Template ID:** `flowmate-landing`\n- **Category:** Landing Page (hero)\n- **Reference Video / Motion Preview:** https://motionsites.ai/assets/hero-flowmate-preview-BmYI3ZvH.gif\n- **High-Res Reference Poster (1280px):** https://motionsites.ai/assets/hero-flowmate-poster-DDfS_CZz.png\n- **Design Paradigm:** Kinetic typography & neo-brutalist Swiss grids blended with atmospheric minimalism andchoreographed motion.\n\n### 2. Color & Atmospheric Polarity\n- **Primary Background Surface:** `#090A0F`\n- **Elevated Card / Module Surface:** `#12151E`\n- **Primary Typography Ink:** `#F5F7FA`\n- **Primary Accent & Interactive Highlight:** `#38BDF8`\n- **Border & Hairline Token:** `1px solid rgba(255,255,255,0.08)`\n\n### 3. Typography & Scannable Hierarchy\n- **Display / Headline Font:** `'Instrument Serif'`, `'Playfair Display'`, or `'Plus Jakarta Sans'` (`clamp(2.5rem, 5vw, 4.75rem)`, line-height `0.98`, letter-spacing `-0.03em`)\n- **UI & Body Font:** `'Inter'` or `'Plus Jakarta Sans'` (400, 500, 600)\n- **Technical / Numeric Meta Font:** `'JetBrains Mono'` with `font-variant-numeric: tabular-nums`\n\n### 4. Layout, Spatial Architecture & Interactive Functional Requirements\n1. **Top Navigation Bar:** Glassmorphic sticky header with brand wordmark **\"FlowMate\"**, section anchors, interactive theme/mode or live status pill, and primary CTA button.\n2. **Primary Hero / Focal Showcase:**\n   - Incorporate the motion preview asset (https://motionsites.ai/assets/hero-flowmate-preview-BmYI3ZvH.gif) with smooth parallax depth, subtle ambient glow, and crisp frame border.\n   - Headline copy tailored to **\"FlowMate\"** (Landing Page) with dual action triggers and live telemetry/metrics strip.\n3. **Interactive Bento / Feature Architecture:**\n   - 3-to-4 interactive cards or live calculator/filter controls depending on the archetype of **\"FlowMate\"**.\n   - Micro-interactions on hover (`cubic-bezier(0.22, 1, 0.36, 1)`), live tab switching, and responsive 4-viewport adaptation (`1440px`, `1024px`, `768px`, `375px`)."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T10:19:19.721Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "luminex-hero",
@@ -1291,9 +1479,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Hero Section",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "courtline-pro",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26f",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-slam-dunk-preview-Cmg3K_S4.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-slam-dunk-poster-Cd-dE4fD.png",
       "githubUrl": null,
@@ -1791,9 +1979,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Hero Section",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "kinetix-gantry",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26g",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-automation-machines-preview-DlTveRIN.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-automation-machines-poster-CRJvUPpQ.png",
       "githubUrl": null,
@@ -2241,9 +2429,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Presentation",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "foliodeck-stage",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26g",
       "videoPreviewUrl": "https://motionsites.ai/assets/hero-pro-ai-deck-preview-BBbLJNeM.gif",
       "imagePreviewUrl": "https://motionsites.ai/assets/hero-pro-ai-deck-poster-CF077Cec.png",
       "githubUrl": null,
@@ -5991,9 +6179,9 @@
       "promptSource": "official_api",
       "category": "Blog",
       "type": "Blog",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "blog-showcase",
+      "matchReason": "daily_pipeline_2026_11_11_batch2",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/animated%20(22).webp",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -6016,9 +6204,9 @@
       "promptSource": "official_api",
       "category": "Hero",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "equilibrium",
+      "matchReason": "daily_pipeline_2026_11_11_batch2",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/animated%20(93).webp",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -6191,9 +6379,9 @@
       "promptSource": "official_api",
       "category": "Hero",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "vision-reveal",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/newpsotArea.mp4",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -6206,7 +6394,9 @@
           "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\"/>\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"/>\n<title>Creative Studio Showcase</title>\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"/>\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin/>\n<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap\" rel=\"stylesheet\"/>\n<style>\n*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }\n* { font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif; }\n\nhtml, body {\n  margin: 0; padding: 0;\n  background: #E4E4E4;\n  color: #F4F1E8;\n  overflow-x: hidden;\n  scroll-behavior: smooth;\n}\n\n/* ===== SPLASH ===== */\n.splash {\n  position: fixed; inset: 0;\n  width: 100vw; height: 100vh;\n  z-index: 9999;\n  pointer-events: none;\n  overflow: hidden;\n  animation: splashHide 0.3s ease forwards;\n  animation-delay: 1.35s;\n}\n.splash-row { display: flex; width: 100%; height: 50%; }\n.splash-box { width: 20%; height: 100%; background: #75C5DE; }\n.splash-row-top .splash-box { animation: splashTop 1s cubic-bezier(0.96,-0.02,0.38,1.01) forwards; }\n.splash-row-bottom .splash-box { animation: splashBottom 1s cubic-bezier(0.96,-0.02,0.38,1.01) forwards; }\n.splash-box:nth-child(1) { animation-delay: 0s; }\n.splash-box:nth-child(2) { animation-delay: 0.05s; }\n.splash-box:nth-child(3) { animation-delay: 0.1s; }\n.splash-box:nth-child(4) { animation-delay: 0.15s; }\n.splash-box:nth-child(5) { animation-delay: 0.2s; }\n\n@keyframes splashTop { from { transform: translateY(0%); } to { transform: translateY(-100%); } }\n@keyframes splashBottom { from { transform: translateY(0%); } to { transform: translateY(100%); } }\n@keyframes splashHide { to { opacity: 0; visibility: hidden; } }\n\n/* ===== HERO IMAGE ENTRANCE ===== */\n@keyframes heroImageIn {\n  from { opacity: 0; transform: scale(1.5) rotate(3deg); }\n  to { opacity: 1; transform: scale(1) rotate(0deg); }\n}\n.hero-image-animate {\n  animation: heroImageIn 1.2s cubic-bezier(0.25,0.46,0.45,0.94) forwards;\n  animation-delay: 1s;\n  opacity: 0;\n}\n\n/* ===== WORD REVEAL ===== */\n@keyframes wordReveal {\n  from { opacity: 0; transform: translateY(10px); filter: blur(10px); }\n  to { opacity: 1; transform: translateY(0); filter: blur(0); }\n}\n.word-reveal {\n  opacity: 0;\n  display: inline-block;\n  margin-right: 0.3em;\n  animation: wordReveal 0.4s ease forwards;\n}\n\n/* ===== CTA ENTRANCE ===== */\n@keyframes slideUpScale {\n  from { opacity: 0; transform: translateY(60px) scale(0.4); }\n  to { opacity: 1; transform: translateY(0) scale(1); }\n}\n.cta-animate {\n  opacity: 0;\n  animation: slideUpScale 0.8s cubic-bezier(0.25,0.46,0.45,0.94) forwards;\n  animation-delay: 1s;\n}\n\n/* ===== CTA BUTTON ===== */\n.cta-btn { position: relative; overflow: hidden; display: flex; align-items: center; border: none; background: none; cursor: pointer; border-radius: 9999px; padding: 8px; gap: 12px; }\n.cta-btn-bg {\n  position: absolute; top: 5px; bottom: 5px; left: 8px;\n  width: calc(100% - 8px - 8px - 48px - 12px);\n  border-radius: 9999px; background: white; z-index: 0;\n  transition: width 0.4s cubic-bezier(0.25,0.46,0.45,0.94);\n}\n@media (min-width: 768px) { .cta-btn-bg { width: calc(100% - 8px - 8px - 54px - 12px); } }\n.cta-btn:hover .cta-btn-bg { width: calc(100% - 16px); }\n.cta-btn-text { position: relative; z-index: 1; color: #111111; font-weight: 500; font-size: 16px; padding: 12px 32px; white-space: nowrap; }\n@media (min-width: 768px) { .cta-btn-text { font-size: 18px; padding: 16px 40px; } }\n.cta-btn-circle {\n  position: relative; z-index: 1; display: flex; align-items: center; justify-content: center;\n  width: 48px; height: 48px; border-radius: 50%; background: #75C5DE; flex-shrink: 0;\n  transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94);\n}\n@media (min-width: 768px) { .cta-btn-circle { width: 54px; height: 54px; } }\n.cta-btn:hover .cta-btn-circle { transform: translateX(-7px); }\n\n/* ===== MENU CTA (smaller) ===== */\n.menu-cta-btn { position: relative; overflow: hidden; display: flex; align-items: center; border: none; background: none; cursor: pointer; border-radius: 9999px; padding: 6px; gap: 8px; }\n.menu-cta-bg {\n  position: absolute; top: 5px; bottom: 5px; left: 8px;\n  width: calc(100% - 8px - 8px - 38px - 8px);\n  border-radius: 9999px; background: white; z-index: 0;\n  transition: width 0.4s cubic-bezier(0.25,0.46,0.45,0.94);\n}\n.menu-cta-btn:hover .menu-cta-bg { width: calc(100% - 12px); }\n.menu-cta-text { position: relative; z-index: 1; color: #111111; font-weight: 500; font-size: 14px; padding: 8px 40px; white-space: nowrap; }\n.menu-cta-circle {\n  position: relative; z-index: 1; display: flex; align-items: center; justify-content: center;\n  width: 38px; height: 38px; border-radius: 50%; background: #75C5DE; flex-shrink: 0;\n  transition: transform 0.3s ease;\n}\n.menu-cta-btn:hover .menu-cta-circle { transform: translateX(-4px); }\n\n/* ===== CREATOR TEXT ===== */\n@keyframes creatorSlideUp { from { transform: translateY(330px); } to { transform: translateY(0); } }\n.creator-text-animate {\n  transform: translateY(330px);\n  animation: creatorSlideUp 1s cubic-bezier(0.16,1,0.3,1) forwards;\n  animation-delay: 1.5s;\n}\n\n/* ===== NAVIGATION ===== */\n.logo-wrapper {\n  position: fixed; top: 30px; left: 0; width: 50%; z-index: 10;\n  display: flex; justify-content: flex-start; align-items: center; mix-blend-mode: difference;\n}\n@media (min-width: 768px) { .logo-wrapper { top: 40px; } }\n.logo-wrapper .inner { padding-left: 20px; }\n@media (min-width: 768px) { .logo-wrapper .inner { padding-left: 40px; } }\n.logo-wrapper img { width: 32px; height: 32px; }\n\n.burger-wrapper {\n  position: fixed; top: 16px; right: 0; width: 50%; z-index: 10;\n  display: flex; justify-content: flex-end; align-items: center;\n}\n@media (min-width: 768px) { .burger-wrapper { top: 27px; } }\n.burger-wrapper .inner { padding-right: 20px; }\n@media (min-width: 768px) { .burger-wrapper .inner { padding-right: 40px; } }\n\n.burger-btn {\n  width: 59px; height: 59px; border-radius: 50%; border: none; cursor: pointer;\n  display: flex; flex-direction: column; gap: 4px; align-items: center; justify-content: center;\n  background: #F4F1E8; transition: background 0.4s ease;\n}\n.burger-btn:hover { background: #0B0B0B; }\n.burger-btn .bar {\n  display: block; width: 24px; height: 2px; background: #111111;\n  transition: all 0.3s ease;\n}\n.burger-btn:hover .bar { background: #F4F1E8; }\n.burger-btn.open { background: #0B0B0B; }\n.burger-btn.open .bar { background: #F4F1E8; }\n.burger-btn.open .bar:first-child { transform: rotate(45deg) translate(2px, 2px); }\n.burger-btn.open .bar:last-child { transform: rotate(-45deg) translate(2px, -2px); }\n\n/* ===== MENU PANEL ===== */\n.menu-panel {\n  position: fixed; z-index: 9;\n  left: 8px; right: 8px;\n  border-radius: 20px;\n  background: rgba(17,17,17,0.95);\n  backdrop-filter: blur(26px); -webkit-backdrop-filter: blur(26px);\n  padding: 90px 32px 32px 32px;\n  display: flex; flex-direction: column; justify-content: space-between;\n  transition: top 0.5s cubic-bezier(0.25,0.46,0.45,0.94), opacity 0.4s ease;\n  top: -600px; opacity: 0; pointer-events: none;\n}\n@media (min-width: 768px) {\n  .menu-panel { left: auto; right: 7px; width: 420px; padding: 60px; }\n}\n.menu-panel.open { top: 0; opacity: 1; pointer-events: auto; }\n@media (min-width: 768px) { .menu-panel.open { top: 7px; } }\n\n.menu-panel nav { display: flex; flex-direction: column; gap: 8px; }\n.menu-panel nav a {\n  color: #F4F1E8; font-size: 36px; font-weight: 500; text-decoration: none;\n  line-height: 130%; transition: opacity 0.3s ease;\n}\n@media (min-width: 768px) { .menu-panel nav a { font-size: 42px; } }\n.menu-panel nav a:hover { opacity: 0.7; }\n\n.menu-contact { display: flex; flex-direction: column; gap: 20px; margin-top: 32px; }\n.menu-email { color: #9A9590; font-size: 18px; text-decoration: none; transition: color 0.3s ease; }\n@media (min-width: 768px) { .menu-email { font-size: 20px; } }\n.menu-email:hover { color: #F4F1E8; }\n.menu-socials { display: flex; gap: 24px; }\n.menu-socials a {\n  color: #9A9590; font-size: 14px; text-decoration: underline;\n  text-underline-offset: 2px; transition: color 0.3s ease;\n}\n.menu-socials a:hover { color: #F4F1E8; }\n\n/* ===== HERO ===== */\n.hero {\n  position: relative; width: 100%; overflow: hidden;\n  background: #E4E4E4; min-height: 100vh;\n}\n@media (min-width: 768px) { .hero { height: 100vh; min-height: 800px; } }\n\n.hero-big-text {\n  position: absolute; bottom: -30px; left: 0; right: 0; z-index: 2;\n  pointer-events: none; width: 100%; text-align: center;\n}\n@media (min-width: 768px) { .hero-big-text { bottom: -40px; } }\n.hero-big-text h2 {\n  font-weight: 500; color: #F4F1E8; line-height: 80%;\n  letter-spacing: -0.04em; white-space: nowrap;\n  font-size: clamp(180px, 28vw, 560px);\n}\n\n.hero-base-img {\n  position: absolute; top: 30vh; left: 0; right: 0; bottom: 0;\n  background-size: cover; background-repeat: no-repeat;\n  background-position: 60% center; z-index: 5;\n}\n@media (min-width: 768px) { .hero-base-img { top: 0; background-position: center; } }\n\n.hero-reveal-img {\n  position: absolute; top: 30vh; left: 0; right: 0; bottom: 0;\n  background-size: cover; background-repeat: no-repeat;\n  background-position: 60% center; z-index: 7; pointer-events: none;\n}\n@media (min-width: 768px) { .hero-reveal-img { top: 0; background-position: center; } }\n\n.hero-content {\n  position: relative; z-index: 8;\n  display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start;\n  width: 100%; max-width: 1600px; margin: 0 auto;\n  padding: 110px 16px 24px 16px; pointer-events: none;\n}\n@media (min-width: 768px) {\n  .hero-content {\n    position: absolute; inset: 0;\n    justify-content: space-between;\n    padding: 160px 40px 100px 40px;\n  }\n}\n.hero-content-inner { display: flex; flex-direction: column; align-items: flex-start; gap: 30px; width: 100%; pointer-events: auto; }\n\n.hero-headline {\n  font-size: 22px; font-weight: 500; line-height: 120%;\n  letter-spacing: -0.02em; color: #111111; max-width: 447px;\n}\n@media (min-width: 768px) { .hero-headline { font-size: 28px; } }\n\n/* ===== CANVAS (hidden) ===== */\n#reveal-canvas { display: none; position: absolute; inset: 0; pointer-events: none; }\n\n/* ===== REDUCED MOTION ===== */\n@media (prefers-reduced-motion: reduce) {\n  .splash { animation: splashHide 0.01s linear forwards; }\n  .splash-box { animation: none !important; }\n  .hero-image-animate, .word-reveal, .cta-animate, .creator-text-animate {\n    animation: none !important; opacity: 1 !important;\n    transform: none !important; filter: none !important; visibility: visible !important;\n  }\n}\n</style>\n</head>\n<body>\n\n<!-- SPLASH -->\n<div class=\"splash\" id=\"splash\">\n  <div class=\"splash-row splash-row-top\">\n    <div class=\"splash-box\"></div><div class=\"splash-box\"></div><div class=\"splash-box\"></div><div class=\"splash-box\"></div><div class=\"splash-box\"></div>\n  </div>\n  <div class=\"splash-row splash-row-bottom\">\n    <div class=\"splash-box\"></div><div class=\"splash-box\"></div><div class=\"splash-box\"></div><div class=\"splash-box\"></div><div class=\"splash-box\"></div>\n  </div>\n</div>\n\n<!-- LOGO -->\n<div class=\"logo-wrapper\">\n  <div class=\"inner\">\n    <a href=\"/\" aria-label=\"Home\">\n      <img src=\"https://framerusercontent.com/images/VMcS7YYTM5PXfXvlHc9u3hSCMM.svg\" alt=\"\"/>\n    </a>\n  </div>\n</div>\n\n<!-- BURGER -->\n<div class=\"burger-wrapper\">\n  <div class=\"inner\">\n    <button class=\"burger-btn\" id=\"burger-btn\" aria-label=\"Open menu\">\n      <span class=\"bar\"></span>\n      <span class=\"bar\"></span>\n    </button>\n  </div>\n</div>\n\n<!-- MENU PANEL -->\n<div class=\"menu-panel\" id=\"menu-panel\">\n  <nav>\n    <a href=\"#work\">Work</a>\n    <a href=\"#about\">About</a>\n    <a href=\"#blog\">Blog</a>\n  </nav>\n  <div class=\"menu-contact\">\n    <a href=\"mailto:studio@norakessler.com\" class=\"menu-email\">studio@norakessler.com</a>\n    <div class=\"menu-socials\">\n      <a href=\"#\">Pinterest</a>\n      <a href=\"#\">Behance</a>\n      <a href=\"#\">Letterboxd</a>\n    </div>\n  </div>\n  <div style=\"margin-top:32px;\">\n    <button class=\"menu-cta-btn\">\n      <span class=\"menu-cta-bg\"></span>\n      <span class=\"menu-cta-text\">Let's talk</span>\n      <span class=\"menu-cta-circle\">\n        <svg width=\"14\" height=\"14\" viewBox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n          <path d=\"M5 13L13 5M13 5H6M13 5V12\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n        </svg>\n      </span>\n    </button>\n  </div>\n</div>\n\n<!-- HERO -->\n<main class=\"hero\">\n  <!-- Big text behind image -->\n  <div class=\"hero-big-text creator-text-animate\">\n    <h2>Visuals</h2>\n  </div>\n\n  <!-- Base image -->\n  <div class=\"hero-base-img hero-image-animate\"\n       style=\"background-image:url('https://soft-zoom-63098134.figma.site/_assets/v11/5c9f982199fde1d9b85a20e5396f0fa7bacaf9a3.png?w=2560');\">\n  </div>\n\n  <!-- Reveal layer -->\n  <canvas id=\"reveal-canvas\"></canvas>\n  <div class=\"hero-reveal-img\" id=\"reveal-img\"\n       style=\"background-image:url('https://soft-zoom-63098134.figma.site/_assets/v11/6be2165e31648955b4e071f4cf2a50bc572b9bfd.png?w=1536');\">\n  </div>\n\n  <!-- Content -->\n  <div class=\"hero-content\">\n    <div class=\"hero-content-inner\">\n      <h1 class=\"hero-headline\" id=\"headline\"></h1>\n      <button class=\"cta-btn cta-animate\">\n        <span class=\"cta-btn-bg\"></span>\n        <span class=\"cta-btn-text\">Start a project now</span>\n        <span class=\"cta-btn-circle\">\n          <svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n            <path d=\"M5 13L13 5M13 5H6M13 5V12\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          </svg>\n        </span>\n      </button>\n    </div>\n  </div>\n</main>\n\n<script>\n(function() {\n  // Word reveal\n  const headline = document.getElementById('headline');\n  const text = \"I build compelling visual stories & motion that make ideas shine.\";\n  const words = text.split(' ');\n  words.forEach(function(word, i) {\n    const span = document.createElement('span');\n    span.className = 'word-reveal';\n    span.textContent = word;\n    span.style.animationDelay = (1 + i * 0.05) + 's';\n    headline.appendChild(span);\n  });\n\n  // Burger menu toggle\n  const burgerBtn = document.getElementById('burger-btn');\n  const menuPanel = document.getElementById('menu-panel');\n  let menuOpen = false;\n  burgerBtn.addEventListener('click', function() {\n    menuOpen = !menuOpen;\n    if (menuOpen) {\n      burgerBtn.classList.add('open');\n      menuPanel.classList.add('open');\n      burgerBtn.setAttribute('aria-label', 'Close menu');\n    } else {\n      burgerBtn.classList.remove('open');\n      menuPanel.classList.remove('open');\n      burgerBtn.setAttribute('aria-label', 'Open menu');\n    }\n  });\n  // Close menu on nav link click\n  menuPanel.querySelectorAll('nav a').forEach(function(a) {\n    a.addEventListener('click', function() {\n      menuOpen = false;\n      burgerBtn.classList.remove('open');\n      menuPanel.classList.remove('open');\n    });\n  });\n\n  // Spotlight reveal\n  const SPOTLIGHT_R = 260;\n  const canvas = document.getElementById('reveal-canvas');\n  const imgLayer = document.getElementById('reveal-img');\n  const ctx = canvas.getContext('2d');\n\n  function resizeCanvas() {\n    canvas.width = window.innerWidth;\n    canvas.height = window.innerHeight;\n  }\n  resizeCanvas();\n  window.addEventListener('resize', resizeCanvas);\n\n  const mouse = { x: -999, y: -999 };\n  const smooth = { x: -999, y: -999 };\n\n  window.addEventListener('mousemove', function(e) {\n    mouse.x = e.clientX;\n    mouse.y = e.clientY;\n  });\n\n  function loop() {\n    smooth.x += (mouse.x - smooth.x) * 0.1;\n    smooth.y += (mouse.y - smooth.y) * 0.1;\n\n    ctx.clearRect(0, 0, canvas.width, canvas.height);\n\n    var grad = ctx.createRadialGradient(smooth.x, smooth.y, 0, smooth.x, smooth.y, SPOTLIGHT_R);\n    grad.addColorStop(0, 'rgba(255,255,255,1)');\n    grad.addColorStop(0.4, 'rgba(255,255,255,1)');\n    grad.addColorStop(0.6, 'rgba(255,255,255,0.75)');\n    grad.addColorStop(0.75, 'rgba(255,255,255,0.4)');\n    grad.addColorStop(0.88, 'rgba(255,255,255,0.12)');\n    grad.addColorStop(1, 'rgba(255,255,255,0)');\n\n    ctx.beginPath();\n    ctx.arc(smooth.x, smooth.y, SPOTLIGHT_R, 0, Math.PI * 2);\n    ctx.fillStyle = grad;\n    ctx.fill();\n\n    var dataUrl = canvas.toDataURL();\n    imgLayer.style.webkitMaskImage = 'url(' + dataUrl + ')';\n    imgLayer.style.maskImage = 'url(' + dataUrl + ')';\n    imgLayer.style.webkitMaskSize = '100% 100%';\n    imgLayer.style.maskSize = '100% 100%';\n\n    requestAnimationFrame(loop);\n  }\n  requestAnimationFrame(loop);\n})();\n</script>\n</body>\n</html>"
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-16T10:15:50.625Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "future-state",
@@ -6241,9 +6431,9 @@
       "promptSource": "official_api",
       "category": "Case Studies",
       "type": "blog",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "pixel-grid-hover",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/animated%20(15).webp",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -6256,7 +6446,9 @@
           "content": "Build a \"Projects / Case Studies\" section as a React + TypeScript component using Tailwind CSS 3 and Framer Motion. Font is `'DM Sans', sans-serif` (Google Fonts: `https://fonts.googleapis.com/css?family=DM+Sans:500,400`). White background, black text. Here is the exact specification:\n\n---\n\n**Section Container:**\n- `<section>` with `relative bg-white text-black`, inline style `fontFamily: \"'DM Sans', sans-serif\"`\n- All animations use easing `[0.22, 1, 0.36, 1]`\n- Inject a `<style>` block for the marquee keyframe:\n  ```css\n  @keyframes marqueeProjects {\n    from { transform: translateX(0); }\n    to   { transform: translateX(-50%); }\n  }\n  .marquee-projects {\n    animation: marqueeProjects 28s linear infinite;\n  }\n  .marquee-projects:hover {\n    animation-play-state: paused;\n  }\n  ```\n\n---\n\n**Top Area (Header with floating squares):**\n- Container: `relative px-6 pb-10 pt-32 sm:px-10 lg:px-16 lg:pt-40`\n- Contains a `pointer-events-none absolute inset-0 overflow-hidden` layer with 8 parallax floating black squares. Each square uses `useScroll` (target: the section ref, offset `[\"start end\", \"end start\"]`) and `useTransform` + `useSpring` for vertical parallax, plus a gentle infinite bob animation (`y: [0, -10, 0]`, duration `3s + index * 0.4s`, ease `easeInOut`, staggered delay `index * 0.3s`).\n- Square positions (x%, y%, size px):\n  ```\n  (6, 20, 12), (12, 32, 8), (8, 44, 6), (88, 18, 10),\n  (92, 30, 14), (85, 42, 7), (90, 52, 5), (14, 56, 5)\n  ```\n- Parallax formula: `useTransform(scrollYProgress, [0, 1], [0, -(80 + index * 30)])`, smoothed with `useSpring({ stiffness: 40, damping: 20 })`\n\n**Header text** (centered, inside `relative mx-auto max-w-7xl text-center`):\n- Animates from `opacity: 0, y: 24` to visible, duration `0.7s`, triggered by `useInView` with `{ once: true, margin: \"-60px\" }`\n- Badge: \"Projects\" in `mb-5 inline-block bg-black px-4 py-1.5 text-[13px] font-medium tracking-wide text-white`\n- Heading: `text-[clamp(1.8rem,3.2vw,2.8rem)] font-light leading-[1.25] tracking-tight`\n  - \"Insights from \" in `text-black`, then \"Our\" in `text-black/40`\n  - New line: \"Case Studies\" in `text-black/40`\n\n---\n\n**Case Study Cards (2x2 grid):**\n- Container: `mx-auto max-w-7xl px-6 pb-16 sm:px-10 lg:px-16`, inner `grid gap-4 md:grid-cols-2`\n- Each card animates from `opacity: 0, y: 30` to visible, staggered `delay: index * 0.1`, duration `0.7s`\n\n**4 case studies data:**\n```\n1. id: \"heartx\", title: \"HeartX\", category: \"Brand Strategy & Product Design\", year: \"2026\"\n   image: https://images.pexels.com/photos/7691249/pexels-photo-7691249.jpeg?auto=compress&cs=tinysrgb&w=800\n\n2. id: \"swave\", title: \"Swave\\u00AE\", category: \"Web Design & Identity\", year: \"2025\"\n   image: https://images.pexels.com/photos/2559941/pexels-photo-2559941.jpeg?auto=compress&cs=tinysrgb&w=800\n\n3. id: \"eduspark\", title: \"EduSpark\", category: \"Brand Strategy & Web Design\", year: \"2023\"\n   image: https://images.pexels.com/photos/5428003/pexels-photo-5428003.jpeg?auto=compress&cs=tinysrgb&w=800\n\n4. id: \"greenergy\", title: \"Greenergy\", category: \"Brand Strategy & Web Design\", year: \"2022\"\n   image: https://images.pexels.com/photos/2800832/pexels-photo-2800832.jpeg?auto=compress&cs=tinysrgb&w=800\n```\n\n**Each card structure** (aspect ratio `4/3`, `group relative overflow-hidden`):\n\n1. **Background image**: absolutely positioned, `h-full w-full object-cover`\n\n2. **Pixel-block hover overlay**: A 12-column x 8-row grid of absolutely positioned `bg-black/80` blocks. Each block covers `100/12 %` width and `100/8 %` height. On hover they animate `scale: 0 -> 1, opacity: 0 -> 1` with a diagonal stagger: `delayIn = (row + col) * 0.018s`, `delayOut = ((8 - row) + (12 - col)) * 0.012s`. Duration `0.25s`. This creates a pixel-dissolve reveal effect on hover.\n\n3. **Magnetic squares**: 5-6 small black squares per card, absolutely positioned. They react to the cursor via `useMotionValue` + `useTransform` + `useSpring`: when the card is hovered, each square shifts toward the pointer proportionally (`dist * 40`). Spring config: `{ stiffness: 80, damping: 18, mass: 0.6 }`. When pointer leaves, they spring back to center (pointer resets to `0.5, 0.5`).\n\n   Square positions per card (x%, y%, size px):\n   ```\n   HeartX:    (5,30,16), (10,42,10), (3,52,7), (80,70,14), (85,82,9), (78,60,6)\n   Swave:     (82,55,16), (88,68,10), (78,72,7), (85,42,6), (90,80,8)\n   EduSpark:  (4,24,16), (10,36,10), (2,44,7), (78,78,14), (84,88,8)\n   Greenergy: (82,26,14), (88,38,10), (78,44,7), (84,54,5), (90,60,8)\n   ```\n\n4. **Plus button** (top right): `absolute right-4 top-4`, `h-7 w-7 items-center justify-center border border-white/30 text-xs text-white`, \"+\" text, `zIndex: 10`\n\n5. **Info plate** (bottom left): `absolute bottom-0 left-0 bg-white px-4 pb-3 pt-2.5`, `zIndex: 20`, `maxWidth: \"70%\"`\n   - Title: `text-[clamp(1.4rem,2.2vw,2rem)] font-normal leading-tight text-black`\n   - Below: flex row with category (`text-[12px] text-black/60`) and year (`text-[12px] font-medium text-black`), `mt-1.5 gap-4`\n\n---\n\n**Footer Area:**\n- Container: `mx-auto max-w-7xl px-6 pb-6 sm:px-10 lg:px-16`\n- Flex row on desktop (`md:flex-row md:items-end md:justify-between`), column on mobile\n\n**Left side** (`max-w-md`):\n- Plus button: `mb-4 flex h-7 w-7 items-center justify-center border border-black/20 text-xs text-black`, \"+\"\n- Paragraph: \"We partner with ambitious brands that are ready to move beyond fragmented visuals and shallow quick fixes -- turning their identity, website, and messaging into one focused engine for growth.\" in `text-[14px] leading-[1.7] text-black/60`\n- CTA button (`mt-6`): A `<button>` with `group flex items-end`:\n  - Main label: `inline-flex items-center gap-[10px] border border-black/20 bg-black px-3 py-2 text-base font-medium text-white`, hover `bg-black/85`. Text: \"Let's work together\"\n  - Arrow badge: A small `h-6 w-6` black square with `mb-6`, containing a diagonal arrow SVG (white, 16x16, viewBox `0 0 24 24`, path: `M18.75 6V15.75C18.75 15.949 18.671 16.14 18.53 16.28C18.39 16.421 18.199 16.5 18 16.5C17.801 16.5 17.61 16.421 17.47 16.28C17.329 16.14 17.25 15.949 17.25 15.75V7.81L6.53 18.53C6.39 18.671 6.199 18.75 6 18.75C5.801 18.75 5.61 18.671 5.47 18.53C5.329 18.39 5.25 18.199 5.25 18C5.25 17.801 5.329 17.61 5.47 17.47L16.19 6.75H8.25C8.051 6.75 7.86 6.671 7.72 6.53C7.579 6.39 7.5 6.199 7.5 6C7.5 5.801 7.579 5.61 7.72 5.47C7.86 5.329 8.051 5.25 8.25 5.25H18C18.199 5.25 18.39 5.329 18.53 5.47C18.671 5.61 18.75 5.801 18.75 6Z`). On group hover, the badge shifts up: `mb-6 -> mb-9`, with `transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]`\n\n**Right side** (`flex-1 overflow-hidden md:ml-12`, with `border-t border-black/10` on mobile, no border on desktop):\n- An infinite horizontal marquee (`overflow-hidden py-5`)\n- Inner track: `marquee-projects flex w-max` (uses the CSS keyframe above, 28s duration)\n- Pauses on hover\n- 8 logos, doubled (16 total) for seamless loop. Each item: `flex shrink-0 items-center gap-2.5 px-8`\n  - An SVG icon (black, varying per logo)\n  - Name text: `whitespace-nowrap text-sm font-medium tracking-wide text-black/80`\n\n**8 marquee logos** (name, icon type):\n```\n(\"Codecraft_\", code), (\"ennLabs\", dots), (\"GlobalBank\", circle-ring),\n(\"45 Degrees\\u00b0\", arrow), (\"AlphaWave\", wave-circle), (\"Biosynthesis\", lines),\n(\"Boltshift\", bolt), (\"Clandestine\", plus)\n```\n\n**SVG icon definitions** (all black stroke or fill):\n- **code**: 22x18, viewBox `0 0 22 18`, stroke, strokeWidth 2, round caps. Two polylines `6,4 1,9 6,14` and `16,4 21,9 16,14`, one line `13,2 to 9,16`\n- **dots**: 20x20, viewBox `0 0 20 20`, filled. 9 circles at grid positions `[3,10,17] x [3,10,17]`, radius `2.2`\n- **circle-ring**: 22x22, viewBox `0 0 22 22`, stroke, strokeWidth 2. Two circles at `(11,11)` with radii `9` and `4`\n- **arrow**: 18x18, viewBox `0 0 18 18`, stroke, strokeWidth 2, round caps. Line `2,16 to 16,2`, polyline `7,2 16,2 16,11`\n- **wave-circle**: 22x22, viewBox `0 0 22 22`, stroke, strokeWidth 1.5. Circle `(11,11)` r=9, path `M5 11Q8 7 11 11Q14 15 17 11`\n- **lines**: 24x18, viewBox `0 0 24 18`, stroke, strokeWidth 2.2, round caps. Three horizontal lines: `(0,3 to 24,3)`, `(6,9 to 24,9)`, `(0,15 to 18,15)`\n- **bolt**: 14x20, viewBox `0 0 14 20`, filled. Polygon `8,0 0,11 6,11 6,20 14,9 8,9`\n- **plus**: 18x18, viewBox `0 0 18 18`, filled. Two rects: `(7.5, 0, 3, 18)` and `(0, 7.5, 18, 3)`\n\n**Bottom spacer**: `<div className=\"h-12\" />`\n\n---\n\n**Dependencies:** React 18, Framer Motion (v12+), Tailwind CSS 3. Uses `useRef`, `useState`, `useCallback`, `useScroll`, `useTransform`, `useSpring`, `useMotionValue`, `useInView`, and `motion` from framer-motion. No other libraries."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T00:43:31.222Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "financialfocus",
@@ -6366,9 +6558,9 @@
       "promptSource": "official_api",
       "category": "404",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "harborline-404",
+      "matchReason": "independent original color+object transformation built 2026-11-25",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/CleanShot_2026-05-15_at_15.46.24_2x_i163nd.png",
       "imagePreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/CleanShot_2026-05-15_at_15.46.24_2x_i163nd.png",
       "githubUrl": null,
@@ -6381,7 +6573,9 @@
           "content": "Build a 404 \"Page Not Found\" hero page as a single full-viewport (100vh, no scroll) React + Vite + Tailwind CSS application using the DM Sans font and Google Material Symbols Rounded icons. The page must match the following specification exactly:\n\n---\n\n## Fonts & External Resources\n\n- **Google Font:** DM Sans (all weights, variable: `opsz 9..40, wght 100..1000`)\n- **Google Material Symbols Rounded:** `opsz,wght,FILL,GRAD@24,400,1,0`\n- **Logo image:** `https://pub-f170a2592d2c4a1485466404c36807be.r2.dev/Tests/logoipsum-415.svg` (rendered with `filter: brightness(0)` to make it black, height 28px)\n- **Background spaceship image:** `https://pub-e68758f43067417dba612b2371819aa1.r2.dev/viktor-components/alien-spaceship.png`\n\n---\n\n## Layout\n\nThe entire page is exactly `100vh` with `overflow: hidden` on html, body, and `#root`. No scrolling. The body uses `display: flex; flex-direction: column`. The `#root` div also uses `height: 100vh; display: flex; flex-direction: column; overflow: hidden`.\n\n---\n\n## Background\n\nBody has a layered background:\n1. The spaceship PNG centered at `center 40%`, sized with `background-size: contain`\n2. A `linear-gradient(to top left, #F5F5F5, #F7F7F7)` covering the full page\n\nBoth are `background-attachment: fixed` and `no-repeat`.\n\n---\n\n## Color Variables (CSS custom properties)\n\n```\n--text-main: #1a1a1a\n--text-secondary: #888888\n--bg-page: #F5F5F5\n--card-bg: #ffffff\n```\n\n---\n\n## Navbar\n\n- Max-width `1100px`, centered, padding `28px 40px`\n- Has a dashed bottom border made with `background-image: linear-gradient(to right, rgba(0,0,0,0.08) 2px, transparent 2px); background-size: 6px 1px` on a `::after` pseudo-element\n- **Left:** Logo (the SVG image + the text \"nexto.\" in 20px bold, -0.3px letter-spacing, color #111, flex with 9px gap)\n- **Center:** Nav links (\"Our Team\", \"Solutions\" with a dropdown arrow character, \"Showcase\", \"News\") - 14px, weight 400, opacity 0.65, hover to opacity 1, gap 36px\n- **Right:** CTA button \"Let's Connect\" - dark gradient button (`linear-gradient(180deg, #2c2c2c 0%, #111111 100%)`), white text 13px weight 500, border-radius 40px, padding `5px 16px 5px 5px`. Has a white circular arrow icon (24px circle) on the LEFT side with a chevron SVG inside. Box-shadow `0 4px 15px rgba(0,0,0,0.15)`. On hover: translateY(-1px), stronger shadow, brightness(1.1).\n- **Hamburger (mobile only):** 3 spans, 24px wide, 2px height, animates to X when active. Hidden on desktop, shown on mobile (`display: flex` at max-width 768px).\n\n---\n\n## Mobile Navigation\n\n- Fixed full-screen overlay, slides in from right with `transform: translateX(100%)` -> `translateX(0)`, cubic-bezier(0.77, 0, 0.175, 1) transition\n- On mobile: left-aligned, large links (38px, weight 800, letter-spacing -1.5px), each with bottom border, padding 24px 0\n- Last link is the CTA button styled same as navbar but with 32px arrow circle\n\n---\n\n## Main Content Area\n\n- `flex: 1`, centered both ways (`align-items: center; justify-content: center`), max-width 700px, padding `20px 20px 30px`\n- **Lost text:** \"Seems you've wandered off...\" - 15px, color `--text-secondary`, weight 400, margin-bottom 12px\n- **Title wrapper:** `position: relative; display: inline-block; margin-bottom: 14px`\n  - **Cloud decoration:** Material Symbols \"cloud\" icon, positioned `top: -18px; left: -24px`, font-size 42px, with gradient text fill (`linear-gradient(to bottom, #F7B2FB 50%, #786EF1 80%, #5588FB 100%)` using `-webkit-background-clip: text; -webkit-text-fill-color: transparent`), white drop-shadow outline, `floatSlow` animation (5s, 0.3s delay)\n  - **Heart decoration:** Material Symbols \"favorite\" icon, positioned `bottom: -15px; right: 20px`, font-size 32px, same gradient fill, white drop-shadow outline, `floatSlow` animation (4.5s, 1s delay)\n  - **Title:** \"Whoops! Nothing here yet\" - `font-size: clamp(34px, 5vw, 52px)`, weight 500, letter-spacing -1.5px, line-height 1.08, color #0f0f0f\n- **Subtext:** \"Grab a 30-minute `chat` to explore your ideas, scope, and vision. We'll find common ground, sync and `define` a clear roadmap.\" - 14px, color `--text-secondary`, line-height 1.7, max-width 470px, margin-bottom 28px. The words \"chat\" and \"define\" are in highlighted tags (inline-flex, background #E0E2E7, 12.5px, weight 600, padding 2px 12px, border-radius 6px)\n\n---\n\n## Navigation Cards\n\n- Flex column, gap 12px, max-width 460px, positioned at bottom with `margin-top: auto`\n- **Card 1 \"Main Page\":** House SVG icon (path: `M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H5a1 1 0 01-1-1V9.5z` with door `M9 21V12h6v9` in white). Subtitle: \"Back where it all begins...\"\n- **Card 2 \"Showcase\":** Circle-dot SVG icon (circle r=9 filled, inner circle r=3.5 white). Subtitle: \"Where we walk the walk\"\n- Each card: white background, border-radius 18px, padding 18px 22px, flex between, 1px border rgba(0,0,0,0.05), shadow `0 2px 12px rgba(0,0,0,0.04)`. On hover: translateY(-3px), shadow `0 8px 28px rgba(0,0,0,0.08)`.\n- Icon container: 48px circle, background #eaecf0, scales 1.05 on card hover\n- Right chevron arrow (rsaquo character, 21px), translateX(6px) on hover\n- Card title: 15px weight 600, subtitle: 12px color `--text-secondary`\n\n---\n\n## Animations\n\n```css\n@keyframes floatSlow {\n  0%, 100% { transform: translateY(0px) rotate(0deg); }\n  50% { transform: translateY(-10px) rotate(3deg); }\n}\n```\n\n---\n\n## Responsive Breakpoints\n\n**768px and below:**\n- Hide nav-links and desktop CTA button, show hamburger\n- Background-size: 90%, position: center 45%\n- Navbar padding: 20px\n- Title: 30px, decorations smaller\n- Cards: full width, gap 10px, smaller padding/icons\n\n**480px and below:**\n- Title: 26px\n- Background-size: 100%\n- Decorations even smaller\n\n---"
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-25T15:04:35.870Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "beauty-categories",
@@ -6391,9 +6585,9 @@
       "promptSource": "official_api",
       "category": "Categories",
       "type": "features",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "beauty-categories",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/animated%20(67).webp",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -6406,7 +6600,9 @@
           "content": "---\n\n**Prompt to recreate the \"Categories\" section:**\n\n> Build a \"Categories\" section in React + Tailwind CSS with the following exact specifications:\n>\n> **Section Container:**\n> - Full-width `<section>` with `bg-white`, `text-white`, `min-h-screen`.\n> - Flexbox column layout with `justify-center` to vertically center the grid content.\n> - No horizontal or vertical padding on the section itself.\n>\n> **Grid Layout:**\n> - A CSS grid: `grid-cols-1` on mobile, `md:grid-cols-3` on medium+.\n> - The entire grid uses an IntersectionObserver-based reveal animation (threshold `0.1`): transitions from `opacity-0 translate-y-12` to `opacity-100 translate-y-0` over `duration-1000 ease-out`.\n>\n> **3 Category Cards with exact data:**\n> 1. Name: `\"face\"` | Video: `https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260518_203023_87a26602-2898-4acc-a396-c7a2b5ad84fd.mp4`\n> 2. Name: `\"beauty tools\"` | Video: `https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260518_203415_b86e3f19-2aec-46cd-9a86-b64c40118e38.mp4`\n> 3. Name: `\"body\"` | Video: `https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260518_203051_85fee398-ea01-4aa0-972b-137a74213be5.mp4`\n>\n> **Card Layout (each card):**\n> - `position: relative`, flexbox column with `justify-between`, `items-start`.\n> - Padding: `p-6` mobile, `sm:p-8`, `md:p-12`.\n> - Heights: `min-h-[400px]` mobile, `sm:min-h-[500px]`, `md:min-h-[750px]`.\n> - `overflow-hidden`.\n> - Each card has a staggered `transitionDelay` of `index * 150ms`.\n> - Uses `group` for hover interactions.\n>\n> **Background Video:**\n> - `<video>` element with attributes: `autoPlay`, `loop`, `muted`, `playsInline`.\n> - Positioned absolutely: `absolute inset-0 w-full h-full object-cover`.\n> - Hover effect: `scale-105` over `duration-700` via `transition-transform group-hover:scale-105`.\n> - The `src` attribute is set directly from the video URL (no `<source>` tag).\n>\n> **Dark Overlay:**\n> - A `<div>` absolutely positioned over the video: `absolute inset-0`.\n> - Default: `bg-black/10`. On hover: `group-hover:bg-black/20`.\n> - `transition-colors duration-500`.\n>\n> **Category Name (vertical text):**\n> - `<h2>` tag, positioned above overlay: `relative z-10`.\n> - Font sizes: `text-5xl` mobile, `sm:text-6xl`, `md:text-7xl`, `lg:text-8xl`. Weight: `font-medium`.\n> - **Vertical text**: achieved with inline style `writingMode: 'vertical-lr'` combined with `transform: 'rotate(180deg)'` (this makes text read bottom-to-top).\n> - Hover: `group-hover:-translate-y-2` over `duration-500`.\n> - Text is lowercase (rendered as-is from the data: \"face\", \"beauty tools\", \"body\").\n>\n> **Shop Button:**\n> - `<button>` with class `btn-primary` (see CSS below) plus `relative z-10 mt-auto px-8 py-3 bg-white text-black rounded-full text-sm`.\n> - Text: `\"shop {category name}\"` in lowercase (e.g., \"shop face\", \"shop beauty tools\", \"shop body\").\n> - `mt-auto` pushes the button to the bottom of the card.\n>\n> **Required CSS for `btn-primary` (in global stylesheet):**\n> ```css\n> .btn-primary {\n>   position: relative;\n>   overflow: hidden;\n>   transition: transform 0.3s ease, box-shadow 0.3s ease;\n> }\n> .btn-primary::before {\n>   content: '';\n>   position: absolute;\n>   inset: 0;\n>   background: linear-gradient(120deg, transparent 0%, rgba(0, 0, 0, 0.05) 50%, transparent 100%);\n>   transform: translateX(-100%);\n>   transition: transform 0.5s ease;\n> }\n> .btn-primary:hover {\n>   transform: translateY(-2px);\n>   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);\n> }\n> .btn-primary:hover::before {\n>   transform: translateX(100%);\n> }\n> .btn-primary:active {\n>   transform: translateY(0);\n>   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);\n> }\n> ```\n>\n> **IntersectionObserver hook (`useInView`):**\n> - Accepts a `threshold` parameter (default `0.15`), uses a ref.\n> - Observes the element; once `isIntersecting` is true, sets `isVisible = true` and unobserves (one-shot animation).\n> - Returns `{ ref, isVisible }`.\n> - This section calls it with threshold `0.1`.\n\n---"
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T09:01:01.696Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "cosmic",
@@ -6741,9 +6937,9 @@
       "promptSource": "official_api",
       "category": "Hero",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "audio-showcase",
+      "matchReason": "Independent listening deck, original deterministic WAVs and sleeve/waveform artwork; prompt conceptual guidance.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/hero%20sections/animated%20(70).webp",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -6756,7 +6952,10 @@
           "content": "Build a full-screen hero section for a fictional vinyl record label called **\"quietpress\"** using React, TypeScript, Tailwind CSS, and Vite. The page is a single viewport-height hero with no scrolling. Use **lucide-react** for icons. No other UI libraries.\n\n---\n\n### Font\n\nLoad **Helvetica Regular** via this stylesheet in `index.html`:\n```\nhttps://db.onlinewebfonts.com/c/a64ff11d2c24584c767f6257e880dc65?family=Helvetica+Regular\n```\nSet the base font in CSS:\n```css\nhtml { font-family: 'Helvetica Regular', Helvetica, Arial, sans-serif; }\n```\n\n---\n\n### Background: Boomerang Video Loop\n\nUse this CloudFront video as the background:\n```\nhttps://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260611_183632_c311af08-e4b7-458f-81e7-79847a49b3d3.mp4\n```\n\nCreate a `BoomerangVideoBg` component that:\n1. Plays the video once (muted, playsInline, crossOrigin=\"anonymous\"), capturing every frame into off-screen canvases (max width 960px, scaled proportionally).\n2. Uses `requestVideoFrameCallback` when available, falling back to `requestAnimationFrame`.\n3. When the video ends, hides the `<video>` element and renders a `<canvas>` that plays the captured frames in a ping-pong (boomerang) loop at 30fps -- forward then backward, endlessly.\n4. The container is `absolute inset-0 z-0` with `scale-[1.08] origin-center overflow-hidden` to slightly zoom the video and hide edges.\n\n---\n\n### Liquid Glass CSS Effect\n\nCreate a reusable `.liquid-glass` CSS class:\n```css\n.liquid-glass {\n  background: rgba(255, 255, 255, 0.01);\n  background-blend-mode: luminosity;\n  backdrop-filter: blur(4px);\n  -webkit-backdrop-filter: blur(4px);\n  border: none;\n  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);\n  position: relative;\n  overflow: hidden;\n}\n.liquid-glass::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  border-radius: inherit;\n  padding: 1.4px;\n  background: linear-gradient(180deg,\n    rgba(255,255,255,0.45) 0%, rgba(255,255,255,0.15) 20%,\n    rgba(255,255,255,0) 40%, rgba(255,255,255,0) 60%,\n    rgba(255,255,255,0.15) 80%, rgba(255,255,255,0.45) 100%);\n  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);\n  -webkit-mask-composite: xor;\n  mask-composite: exclude;\n  pointer-events: none;\n}\n```\n\n---\n\n### Fade-Up Entrance Animation\n\n```css\n@keyframes fade-up {\n  from { opacity: 0; transform: translateY(20px); }\n  to   { opacity: 1; transform: none; }\n}\n.animate-fade-up {\n  animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;\n}\n.delay-1 { animation-delay: 0.1s; }\n.delay-2 { animation-delay: 0.25s; }\n.delay-3 { animation-delay: 0.4s; }\n.delay-4 { animation-delay: 0.55s; }\n.delay-5 { animation-delay: 0.75s; }\n@media (prefers-reduced-motion: reduce) {\n  .animate-fade-up { animation: none; }\n}\n```\n\n**CRITICAL:** Use `animation-fill-mode: backwards` (not `both` or `forwards`). Using `both` or `forwards` leaves a `transform` on the element after the animation ends, which breaks `backdrop-filter` on any child using `.liquid-glass`. `backwards` applies the \"from\" state before the animation starts but fully releases all properties when it finishes, so the glass blur works correctly.\n\n---\n\n### Header (absolute, top, z-20)\n\n- **Logo (left):** A custom SVG icon (a quarter-circle shape with a centered dot, white fill, 20x20px) next to the text \"quietpress\" in `text-base tracking-tight text-white`.\n  - SVG path: `M 256 256 L 128 256 C 198.692 256 256 198.692 256 128 C 256 57.308 198.692 0 128 0 C 57.308 0 0 57.308 0 128 C 0 198.692 57.308 256 128 256 L 0 256 L 0 0 L 256 0 Z M 128 104 C 141.255 104 152 114.745 152 128 C 152 141.255 141.255 152 128 152 C 114.745 152 104 141.255 104 128 C 104 114.745 114.745 104 128 104 Z` (viewBox `0 0 256 256`)\n\n- **Nav links (center, hidden on mobile):** \"Anthology\", \"Talents\", \"Sound diary\", \"Playback salon\" -- `text-sm text-white/90 hover:text-white`, gap-8.\n\n- **Right side:**\n  - **Cart button:** White pill shape (`rounded-xl bg-white p-1 pr-3 sm:pr-4`). Contains a blue-700 icon square (`h-7 w-7 rounded-lg bg-blue-700`) with a `ShoppingCart` icon (size 14, strokeWidth 2), then text \"Cart (0)\" (hidden on mobile, showing just \"(0)\" on small screens). Has `hover:scale-105 active:scale-95`.\n  - **Mobile menu toggle:** `liquid-glass` square button (`h-9 w-9 rounded-xl`), shows `Menu` or `X` icon (size 18). Hidden on `md:` and above.\n\n- **Mobile nav dropdown** (shown when menu is open): `liquid-glass mx-4 rounded-2xl p-2`, each link is `rounded-xl px-4 py-3 text-sm text-white/90 hover:bg-white/10`.\n\n---\n\n### Hero Content (centered, z-10)\n\nPadding: `pt-28 sm:pt-36 md:pt-44`, `px-4 sm:px-6`.\n\n1. **Tag badge** (animate-fade-up delay-1): `liquid-glass rounded-lg px-4 py-1.5 text-xs sm:text-sm text-white` with inline style `background: rgba(255, 255, 255, 0.16)`. Text: \"Press 04 . Vernal woods\". Bottom margin `mb-5 sm:mb-6`.\n\n2. **Headline** (animate-fade-up delay-2): `max-w-3xl text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] text-white`. Two lines:\n   ```\n   records cut for the\n   calm listener.\n   ```\n\n3. **Subtext** (animate-fade-up delay-3): `mt-5 sm:mt-6 max-w-md text-sm sm:text-base md:text-lg leading-relaxed text-white/90`. Text: \"Drone, roots, and nature-captured sound on wax LPs. Every disc cut just once, snag it or miss.\"\n\n4. **Two buttons** (animate-fade-up delay-4, `mt-8`, stack vertically on mobile, row on `sm:`):\n   - **Primary:** `rounded-xl bg-white px-7 py-2.5 text-sm text-gray-900 hover:scale-105 active:scale-95`. Label: \"Browse the shelves\"\n   - **Secondary:** `liquid-glass rounded-xl px-7 py-2.5 text-sm text-white hover:scale-105 active:scale-95`. Label: \"Newest arrivals\"\n\n---\n\n### Now Playing Widget (bottom-right, z-20)\n\nPositioned `absolute bottom-4 right-4 sm:bottom-6 sm:right-6 md:bottom-8 md:right-10`. Max width `270px` on mobile, `w-72` on sm+. Has `animate-fade-up delay-5`.\n\n- **Track card:** `rounded-2xl bg-white p-2.5 pr-4 shadow-lg`. Contains:\n  - Blue icon square (`h-11 w-11 rounded-xl bg-blue-700`) with `BarChart3` icon (size 20, strokeWidth 2.5).\n  - Track info: \"Helia Marsh -- Fern Light\" (truncated, `text-sm text-gray-900`).\n  - Progress bar: `h-1 rounded-full bg-gray-200` with `w-[30%] bg-blue-700` fill.\n  - Times: \"0:33\" and \"-1:21\" in `text-[10px] text-gray-500`.\n\n- **Controls row** (gap-2):\n  - \"Prev\" and \"Next\" buttons: `flex-1 rounded-2xl bg-white py-2 text-sm text-gray-900 shadow-lg hover:scale-105 active:scale-95`.\n  - Heart button (center): `h-10 w-10 rounded-full bg-white shadow-lg hover:scale-110 active:scale-95`. Uses `Heart` icon (size 16) in `text-blue-700`, filled when liked (`fill-blue-700`). Toggles on click.\n\n---\n\n### Key Technical Notes\n- The outer wrapper is `relative h-screen w-full overflow-hidden`.\n- All interactive elements use `transition-transform duration-200`.\n- The accent color throughout is Tailwind's `blue-700`.\n- No Supabase or backend needed -- this is purely a static hero."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-16T13:10:43.572Z",
+      "productVersion": "1.0.0",
+      "deploymentId": "dpl_CPL2SYYTmELuXZfXErPBv2qzeNbi"
     },
     {
       "id": "digital-experiences",
@@ -7116,9 +7315,9 @@
       "promptSource": "official_api",
       "category": "Health",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "caliper-wrist",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26f",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/a/Wellness%20Device%20.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260715_015320_22766799-c95d-4a0a-8762-cec99a1a1571.png&w=1280&q=85",
       "githubUrl": null,
@@ -7591,9 +7790,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "3D",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "bastion-chronicle",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26e",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/wyrmfall.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261106_065713_b98d136a-ee85-4063-ac98-a26917a79af9.png&w=1280&q=85",
       "githubUrl": null,
@@ -7741,9 +7940,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Portfolio",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "almanac-twelve",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26d",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/halftone-recap.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_001441_a517a376-cfaa-415e-95d8-ea8b61c1727c.png&w=1280&q=85",
       "githubUrl": null,
@@ -7766,9 +7965,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "Fashion",
       "type": "social-media",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "maritime-drop",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26e",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/sale-ring-hero.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_104507_cf379a0f-3066-4e69-abd8-a65b31a3dedb.png&w=1280&q=85",
       "githubUrl": null,
@@ -7941,9 +8140,9 @@
       "promptSource": "visual_architectural_spec",
       "category": "SaaS",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "cirrus-passring",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26d",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/openfolio-card-ring.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_011546_556742c7-01d7-485c-84a2-1eda4c60cf7f.png&w=1280&q=85",
       "githubUrl": null,
@@ -8566,9 +8765,9 @@
       "promptSource": "official_api",
       "category": "CTA",
       "type": "cta",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "faq-cta",
+      "matchReason": "Independent source and original SVG artwork; prompt used as conceptual guidance, manually verified.",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/animated%20(61).webp",
       "imagePreviewUrl": null,
       "githubUrl": null,
@@ -8581,7 +8780,9 @@
           "content": "**PROMPT:**\n\nBuild a React + TypeScript + Vite + Tailwind CSS page with a \"CTA + FAQ + Footer\" section using the **Inter** font. Use `lucide-react` for icons (`ChevronDown`, `ChevronUp`). No other UI libraries.\n\n### Layout\n\nA centered container `max-w-[1100px] w-full mx-auto px-5`, white body (`bg-white text-neutral-900`), applied font: `style={{ fontFamily: \"'Inter', sans-serif\" }}`. Main section has `py-20 max-[900px]:py-[60px]`.\n\nInside `<main>`, a two-column grid:\n- `grid grid-cols-[1.6fr_1fr] gap-[30px] items-stretch max-[900px]:grid-cols-1 max-[900px]:gap-[60px]`\n\n### Left column — Animated Gradient CTA card\n\nA div with class `c5-animated-gradient rounded-[24px] py-20 px-10 text-white flex flex-col justify-center items-center text-center` and inline `boxShadow: '0 10px 30px rgba(0, 0, 0, 0.05)'`.\n\nContents:\n- `<h2>` — \"Ready to Transfer<br/>Without Borders?\" with classes `font-normal leading-[1.1] mb-[15px]` and inline `fontSize: '3.5rem', letterSpacing: '-0.03em'`.\n- `<p>` — \"Send Money Worldwide at the Best Rates\" with `text-[0.9rem] mb-[30px] font-normal opacity-85`.\n- `<button>` — \"Get Started Today\", classes `bg-neutral-900 text-white font-semibold cursor-pointer border-none text-[0.95rem] transition-all duration-200 hover:-translate-y-0.5`, inline `padding: '14px 32px', borderRadius: '12px', boxShadow: '0 10px 20px rgba(0,0,0,0.3)'`. On hover, bump shadow to `0 14px 30px rgba(0,0,0,0.4)` via `onMouseEnter`/`onMouseLeave`.\n\n### Animated Gradient CSS (put in `src/index.css` after the Tailwind directives)\n\nUse CSS `@property` declarations so custom properties interpolate smoothly, five radial-gradient blobs that each drift across wide paths AND pulse in size. Fast, looping, respects `prefers-reduced-motion`:\n\n```css\n@tailwind base;\n@tailwind components;\n@tailwind utilities;\n\n@property --c5-x1 { syntax: '<percentage>'; inherits: false; initial-value: 10%; }\n@property --c5-y1 { syntax: '<percentage>'; inherits: false; initial-value: 10%; }\n@property --c5-x2 { syntax: '<percentage>'; inherits: false; initial-value: 90%; }\n@property --c5-y2 { syntax: '<percentage>'; inherits: false; initial-value: 10%; }\n@property --c5-x3 { syntax: '<percentage>'; inherits: false; initial-value: 10%; }\n@property --c5-y3 { syntax: '<percentage>'; inherits: false; initial-value: 90%; }\n@property --c5-x4 { syntax: '<percentage>'; inherits: false; initial-value: 90%; }\n@property --c5-y4 { syntax: '<percentage>'; inherits: false; initial-value: 90%; }\n@property --c5-x5 { syntax: '<percentage>'; inherits: false; initial-value: 50%; }\n@property --c5-y5 { syntax: '<percentage>'; inherits: false; initial-value: 50%; }\n@property --c5-s1 { syntax: '<percentage>'; inherits: false; initial-value: 55%; }\n@property --c5-s2 { syntax: '<percentage>'; inherits: false; initial-value: 55%; }\n@property --c5-s3 { syntax: '<percentage>'; inherits: false; initial-value: 55%; }\n@property --c5-s4 { syntax: '<percentage>'; inherits: false; initial-value: 55%; }\n@property --c5-s5 { syntax: '<percentage>'; inherits: false; initial-value: 65%; }\n\n.c5-animated-gradient {\n  background-color: #ff8e53;\n  background-image:\n    radial-gradient(circle at var(--c5-x1) var(--c5-y1), #fff1aa 0px, transparent var(--c5-s1)),\n    radial-gradient(circle at var(--c5-x2) var(--c5-y2), #ff4b2b 0px, transparent var(--c5-s2)),\n    radial-gradient(circle at var(--c5-x3) var(--c5-y3), #8aff8a 0px, transparent var(--c5-s3)),\n    radial-gradient(circle at var(--c5-x4) var(--c5-y4), #ffd000 0px, transparent var(--c5-s4)),\n    radial-gradient(circle at var(--c5-x5) var(--c5-y5), #ff1493 0px, transparent var(--c5-s5));\n  animation:\n    c5-blob1 5s ease-in-out infinite,\n    c5-blob2 6s ease-in-out infinite,\n    c5-blob3 5.5s ease-in-out infinite,\n    c5-blob4 6.5s ease-in-out infinite,\n    c5-blob5 4s ease-in-out infinite,\n    c5-size1 3.5s ease-in-out infinite,\n    c5-size2 4.2s ease-in-out infinite,\n    c5-size3 3.8s ease-in-out infinite,\n    c5-size4 4.6s ease-in-out infinite,\n    c5-size5 3s ease-in-out infinite;\n}\n\n@keyframes c5-blob1 {\n  0%,100% { --c5-x1: 5%;  --c5-y1: 5%;  }\n  25%     { --c5-x1: 45%; --c5-y1: 20%; }\n  50%     { --c5-x1: 30%; --c5-y1: 55%; }\n  75%     { --c5-x1: 0%;  --c5-y1: 30%; }\n}\n@keyframes c5-blob2 {\n  0%,100% { --c5-x2: 95%; --c5-y2: 5%;  }\n  33%     { --c5-x2: 55%; --c5-y2: 35%; }\n  66%     { --c5-x2: 80%; --c5-y2: 65%; }\n}\n@keyframes c5-blob3 {\n  0%,100% { --c5-x3: 5%;  --c5-y3: 95%; }\n  40%     { --c5-x3: 45%; --c5-y3: 65%; }\n  70%     { --c5-x3: 25%; --c5-y3: 100%; }\n}\n@keyframes c5-blob4 {\n  0%,100% { --c5-x4: 95%; --c5-y4: 95%; }\n  30%     { --c5-x4: 60%; --c5-y4: 70%; }\n  60%     { --c5-x4: 100%; --c5-y4: 50%; }\n}\n@keyframes c5-blob5 {\n  0%,100% { --c5-x5: 50%; --c5-y5: 50%; }\n  25%     { --c5-x5: 70%; --c5-y5: 30%; }\n  50%     { --c5-x5: 40%; --c5-y5: 70%; }\n  75%     { --c5-x5: 30%; --c5-y5: 40%; }\n}\n\n@keyframes c5-size1 { 0%,100% { --c5-s1: 45%; } 50% { --c5-s1: 80%; } }\n@keyframes c5-size2 { 0%,100% { --c5-s2: 45%; } 50% { --c5-s2: 85%; } }\n@keyframes c5-size3 { 0%,100% { --c5-s3: 45%; } 50% { --c5-s3: 78%; } }\n@keyframes c5-size4 { 0%,100% { --c5-s4: 45%; } 50% { --c5-s4: 82%; } }\n@keyframes c5-size5 { 0%,100% { --c5-s5: 50%; } 50% { --c5-s5: 85%; } }\n\n@media (prefers-reduced-motion: reduce) {\n  .c5-animated-gradient { animation: none; }\n}\n```\n\n### Right column — FAQ accordion\n\nState: `const [activeIndex, setActiveIndex] = useState<number | null>(0);` with toggle function.\n\nFAQ data array (in order):\n1. Q: \"What is the maximum amount I can send?\" — A: \"Transfer limits depend on your verification level and country. You can check your limits inside your account settings.\"\n2. Q: \"Does my recipient need an account?\" — A: \"No, your recipient doesn't need an account. Funds can be sent directly to their bank account or mobile wallet.\"\n3. Q: \"Is there a mobile app available?\" — A: \"Yes, our mobile app is available on both iOS and Android for easy transfers on the go.\"\n4. Q: \"Can I cancel a transfer?\" — A: \"Transfers can be cancelled if they have not yet been processed by the receiving bank. Check your transfer status for options.\"\n5. Q: \"What currencies are supported?\" — A: \"We support over 50 currencies worldwide. You can view the full list of supported currencies in our app or website.\"\n\nContainer: `flex flex-col justify-center gap-3`.\n\nEach item: clickable div, `bg-white border rounded-[10px] py-[18px] px-5 cursor-pointer transition-all duration-200`, border color `#eaeaea` when active else `#f0f0f0` (+ `hover:border-[#eaeaea]`). Box shadow `0 4px 12px rgba(0,0,0,0.04)` when active, else `0 2px 8px rgba(0,0,0,0.02)`.\n\nRow: `flex justify-between items-center font-normal text-[0.9rem] text-neutral-900`, question on left, `ChevronUp` (size 20) if active else `ChevronDown`.\n\nWhen active, answer block below: `mt-3 text-[0.9rem] text-[#666] leading-[1.6]`.\n\n### Footer\n\n`<footer className=\"bg-[#fafafa] pt-20 pb-5 max-[900px]:pt-[60px]\">`, container `max-w-[1100px] w-full mx-auto px-5`.\n\nGrid: `grid grid-cols-[2fr_1fr_1fr_2fr] gap-10 mb-[50px] max-[900px]:grid-cols-2 max-[480px]:grid-cols-1`.\n\n1. **Logo column**: `<img src=\"https://pub-f170a2592d2c4a1485466404c36807be.r2.dev/Tests/logoipsum-415.svg\" className=\"h-6 mb-[15px]\" style={{ filter: 'brightness(0)' }}/>` then `<p className=\"text-[0.85rem] text-[#888] leading-[1.6] max-w-[220px]\">Reliable transfers that always reach their destination on time.</p>`.\n2. **Navigation**: `<h4 className=\"font-semibold mb-5 text-[0.95rem] text-neutral-900\">Navigation</h4>` + `<ul>` of `Features, Benefits, Testimonials, Pricing` — each `<li className=\"mb-3\">` with `<a href=\"#\" className=\"text-[#888] no-underline text-[0.85rem] transition-colors duration-200 hover:text-neutral-900\">`.\n3. **Pages**: same styling, items `Home, Contact, 404`.\n4. **Newsletter**: heading \"Newsletter\", p: \"Join our newsletter and get notified.\" (`text-[0.85rem] text-[#888] mb-[15px]`), then `flex gap-[10px]`:\n   - Input: `type=\"email\"`, placeholder \"Enter your email...\", classes `flex-grow border border-[#f0f0f0] bg-white outline-none transition-colors duration-200 focus:border-[#ccc] text-[0.9rem]`, inline `padding: '12px 16px', borderRadius: '10px', boxShadow: 'inset 0 1px 3px rgba(0,0,0,0.02)'`.\n   - Button \"Subscribe\": `bg-neutral-900 text-white border-none font-semibold cursor-pointer transition-all duration-200 hover:-translate-y-0.5 text-[0.9rem]`, inline `padding: '12px 28px', borderRadius: '10px', boxShadow: '0 12px 24px rgba(0,0,0,0.4)'`.\n\nBottom bar: `border-t border-[#f0f0f0] pt-[25px] pb-[10px] flex justify-between text-[0.85rem] text-[#888] max-[480px]:flex-col max-[480px]:gap-[15px] max-[480px]:items-center` containing \"All rights reserved. © 2025\" and \"Designed by Peter Design\".\n\n### Font loading\n\nAdd to `index.html` `<head>`: Google Fonts Inter preconnect + stylesheet link:\n```html\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap\" rel=\"stylesheet\">\n```\n\n### Notes\n\n- Gradient uses five colors: base `#ff8e53`, blobs `#fff1aa`, `#ff4b2b`, `#8aff8a`, `#ffd000`, `#ff1493`.\n- Animation uses CSS `@property` for GPU-friendly custom-property interpolation — this is the modern standard for animated CSS gradients (no JS, no canvas).\n- Blobs travel wide paths and pulse in radius; durations 3–6.5s, each offset for organic motion."
         }
       ],
-      "isNewlyAdded": false
+      "isNewlyAdded": false,
+      "builtAt": "2026-11-17T10:19:19.721Z",
+      "productVersion": "1.0.0"
     },
     {
       "id": "futuristic-tech",
@@ -9041,9 +9242,9 @@
       "promptSource": "official_api",
       "category": "Utility",
       "type": "mobile",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "barometer-bay",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26g",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/a/wetherappArea.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260729_030232_7f24fc70-ea70-4925-8162-e90ae572bd41.png&w=1280&q=85",
       "githubUrl": null,
@@ -14541,9 +14742,9 @@
       "promptSource": "official_api",
       "category": "Interactive",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "loomfield-tapestry",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/designs/peculiar-atelier-hero.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261013_165407_d379fa08-6552-403b-8ef6-31cd2ff093fa.png&w=1280&q=85",
       "githubUrl": null,
@@ -15291,9 +15492,9 @@
       "promptSource": "official_api",
       "category": "Footer",
       "type": "footer",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "solstice-colophon",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26e",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/vantix-footer.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261023_000227_9fc61b0c-3a8c-4c72-a032-a0094906c7e0.png&w=1280&q=85",
       "githubUrl": null,
@@ -16316,9 +16517,9 @@
       "promptSource": "official_api",
       "category": "Staffing",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "oakhaven-dispatch",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26d",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/norva-staffing-hero.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261024_070342_43f8a181-5900-4333-b96e-d93669f9bd1d.png&w=1280&q=85",
       "githubUrl": null,
@@ -16341,9 +16542,9 @@
       "promptSource": "official_api",
       "category": "Portfolio",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "alder-fieldnotes",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26c",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/maya-lind-profile.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261025_021325_bf31bdd2-0211-41ab-87b0-7072ed918e3b.png&w=1280&q=85",
       "githubUrl": null,
@@ -16391,9 +16592,9 @@
       "promptSource": "official_api",
       "category": "Crypto",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "cipherloom-relay",
+      "matchReason": "independent original color+object+20pct transformation built 2026-11-26b",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/vela-terms-hero.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261025_024602_de413fbc-89a6-48dd-b4c3-b27025b25519.png&w=1280&q=85",
       "githubUrl": null,
@@ -17241,7 +17442,7 @@
       "promptSource": "official_api",
       "category": "Portfolio",
       "type": "hero",
-      "status": "queued_unused",
+      "status": "already_used_in_2A",
       "matched2ASlug": null,
       "matchReason": null,
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/living-portrait-hero.mp4",
@@ -17291,7 +17492,7 @@
       "promptSource": "official_api",
       "category": "Portfolio",
       "type": "hero",
-      "status": "queued_unused",
+      "status": "already_used_in_2A",
       "matched2ASlug": null,
       "matchReason": null,
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/vante-ribbon-hero.mp4",
@@ -17316,7 +17517,7 @@
       "promptSource": "official_api",
       "category": "Interactive",
       "type": "hero",
-      "status": "queued_unused",
+      "status": "already_used_in_2A",
       "matched2ASlug": null,
       "matchReason": null,
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/lumen-roof-hero.mp4",
@@ -17441,7 +17642,7 @@
       "promptSource": "official_api",
       "category": "Interactive",
       "type": "hero",
-      "status": "queued_unused",
+      "status": "already_used_in_2A",
       "matched2ASlug": null,
       "matchReason": null,
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/driftlab-hero.mp4",
@@ -17516,7 +17717,7 @@
       "promptSource": "official_api",
       "category": "3D",
       "type": "hero",
-      "status": "queued_unused",
+      "status": "already_used_in_2A",
       "matched2ASlug": null,
       "matchReason": null,
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/fernhollow.mp4",
@@ -17541,7 +17742,7 @@
       "promptSource": "official_api",
       "category": "Interactive",
       "type": "hero",
-      "status": "queued_unused",
+      "status": "already_used_in_2A",
       "matched2ASlug": null,
       "matchReason": null,
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/found-spider.mp4",
@@ -18366,9 +18567,9 @@
       "promptSource": "official_api",
       "category": "Publishing",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "storybook",
+      "matchReason": "daily_pipeline_2026_11_11_batch2",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/little-lantern.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_053310_31a6f183-b22d-4629-9c89-504aee3b2509.png&w=1280&q=85",
       "githubUrl": null,
@@ -18391,9 +18592,9 @@
       "promptSource": "official_api",
       "category": "Ecommerce",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "clothing-rail",
+      "matchReason": "daily_pipeline_2026_11_11_batch2",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/clothing-rail-hero.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261108_064619_5aab2bf3-3e14-41b3-9421-250f3c9eac47.png&w=1280&q=85",
       "githubUrl": null,
@@ -18491,9 +18692,9 @@
       "promptSource": "official_api",
       "category": "Fashion",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "fashion-lookbook",
+      "matchReason": "daily_pipeline_2026_11_11_batch2",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/nowhere-lookbook.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_060055_90c2cde6-fce0-4210-a9a5-c59f3390623d.png&w=1280&q=85",
       "githubUrl": null,
@@ -18516,9 +18717,9 @@
       "promptSource": "official_api",
       "category": "Ecommerce",
       "type": "hero",
-      "status": "queued_unused",
-      "matched2ASlug": null,
-      "matchReason": null,
+      "status": "built_in_2A",
+      "matched2ASlug": "balloon-drop",
+      "matchReason": "daily_pipeline_2026_11_11_batch2",
       "videoPreviewUrl": "https://pub-86dc5b5484314368ac5436a674b0d919.r2.dev/aaaf/balloon-drop-hero-edge.mp4",
       "imagePreviewUrl": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261109_030427_0961b20a-ba6b-4094-8ea2-de5916dfa0b3.png&w=1280&q=85",
       "githubUrl": null,
@@ -18560,5 +18761,6 @@
     }
   ],
   "totalItems": 742,
-  "updatedAt": "2026-11-10T23:59:02.724Z"
+  "updatedAt": "2026-11-26T09:08:58.242Z",
+  "manualBuildCheckpoint": "manual-original-batch-2026-11-26g"
 }

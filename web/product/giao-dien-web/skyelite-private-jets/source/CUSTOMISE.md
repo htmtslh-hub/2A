@@ -109,3 +109,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary light surfaces, ink, muted labels, and primary/secondary actions use `--bg: #faf0ea`, `--glass: rgba(250, 240, 234, 0.78)`, `--fg: #301c1b`, `--muted: #735550`, and `--border: rgba(58, 33, 52, 0.12)` (`.sky75-counter span` routed to `var(--muted)`). Keep aircraft photography and route imagery unchanged.

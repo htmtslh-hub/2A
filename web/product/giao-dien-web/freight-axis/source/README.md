@@ -20,3 +20,8 @@ Brand, copy and links are in index.html; inline styles/scripts remain inside it 
 
 ## Terms
 See LICENCE.txt. Remote third-party media and proprietary font rights are not granted by the template code licence.
+
+
+### Scoped UI mark color
+
+The standalone UI mark uses teal stroke `#21899a` through `.stage > svg.mark > circle, .stage > svg.mark > g`. Its geometry and original SVG attributes remain unchanged; do not extend this selector into the clipped diagram artwork or media.

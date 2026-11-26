@@ -2,15 +2,15 @@
   "id": "t321",
   "slug": "halftone-faq",
   "browser": "153.0.8010.12",
-  "date": "2026-11-11T00:44:28.348Z",
+  "date": "2026-11-25T13:00:18.840Z",
   "demo": "/demos/halftone-faq/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "6daad62fbef9",
-  "sha256": "6daad62fbef9b9a5ae44182dc0c94c6ff0ebb873f49134aa1038acea04b57589",
-  "demoHtmlSha256": "311aec02f15f227b738192b0bc6b9e2892043804b81caa8c19858e8bcb46a098",
-  "demoSha256": "5f2c5a2e11a5a6db386fc98ec10c0b70a20f45ddf33d90314a7bd82e4ddf5ad4",
-  "bytes": 1644638,
+  "revision": "4658ad314fd0",
+  "sha256": "4658ad314fd00ce6c7640bb45f6990bd34447a99a5bf6327a4b26a9b89889e59",
+  "demoHtmlSha256": "fd3a3f06fbe18f4f24b5e396b3d984fe6af772a86b1bf5be57a51041c34306ee",
+  "demoSha256": "abc2f7d471749b1421d7110b3508e0d7ae4e47bb1f2c0c94e1c4202d60d7118a",
+  "bytes": 1219698,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.515,
+      "seconds": 7.133,
       "action": "click",
       "selector": "#slcPulseBtn"
     },
     {
-      "seconds": 4.85,
+      "seconds": 13.739,
       "action": "click",
       "selector": "#slcPulseBtn"
     },

@@ -1,0 +1,46 @@
+{
+  "id": "t340",
+  "slug": "acreage-farming",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:55:59.360Z",
+  "demo": "/demos/acreage-farming/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "4fcfad04872c",
+  "sha256": "4fcfad04872c8e03c1f73f9ae9aa1b82f3f543b8db0b9909dbe716abd93d52ed",
+  "demoHtmlSha256": "aaca957a4dbb47b218eac71ebcf9ac9ff9f5d299ab201d07342483a7cb95b4d3",
+  "demoSha256": "8f0360abcfd2b9b2b3f852bff06550367b9fb5643a17b3de4bebf8832bb5ab41",
+  "bytes": 436500,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.474,
+      "action": "resize-plot",
+      "selector": "#path-width",
+      "value": "0.4"
+    },
+    {
+      "seconds": 4.836,
+      "action": "resize-plot",
+      "selector": "#path-width",
+      "value": "0.9"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\acreage-farming-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\acreage-farming-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\acreage-farming-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\acreage-farming-return.jpg"
+  ]
+}

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cirrus PassRing — Independent Craft Guild &amp; Member Pass Network</title>
+  <meta name="description" content="Midnight cobalt and mint jade guild directory featuring an animated inline SVG five-card elliptical orbital ring, membership comparison and local JSON pass builder.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="cr-skip" href="#main">Skip to main content</a>
+
+  <header class="cr-top">
+    <div class="cr-top-in">
+      <a class="cr-brand" href="#orbit">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <rect x="1.5" y="1.5" width="27" height="27" rx="8" fill="#141d38" stroke="#2ed6a1" stroke-width="1.5"/>
+          <ellipse cx="15" cy="15" rx="9" ry="5" fill="none" stroke="#a9beff" stroke-width="1.8" transform="rotate(-18 15 15)"/>
+          <circle cx="21" cy="13" r="3" fill="#2ed6a1"/>
+        </svg>
+        <span>Cirrus PassRing</span>
+      </a>
+
+      <nav class="cr-nav-wrap" aria-label="Primary navigation">
+        <div class="cr-links" id="crNavLinks">
+          <a href="#orbit">Pass Orbit</a>
+          <a href="#members">Directory</a>
+          <a href="#tiers">Membership</a>
+          <a href="#passlab">Pass Lab</a>
+        </div>
+      </nav>
+
+      <div class="cr-tools">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="cr-btn" aria-pressed="false">Pause motion</button>
+        <button type="button" id="crMenuBtn" class="cr-btn cr-menu-btn menu-toggle" aria-expanded="false" aria-controls="crNavLinks" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="cr-shell">
+    <section id="orbit" class="cr-orbit-hero" aria-labelledby="crHeroTitle">
+      <div class="cr-hero-head">
+        <p class="cr-eyebrow">One Practice · One Portable Guild Pass (Demo)</p>
+        <h1 id="crHeroTitle">Share Craft Work on a Living Ring.</h1>
+        <p class="cr-lead">Cirrus PassRing gathers independent makers into a portable member directory—rotate the orbital pass deck to inspect five guild studios or compose your own pass spec.</p>
+        <div class="cr-btn-row">
+          <button type="button" class="cr-btn" id="crPrevBtn">Previous pass</button>
+          <button type="button" class="cr-btn cr-btn--mint" id="crNextBtn" data-next>Rotate ring</button>
+          <a class="cr-btn" href="#passlab">Configure pass</a>
+        </div>
+      </div>
+
+      <div class="cr-stage-grid">
+        <figure class="cr-ring-stage" aria-labelledby="crOrbitCap">
+          <svg id="crOrbitSvg" class="cr-svg" viewBox="0 0 640 356" role="img" focusable="false" aria-label="Five guild member passes orbiting along an elliptical ring">
+            <rect x="1" y="1" width="638" height="354" rx="16" fill="#090e1d" stroke="#2a3963" stroke-width="1.5"/>
+            <text x="320" y="144" text-anchor="middle" class="cr-svg-wordmark">CIRRUS RING</text>
+            <ellipse cx="320" cy="180" rx="228" ry="54" fill="none" stroke="#2ed6a1" stroke-width="2.5" stroke-dasharray="10 7" opacity="0.62"/>
+            <ellipse cx="320" cy="180" rx="194" ry="42" fill="none" stroke="#6274a3" stroke-width="1" opacity="0.45"/>
+
+            <g id="crPass0" transform="translate(320, 232) scale(1)">
+              <rect x="-78" y="-92" width="156" height="184" rx="14" fill="#182342" stroke="#2ed6a1" stroke-width="2.2"/>
+              <rect x="-64" y="-76" width="128" height="66" rx="8" fill="#0e162b" stroke="#6274a3"/>
+              <circle cx="0" cy="-43" r="20" fill="none" stroke="#7ef2cb" stroke-width="2"/>
+              <path d="M-12-43h24M0-55v24" stroke="#a9beff" stroke-width="2"/>
+              <text x="-62" y="12" class="cr-svg-name">Maren Solberg</text>
+              <text x="-62" y="32" class="cr-svg-role">BOOKBINDER · OSLO</text>
+              <rect x="-62" y="52" width="124" height="24" rx="6" fill="#2ed6a1"/>
+              <text x="0" y="68" text-anchor="middle" class="cr-svg-pill">PASS #014</text>
+            </g>
+
+            <g id="crPass1" transform="translate(490, 206) scale(0.84)">
+              <rect x="-78" y="-92" width="156" height="184" rx="14" fill="#151f3b" stroke="#6274a3" stroke-width="1.6"/>
+              <rect x="-64" y="-76" width="128" height="66" rx="8" fill="#0e162b" stroke="#6274a3"/>
+              <text x="0" y="-34" text-anchor="middle" class="cr-svg-glyph">Aa</text>
+              <text x="-62" y="12" class="cr-svg-name">Kenji Sato</text>
+              <text x="-62" y="32" class="cr-svg-role">TYPE FOUNDER · OSAKA</text>
+              <rect x="-62" y="52" width="124" height="24" rx="6" fill="#1c284a" stroke="#6274a3"/>
+              <text x="0" y="68" text-anchor="middle" class="cr-svg-meta">PASS #029</text>
+            </g>
+
+            <g id="crPass2" transform="translate(432, 134) scale(0.72)">
+              <rect x="-78" y="-92" width="156" height="184" rx="14" fill="#151f3b" stroke="#6274a3" stroke-width="1.6"/>
+              <rect x="-64" y="-76" width="128" height="66" rx="8" fill="#0e162b" stroke="#6274a3"/>
+              <polygon points="0,-64 20,-24 -20,-24" fill="none" stroke="#7ef2cb" stroke-width="2"/>
+              <text x="-62" y="12" class="cr-svg-name">Nadia Okafor</text>
+              <text x="-62" y="32" class="cr-svg-role">CERAMICIST · BRISTOL</text>
+              <rect x="-62" y="52" width="124" height="24" rx="6" fill="#1c284a" stroke="#6274a3"/>
+              <text x="0" y="68" text-anchor="middle" class="cr-svg-meta">PASS #041</text>
+            </g>
+
+            <g id="crPass3" transform="translate(208, 134) scale(0.72)">
+              <rect x="-78" y="-92" width="156" height="184" rx="14" fill="#151f3b" stroke="#6274a3" stroke-width="1.6"/>
+              <rect x="-64" y="-76" width="128" height="66" rx="8" fill="#0e162b" stroke="#6274a3"/>
+              <path d="M-24-43c12-16 36-16 48 0-12 16-36 16-48 0z" fill="none" stroke="#a9beff" stroke-width="2"/>
+              <text x="-62" y="12" class="cr-svg-name">Tomasz Krol</text>
+              <text x="-62" y="32" class="cr-svg-role">LUTHIER · GDANSK</text>
+              <rect x="-62" y="52" width="124" height="24" rx="6" fill="#1c284a" stroke="#6274a3"/>
+              <text x="0" y="68" text-anchor="middle" class="cr-svg-meta">PASS #058</text>
+            </g>
+
+            <g id="crPass4" transform="translate(150, 206) scale(0.84)">
+              <rect x="-78" y="-92" width="156" height="184" rx="14" fill="#151f3b" stroke="#6274a3" stroke-width="1.6"/>
+              <rect x="-64" y="-76" width="128" height="66" rx="8" fill="#0e162b" stroke="#6274a3"/>
+              <rect x="-24" y="-60" width="48" height="34" rx="4" fill="none" stroke="#7ef2cb" stroke-width="2"/>
+              <line x1="-14" y1="-43" x2="14" y2="-43" stroke="#a9beff" stroke-width="2"/>
+              <text x="-62" y="12" class="cr-svg-name">Elena Vidal</text>
+              <text x="-62" y="32" class="cr-svg-role">PRINTMAKER · BILBAO</text>
+              <rect x="-62" y="52" width="124" height="24" rx="6" fill="#1c284a" stroke="#6274a3"/>
+              <text x="0" y="68" text-anchor="middle" class="cr-svg-meta">PASS #073</text>
+            </g>
+
+            <text x="20" y="340" class="cr-svg-status" id="crSvgReadout">FRONT PASS · #014 MAREN SOLBERG · OSLO</text>
+          </svg>
+          <figcaption id="crOrbitCap" class="cr-cap">Illustrative guild ring; rotate the deck or pick a maker below to bring their pass forward.</figcaption>
+        </figure>
+
+        <aside class="cr-spotlight" aria-live="polite">
+          <span class="cr-kicker" id="crSpotMeta">PASS #014 · OSLO, NORWAY</span>
+          <h2 id="crSpotName">Maren Solberg</h2>
+          <p class="cr-role-tag" id="crSpotCraft">Archival Bookbinder</p>
+          <p id="crSpotBio">Hand-sewn linen codices, Japanese stab bindings and blind-tooled slipcases for small architecture presses.</p>
+          <dl class="cr-spot-dl">
+            <div>
+              <dt>Open Commission Slot</dt>
+              <dd id="crSpotSlot" class="cr-mono">May 2026 · 2 editions</dd>
+            </div>
+            <div>
+              <dt>Guild Patron Support</dt>
+              <dd id="crSpotTier">Studio Patron Tier</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="members" class="cr-directory" aria-labelledby="crDirHeading">
+      <div class="cr-sec-head">
+        <h2 id="crDirHeading">Guild Directory &amp; Charter</h2>
+        <p>Jump directly to any member pass in the orbital showcase and review the open guild charter.</p>
+      </div>
+
+      <div class="cr-member-row" role="group" aria-label="Select guild member pass">
+        <button type="button" class="cr-chip is-active" data-member="0" aria-pressed="true">01 · Maren Solberg</button>
+        <button type="button" class="cr-chip" data-member="1" aria-pressed="false">02 · Kenji Sato</button>
+        <button type="button" class="cr-chip" data-member="2" aria-pressed="false">03 · Nadia Okafor</button>
+        <button type="button" class="cr-chip" data-member="3" aria-pressed="false">04 · Tomasz Krol</button>
+        <button type="button" class="cr-chip" data-member="4" aria-pressed="false">05 · Elena Vidal</button>
+      </div>
+
+      <dl class="cr-charter">
+        <div>
+          <dt>Portable Static Identity</dt>
+          <dd>Every member pass exports as plain JSON and open HTML with zero platform lock-in or algorithmic feed.</dd>
+        </div>
+        <div>
+          <dt>Direct Patron Contact</dt>
+          <dd>Visitors message studios directly via verified email or booking URLs without middleman commission cuts.</dd>
+        </div>
+        <div>
+          <dt>Peer-Reviewed Craft Index</dt>
+          <dd>Listings highlight tangible studio disciplines, workshop location and seasonal edition availability.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="tiers" class="cr-tiers" aria-labelledby="crTierHeading">
+      <div class="cr-sec-head">
+        <h2 id="crTierHeading">Illustrative Membership Tiers</h2>
+        <p>Sample tier layout for customisation—replace demo pricing and connect your real billing link before launch.</p>
+      </div>
+
+      <div class="cr-tier-grid">
+        <article class="cr-tier">
+          <span class="cr-kicker">Community</span>
+          <h3>$0 / month</h3>
+          <p>Public directory card, discipline tag and direct studio email link for solo makers.</p>
+        </article>
+        <article class="cr-tier cr-tier--featured">
+          <span class="cr-kicker">Studio Patron (Demo)</span>
+          <h3>$14 / month</h3>
+          <p>Orbital feature rotation, seasonal commission window badge and portable JSON pass export.</p>
+        </article>
+        <article class="cr-tier">
+          <span class="cr-kicker">Collective Circle</span>
+          <h3>$38 / month</h3>
+          <p>Shared guild ring for up to eight workshop partners plus print exhibition announcements.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="passlab" class="cr-passlab" aria-labelledby="crLabHeading">
+      <div class="cr-lab-box">
+        <div>
+          <span class="cr-kicker">Local Pass Spec Builder (No Server)</span>
+          <h2 id="crLabHeading">Compose Your Guild Pass Specification</h2>
+          <p>Select a discipline and membership tier below to preview your portable pass payload, save a local JSON file or email the guild desk.</p>
+        </div>
+
+        <fieldset class="cr-fieldset">
+          <legend>Choose pass tier</legend>
+          <div class="cr-member-row">
+            <button type="button" class="cr-chip" data-plan="Community Free" aria-pressed="false">Community Free</button>
+            <button type="button" class="cr-chip is-active" data-plan="Studio Patron" aria-pressed="true">Studio Patron</button>
+            <button type="button" class="cr-chip" data-plan="Collective Circle" aria-pressed="false">Collective Circle</button>
+          </div>
+        </fieldset>
+
+        <p class="cr-summary" id="crPassSummary">Pass draft: Maren Solberg (Archival Bookbinder) · Tier: Studio Patron · No live account backend attached.</p>
+
+        <div class="cr-btn-row">
+          <button type="button" class="cr-btn cr-btn--mint" id="crExportPassBtn">Download Pass (.json)</button>
+          <a class="cr-btn" href="mailto:guild@cirruspassring.example?subject=Cirrus%20PassRing%20Application">Email guild@cirruspassring.example</a>
+        </div>
+        <p class="cr-status" id="crStatusMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cr-foot">
+    <div class="cr-foot-in">
+      <p><strong>Cirrus PassRing</strong> — Fictional craft guild directory (<a href="mailto:guild@cirruspassring.example">guild@cirruspassring.example</a>). Replace demo makers and prices before launch.</p>
+      <a href="#orbit">Back to ring</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

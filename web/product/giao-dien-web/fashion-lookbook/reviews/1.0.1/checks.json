@@ -1,0 +1,713 @@
+{
+  "slug": "fashion-lookbook",
+  "version": "1.0.1",
+  "date": "2026-11-15T23:30:23.737Z",
+  "os": "win32",
+  "zipBytes": 668679,
+  "sha256": "14ec557d57e49041895c58367e5595fdf165731f61c211b7a69e621a3f87d078",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#main"
+          },
+          {
+            "label": "NOWHERE®",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "Vol. 01",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "Places",
+            "href": "#places",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#places"
+          },
+          {
+            "label": "Letters",
+            "href": "#letters",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#letters"
+          },
+          {
+            "label": "Postcards",
+            "href": "#letters",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#letters"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 1440,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "persistent-drawer",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-cap tabular-nums",
+            "text": "06:30",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              236,
+              236,
+              236
+            ],
+            "ratio": 17.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-brand",
+            "text": "NOWHERE®",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              236,
+              236,
+              236
+            ],
+            "ratio": 17.78,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-pill nwh-motion-btn",
+            "text": "MOTION: ON",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-piece-price",
+            "text": "$36",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 5.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-sec-sub",
+            "text": "Shot from an 8.4-metre overhead rig in o",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              236,
+              236,
+              236
+            ],
+            "ratio": 4.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-ledger-name",
+            "text": "Somewhere Else",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "LOOKS",
+          "colour": "rgb(0, 0, 0)",
+          "width": "2px",
+          "ratio": 17.78
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#main"
+          },
+          {
+            "label": "NOWHERE®",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "INSPECT IN 3D RING",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "Vol. 01",
+            "href": "#deck",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#deck"
+          },
+          {
+            "label": "Places",
+            "href": "#places",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#places"
+          },
+          {
+            "label": "Letters",
+            "href": "#letters",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#letters"
+          },
+          {
+            "label": "Postcards",
+            "href": "#letters",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/fashion-lookbook/index.html#letters"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 1440,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "persistent-drawer",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              0,
+              0,
+              0
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-cap tabular-nums",
+            "text": "06:31",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              236,
+              236,
+              236
+            ],
+            "ratio": 17.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-brand",
+            "text": "NOWHERE®",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              236,
+              236,
+              236
+            ],
+            "ratio": 17.78,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-pill nwh-motion-btn",
+            "text": "MOTION: ON",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-piece-price",
+            "text": "$36",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 5.74,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-sec-sub",
+            "text": "Shot from an 8.4-metre overhead rig in o",
+            "colour": "rgb(102, 102, 102)",
+            "background": [
+              236,
+              236,
+              236
+            ],
+            "ratio": 4.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "nwh-ledger-name",
+            "text": "Somewhere Else",
+            "colour": "rgb(0, 0, 0)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 21,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "LOOKS",
+          "colour": "rgb(0, 0, 0)",
+          "width": "2px",
+          "ratio": 17.78
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "fashion-lookbook/assets/css/style.css",
+    "fashion-lookbook/assets/img/look-1.webp",
+    "fashion-lookbook/assets/img/look-2.webp",
+    "fashion-lookbook/assets/img/look-3.webp",
+    "fashion-lookbook/assets/img/look-4.webp",
+    "fashion-lookbook/assets/img/look-5.webp",
+    "fashion-lookbook/assets/img/look-6.webp",
+    "fashion-lookbook/assets/img/look-7.webp",
+    "fashion-lookbook/assets/img/look-8.webp",
+    "fashion-lookbook/assets/img/look-9.webp",
+    "fashion-lookbook/assets/img/pieces-1.webp",
+    "fashion-lookbook/assets/img/pieces-2.webp",
+    "fashion-lookbook/assets/img/pieces-3.webp",
+    "fashion-lookbook/assets/js/main.js",
+    "fashion-lookbook/assets/vendor/geistmono-OFL.txt",
+    "fashion-lookbook/assets/vendor/intertight-OFL.txt",
+    "fashion-lookbook/CUSTOMISE.md",
+    "fashion-lookbook/index.html",
+    "fashion-lookbook/LICENCE.txt",
+    "fashion-lookbook/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/img/look-1.webp",
+    "assets/img/look-2.webp",
+    "assets/img/look-3.webp",
+    "assets/img/look-4.webp",
+    "assets/img/look-5.webp",
+    "assets/img/look-6.webp",
+    "assets/img/look-7.webp",
+    "assets/img/look-8.webp",
+    "assets/img/look-9.webp",
+    "assets/img/pieces-1.webp",
+    "assets/img/pieces-2.webp",
+    "assets/img/pieces-3.webp",
+    "assets/js/main.js",
+    "assets/vendor/geistmono-OFL.txt",
+    "assets/vendor/intertight-OFL.txt",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

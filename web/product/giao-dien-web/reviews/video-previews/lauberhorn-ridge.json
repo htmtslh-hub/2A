@@ -2,15 +2,15 @@
   "id": "t95",
   "slug": "lauberhorn-ridge",
   "browser": "153.0.8010.12",
-  "date": "2026-10-23T03:39:48.212Z",
+  "date": "2026-11-25T13:11:08.764Z",
   "demo": "/demos/lauberhorn-ridge/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "d1f8e81379dc",
-  "sha256": "d1f8e81379dcf02bf3d03e79a630f66b48f57e8bc5ff179f82e55590f57e9d96",
-  "demoHtmlSha256": "002f9fda8bace8a9e6e2a4e3707375c1015f59c08d4ff10b3db2f212ff95f4f7",
-  "demoSha256": "416b56f3d6911a1facc1c818a025bba2a2fc71ed131968863bec671d89325f80",
-  "bytes": 2033145,
+  "revision": "11c95ff5753d",
+  "sha256": "11c95ff5753d597132df2a8f69fab5a99091e5da80398da2643404b9581baa27",
+  "demoHtmlSha256": "38d4eee5e1ca5113305b73bb8c78b3fb9a0971f46a097559401bbb1cc460a89c",
+  "demoSha256": "de048ef05b505a0c0272c8cfbcfa7f41aec5c2f92b9842c3e14ee6ec1e1e4b5d",
+  "bytes": 2001777,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.835,
+      "seconds": 3.051,
       "action": "lauberhorn-ridge-switch-seasons-and-open-reel"
     },
     {
-      "seconds": 5.188,
+      "seconds": 5.382,
       "action": "lauberhorn-ridge-close-modal-and-switch-slopes"
     },
     {
@@ -35,7 +31,7 @@
       "target": 0
     },
     {
-      "seconds": 10.155,
+      "seconds": 10.447,
       "action": "lauberhorn-ridge-restore-altitude-and-hover-play"
     }
   ],

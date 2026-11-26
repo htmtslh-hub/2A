@@ -2,15 +2,15 @@
   "id": "t173",
   "slug": "duolingo-styleguide",
   "browser": "153.0.8010.12",
-  "date": "2026-10-30T11:26:43.103Z",
+  "date": "2026-11-25T14:19:21.500Z",
   "demo": "/demos/duolingo-styleguide/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "b7a85864a46e",
-  "sha256": "b7a85864a46e865aadcd7c3e596a9fa225fe6a7c894594ae33871ec27ba5b0a8",
-  "demoHtmlSha256": "39670810aa21dc13267ec10876057a76f9dbaf7564bbe656db01c5beb31aa633",
-  "demoSha256": "088c30ced399dacf673109befd81c6b04a2fba9c81d68396550201119993fc55",
-  "bytes": 639565,
+  "revision": "d036f50e0f40",
+  "sha256": "d036f50e0f40abb55f06a0a9b8d36ebbb050697ba77f0d37584183afc1c6d5c5",
+  "demoHtmlSha256": "6a429578161ac3e89ae245f8ce3a1605402de3a0e788baa5667ca900475d2eb9",
+  "demoSha256": "8192f84027a1ffbd85e667945546c378125abe73fa817a6963435ab51b720300",
+  "bytes": 692054,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.456,
+      "seconds": 2.502,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.836,
+      "seconds": 4.87,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

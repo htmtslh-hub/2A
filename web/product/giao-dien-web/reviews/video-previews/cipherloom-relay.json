@@ -1,0 +1,44 @@
+{
+  "id": "t353",
+  "slug": "cipherloom-relay",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T01:30:21.683Z",
+  "demo": "/demos/cipherloom-relay/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "eb48d0abaf34",
+  "sha256": "eb48d0abaf34b4b52e2b34f77cf18c47d8d839150d4af56e8d89353b08467edb",
+  "demoHtmlSha256": "b40ce8dfd2cb9c42e2425edb7a5b372b231eca5f4c5b6aaa663f85474950e519",
+  "demoSha256": "28cd4365084ad72f606f80926499aa730bfca269304fe083236565586254d603",
+  "bytes": 510254,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.464,
+      "action": "click",
+      "selector": "#cycle-mode-btn"
+    },
+    {
+      "seconds": 4.846,
+      "action": "click",
+      "selector": "#cycle-mode-btn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cipherloom-relay-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cipherloom-relay-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cipherloom-relay-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cipherloom-relay-return.jpg"
+  ]
+}

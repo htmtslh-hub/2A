@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cipherloom Relay: Private Protocol &amp; Key Switchboard</title>
+    <meta
+      name="description"
+      content="A dark botanical pine and mint emerald privacy protocol showcase featuring an interactive 4-mode SVG relay switchboard, finite packet pulse motion and a local passphrase entropy estimator."
+    />
+    <meta property="og:title" content="Cipherloom Relay: Private Protocol Switchboard" />
+    <meta
+      property="og:description"
+      content="Explore four zero-knowledge relay modes, trace encrypted SVG node hops and compare local passphrase entropy."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to relay switchboard</a>
+    <header class="relay-topbar">
+      <div class="shell bar-flex">
+        <a class="relay-mark" href="#main">
+          <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+            <polygon points="18,4 31,11.5 31,24.5 18,32 5,24.5 5,11.5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <circle cx="18" cy="18" r="5" fill="var(--accent-text)" />
+          </svg>
+          <span>Cipherloom Relay</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Protocol navigation">
+          <a href="#switchboard">Switchboard</a>
+          <a href="#entropy">Entropy lab</a>
+          <a href="#pillars">Architecture</a>
+          <a href="#guarantees">Boundaries</a>
+          <a href="#audit-desk">Security desk</a>
+          <button
+            type="button"
+            id="motionToggleBtn"
+            data-motion-toggle
+            aria-pressed="false"
+            hidden
+          >
+            Pause motion
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero-board shell" id="switchboard" aria-labelledby="hero-title">
+        <div class="board-intro">
+          <p class="proto-tag" id="mode-tag">Protocol 01 / 04 · Ephemeral Key Exchange</p>
+          <h1 id="hero-title"><span id="hero-verb">Whisper</span> on your own terms.</h1>
+          <p class="board-lead" id="mode-summary">
+            Cipherloom Relay demonstrates a calm, zero-tracking interface for encrypted
+            messaging, vault sealing, multi-hop routing and offline signing workflows.
+          </p>
+          <div class="board-actions">
+            <button type="button" class="btn btn--mint" id="cycle-mode-btn" data-next hidden>
+              Cycle relay mode
+            </button>
+            <a class="btn btn--pine" href="#entropy">Test passphrase strength</a>
+          </div>
+        </div>
+
+        <div class="mode-switcher" id="mode-switcher" role="group" aria-label="Privacy protocol modes" hidden>
+          <button type="button" class="mode-tab is-active" data-mode="whisper" aria-pressed="true">01 · Whisper Chat</button>
+          <button type="button" class="mode-tab" data-mode="vault" aria-pressed="false">02 · Sealed Vault</button>
+          <button type="button" class="mode-tab" data-mode="onion" aria-pressed="false">03 · Onion Route</button>
+          <button type="button" class="mode-tab" data-mode="sign" aria-pressed="false">04 · Local Sign</button>
+        </div>
+
+        <figure class="relay-canvas">
+          <svg
+            id="relay-svg"
+            viewBox="0 0 640 240"
+            role="img"
+            focusable="false"
+            aria-label="Cipherloom Relay encrypted 3-node switchboard routing Whisper Chat packets from Sender to Recipient"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <rect x="8" y="8" width="624" height="224" rx="14" fill="#13221f" stroke="#2a4842" stroke-width="2" />
+            <!-- Node Grid Background Lines -->
+            <g stroke="#1e3531" stroke-width="1">
+              <line x1="80" y1="24" x2="80" y2="216" />
+              <line x1="320" y1="24" x2="320" y2="216" />
+              <line x1="560" y1="24" x2="560" y2="216" />
+            </g>
+            <!-- Connecting Relay Paths -->
+            <path id="relay-path-main" d="M128 114 Q224 58 320 114 T512 114" fill="none" stroke="#7be3bc" stroke-width="3" />
+            <path d="M128 114 Q224 170 320 114 T512 114" fill="none" stroke="#2c534b" stroke-width="1.8" stroke-dasharray="6 6" />
+            <!-- Animated Packet Pulse -->
+            <circle id="packet-dot" cx="128" cy="114" r="9" fill="#d8e874" />
+            <circle id="packet-ring" cx="128" cy="114" r="15" fill="none" stroke="#d8e874" stroke-width="1.5" />
+
+            <!-- Origin Node -->
+            <g transform="translate(80,114)">
+              <polygon points="0,-34 30,-17 30,17 0,34 -30,17 -30,-17" fill="#1a312d" stroke="#7be3bc" stroke-width="2.2" />
+              <text x="0" y="5" text-anchor="middle" fill="#f0f5f2" font-family="Consolas, monospace" font-size="13">SRC</text>
+              <text x="0" y="56" text-anchor="middle" fill="#bfd4cb" font-family="Consolas, monospace" font-size="12">LOCAL KEY</text>
+            </g>
+            <!-- Center Relay Hub -->
+            <g transform="translate(320,114)">
+              <polygon points="0,-42 37,-21 37,21 0,42 -37,21 -37,-21" fill="#1b7a5c" stroke="#d8e874" stroke-width="2.2" />
+              <text id="svg-cipher" x="0" y="5" text-anchor="middle" fill="#ffffff" font-family="Consolas, monospace" font-size="12">X25519</text>
+              <text id="svg-hops" x="0" y="64" text-anchor="middle" fill="#d8e874" font-family="Consolas, monospace" font-size="12">3-HOP RELAY</text>
+            </g>
+            <!-- Destination Node -->
+            <g transform="translate(560,114)">
+              <polygon points="0,-34 30,-17 30,17 0,34 -30,17 -30,-17" fill="#1a312d" stroke="#7be3bc" stroke-width="2.2" />
+              <text x="0" y="5" text-anchor="middle" fill="#f0f5f2" font-family="Consolas, monospace" font-size="13">DST</text>
+              <text x="0" y="56" text-anchor="middle" fill="#bfd4cb" font-family="Consolas, monospace" font-size="12">VERIFIED</text>
+            </g>
+            <text id="svg-key-fp" x="320" y="34" text-anchor="middle" fill="#7be3bc" font-family="Consolas, monospace" font-size="13">FINGERPRINT · 8F4C-29A1-E30B (ILLUSTRATIVE)</text>
+          </svg>
+          <figcaption id="relay-status" role="status">
+            Whisper Chat active · X25519 · 3-hop blind relay · 42 ms illustrative RTT
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="entropy-lab shell" id="entropy" aria-labelledby="entropy-title" data-reveal>
+        <div class="sec-head">
+          <h2 id="entropy-title">Local passphrase entropy calculator</h2>
+          <p>
+            Select a preset passphrase structure to compare illustrative Shannon entropy bits.
+            Calculation runs locally in your browser with zero network transmission.
+          </p>
+        </div>
+        <div class="entropy-panel" id="entropy-panel" hidden>
+          <div class="preset-strip" role="group" aria-label="Passphrase structure presets">
+            <button type="button" class="preset-btn" data-preset="pin" aria-pressed="false">6-digit PIN</button>
+            <button type="button" class="preset-btn" data-preset="words4" aria-pressed="false">4 Diceware words</button>
+            <button type="button" class="preset-btn is-active" data-preset="words6" aria-pressed="true">6 Diceware words</button>
+            <button type="button" class="preset-btn" data-preset="ascii20" aria-pressed="false">20-char mixed key</button>
+          </div>
+          <div class="entropy-meter" aria-label="Estimated entropy breakdown">
+            <div class="meter-stat">
+              <span>Entropy estimate</span>
+              <strong id="ent-bits">77.5 bits</strong>
+            </div>
+            <div class="meter-stat">
+              <span>Search space</span>
+              <strong id="ent-space">2.2 × 10²³ combinations</strong>
+            </div>
+            <div class="meter-stat">
+              <span>Classification</span>
+              <strong id="ent-tier">Strong vault phrase</strong>
+            </div>
+          </div>
+        </div>
+        <noscript>
+          <p class="nojs-box">JavaScript is turned off. Default Whisper Chat protocol notes and security boundaries remain visible below.</p>
+        </noscript>
+      </section>
+
+      <section class="pillars-band shell" id="pillars" aria-labelledby="pillars-title" data-reveal>
+        <div class="sec-head">
+          <h2 id="pillars-title">Three privacy-first interface principles</h2>
+          <p>Replace these fictional product capabilities with verified specifications from your engineering audit.</p>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <span class="pillar-idx">01 · Transport</span>
+            <h3>Ephemeral session ratchets</h3>
+            <p>Each conversation turn rotates forward-secret keys locally before packets enter any public relay hop.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-idx">02 · Storage</span>
+            <h3>Encrypted local-first notes</h3>
+            <p>Vault records stay sealed on device storage until unlocked by user passphrase; zero cloud index required.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-idx">03 · Auditability</span>
+            <h3>Deterministic plain builds</h3>
+            <p>Minimal dependencies let independent reviewers inspect every source file without opaque runtime bundles.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="guarantees-band shell" id="guarantees" aria-labelledby="guarantees-title" data-reveal>
+        <div class="sec-head">
+          <h2 id="guarantees-title">Template boundaries &amp; protocol specs</h2>
+          <p>Clear disclosure of what this static interface demonstrates versus what requires a real cryptographic backend.</p>
+        </div>
+        <dl class="bound-dl">
+          <div class="bound-row">
+            <dt>Illustrative latency</dt>
+            <dd id="spec-rtt">42 ms (demo)</dd>
+          </div>
+          <div class="bound-row">
+            <dt>Cipher label</dt>
+            <dd id="spec-cipher">X25519 + ChaCha20</dd>
+          </div>
+          <div class="bound-row">
+            <dt>Telemetry scripts</dt>
+            <dd>0 external requests</dd>
+          </div>
+          <div class="bound-row">
+            <dt>Backend bundled</dt>
+            <dd>Static UI template only</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="audit-desk shell" id="audit-desk" aria-labelledby="desk-title" data-reveal>
+        <div class="desk-frame">
+          <div>
+            <h2 id="desk-title">Publish your security brief</h2>
+            <p>
+              Cipherloom Relay is a fictional static template. Replace the example security
+              email and download your active protocol summary as a local TXT reference.
+            </p>
+          </div>
+          <div class="desk-actions">
+            <button type="button" class="btn btn--pine" id="export-proto-btn" hidden>
+              Download protocol TXT
+            </button>
+            <a class="btn btn--mint" href="mailto:security@cipherloom.example?subject=Security%20audit%20brief">
+              Email security@cipherloom.example
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <p>Cipherloom Relay — Fictional privacy protocol static template. Replace demo specs and email before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

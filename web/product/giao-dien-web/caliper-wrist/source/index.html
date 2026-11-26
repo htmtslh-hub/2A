@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caliper Wrist — Optical Biometric Instrument (Demo)</title>
+  <meta name="description" content="Daylight hardware showcase template for a screenless biometric wrist band featuring an animated optical sensor dial, readiness simulator and local spec card export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="cw-header">
+    <div class="cw-wrap cw-bar">
+      <a class="cw-brand" href="#device">
+        <svg class="cw-logo" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="14" r="12" fill="#9E3A1E"/>
+          <circle cx="14" cy="14" r="7" fill="none" stroke="#F6F3ED" stroke-width="2.2"/>
+          <circle cx="14" cy="14" r="2.5" fill="#F6F3ED"/>
+        </svg>
+        <span>Caliper Wrist</span>
+      </a>
+
+      <nav class="cw-nav" aria-label="Primary navigation">
+        <ul id="cwNavList" class="cw-nav-list">
+          <li><a href="#device">Instrument</a></li>
+          <li><a href="#telemetry">Readiness</a></li>
+          <li><a href="#hardware">Hardware</a></li>
+          <li><a href="#science">Protocol</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+        </ul>
+      </nav>
+
+      <div class="cw-bar-actions">
+        <button id="motionToggleBtn" class="cw-btn cw-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button id="cwMenuBtn" class="cw-btn cw-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="cwNavList">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="device" class="cw-hero">
+      <div class="cw-wrap">
+        <div class="cw-hero-copy">
+          <p class="cw-kicker">Screenless Optical Wrist Band (Illustrative Demo)</p>
+          <h1>Quiet Recovery, Measured Without Glowing Screens.</h1>
+          <p class="cw-lead">Caliper pairs a brushed titanium sensor pod with dual-wavelength optics to log sleep architecture, resting HRV and skin temperature shifts without wrist alerts.</p>
+          <div class="cw-cta-row">
+            <button id="cwNextModeBtn" class="cw-btn cw-btn-primary" type="button" data-next>Cycle sensor mode</button>
+            <a class="cw-btn cw-btn-outline" href="#reserve">Save spec card</a>
+          </div>
+        </div>
+
+        <figure class="cw-stage" aria-labelledby="cwStageCaption">
+          <div class="cw-stage-head">
+            <span id="cwModeLabel" class="cw-mode-label">01 · Sleep Recovery</span>
+            <span id="cwModeMetric" class="cw-mode-metric">91 / 100 · DEEP 1h 54m</span>
+          </div>
+
+          <svg class="cw-dial-svg" viewBox="0 0 720 320" role="img" aria-label="Animated optical biometric wrist-band and sensor ring diagram" focusable="false">
+            <rect x="0" y="0" width="720" height="320" rx="18" fill="#EFEAE0"/>
+            <text x="360" y="182" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="700" letter-spacing="10" fill="#E1D9CA">CALIPER</text>
+
+            <rect x="112" y="128" width="496" height="64" rx="32" fill="#D5CCB9" stroke="#B7AC97" stroke-width="2"/>
+            <line x1="158" y1="146" x2="242" y2="146" stroke="#8C806C" stroke-width="2" stroke-linecap="round"/>
+            <line x1="158" y1="174" x2="242" y2="174" stroke="#8C806C" stroke-width="2" stroke-linecap="round"/>
+            <line x1="478" y1="146" x2="562" y2="146" stroke="#8C806C" stroke-width="2" stroke-linecap="round"/>
+            <line x1="478" y1="174" x2="562" y2="174" stroke="#8C806C" stroke-width="2" stroke-linecap="round"/>
+
+            <circle cx="360" cy="160" r="98" fill="#FAF8F3" stroke="#9E3A1E" stroke-width="2.5"/>
+            <circle cx="360" cy="160" r="82" fill="none" stroke="#D7CEBE" stroke-width="1.5" stroke-dasharray="4 6"/>
+
+            <g id="cwSensorDial" transform="translate(360, 160) rotate(0)">
+              <circle cx="0" cy="0" r="68" fill="none" stroke="#1F5B48" stroke-width="4" stroke-dasharray="110 320" stroke-linecap="round"/>
+              <line x1="0" y1="-68" x2="0" y2="-84" stroke="#9E3A1E" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="0" cy="-68" r="6" fill="#9E3A1E"/>
+            </g>
+
+            <circle cx="360" cy="160" r="46" fill="#1F5B48"/>
+            <circle cx="360" cy="160" r="30" fill="none" stroke="#E9B872" stroke-width="1.8" stroke-dasharray="3 5"/>
+            <circle cx="360" cy="160" r="14" fill="#143D30" stroke="#F6F3ED" stroke-width="2"/>
+            <circle cx="360" cy="136" r="4" fill="#F6F3ED"/>
+            <circle cx="384" cy="160" r="4" fill="#E9B872"/>
+            <circle cx="360" cy="184" r="4" fill="#F6F3ED"/>
+            <circle cx="336" cy="160" r="4" fill="#E9B872"/>
+
+            <text id="cwSvgReadout" x="360" y="294" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" fill="#2A241E">CHANNEL 01 · SLEEP RECOVERY · SAMPLE 250 HZ · AZIMUTH 000°</text>
+          </svg>
+
+          <div class="cw-mode-bar" role="group" aria-label="Select optical sensor channel">
+            <button class="cw-chip is-active" type="button" data-mode="0" aria-pressed="true">Sleep Recovery</button>
+            <button class="cw-chip" type="button" data-mode="1" aria-pressed="false">Resting HRV</button>
+            <button class="cw-chip" type="button" data-mode="2" aria-pressed="false">Skin Temp</button>
+            <button class="cw-chip" type="button" data-mode="3" aria-pressed="false">Breath Cadence</button>
+          </div>
+
+          <figcaption id="cwStageCaption" class="cw-caption">Illustrative optical pod diagram. Select a channel or click Cycle sensor mode to sweep the dial ring.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="telemetry" class="cw-section">
+      <div class="cw-wrap">
+        <div class="cw-sec-head">
+          <h2>Interactive Readiness Simulator (Illustrative)</h2>
+          <p>Adjust overnight sleep duration and prior-day training load to preview how a static hardware landing page can communicate daily readiness bands.</p>
+        </div>
+
+        <div class="cw-sim-grid">
+          <div class="cw-sim-controls">
+            <label class="cw-range-label" for="cwSleepRange">
+              <span>Sleep Duration</span>
+              <strong id="cwSleepVal" class="cw-num">7.8 h</strong>
+            </label>
+            <input id="cwSleepRange" class="cw-range" type="range" min="4.5" max="9.5" step="0.1" value="7.8">
+
+            <label class="cw-range-label" for="cwStrainRange">
+              <span>Prior-Day Strain Index</span>
+              <strong id="cwStrainVal" class="cw-num">11 / 20</strong>
+            </label>
+            <input id="cwStrainRange" class="cw-range" type="range" min="4" max="20" step="1" value="11">
+          </div>
+
+          <aside class="cw-sim-output" aria-live="polite">
+            <p class="cw-kicker">Simulated Daily Band</p>
+            <p class="cw-big-score cw-num"><span id="cwReadinessScore">86</span> / 100</p>
+            <p id="cwReadinessBand" class="cw-band-note">Steady Baseline — Balanced aerobic load recommended.</p>
+            <p class="cw-small-note">Formula is an educational UI placeholder only; not medical advice.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="hardware" class="cw-section cw-section-alt">
+      <div class="cw-wrap">
+        <div class="cw-sec-head">
+          <h2>Three-Layer Sensor Architecture</h2>
+          <p>Replace sample hardware materials and battery figures with your verified specification sheet prior to launch.</p>
+        </div>
+
+        <div class="cw-card-grid">
+          <article class="cw-card">
+            <p class="cw-card-tag cw-num">01 · ENCLOSURE</p>
+            <h3>Bead-Blasted Grade-5 Titanium</h3>
+            <p>Low-profile 8.2 mm housing contoured to sit flush under shirt cuffs with hypoallergenic sapphire optical glass.</p>
+          </article>
+          <article class="cw-card">
+            <p class="cw-card-tag cw-num">02 · OPTICS</p>
+            <h3>Dual-Wavelength PPG Array</h3>
+            <p>Green and infrared emitters paired with recessed photodiodes reduce motion noise during running and rowing intervals.</p>
+          </article>
+          <article class="cw-card">
+            <p class="cw-card-tag cw-num">03 · POWER</p>
+            <h3>10-Day Slide-On Dock (Demo Spec)</h3>
+            <p>Snap-on magnetic cell charges the band on your wrist in under 65 minutes so overnight logs remain uninterrupted.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="science" class="cw-section">
+      <div class="cw-wrap">
+        <div class="cw-sec-head">
+          <h2>Validation Protocol &amp; Questions</h2>
+          <p>Structured documentation block combining a definition grid with expandable technical disclosures.</p>
+        </div>
+
+        <dl class="cw-dl">
+          <div>
+            <dt>Sampling Rate (Demo)</dt>
+            <dd>250 Hz optical pulse capture with 1-minute dermal temperature averaging.</dd>
+          </div>
+          <div>
+            <dt>Water Resistance</dt>
+            <dd>5 ATM sealed enclosure rated for lap swimming and cold-plunge sessions.</dd>
+          </div>
+          <div>
+            <dt>Offline Template Scope</dt>
+            <dd>Pure HTML, CSS and vanilla JS; zero companion cloud API or tracking pixels.</dd>
+          </div>
+        </dl>
+
+        <div class="cw-faq">
+          <details>
+            <summary>Does this template process live wearable Bluetooth data?</summary>
+            <p>No. All biometric numbers, readiness calculations and channel sweeps are self-contained demo values ready for your brand copy.</p>
+          </details>
+          <details>
+            <summary>How do I switch colour tokens or product copy?</summary>
+            <p>Edit the custom properties in <code>assets/css/style.css</code> and follow the verified Edit Map inside <code>CUSTOMISE.md</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="cw-section cw-section-alt">
+      <div class="cw-wrap">
+        <div class="cw-export-box">
+          <p class="cw-kicker">Local Hardware Spec Card (No Server)</p>
+          <h2>Export Your Configured Wrist Band Summary</h2>
+          <p id="cwExportSummary">Selected channel: Sleep Recovery · Simulated readiness: 86 / 100 · Contact hello@caliperinstrument.example.</p>
+          <div class="cw-cta-row">
+            <button id="cwDownloadBtn" class="cw-btn cw-btn-primary" type="button">Download Spec Card (.txt)</button>
+            <a class="cw-btn cw-btn-outline" href="mailto:hello@caliperinstrument.example?subject=Caliper%20Wrist%20Enquiry">Email hello@caliperinstrument.example</a>
+          </div>
+          <p id="cwStatusMsg" class="cw-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cw-footer">
+    <div class="cw-wrap cw-footer-row">
+      <p><strong>Caliper Wrist</strong> — Fictional biometric wearable template (<a href="mailto:hello@caliperinstrument.example">hello@caliperinstrument.example</a>). Not a medical device.</p>
+      <a href="#device">Back to instrument</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -41,7 +41,7 @@
     @media (min-width: 768px) { .inn67-nav-links { display: flex; } }
     .inn67-nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 14px; }
     .inn67-center { position: relative; z-index: 10; text-align: center; max-width: 760px; margin: auto; padding: 24px 0; }
-    .inn67-h1 { font-family: 'Instrument Serif', serif; font-size: clamp(56px, 9vw, 118px); font-weight: 400; letter-spacing: -0.03em; line-height: 0.96; }
+    .inn67-h1 { font-family: 'Instrument Serif', serif; font-size: clamp(56px, 9vw, 118px); font-weight: 400; letter-spacing: -0.03em; line-height: 0.96; color: #fae3dd; }
     .inn67-cutout-3d { width: 100%; max-width: 310px; max-height: 245px; object-fit: contain; display: block; margin: -12px auto 12px; filter: drop-shadow(0 24px 40px rgba(0,0,0,0.8)) drop-shadow(0 0 28px rgba(56,189,248,0.34)); animation: inn67Float 5.5s ease-in-out infinite; }
     @keyframes inn67Float { 0%, 100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-12px,0); } }
     .inn67-partners { position: relative; z-index: 10; max-width: 1120px; width: 100%; margin: 0 auto; padding-top: 20px; text-align: center; }
@@ -54,7 +54,7 @@
     .inn67-reveal.is-visible { opacity: 1; transform: translate3d(0,0,0); }
     .inn67-seamless-overlay { position: fixed; inset: 0; z-index: 190; background: rgba(0,0,0,0.86); backdrop-filter: blur(20px); display: none; align-items: center; justify-content: center; padding: 20px; pointer-events: none; }
     .inn67-seamless-overlay.is-open { display: flex; }
-    .inn67-seamless-box { max-width: 600px; width: 100%; border-radius: 30px; background: #0b0d13; border: 1px solid rgba(255,255,255,0.16); padding: 34px; pointer-events: auto; }
+    .inn67-seamless-box { max-width: 600px; width: 100%; border-radius: 30px; background: #301c1b; border: 1px solid rgba(255,255,255,0.16); padding: 34px; pointer-events: auto; }
   </style>
 </head>
 <body>
@@ -238,11 +238,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

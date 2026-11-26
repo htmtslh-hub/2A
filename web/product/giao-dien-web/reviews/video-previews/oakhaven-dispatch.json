@@ -1,0 +1,44 @@
+{
+  "id": "t359",
+  "slug": "oakhaven-dispatch",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T03:35:14.832Z",
+  "demo": "/demos/oakhaven-dispatch/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "fe783ae08341",
+  "sha256": "fe783ae0834197fae1623f7c821123bbe21d8fba259e13f17fb0d1f77e7d24e0",
+  "demoHtmlSha256": "28ecd025f17a0fb3a81309413b5b204eaf5dcb3645d42e2d7f240acb5bbf3948",
+  "demoSha256": "6c2e9430ff76c4586c333c298c8c34bab0afae2a669eaa70a363fa5b1f74d368",
+  "bytes": 462156,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.463,
+      "action": "click",
+      "selector": "#odNextZoneBtn"
+    },
+    {
+      "seconds": 4.843,
+      "action": "click",
+      "selector": "#odNextZoneBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 958
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\oakhaven-dispatch-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\oakhaven-dispatch-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\oakhaven-dispatch-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\oakhaven-dispatch-return.jpg"
+  ]
+}

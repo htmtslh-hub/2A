@@ -1,0 +1,527 @@
+{
+  "slug": "acreage-farming",
+  "version": "1.0.0",
+  "date": "2026-11-17T00:41:25.527Z",
+  "os": "win32",
+  "zipBytes": 19906,
+  "sha256": "6c652acd82b284f038fb47f7d7a93436b42ebdb81cdaf1bcf1b275eb1b3dd017",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#main"
+          },
+          {
+            "label": "AcreageBed planner",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#main"
+          },
+          {
+            "label": "Plan a plot",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#planner"
+          },
+          {
+            "label": "Measure first",
+            "href": "#measure",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#measure"
+          },
+          {
+            "label": "Read the plan",
+            "href": "#reading",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#reading"
+          },
+          {
+            "label": "Lay out a plot",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#planner"
+          },
+          {
+            "label": "Return to the planner",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#planner"
+          },
+          {
+            "label": "Email about the template",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(50, 40, 29)",
+            "background": [
+              249,
+              237,
+              197
+            ],
+            "ratio": 12.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "AcreageBed planner",
+            "colour": "rgb(50, 40, 29)",
+            "background": [
+              234,
+              208,
+              132
+            ],
+            "ratio": 9.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Bed planner",
+            "colour": "rgb(50, 40, 29)",
+            "background": [
+              234,
+              208,
+              132
+            ],
+            "ratio": 9.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Lay out a plot",
+            "colour": "rgb(249, 237, 197)",
+            "background": [
+              101,
+              65,
+              37
+            ],
+            "ratio": 7.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Leave roomto walk.",
+            "colour": "rgb(249, 237, 197)",
+            "background": [
+              50,
+              40,
+              29
+            ],
+            "ratio": 12.32,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Lay out a plot",
+          "colour": "rgb(101, 65, 37)",
+          "width": "3px",
+          "ratio": 5.93
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#main"
+          },
+          {
+            "label": "AcreageBed planner",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#main"
+          },
+          {
+            "label": "Plan a plot",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#planner"
+          },
+          {
+            "label": "Measure first",
+            "href": "#measure",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#measure"
+          },
+          {
+            "label": "Read the plan",
+            "href": "#reading",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#reading"
+          },
+          {
+            "label": "Lay out a plot",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#planner"
+          },
+          {
+            "label": "Return to the planner",
+            "href": "#planner",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/acreage-farming/index.html#planner"
+          },
+          {
+            "label": "Email about the template",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(50, 40, 29)",
+            "background": [
+              249,
+              237,
+              197
+            ],
+            "ratio": 12.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "AcreageBed planner",
+            "colour": "rgb(50, 40, 29)",
+            "background": [
+              234,
+              208,
+              132
+            ],
+            "ratio": 9.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Bed planner",
+            "colour": "rgb(50, 40, 29)",
+            "background": [
+              234,
+              208,
+              132
+            ],
+            "ratio": 9.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Lay out a plot",
+            "colour": "rgb(249, 237, 197)",
+            "background": [
+              101,
+              65,
+              37
+            ],
+            "ratio": 7.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Leave roomto walk.",
+            "colour": "rgb(249, 237, 197)",
+            "background": [
+              50,
+              40,
+              29
+            ],
+            "ratio": 12.32,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Lay out a plot",
+          "colour": "rgb(101, 65, 37)",
+          "width": "3px",
+          "ratio": 5.93
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "acreage-farming/assets/css/style.css",
+    "acreage-farming/assets/js/main.js",
+    "acreage-farming/CUSTOMISE.md",
+    "acreage-farming/index.html",
+    "acreage-farming/LICENCE.txt",
+    "acreage-farming/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

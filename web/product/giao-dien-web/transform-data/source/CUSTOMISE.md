@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary UI surfaces, ink, and accents use `--bg: #faf0ea`, `--surface: #f0ded5`, `--fg: #301c1b`, muted `#5f433e`, `--accent: #9e3f32`, `--accent-text: #8f2e20`, and blush Upgrade pill `#e8b8ad`. Keep the white `#ffffff` `.tra18-input-card` surface and data charts independent.

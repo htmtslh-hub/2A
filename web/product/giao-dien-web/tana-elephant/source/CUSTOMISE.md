@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary glacier-mint/sea-glass UI uses `--paper: #edf6f5`, `--paper-dark: #DFEEEC`, `--ink: #102a2e`, `--rust: #1A616C`, and matching `.te-nav-btn`/`.te-brand`/`.te-hero-melt` RGB (exact alphas preserved). Keep wildlife photography and scene media unchanged.

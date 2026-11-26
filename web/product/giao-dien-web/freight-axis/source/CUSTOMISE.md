@@ -127,3 +127,8 @@ I am editing Freight Axis. Use the current files I provide, not a remembered old
 ## Final checklist
 
 Keep a backup. Check real copy/links, licensed imagery/fonts, responsive layout, video playback, keyboard focus and all documented demo limitations before publication. Do not send passwords, OTPs or API keys to an AI chat.
+
+
+### Scoped UI mark color
+
+The standalone UI mark uses teal stroke `#21899a` through `.stage > svg.mark > circle, .stage > svg.mark > g`. Its geometry and original SVG attributes remain unchanged; do not extend this selector into the clipped diagram artwork or media.

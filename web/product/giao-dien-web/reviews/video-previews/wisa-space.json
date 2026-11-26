@@ -1,0 +1,46 @@
+{
+  "id": "t345",
+  "slug": "wisa-space",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:55:59.633Z",
+  "demo": "/demos/wisa-space/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "bd480f323a8c",
+  "sha256": "bd480f323a8c176825da447e19d32583d24a31ae514c40c97e4bfe542da50c62",
+  "demoHtmlSha256": "acba3180073e2def81c7d0cdaf7b035bb2818f49cd6fcd88a9e800f8926a19c3",
+  "demoSha256": "21f5a34c7bf1dfc41ab942a5814bd9a4346493bec0f22274da0bb78c4acabd65",
+  "bytes": 398060,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.528,
+      "action": "configure-shelf",
+      "height": 1800,
+      "finish": "clay"
+    },
+    {
+      "seconds": 4.845,
+      "action": "configure-shelf",
+      "height": 1200,
+      "finish": "charcoal"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1505
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wisa-space-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wisa-space-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wisa-space-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wisa-space-return.jpg"
+  ]
+}

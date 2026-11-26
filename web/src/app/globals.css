@@ -340,12 +340,98 @@
 #hero-bg-wrap > div:nth-of-type(3) {
   background: radial-gradient(66% 70% at 18% 74%, rgba(18,20,24,.48) 0%, rgba(18,20,24,.22) 48%, rgba(18,20,24,0) 78%) !important;
 }
-.forge-hero p {
-  text-shadow: 0 2px 18px rgba(12, 14, 18, 0.55), 0 1px 4px rgba(12, 14, 18, 0.45);
+.forge-hero p,
+.forge-hero-eyebrow span {
+  text-shadow: 0 2px 18px rgba(12, 14, 18, 0.62), 0 1px 4px rgba(12, 14, 18, 0.55);
 }
 video[data-hero-cardvid] {
   filter: none !important;
 }
 [data-hero-card] > span:first-of-type {
   text-shadow: 0 2px 10px rgba(12, 14, 18, 0.72), 0 1px 3px rgba(12, 14, 18, 0.88);
+}
+
+/* Multi-device storefront responsive refinements (tablet, mobile, narrow 320px) */
+@media (max-width: 1399px) {
+  .forge-hero {
+    padding-top: 148px !important;
+  }
+  .forge-hero-brand {
+    top: 94px !important;
+  }
+}
+@media (max-width: 1023px) {
+  .forge-hero-grid {
+    min-height: 0 !important;
+  }
+  .forge-hero {
+    padding-bottom: 156px !important;
+  }
+}
+@media (max-width: 979px) {
+  [data-island-full] > button.island-brand-icon:first-child,
+  [data-island-full] > span:first-of-type {
+    display: none !important;
+  }
+  [data-island-tabs] {
+    -webkit-overflow-scrolling: touch;
+  }
+  #hero-bg-wrap > div:nth-of-type(3) {
+    background:
+      linear-gradient(180deg, rgba(16, 18, 22, 0.56) 0%, rgba(16, 18, 22, 0.42) 44%, rgba(16, 18, 22, 0.18) 76%, rgba(16, 18, 22, 0.62) 100%) !important;
+  }
+}
+@media (max-width: 767px) {
+  .forge-header {
+    top: calc(14px + env(safe-area-inset-top, 0px)) !important;
+    padding: 0 10px !important;
+  }
+  [data-bot] {
+    width: 42px !important;
+    height: 42px !important;
+    margin: -21px 0 0 -21px !important;
+  }
+  [data-island-tabs] button {
+    padding: 0 11px !important;
+    font-size: 12.5px !important;
+  }
+  [data-island-full] > button.hv0 {
+    padding: 0 14px !important;
+    font-size: 12.5px !important;
+  }
+  .forge-hero {
+    padding-top: calc(132px + env(safe-area-inset-top, 0px)) !important;
+    padding-bottom: 118px !important;
+  }
+  .forge-hero-brand {
+    top: calc(82px + env(safe-area-inset-top, 0px)) !important;
+    left: 20px !important;
+    font-size: 15px !important;
+  }
+  .forge-hero-grid {
+    min-height: 0 !important;
+    gap: 28px !important;
+  }
+  .forge-hero-eyebrow {
+    gap: 10px !important;
+    margin-bottom: 16px !important;
+  }
+  .forge-hero-eyebrow > span:first-child {
+    width: 24px !important;
+  }
+  footer {
+    padding-bottom: calc(116px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+@media (max-width: 360px) {
+  .forge-hero {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  .forge-hero-brand {
+    left: 16px !important;
+  }
+  .forge-hero-title {
+    font-size: clamp(30px, 9.2vw, 36px) !important;
+  }
 }

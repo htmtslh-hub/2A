@@ -1,0 +1,761 @@
+{
+  "slug": "veranda-levels",
+  "version": "1.0.0",
+  "date": "2026-11-26T00:52:33.684Z",
+  "os": "win32",
+  "zipBytes": 20057,
+  "sha256": "5b2ccd3b05bce0105ae7c597de71e65b9fc7c622d4b4eef434be09a5a32316ab",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to elevation picker",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#main"
+          },
+          {
+            "label": "Veranda Levels",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#main"
+          },
+          {
+            "label": "Elevation",
+            "href": "#elevation",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#elevation"
+          },
+          {
+            "label": "Floor metrics",
+            "href": "#metrics",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#metrics"
+          },
+          {
+            "label": "Timber craft",
+            "href": "#envelope",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#envelope"
+          },
+          {
+            "label": "Specifications",
+            "href": "#disclosures",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#disclosures"
+          },
+          {
+            "label": "Book viewing",
+            "href": "#viewing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#viewing"
+          },
+          {
+            "label": "Schedule private tour",
+            "href": "#viewing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#viewing"
+          },
+          {
+            "label": "Email viewing@verandalevels.example",
+            "href": "mailto:viewing@verandalevels.example?subject=Veranda%20Levels%20private%20viewing",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:viewing@verandalevels.example?subject=Veranda%20Levels%20private%20viewing"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to elevation picker",
+            "colour": "rgb(252, 250, 245)",
+            "background": [
+              27,
+              67,
+              56
+            ],
+            "ratio": 10.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Veranda Levels",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 14.31,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Elevation",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 14.31,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(27, 67, 56)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 9.69,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "plan-kicker",
+            "text": "Cross-Laminated Timber Courtyard · Six S",
+            "colour": "rgb(148, 52, 22)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 6.69,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Choose your elevation and trace every ho",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 13.14,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "deck-lead",
+            "text": "Inspect six stepped limestone-and-timber",
+            "colour": "rgb(58, 79, 72)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 7.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--copper",
+            "text": "Inspect next level",
+            "colour": "rgb(252, 250, 245)",
+            "background": [
+              168,
+              62,
+              28
+            ],
+            "ratio": 5.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lvl-btn",
+            "text": "L01 Podium",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 13.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "m-key",
+            "text": "Residence name",
+            "colour": "rgb(148, 52, 22)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 7.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Exposed timber soffits over travertine b",
+            "colour": "rgb(58, 79, 72)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 8.42,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Inspect next level",
+          "colour": "rgb(22, 43, 37)",
+          "width": "3px",
+          "ratio": 13.14
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to elevation picker",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#main"
+          },
+          {
+            "label": "Veranda Levels",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#main"
+          },
+          {
+            "label": "Elevation",
+            "href": "#elevation",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#elevation"
+          },
+          {
+            "label": "Floor metrics",
+            "href": "#metrics",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#metrics"
+          },
+          {
+            "label": "Timber craft",
+            "href": "#envelope",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#envelope"
+          },
+          {
+            "label": "Specifications",
+            "href": "#disclosures",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#disclosures"
+          },
+          {
+            "label": "Book viewing",
+            "href": "#viewing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#viewing"
+          },
+          {
+            "label": "Schedule private tour",
+            "href": "#viewing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#viewing"
+          },
+          {
+            "label": "Email viewing@verandalevels.example",
+            "href": "mailto:viewing@verandalevels.example?subject=Veranda%20Levels%20private%20viewing",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:viewing@verandalevels.example?subject=Veranda%20Levels%20private%20viewing"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/veranda-levels/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to elevation picker",
+            "colour": "rgb(252, 250, 245)",
+            "background": [
+              27,
+              67,
+              56
+            ],
+            "ratio": 10.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Veranda Levels",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 14.31,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Elevation",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 14.31,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(27, 67, 56)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 9.69,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "plan-kicker",
+            "text": "Cross-Laminated Timber Courtyard · Six S",
+            "colour": "rgb(148, 52, 22)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 6.69,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Choose your elevation and trace every ho",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 13.14,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "deck-lead",
+            "text": "Inspect six stepped limestone-and-timber",
+            "colour": "rgb(58, 79, 72)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 7.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--copper",
+            "text": "Inspect next level",
+            "colour": "rgb(252, 250, 245)",
+            "background": [
+              168,
+              62,
+              28
+            ],
+            "ratio": 5.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "lvl-btn",
+            "text": "L01 Podium",
+            "colour": "rgb(22, 43, 37)",
+            "background": [
+              244,
+              240,
+              232
+            ],
+            "ratio": 13.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "m-key",
+            "text": "Residence name",
+            "colour": "rgb(148, 52, 22)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 7.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Exposed timber soffits over travertine b",
+            "colour": "rgb(58, 79, 72)",
+            "background": [
+              252,
+              250,
+              245
+            ],
+            "ratio": 8.42,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Inspect next level",
+          "colour": "rgb(22, 43, 37)",
+          "width": "3px",
+          "ratio": 13.14
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "veranda-levels/assets/css/style.css",
+    "veranda-levels/assets/js/main.js",
+    "veranda-levels/CUSTOMISE.md",
+    "veranda-levels/index.html",
+    "veranda-levels/LICENCE.txt",
+    "veranda-levels/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -199,3 +199,21 @@ body {
 .delay-1200 {
   animation-delay: 1200ms;
 }
+
+/* Palette refresh: exact UI role overrides, same version; masks/media/blend operators unchanged. */
+body { background-color: #F6E8EB; color: #4B303C; }
+.bg-\[\#1a3d1a\] { background-color: #4B303C; }
+.bg-\[\#1a3d1a\]\/20 { background-color: rgba(75, 48, 60, 0.2); }
+.bg-\[\#1a3d1a\]\/50 { background-color: #4B303C80; }
+.bg-\[\#E86A10\] { background-color: #73513D; }
+.bg-\[\#EFFDF0\] { background-color: #F6E8EB; }
+.border-\[\#1a3d1a\]\/10 { border-color: #4B303C1A; }
+.border-\[\#1a3d1a\]\/15 { border-color: #4B303C26; }
+.border-\[\#1a3d1a\]\/20 { border-color: rgba(75, 48, 60, 0.2); }
+.border-\[\#EFFDF0\] { border-color: #F6E8EB; }
+@media (hover: hover) { .hover\:bg-\[\#1a3d1a\]\/5:hover { background-color: #4B303C0D; } }
+@media (hover: hover) { .hover\:bg-\[\#2a5a2a\]:hover { background-color: #674956; } }
+@media (hover: hover) { .hover\:bg-\[\#d45e0d\]:hover { background-color: #5C3E2D; } }
+.text-\[\#1a3d1a\] { color: #4B303C; }
+.text-\[\#E86A10\] { color: #73513D; }
+.fill-\[\#E86A10\] { fill: #73513D; }

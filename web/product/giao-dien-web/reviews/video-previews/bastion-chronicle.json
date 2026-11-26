@@ -1,0 +1,44 @@
+{
+  "id": "t364",
+  "slug": "bastion-chronicle",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T06:35:34.254Z",
+  "demo": "/demos/bastion-chronicle/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "19ddac973054",
+  "sha256": "19ddac9730546f6cfe9f9b23c3096d03d45808e5757facb950bd84550370a09a",
+  "demoHtmlSha256": "1e7d3640d61a4027411267e4c6631d5c5bdb23834d94646f195ed70db30ad36d",
+  "demoSha256": "bd13973acd4ba7e0ee985b74a376fd92446961a796167b6cfe3e5021a655f117",
+  "bytes": 388298,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.457,
+      "action": "click",
+      "selector": "#bcNextActBtn"
+    },
+    {
+      "seconds": 4.841,
+      "action": "click",
+      "selector": "#bcNextActBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1570
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\bastion-chronicle-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\bastion-chronicle-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\bastion-chronicle-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\bastion-chronicle-return.jpg"
+  ]
+}

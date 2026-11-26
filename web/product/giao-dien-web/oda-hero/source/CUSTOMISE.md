@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+The ordinary suit/motion controls and locked HUD chip use pale mint `#e4f9ed` with dark ink `#210d32` in their active states. The `.oda-cream-sec` scene backing uses `#f2ecd9` (while `--cream-bg` remains `#FAF3E9`); keep scene backings separate from UI controls.

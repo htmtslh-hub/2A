@@ -22,11 +22,11 @@ At the top of `<style>`, `:root` defines the `1440×1080` frame unit `--u` (`min
 ```css
 :root {
   --u: min(calc(100vw / 1440), calc(100vh / 1080));
-  --bg: #F5F8EF;
-  --surface: #FFFFFF;
+  --bg: #edf6f5;
+  --surface: #dbeceb;
   --mint: #DAE7C7;
   --green: #08482D;
-  --ink: #101410;
+  --ink: #102a2e;
   --sub: #5E5E61;
 }
 ```
@@ -40,7 +40,7 @@ In `<header class="topbar" id="topBar">`:
 ### Step 5: Edit the Mint Badge, Two-Line Headline & Three-Line Subline
 In `<section class="hero-copy">`:
 - Badge (`292×37` at `(575, 115)`): `<div class="badge" id="heroBadge">Trusted by 120,000+ indie makers</div>` (`#DAE7C7` background, `#08482D` text, `16.6u`).
-- Headline (`top = 176`, `Inter Tight 700`, `88u / 92u`, `#101410`): `#headlineLine1` (`-0.035em`) and `#headlineLine2` (`-0.022em`).
+- Headline (`top = 176`, `Inter Tight 700`, `88u / 92u`, `#102a2e`): `#headlineLine1` (`-0.035em`) and `#headlineLine2` (`-0.022em`).
 - Subline (`top = 394`, `Inter 400`, `20.8u / 32u`, `#5E5E61`): update the three `<span class="subline__line">` rows inside `#heroSubline`.
 
 ### Step 6: Adjust the Hand-Drawn Doodles & Notes (`Caveat 600`)
@@ -95,3 +95,8 @@ Check `@media (max-width: 820px)` (top bar with logo + `Sign up` pill, stacked c
     > "In `layoutCards()` inside `index.html`, adjust the edge height formula from `280 + 92 * Math.pow(q, 2.6)` to `280 + 120 * Math.pow(q, 2.4)` and increase the vertical arch lift from `12 * d * d` to `20 * d * d`."
 12. **Expand Below the 1440×1080 Hero Frame with a How-It-Works Section & Footer:**
     > "Allow vertical scrolling in `index.html` below `#heroFrame` and add a 3-step `How Reelmark Works` section (`1. Post a 60-Second Brief`, `2. Ship or Share Your Product`, `3. Receive Ad-Ready Reels in 48h`) and a forest-green studio footer."
+
+
+### Current UI palette
+
+Ordinary canvas/surface/ink UI uses `--bg: #edf6f5`, `--surface: #dbeceb`, `--ink: #102a2e`, `--line: rgba(52, 68, 14, 0.14)`, and `.brief-field input::placeholder { color: #445b5e; }`. Keep the `#DAE7C7` badge, `#08482D` doodle/ring/CTA accents, `#5E5E61` subline, and reel footage/glass media backings independent.

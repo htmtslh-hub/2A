@@ -2,15 +2,15 @@
   "id": "t54",
   "slug": "spaceedu",
   "browser": "153.0.8010.12",
-  "date": "2026-10-18T06:51:00.754Z",
+  "date": "2026-11-25T13:13:39.202Z",
   "demo": "/demos/spaceedu/index.html",
   "status": "recorded",
   "productVersion": "1.0.1",
-  "revision": "fc51175cb09b",
-  "sha256": "fc51175cb09b270e378efec5f6c37d841766b37af43ca55b81f597ea41c5d361",
-  "demoHtmlSha256": "6f1c98314c2d91f66c8dbfd787b5b6506e92595fa913865422cda860e65dbe2e",
-  "demoSha256": "219bdaf2085a60aa98c2c9695b0ba8ab15467880f8dd4e46cbdd18384492962f",
-  "bytes": 886804,
+  "revision": "df08178c0da3",
+  "sha256": "df08178c0da3fc538760329b021baec5c388ca46480233b3157135a9bd837c4b",
+  "demoHtmlSha256": "e1d8f295957427ec4beb85f410ad9214394ece85b39e115fad7c0f97eefd4b9e",
+  "demoSha256": "60e9e62406b0260220f4e0b00dfd35c5f2d919c4092d5a53fa288b06f8d09528",
+  "bytes": 965230,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.462,
+      "seconds": 2.588,
       "action": "click",
       "selector": ".planet-r"
     },
     {
-      "seconds": 4.843,
+      "seconds": 4.866,
       "action": "click",
       "selector": ".planet-r"
     },

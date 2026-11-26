@@ -2,15 +2,15 @@
   "id": "t312",
   "slug": "scanner-comparison",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T23:51:44.980Z",
+  "date": "2026-11-25T12:57:14.442Z",
   "demo": "/demos/scanner-comparison/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "494d20826de8",
-  "sha256": "494d20826de87f5b241731d9532d7d0ba19462bb2e5ae927966e4b9d4c268f6a",
-  "demoHtmlSha256": "5c1b72250a2c81da8ee4ef248386ca02cb32783c5e5974a6b3101caeb8382b98",
-  "demoSha256": "4e6c71036e98fb2b337fa427046173c75a05f505da3626dc8cc83caffe58fea5",
-  "bytes": 606991,
+  "revision": "d67fb9ba476a",
+  "sha256": "d67fb9ba476ae179d0dd842bdf23262380831281b3b209e0daa1d4d56621e51e",
+  "demoHtmlSha256": "3bd0d37b634b79fbfd3af683422941508036a60352f5453ec5d34bcdbde1bff0",
+  "demoSha256": "3897e415179be8a851df2e6eb41712a101ece97a98cc8ab363d2ea066702f07c",
+  "bytes": 709671,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.63,
+      "seconds": 2.839,
       "action": "click",
       "selector": "#exploreDistillBtn"
     },
     {
-      "seconds": 5.008,
+      "seconds": 5.176,
       "action": "click",
       "selector": "#stepBeltBtn"
     },

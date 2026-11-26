@@ -2,15 +2,15 @@
   "id": "t68",
   "slug": "toonhub",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T02:46:33.077Z",
+  "date": "2026-11-25T13:12:42.616Z",
   "demo": "/demos/toonhub/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "1117f83ab7ec",
-  "sha256": "1117f83ab7ecdaf5b55ed9d6e88bc577d6c79bda0dab6a224d8b2643b92a0237",
-  "demoHtmlSha256": "c0acb0b23e7275260c3078e23643c3eeaa0632fe4c472a2818aada4807c74f3a",
-  "demoSha256": "817dc25e656bf523783fac75833ada984c7df91ec577eb00854dd62d66bbe847",
-  "bytes": 356760,
+  "revision": "c8a86b580f2e",
+  "sha256": "c8a86b580f2e8f3f1dad0cb757a31edb13325df1e466a218c2109f42f174ed60",
+  "demoHtmlSha256": "cff6329ed4300373a9d406e741e616a048a7aa971b62be48d299e038c94ef89b",
+  "demoSha256": "5300ebe8262540ec2efe30da4cb6b0fc6f71d4b824205db72596c23b01cf8b8b",
+  "bytes": 369662,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.533,
+      "seconds": 2.516,
       "action": "click",
       "selector": "#next"
     },
     {
-      "seconds": 4.86,
+      "seconds": 4.856,
       "action": "click",
       "selector": "#next"
     },

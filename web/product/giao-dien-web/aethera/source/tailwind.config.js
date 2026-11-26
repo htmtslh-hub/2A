@@ -4,9 +4,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: '#FFFFFF',
-        foreground: '#000000',
-        muted: '#6F6F6F',
+        background: '#E6F0ED',
+        foreground: '#233D37',
+        muted: '#4F6860',
       },
       fontFamily: {
         serif: ['"Instrument Serif"', 'Georgia', ' Cambria', '"Times New Roman"', 'Times', 'serif'],

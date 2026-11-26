@@ -2,15 +2,15 @@
   "id": "t255",
   "slug": "koru-tech-footer",
   "browser": "153.0.8010.12",
-  "date": "2026-11-05T23:42:11.515Z",
+  "date": "2026-11-25T13:06:46.981Z",
   "demo": "/demos/koru-tech-footer/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "22b5eb910953",
-  "sha256": "22b5eb910953c2ecda103355dcc8a68863aed7ef45757c02cd8a56be626a0b1a",
-  "demoHtmlSha256": "1bb6704d779ae4a37fc1b42299755963ade9a9b1106b0cce08c7cbc144106bc9",
-  "demoSha256": "b02a48937dbfd045896c097eae116570cbfac4fad5ba09f64bdfb3be681a7392",
-  "bytes": 453349,
+  "revision": "560a55a9470a",
+  "sha256": "560a55a9470aa754cf341fbea9fe0b96c9bfd8f74a46f003051bb80c92a4a549",
+  "demoHtmlSha256": "4415fcddaf10d1421314b10eecba5e6b9df5dc8ade83f8be82b82ea1c73f4efc",
+  "demoSha256": "6468befd6d3c0de693fb4b135111c49aca4aecb7872c68a1e6a972d41c5756ed",
+  "bytes": 451005,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.428,
+      "seconds": 2.463,
       "action": "click",
       "selector": "[data-region=\"APAC Tokyo-3 (1.1ms)\"]"
     },
     {
-      "seconds": 4.811,
+      "seconds": 4.83,
       "action": "click",
       "selector": "[data-region=\"Global Mesh (0.8ms)\"]"
     },

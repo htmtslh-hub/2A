@@ -23,7 +23,7 @@
   --sights-shift: 0px; --sights-scale: 1;
   --sights-top: clamp(112px, 19vh, 220px);
   --sights-screen-top: clamp(112px, 19vh, 220px);
-  --ink: #111411; --paper: #fdf1e1; --shadow: rgba(0, 0, 0, 0.32);
+  --ink: #3C2D43; --paper: #EEE7F2; --shadow: rgba(0, 0, 0, 0.32);
   font-family: Inter, Satoshi, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--paper);
   background: #0b1110;

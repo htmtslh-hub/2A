@@ -27,11 +27,11 @@
       --u: clamp(0.66px, min(calc(100vw / 1440), calc(100vh / 900)), 2.2px);
       --black: #000000;
       --white: #ffffff;
-      --ink-dark: #07070b;
+      --ink-dark: #2a1f32;
       --copy-muted: rgba(255, 255, 255, 0.8);
       --copy-soft: rgba(255, 255, 255, 0.64);
-      --pink-edge: #f59cd4;
-      --lilac-edge: #deb6ff;
+      --pink-edge: #e6c8a0;
+      --lilac-edge: #dfd0ee;
       --blue-glow: #3b5bff;
       --magenta-glow: #d926a9;
       --red-glow: #ef3b5d;
@@ -279,7 +279,7 @@
       gap: calc(4 * var(--u));
       padding: calc(4 * var(--u)) calc(6 * var(--u));
       border-radius: 999px;
-      background: rgba(12, 12, 18, 0.56);
+      background: rgba(42, 31, 50, 0.56);
       border: 1px solid rgba(255, 255, 255, 0.11);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
@@ -368,7 +368,7 @@
       min-width: 176px;
       padding: 6px;
       border-radius: 16px;
-      background: rgba(12, 12, 20, 0.94);
+      background: rgba(36, 26, 44, 0.94);
       border: 1px solid rgba(255, 255, 255, 0.18);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
@@ -413,7 +413,7 @@
       height: clamp(36px, calc(38 * var(--u)), 42px);
       padding: 0 calc(20 * var(--u));
       border-radius: 999px;
-      background: var(--white);
+      background: #e6cfa8;
       color: var(--ink-dark);
       font-family: var(--font-body);
       font-weight: 500;
@@ -478,7 +478,7 @@
       width: min(280px, calc(100vw - 32px));
       padding: 14px;
       border-radius: 20px;
-      background: rgba(10, 10, 18, 0.95);
+      background: rgba(36, 26, 44, 0.95);
       border: 1px solid rgba(255, 255, 255, 0.18);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -630,7 +630,7 @@
       height: clamp(44px, calc(46 * var(--u)), 52px);
       padding: 0 calc(28 * var(--u));
       border-radius: 999px;
-      background: var(--white);
+      background: #e6cfa8;
       color: var(--ink-dark);
       font-family: var(--font-body);
       font-weight: 500;
@@ -967,9 +967,9 @@
       border-radius: 24px;
       background: radial-gradient(
         130% 130% at 15% 0%,
-        rgba(245, 156, 212, 0.14) 0%,
-        rgba(59, 91, 255, 0.1) 42%,
-        rgba(10, 10, 18, 0.97) 100%
+        rgba(220, 194, 159, 0.14) 0%,
+        rgba(116, 78, 146, 0.1) 42%,
+        rgba(28, 20, 35, 0.97) 100%
       );
       border: 1px solid rgba(255, 255, 255, 0.2);
       box-shadow: 0 28px 72px rgba(0, 0, 0, 0.9);
@@ -1043,8 +1043,8 @@
     }
 
     .modal-tab.is-active {
-      background: var(--white);
-      border-color: var(--white);
+      background: #e6cfa8;
+      border-color: #e6cfa8;
       color: var(--ink-dark);
     }
 
@@ -1132,11 +1132,15 @@
       font-size: 13.5px;
     }
 
+    .modal-input::placeholder {
+      color: #c2b6ce;
+    }
+
     .modal-submit {
       height: 42px;
       padding: 0 20px;
       border-radius: 999px;
-      background: var(--white);
+      background: #e6cfa8;
       color: var(--ink-dark);
       font-weight: 500;
       font-size: 13.5px;

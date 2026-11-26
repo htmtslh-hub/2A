@@ -11,3 +11,8 @@ Welcome to the **Leon Vasari — Curved VHS Archive** (`vasari-curved-archive` /
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary paper, sheet, ink, muted, and cobalt-keyed UI use `--paper: #f5f6e9`, `--sheet: #eef1e1`, `--ink: #252a15`, `--muted: #546043`, `--rule: rgba(18, 21, 15, 0.9)`, `--on-accent: #eef2e8`, and `--cobalt: #385211` (historical key retained; `.play-ring` alpha `0.8` preserved). Keep `--d`, `--shade`, `--ws`, `.grain`, `.kanji-bg`, and SVG compositing subtrees unchanged.

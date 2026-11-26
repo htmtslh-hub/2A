@@ -10,12 +10,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #eef2f9;
-      --surface: #ffffff;
-      --fg: #192837;
-      --muted: #4b5b6b;
-      --accent: #7342e2;
-      --accent-text: #5b2bc4;
+      --bg: #faf0ea;
+      --surface: #f0ded5;
+      --fg: #301c1b;
+      --muted: #755b55;
+      --accent: #b63a27;
+      --accent-text: #8f2e1f;
       --on-accent: #ffffff;
       --font-display: 'Helvetica Now Display Bold', 'Plus Jakarta Sans', sans-serif;
       --font-sans: 'Plus Jakarta Sans', sans-serif;
@@ -256,6 +256,22 @@
     }
     @media (max-width: 640px) {
       .vsh-nav-links { display: none; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 960px) {
+      .vsh-generator-card, .vsh-bento { grid-template-columns: minmax(0, 1fr); }
+      .vsh-generator-card > *, .vsh-bento > * { min-width: 0; max-width: 100%; }
+    }
+    @media (max-width: 640px) {
+      header { padding: 14px 14px; }
+      .vsh-nav { flex-wrap: wrap; gap: 8px; }
+      .vsh-logo { font-size: 1.25rem; }
+      .vsh-btn-dark { padding: 9px 14px; font-size: 0.8rem; }
+      main, section { padding-left: 14px; padding-right: 14px; }
+      .vsh-generator-card { padding: 20px 16px; gap: 20px; }
+      .vsh-pass-display { flex-wrap: wrap; gap: 10px; padding: 12px 14px; font-size: 0.92rem; word-break: break-all; max-width: 100%; }
+      .vsh-pass-display span, .vsh-pass-display code { min-width: 0; word-break: break-all; }
     }
   </style>
 </head>

@@ -1,0 +1,44 @@
+{
+  "id": "t366",
+  "slug": "meridian-talent",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T08:00:10.904Z",
+  "demo": "/demos/meridian-talent/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "f17f1370dd67",
+  "sha256": "f17f1370dd67531b2448510ca40ee24ec20bae85661c531e94fc577738754843",
+  "demoHtmlSha256": "97bf386ef6b3c29824d616d91715a75a18898c1a7d4e85980ddb832e40dd67f4",
+  "demoSha256": "5436af0a26022bb6f61a0db3c1953af3984d3b557ffd48fa4fe9101b6a0134d0",
+  "bytes": 481175,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.461,
+      "action": "click",
+      "selector": "#mtNextStageBtn"
+    },
+    {
+      "seconds": 4.839,
+      "action": "click",
+      "selector": "#mtNextStageBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\meridian-talent-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\meridian-talent-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\meridian-talent-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\meridian-talent-return.jpg"
+  ]
+}

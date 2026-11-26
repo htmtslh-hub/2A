@@ -2,15 +2,15 @@
   "id": "t196",
   "slug": "health-portal",
   "browser": "153.0.8010.12",
-  "date": "2026-11-01T08:22:31.598Z",
+  "date": "2026-11-25T13:08:22.175Z",
   "demo": "/demos/health-portal/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "51285b33a515",
-  "sha256": "51285b33a5153e6af77cd896a20b0637fb928beff0cc8ef26d867882e31d5021",
-  "demoHtmlSha256": "cab9db19983cb48fcad8f5b1e32a8bc893169e91af0f2494a032745ddb59abcf",
-  "demoSha256": "209b050745ecf18599d5280f59f0d238939fa89896ae2524f018877b0bd4a662",
-  "bytes": 466738,
+  "revision": "5802c1eec7f5",
+  "sha256": "5802c1eec7f526ee7e97cc55909e51cd6efd784d2f838812bd4951f4de90cf56",
+  "demoHtmlSha256": "ab468d6bbfa82ae54297fedb922fe15f13b49c39e631d48ab36b27076c63e5e7",
+  "demoSha256": "e4c111e7e73c65388be7ebe8a95491742ad65ef7056d37e06b52f374bae39a17",
+  "bytes": 487423,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.452,
+      "seconds": 2.514,
       "action": "click",
       "selector": "<button type=\"button\" class=\"hea39-service-card dental-service-btn is-active\" data-next-preview=\"true\" data-title=\"01 // Porcelain Dental Veneers\" data-desc=\"Ultra-thin custom cera"
     },
     {
-      "seconds": 4.85,
+      "seconds": 4.864,
       "action": "click",
       "selector": "<button type=\"button\" class=\"hea39-service-card dental-service-btn is-active\" data-next-preview=\"true\" data-title=\"01 // Porcelain Dental Veneers\" data-desc=\"Ultra-thin custom cera"
     },

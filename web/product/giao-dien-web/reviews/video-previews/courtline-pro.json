@@ -1,0 +1,44 @@
+{
+  "id": "t367",
+  "slug": "courtline-pro",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T08:00:29.992Z",
+  "demo": "/demos/courtline-pro/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "1cafc972e17a",
+  "sha256": "1cafc972e17accbedf87856c84661caf18374b98c22256e694ceded140dc2954",
+  "demoHtmlSha256": "8ae2de057f84675b4da2a2900ce7920840fbc406868f40a489db7f2da4ad5f69",
+  "demoSha256": "7fdc24e992c5540bc424b6415f919b4e7dfc18cc2870f7b82fc7caa3cc5e5dd4",
+  "bytes": 491820,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.455,
+      "action": "click",
+      "selector": "#clNextEdBtn"
+    },
+    {
+      "seconds": 4.835,
+      "action": "click",
+      "selector": "#clNextEdBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1646
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\courtline-pro-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\courtline-pro-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\courtline-pro-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\courtline-pro-return.jpg"
+  ]
+}

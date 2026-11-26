@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cinevault Archive: 35mm Short Film &amp; Print Deck</title>
+    <meta
+      name="description"
+      content="A darkroom espresso and projector vermilion cinema showcase featuring an animated twin-spool 35mm SVG projector, aspect-ratio gate matte switcher, reel catalogue and screening timetable."
+    />
+    <meta property="og:title" content="Cinevault Archive: 35mm Short Film Deck" />
+    <meta
+      property="og:description"
+      content="Spin between four independent 35mm and 16mm short film reels, toggle projection aspect ratios and review screening dates."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to projection room</a>
+    <header class="booth-header">
+      <div class="booth-inner">
+        <a class="booth-brand" href="#main">
+          <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+            <circle cx="18" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2" />
+            <circle cx="18" cy="18" r="4" fill="var(--accent)" />
+            <circle cx="18" cy="9" r="2.2" fill="currentColor" />
+            <circle cx="26" cy="22" r="2.2" fill="currentColor" />
+            <circle cx="10" cy="22" r="2.2" fill="currentColor" />
+          </svg>
+          <span class="booth-wordmark">Cinevault Archive</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Archive navigation">
+          <a href="#screening-room">Projection deck</a>
+          <a href="#catalogue">Reels</a>
+          <a href="#schedule">Screenings</a>
+          <a href="#press">Notes</a>
+          <a href="#print-loan">Book print</a>
+          <button
+            type="button"
+            id="motionToggleBtn"
+            data-motion-toggle
+            aria-pressed="false"
+            hidden
+          >
+            Pause motion
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="screening-hero" id="screening-room" aria-labelledby="reel-title">
+        <div class="dossier-col">
+          <p class="reel-badge" id="reel-kicker">Reel 01 / 04 · 35mm Color Print · 2026</p>
+          <h1 id="reel-title">Saltwater Nocturne</h1>
+          <p class="reel-logline" id="reel-logline">
+            A tidal station keeper records foghorn echoes along an abandoned breakwater
+            before the winter ferry closes for the season.
+          </p>
+          <div class="credit-lines" aria-label="Active reel credits">
+            <p><strong>Directed by</strong> <span id="credit-director">Maren Lindholm</span></p>
+            <p><strong>Cinematography</strong> <span id="credit-dp">Tomasz Kurek, 35mm</span></p>
+            <p><strong>Runtime &amp; Sound</strong> <span id="credit-runtime">18 min · Optical Mono</span></p>
+          </div>
+          <div class="hero-controls">
+            <button type="button" class="btn btn--vermilion" id="next-reel-btn" data-next hidden>
+              Load next reel
+            </button>
+            <a class="btn btn--slate" href="#schedule">View screening dates</a>
+          </div>
+        </div>
+
+        <div class="projector-bay">
+          <svg
+            id="projector-svg"
+            viewBox="0 0 480 340"
+            role="img"
+            focusable="false"
+            aria-label="Cinevault Archive twin-spool 35mm cinema projector loaded with Saltwater Nocturne at 1.85 Flat aperture"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <rect x="10" y="10" width="460" height="320" rx="14" fill="#1b1614" stroke="#453a35" stroke-width="2" />
+            <!-- Twin 35mm Supply & Take-Up Spools -->
+            <g id="spool-left" transform="rotate(0 132 110)">
+              <circle cx="132" cy="110" r="68" fill="#26201d" stroke="#e3c278" stroke-width="2.2" />
+              <circle cx="132" cy="110" r="46" fill="#141110" stroke="#756156" stroke-width="1.5" />
+              <circle cx="132" cy="76" r="11" fill="#26201d" stroke="#e3c278" stroke-width="1.5" />
+              <circle cx="161" cy="127" r="11" fill="#26201d" stroke="#e3c278" stroke-width="1.5" />
+              <circle cx="103" cy="127" r="11" fill="#26201d" stroke="#e3c278" stroke-width="1.5" />
+              <circle cx="132" cy="110" r="9" fill="#c2391f" />
+            </g>
+            <g id="spool-right" transform="rotate(24 348 110)">
+              <circle cx="348" cy="110" r="68" fill="#26201d" stroke="#e3c278" stroke-width="2.2" />
+              <circle cx="348" cy="110" r="42" fill="#141110" stroke="#756156" stroke-width="1.5" />
+              <circle cx="348" cy="76" r="11" fill="#26201d" stroke="#e3c278" stroke-width="1.5" />
+              <circle cx="377" cy="127" r="11" fill="#26201d" stroke="#e3c278" stroke-width="1.5" />
+              <circle cx="319" cy="127" r="11" fill="#26201d" stroke="#e3c278" stroke-width="1.5" />
+              <circle cx="348" cy="110" r="9" fill="#c2391f" />
+            </g>
+            <!-- Film Strip Path -->
+            <path d="M132 178 L178 212 L302 212 L348 178" fill="none" stroke="#e3c278" stroke-width="3" />
+            <circle cx="178" cy="212" r="7" fill="#c2391f" />
+            <circle cx="302" cy="212" r="7" fill="#c2391f" />
+            <!-- Projection Gate Preview Frame -->
+            <rect x="148" y="210" width="184" height="90" rx="6" fill="#0f0c0b" stroke="#756156" stroke-width="1.8" />
+            <rect id="gate-scene" x="158" y="218" width="164" height="74" rx="3" fill="#253b4a" />
+            <path id="gate-horizon" d="M158 266 Q212 248 256 262 T322 258 L322 292 L158 292 Z" fill="#121e28" />
+            <circle id="gate-lamp" cx="272" cy="240" r="12" fill="#f3c86d" />
+            <!-- Movable Aperture Matte Bars -->
+            <rect id="matte-top" x="158" y="218" width="164" height="8" fill="#0b0908" />
+            <rect id="matte-bot" x="158" y="284" width="164" height="8" fill="#0b0908" />
+            <text id="svg-gate-label" x="240" y="319" text-anchor="middle" fill="#e3c278" font-family="Consolas, monospace" font-size="13">GATE 1.85 FLAT · 24 FPS</text>
+          </svg>
+
+          <div class="aperture-bar" id="aperture-bar" role="group" aria-label="Projection aspect ratio matte" hidden>
+            <button type="button" class="matte-btn" data-matte="137" aria-pressed="false">1.37 Academy</button>
+            <button type="button" class="matte-btn is-active" data-matte="185" aria-pressed="true">1.85 Flat</button>
+            <button type="button" class="matte-btn" data-matte="239" aria-pressed="false">2.39 Scope</button>
+          </div>
+          <p class="deck-status" id="deck-status" role="status">
+            Reel 01 · Saltwater Nocturne loaded · 1.85 Flat matte active
+          </p>
+        </div>
+      </section>
+
+      <section class="reel-catalogue" id="catalogue" aria-labelledby="catalogue-heading" data-reveal>
+        <div class="section-top">
+          <h2 id="catalogue-heading">Four-reel archival programme</h2>
+          <p>Select any reel to spin the 35mm spools and inspect gauge, runtime and print notes.</p>
+        </div>
+        <div class="reel-strip" id="reel-strip" role="group" aria-label="Select archived film reel" hidden>
+          <button type="button" class="reel-tab is-active" data-reel="0" aria-pressed="true">
+            <span class="reel-code">01 · 35MM</span>
+            <strong>Saltwater Nocturne</strong>
+          </button>
+          <button type="button" class="reel-tab" data-reel="1" aria-pressed="false">
+            <span class="reel-code">02 · 16MM</span>
+            <strong>Glass Foundry</strong>
+          </button>
+          <button type="button" class="reel-tab" data-reel="2" aria-pressed="false">
+            <span class="reel-code">03 · SCOPE</span>
+            <strong>Monsoon Express</strong>
+          </button>
+          <button type="button" class="reel-tab" data-reel="3" aria-pressed="false">
+            <span class="reel-code">04 · S16</span>
+            <strong>Quiet Meridian</strong>
+          </button>
+        </div>
+        <div class="reel-brief" id="reel-brief">
+          <p><strong>Curator note:</strong> Shot on Kodak 5219 tungsten stock at dusk without artificial key light. Restored from original camera negative for theatrical touring.</p>
+          <p class="brief-meta">Stock: 500T 35mm · Aspect: 1.85:1 · Print No. 03 of 08 (fictional demo)</p>
+        </div>
+        <noscript>
+          <p class="nojs-card">JavaScript is turned off. All four reels and upcoming screening dates remain readable in the programme table below.</p>
+        </noscript>
+      </section>
+
+      <section class="screening-schedule" id="schedule" aria-labelledby="schedule-heading" data-reveal>
+        <div class="section-top">
+          <h2 id="schedule-heading">Seasonal theatrical screenings</h2>
+          <p>Illustrative repertory timetable. Replace dates, cities and screening rooms before launch.</p>
+        </div>
+        <figure class="schedule-sheet">
+          <figcaption class="sheet-note">Repertory print tour dates (demo)</figcaption>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Date</th>
+                  <th scope="col">Reel title</th>
+                  <th scope="col">Venue (demo)</th>
+                  <th scope="col">Gauge</th>
+                  <th scope="col">Runtime</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">14 Jan 2027</th>
+                  <td>Saltwater Nocturne</td>
+                  <td>Harbor Hall, Oslo</td>
+                  <td>35mm Color</td>
+                  <td>18 min</td>
+                </tr>
+                <tr>
+                  <th scope="row">22 Jan 2027</th>
+                  <td>Glass Foundry</td>
+                  <td>Atelier Kino, Prague</td>
+                  <td>16mm B&amp;W</td>
+                  <td>24 min</td>
+                </tr>
+                <tr>
+                  <th scope="row">05 Feb 2027</th>
+                  <td>Monsoon Express</td>
+                  <td>Lumiere Dock, Lyon</td>
+                  <td>35mm Scope</td>
+                  <td>14 min</td>
+                </tr>
+                <tr>
+                  <th scope="row">19 Feb 2027</th>
+                  <td>Quiet Meridian</td>
+                  <td>North Quay, Glasgow</td>
+                  <td>Super 16</td>
+                  <td>31 min</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+      </section>
+
+      <section class="press-ledger" id="press" aria-labelledby="press-heading" data-reveal>
+        <div class="section-top">
+          <h2 id="press-heading">Programme notes &amp; sample blurbs</h2>
+          <p>Fictional demo pull-quotes illustrating typography scale. Replace with verified press quotes.</p>
+        </div>
+        <div class="quote-grid">
+          <figure class="quote-card">
+            <blockquote>“Patient framing and tactile optical grain give every coastal frame the weight of a still photograph.”</blockquote>
+            <figcaption>Fictional Programme Note — Nordic Short Film Bulletin</figcaption>
+          </figure>
+          <figure class="quote-card">
+            <blockquote>“The kiln sound design turns molten glass and steel tongs into a quiet percussion score.”</blockquote>
+            <figcaption>Fictional Programme Note — Central Repertory Review</figcaption>
+          </figure>
+          <figure class="quote-card">
+            <blockquote>“Fourteen minutes of rain-streaked rail corridors cut with disciplined analog rhythm.”</blockquote>
+            <figcaption>Fictional Programme Note — Celluloid Dispatch</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="print-desk" id="print-loan" aria-labelledby="loan-heading" data-reveal>
+        <div class="loan-panel">
+          <div class="loan-info">
+            <h2 id="loan-heading">Request a 35mm or 16mm print loan</h2>
+            <p>
+              Cinevault Archive is a fictional cinema showcase template. Replace the demo
+              booking email and technical checklist with your distributor details.
+            </p>
+            <ul class="print-specs">
+              <li>Dual-reel metal shipping cans inspected before dispatch</li>
+              <li>Cue sheets and optical mono / stereo level notes included</li>
+              <li>No automated booking form or payment checkout bundled</li>
+            </ul>
+          </div>
+          <div class="loan-actions">
+            <button type="button" class="btn btn--slate" id="export-cue-btn" hidden>
+              Download cue JSON
+            </button>
+            <a class="btn btn--vermilion" href="mailto:prints@cinevault.example?subject=Print%20loan%20inquiry">
+              Email prints@cinevault.example
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Cinevault Archive — Fictional 35mm cinema static template. Replace demo reels, dates and email before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

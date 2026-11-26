@@ -19,3 +19,14 @@ body {
   letter-spacing: -0.04em;
   line-height: 0.95;
 }
+
+/* Palette refresh: scoped navigation, control and dialog UI paint. White SVG logo, video, gradients and backdrop alpha remain unchanged. */
+section.relative.h-screen.w-full.overflow-hidden.bg-black { background-color: #1E2637; }
+nav[aria-label="primary navigation"] .bg-neutral-900\/90,
+#securify-modal > .bg-neutral-900\/90 { background-color: rgba(30, 38, 55, 0.9); }
+#securify-get-started-btn,
+#securify-modal .bg-white.text-black { background-color: #E7CB8E; color: #262C38; }
+@media (hover: hover) {
+  #securify-get-started-btn:hover,
+  #securify-modal .bg-white.text-black.hover\:bg-neutral-200:hover { background-color: #F2DFB7; }
+}

@@ -8,8 +8,8 @@ Adapt **Digital Epoch** (`index.html`) for your own decentralized protocol, ente
 | :--- | :---: | :--- |
 | `Digital Epoch` | `7` | `<title>`, OpenGraph title, ARIA label, footer copyright, and modal header |
 | `Foundation of the` | `3` | `<title>`, OpenGraph title, and first line of `#heroHeadline` |
-| `new digital epoch` | `1` | Second line of `#heroHeadline` (`56px` `Outfit` medium, `#0a1b33`) |
-| `Contact Us` | `1` | Primary dark hero button (`#contactHeroBtn`, `#0a152d`) |
+| `new digital epoch` | `1` | Second line of `#heroHeadline` (`56px` `Outfit` medium, `#290d3c`) |
+| `Contact Us` | `1` | Primary dark hero button (`#contactHeroBtn`, `#240a2e`) |
 | `Get in touch` | `1` | Floating bottom navbar pill CTA (`#navTouchBtn`) |
 | `Procure` | `5` | First marquee partner card (`data-partner` + label × 2) and modal placeholder |
 | `Shopify` | `4` | Second marquee partner card (`data-partner` + label × 2) |
@@ -30,7 +30,7 @@ Adapt **Digital Epoch** (`index.html`) for your own decentralized protocol, ente
 1. **Brand Name & Metadata:** Replace all `7` occurrences of `Digital Epoch` and update `<meta name="description">`.
 2. **Hero Container & Video Background:** Replace `74f9b798-3f00-4e86-8a01-377aa16ffeaa.mp4` (`1` occurrence) on `#heroVideo`. Adjust `.hero-shell` (`max-width: 1400px; height: 600px; border-radius: 48px;`) if desired.
 3. **Hero Display Headline & Copy:** Edit `Foundation of the` (`3`) and `new digital epoch` (`1`) inside `#heroHeadline`, plus `.hero-subheadline`.
-4. **Hero CTA Button:** Update `Contact Us` (`1`) and `--ink-dark-btn` (`#0a152d`).
+4. **Hero CTA Button:** Update `Contact Us` (`1`) and `--ink-dark-btn` (`#240a2e`).
 5. **Floating Bottom Navbar:** Edit `.floating-nav` items (`✦` motion toggle, `Products`, `Docs`, and `Get in touch` `#navTouchBtn`).
 6. **Seamless Partner Marquee Cards:** Replace the `8` partner names (`Procure`, `Shopify`, `Blender`, `Figma`, `Spotify`, `Lottielab`, `Google Cloud`, `Bing`) in both Set 1 and Set 2 inside `#marqueeTrack` so the `-50%` loop stays seamless.
 7. **Marquee Hover Gradients:** Customise the inline `linear-gradient(...)` styles on `.marquee-card__gradient` for each of the 8 brand cards.

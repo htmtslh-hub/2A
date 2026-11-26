@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meridian Talent — Structured Hiring Pipeline (Demo)</title>
+  <meta name="description" content="Editorial split-workbench recruiting template with an animated four-stage ribbon conduit SVG, form-driven sprint capacity table and live JSON hiring brief preview.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="mt-header">
+    <div class="mt-wrap mt-nav-row">
+      <a class="mt-brand" href="#pipeline">
+        <svg class="mt-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="24" height="24" rx="6" fill="#4B1D4E"/>
+          <path d="M7 19 L11 9 L14 15 L17 9 L21 19" fill="none" stroke="#F5F2EA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Meridian Talent</span>
+      </a>
+
+      <nav class="mt-nav" aria-label="Primary navigation">
+        <ul id="mtMenuList" class="mt-menu">
+          <li><a href="#pipeline">Conduit</a></li>
+          <li><a href="#planner">Estimator</a></li>
+          <li><a href="#rubrics">Rubrics</a></li>
+          <li><a href="#audit">Oversight</a></li>
+          <li><a href="#consult">Live JSON</a></li>
+        </ul>
+      </nav>
+
+      <div class="mt-nav-ctrl">
+        <button id="motionToggleBtn" class="mt-btn mt-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button id="mtMenuBtn" class="mt-btn mt-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="mtMenuList">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="pipeline" class="mt-hero">
+      <div class="mt-wrap mt-split">
+        <div class="mt-split-left">
+          <p class="mt-eyebrow">Structured Talent Acquisition Workbench (Demo)</p>
+          <h1>Meridian — Deliberate Hiring Across Four Calibrated Stages.</h1>
+          <p class="mt-subtitle">Replace opaque keyword filters with written outcome rubrics, blind portfolio triage and transparent hiring-loop pacing.</p>
+
+          <ol class="mt-stepper" aria-label="Select hiring pipeline stage">
+            <li><button class="mt-step is-active" type="button" data-stage="0" aria-pressed="true"><span>01</span><strong>Role Scoping</strong><em>3 days</em></button></li>
+            <li><button class="mt-step" type="button" data-stage="1" aria-pressed="false"><span>02</span><strong>Portfolio Triage</strong><em>5 days</em></button></li>
+            <li><button class="mt-step" type="button" data-stage="2" aria-pressed="false"><span>03</span><strong>Structured Loop</strong><em>8 days</em></button></li>
+            <li><button class="mt-step" type="button" data-stage="3" aria-pressed="false"><span>04</span><strong>Offer Calibration</strong><em>4 days</em></button></li>
+          </ol>
+
+          <div class="mt-actions">
+            <button id="mtNextStageBtn" class="mt-btn mt-btn-primary" type="button" data-next>Advance hiring stage</button>
+            <a class="mt-btn mt-btn-secondary" href="#consult">Inspect JSON brief</a>
+          </div>
+        </div>
+
+        <aside class="mt-stage-card" aria-label="Pipeline conduit preview">
+          <div class="mt-stage-bar">
+            <span id="mtStageTitle" class="mt-stage-title">01 · Role Scoping</span>
+            <span id="mtStageMeta" class="mt-stage-meta">TARGET 3 DAYS · RUBRIC LOCKED</span>
+          </div>
+
+          <svg class="mt-ribbon-svg" viewBox="0 0 680 340" role="img" aria-label="Animated four-stage hiring ribbon conduit diagram" focusable="false">
+            <rect x="0" y="0" width="680" height="340" rx="14" fill="#ECE6DA"/>
+            <path d="M 48 210 C 165 92, 285 268, 412 146 C 495 66, 575 190, 636 132" fill="none" stroke="#CBBFD0" stroke-width="28" stroke-linecap="round"/>
+            <path d="M 48 220 C 165 102, 285 278, 412 156 C 495 76, 575 200, 636 142" fill="none" stroke="#DFC5A0" stroke-width="10" stroke-linecap="round"/>
+            <path d="M 48 210 C 165 92, 285 268, 412 146 C 495 66, 575 190, 636 132" fill="none" stroke="#4B1D4E" stroke-width="3.5" stroke-linecap="round"/>
+
+            <circle cx="102" cy="170" r="8" fill="#4B1D4E"/>
+            <circle cx="264" cy="204" r="8" fill="#4B1D4E"/>
+            <circle cx="436" cy="134" r="8" fill="#4B1D4E"/>
+            <circle cx="590" cy="156" r="8" fill="#4B1D4E"/>
+
+            <g id="mtFlowShuttle" transform="translate(102, 170)">
+              <circle cx="0" cy="0" r="24" fill="#F5F2EA" fill-opacity="0.92" stroke="#8C4F00" stroke-width="3"/>
+              <circle cx="0" cy="0" r="15" fill="none" stroke="#4B1D4E" stroke-width="2" stroke-dasharray="4 4"/>
+              <circle cx="0" cy="0" r="6" fill="#8C4F00"/>
+            </g>
+
+            <text x="102" y="274" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A1D2B">01 SCOPE</text>
+            <text x="264" y="274" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A1D2B">02 TRIAGE</text>
+            <text x="436" y="274" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A1D2B">03 LOOP</text>
+            <text x="590" y="274" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A1D2B">04 OFFER</text>
+            <text id="mtSvgCaption" x="340" y="314" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#4B1D4E">STAGE 01 · ROLE SCOPING · RUBRIC WEIGHTS CONFIRMED</text>
+          </svg>
+
+          <p id="mtStageDesc" class="mt-stage-desc">Hiring manager and peer reviewer lock concrete 90-day outcomes and work-sample prompts before any role opens.</p>
+          <p class="mt-partners">Sample desks: <strong>Nordic Foundry</strong> · <strong>Kestrel Labs</strong> · <strong>Helios Print</strong> · <strong>Cinder Systems</strong></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="planner" class="mt-section mt-section-tint">
+      <div class="mt-wrap">
+        <h2>Hiring Sprint Capacity Estimator (Illustrative)</h2>
+        <p class="mt-sec-intro">Configure requisition volume and seniority below to recalculate interviewer hours, stage SLAs and the live JSON brief.</p>
+
+        <form id="mtPlanForm" class="mt-form-bar" aria-label="Sprint capacity parameters">
+          <label for="mtRolesSelect">
+            <span>Open Roles</span>
+            <select id="mtRolesSelect" name="roles">
+              <option value="2" selected>2 Open Roles</option>
+              <option value="5">5 Open Roles</option>
+              <option value="10">10 Open Roles</option>
+            </select>
+          </label>
+          <label for="mtTrackSelect">
+            <span>Seniority Track</span>
+            <select id="mtTrackSelect" name="track">
+              <option value="IC" selected>Mid / Senior IC</option>
+              <option value="Staff">Staff / Lead</option>
+            </select>
+          </label>
+          <div class="mt-total-box">
+            <span>Total Reviewer Budget</span>
+            <output id="mtTotalOutput" class="mt-num" for="mtRolesSelect mtTrackSelect">44 hours</output>
+          </div>
+          <p class="mt-demo-note">Demo only — calculates locally in your browser; nothing is submitted.</p>
+        </form>
+
+        <div class="mt-table-wrap">
+          <table class="mt-table">
+            <thead>
+              <tr>
+                <th scope="col">Pipeline Stage</th>
+                <th scope="col">Reviewer Hours</th>
+                <th scope="col">Target SLA</th>
+                <th scope="col">Required Artefact</th>
+              </tr>
+            </thead>
+            <tbody id="mtTableBody">
+              <tr><td>01 · Role Scoping</td><td class="mt-num">4 h</td><td class="mt-num">3 days</td><td>Written scorecard</td></tr>
+              <tr><td>02 · Portfolio Triage</td><td class="mt-num">12 h</td><td class="mt-num">5 days</td><td>Blind rubric notes</td></tr>
+              <tr><td>03 · Structured Loop</td><td class="mt-num">22 h</td><td class="mt-num">8 days</td><td>Panel consensus sheet</td></tr>
+              <tr><td>04 · Offer Calibration</td><td class="mt-num">6 h</td><td class="mt-num">4 days</td><td>Compensation band sign-off</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="rubrics" class="mt-section">
+      <div class="mt-wrap mt-rubric-split">
+        <blockquote class="mt-quote">
+          <p>“When every interviewer scores against the same four written deliverables before comparing notes, debriefs shrink from an hour of opinion to ten minutes of signal.”</p>
+          <footer>— Sample Hiring Committee Note (Replace with Verified Quote)</footer>
+        </blockquote>
+
+        <ul class="mt-rubric-list">
+          <li class="mt-reveal">
+            <h3>Outcome-First Scorecards</h3>
+            <p>Each requisition opens with four observable 90-day outcomes instead of ambiguous culture slogans.</p>
+          </li>
+          <li class="mt-reveal">
+            <h3>Blind Work-Sample Triage</h3>
+            <p>Two reviewers evaluate anonymised code or design portfolios independently before seeing peer scores.</p>
+          </li>
+          <li class="mt-reveal">
+            <h3>Predictable Candidate SLAs</h3>
+            <p>Stage ceilings highlight stalled loops early so every applicant receives timely status updates.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="audit" class="mt-section mt-section-tint">
+      <div class="mt-wrap">
+        <h2>Human Oversight &amp; Static Scope Checklist</h2>
+        <ol class="mt-audit-steps">
+          <li class="mt-reveal">
+            <strong>Human Decision Authority</strong>
+            <p>In this demo workflow, automated tools assist solely with scorecard checklists and scheduling reminders—hiring panels make all advancement calls.</p>
+          </li>
+          <li class="mt-reveal">
+            <strong>Zero Hidden Cloud Sync</strong>
+            <p>This static template runs cleanly offline and over <code>file://</code> with zero tracking scripts or third-party applicant database calls.</p>
+          </li>
+          <li class="mt-reveal">
+            <strong>Buyer-Ready JSON Hand-Off</strong>
+            <p>Configure a hiring sprint below and export structured JSON straight to your local device for internal intake meetings.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="consult" class="mt-section">
+      <div class="mt-wrap mt-json-grid">
+        <div class="mt-json-copy">
+          <p class="mt-eyebrow">Local Role Brief Builder (No Server)</p>
+          <h2>Live Hiring Sprint JSON Export</h2>
+          <p id="mtBriefSummary">Active stage: 01 Role Scoping · 2 Roles (Mid / Senior IC) · Estimated 44 reviewer hours.</p>
+          <div class="mt-actions">
+            <button id="mtDownloadBtn" class="mt-btn mt-btn-primary" type="button">Download Hiring Brief (.json)</button>
+            <a class="mt-btn mt-btn-secondary" href="mailto:advisory@meridiantalent.example?subject=Meridian%20Hiring%20Consult">Email advisory@meridiantalent.example</a>
+          </div>
+          <p id="mtStatusMsg" class="mt-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <pre id="mtJsonPreview" class="mt-code-box" aria-label="Live JSON hiring brief preview">{
+  "activeStage": "01 Role Scoping",
+  "openRoles": 2,
+  "track": "Mid / Senior IC",
+  "estimatedReviewerHours": 44
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-footer">
+    <div class="mt-wrap mt-footer-row">
+      <p><strong>Meridian Talent</strong> — Fictional recruiting workbench demo (<a href="mailto:advisory@meridiantalent.example">advisory@meridiantalent.example</a>). Replace partner names before launch.</p>
+      <a href="#pipeline">Back to conduit</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

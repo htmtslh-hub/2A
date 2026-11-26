@@ -1,0 +1,769 @@
+{
+  "slug": "kilnform-atelier",
+  "version": "1.0.0",
+  "date": "2026-11-25T15:00:34.305Z",
+  "os": "win32",
+  "zipBytes": 20118,
+  "sha256": "11a1c99d98974ad5b3a75216043739f8cb9cb87f9e5d58d8008bef3661b7a552",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to kiln workbench",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#main"
+          },
+          {
+            "label": "Kilnform Atelier",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#main"
+          },
+          {
+            "label": "Glaze bench",
+            "href": "#workbench",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#workbench"
+          },
+          {
+            "label": "Firing stages",
+            "href": "#firing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#firing"
+          },
+          {
+            "label": "Studio desk",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#commission"
+          },
+          {
+            "label": "Open glaze bench",
+            "href": "#workbench",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#workbench"
+          },
+          {
+            "label": "Read firing log",
+            "href": "#firing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#firing"
+          },
+          {
+            "label": "Email kiln@kilnform.example",
+            "href": "mailto:kiln@kilnform.example?subject=Specimen%20inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:kiln@kilnform.example?subject=Specimen%20inquiry"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to kiln workbench",
+            "colour": "rgb(251, 247, 239)",
+            "background": [
+              24,
+              39,
+              31
+            ],
+            "ratio": 14.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Kilnform Atelier",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 13.72,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Glaze bench",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 13.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(28, 80, 60)",
+            "background": [
+              234,
+              224,
+              206
+            ],
+            "ratio": 7.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "folio-tag",
+            "text": "Stoneware Specimen Index · Cone 6 & Cone",
+            "colour": "rgb(158, 56, 27)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 6.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Kilnform Atelier pairs hand-thrown archi",
+            "colour": "rgb(49, 69, 58)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 9.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--clay",
+            "text": "Open glaze bench",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              158,
+              56,
+              27
+            ],
+            "ratio": 6.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--outline",
+            "text": "Read firing log",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              251,
+              247,
+              239
+            ],
+            "ratio": 14.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "01 · Wheel throwing & trimming",
+            "colour": "rgb(158, 56, 27)",
+            "background": [
+              251,
+              247,
+              239
+            ],
+            "ratio": 6.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Each stoneware body is thrown over a mea",
+            "colour": "rgb(49, 69, 58)",
+            "background": [
+              251,
+              247,
+              239
+            ],
+            "ratio": 9.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Request a studio glaze test tile",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              234,
+              224,
+              206
+            ],
+            "ratio": 11.9,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Kilnform Atelier is a fictional studio d",
+            "colour": "rgb(49, 69, 58)",
+            "background": [
+              234,
+              224,
+              206
+            ],
+            "ratio": 7.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Open glaze bench",
+          "colour": "rgb(18, 32, 25)",
+          "width": "3px",
+          "ratio": 14.85
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to kiln workbench",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#main"
+          },
+          {
+            "label": "Kilnform Atelier",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#main"
+          },
+          {
+            "label": "Glaze bench",
+            "href": "#workbench",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#workbench"
+          },
+          {
+            "label": "Firing stages",
+            "href": "#firing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#firing"
+          },
+          {
+            "label": "Studio desk",
+            "href": "#commission",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#commission"
+          },
+          {
+            "label": "Open glaze bench",
+            "href": "#workbench",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#workbench"
+          },
+          {
+            "label": "Read firing log",
+            "href": "#firing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#firing"
+          },
+          {
+            "label": "Email kiln@kilnform.example",
+            "href": "mailto:kiln@kilnform.example?subject=Specimen%20inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:kiln@kilnform.example?subject=Specimen%20inquiry"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4332/kilnform-atelier/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to kiln workbench",
+            "colour": "rgb(251, 247, 239)",
+            "background": [
+              24,
+              39,
+              31
+            ],
+            "ratio": 14.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Kilnform Atelier",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 13.72,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Glaze bench",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 13.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(28, 80, 60)",
+            "background": [
+              234,
+              224,
+              206
+            ],
+            "ratio": 7.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "folio-tag",
+            "text": "Stoneware Specimen Index · Cone 6 & Cone",
+            "colour": "rgb(158, 56, 27)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 6.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Kilnform Atelier pairs hand-thrown archi",
+            "colour": "rgb(49, 69, 58)",
+            "background": [
+              246,
+              240,
+              228
+            ],
+            "ratio": 9.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--clay",
+            "text": "Open glaze bench",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              158,
+              56,
+              27
+            ],
+            "ratio": 6.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--outline",
+            "text": "Read firing log",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              251,
+              247,
+              239
+            ],
+            "ratio": 14.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "01 · Wheel throwing & trimming",
+            "colour": "rgb(158, 56, 27)",
+            "background": [
+              251,
+              247,
+              239
+            ],
+            "ratio": 6.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Each stoneware body is thrown over a mea",
+            "colour": "rgb(49, 69, 58)",
+            "background": [
+              251,
+              247,
+              239
+            ],
+            "ratio": 9.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Request a studio glaze test tile",
+            "colour": "rgb(24, 39, 31)",
+            "background": [
+              234,
+              224,
+              206
+            ],
+            "ratio": 11.9,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Kilnform Atelier is a fictional studio d",
+            "colour": "rgb(49, 69, 58)",
+            "background": [
+              234,
+              224,
+              206
+            ],
+            "ratio": 7.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Open glaze bench",
+          "colour": "rgb(18, 32, 25)",
+          "width": "3px",
+          "ratio": 14.85
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "kilnform-atelier/assets/css/style.css",
+    "kilnform-atelier/assets/js/main.js",
+    "kilnform-atelier/CUSTOMISE.md",
+    "kilnform-atelier/index.html",
+    "kilnform-atelier/LICENCE.txt",
+    "kilnform-atelier/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

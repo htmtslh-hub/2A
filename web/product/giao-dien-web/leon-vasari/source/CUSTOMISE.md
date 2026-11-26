@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI token keys
+
+The actual UI keys use `--paper: #faf3e9`, `--sheet: #efe3d3`, and `--cobalt: #703e18`. The historical name `--cobalt` is retained as a lookup key for logo, focus and playback controls; it now paints brown UI. Keep media, VHS artwork and masks separate from ordinary UI tokens.

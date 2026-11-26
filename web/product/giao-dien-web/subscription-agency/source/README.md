@@ -11,3 +11,8 @@ Welcome to the **Subscription Agency** commercial website template, engineered t
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary warm linen surfaces and ink use `--bg: #faf3e9`, warm ivory/linen card surfaces (`#FBF5EC` / `#F7EFE3`), `--fg: #281a14`, `--muted: #6b594a`, and `--border: rgba(12, 10, 8, 0.1)`. Keep semantic `--live-green-text` (`#0E793C`) and media unchanged.

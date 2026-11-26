@@ -10,14 +10,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #FF8233;
-      --surface: #FDAC55;
+      --bg: #10231b;
+      --surface: #f3f7ef;
       --fg: #ffffff;
       --muted: rgba(255, 255, 255, 0.85);
-      --accent: #F16524;
+      --accent: #2c6245;
       --accent-text: #ffffff;
       --on-accent: #ffffff;
-      --border: rgba(255, 255, 255, 0.28);
+      --border: rgba(243, 247, 239, 0.28);
       --font-display: 'Inter', sans-serif;
       --font-sans: 'Inter', sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -68,12 +68,12 @@
     .tt-pill-nav { display: flex; gap: 6px; list-style: none; }
     .tt-pill-nav a {
       padding: 7px 16px; border-radius: 999px; background: #ffffff;
-      color: #F16524; font-size: 0.85rem; font-weight: 600; text-decoration: none;
+      color: var(--accent); font-size: 0.85rem; font-weight: 600; text-decoration: none;
     }
     .tt-menu-btn {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 10px 20px; border-radius: 999px; background: #F16524;
-      color: #ffffff; border: none; font-size: 0.86rem; font-weight: 600; cursor: pointer;
+      padding: 10px 20px; border-radius: 999px; background: var(--accent);
+      color: #f3f7ef; border: none; font-size: 0.86rem; font-weight: 600; cursor: pointer;
     }
 
     /* Center Video with mix-blend-darken */
@@ -96,8 +96,8 @@
     }
     .tt-home-btn {
       display: inline-flex; align-items: center; gap: 10px;
-      padding: 14px 32px; border-radius: 999px; background: #F16524;
-      color: #ffffff; font-weight: 600; font-size: 0.95rem; text-decoration: none;
+      padding: 14px 32px; border-radius: 999px; background: var(--accent);
+      color: #f3f7ef; font-weight: 600; font-size: 0.95rem; text-decoration: none;
       box-shadow: 0 12px 28px rgba(241, 101, 36, 0.45);
     }
 
@@ -150,6 +150,13 @@
   
       @media (max-width: 900px) { .resp-stack { grid-template-columns: 1fr !important; } }
     @media (max-width: 560px) { html { font-size: 14px; } }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 420px) {
+      .tt-nav { padding: 12px 12px !important; }
+      .tt-logo { font-size: 15px !important; gap: 6px !important; }
+      .tt-menu-btn, .tt-nav button { padding: 7px 11px !important; font-size: 12px !important; }
+    }
   </style>
 </head>
 <body data-motion="active">

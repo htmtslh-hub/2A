@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Quartz Treasury: Sovereign Maturity Ladder &amp; Yield Ledger</title>
+    <meta
+      name="description"
+      content="An ivory ledger and sovereign plum treasury allocation showcase featuring an animated SVG maturity ladder and faceted prism, live 4-bucket allocation table and local JSON memo export."
+    />
+    <meta property="og:title" content="Quartz Treasury: Maturity Ladder &amp; Yield Ledger" />
+    <meta
+      property="og:description"
+      content="Compare four illustrative sovereign treasury sleeves, scale capital tiers and watch the live maturity-bucket table recalculate locally."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to maturity ledger</a>
+    <header class="ledger-header">
+      <div class="page-col header-flex">
+        <a class="ledger-brand" href="#main">
+          <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+            <polygon points="18,4 30,18 18,32 6,18" fill="none" stroke="var(--accent)" stroke-width="2.2" />
+            <line x1="18" y1="4" x2="18" y2="32" stroke="currentColor" stroke-width="1.5" />
+            <line x1="6" y1="18" x2="30" y2="18" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>Quartz Treasury</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Treasury navigation">
+          <ul class="ledger-nav">
+            <li><a href="#ladder">Maturity ladder</a></li>
+            <li><a href="#allocation-table">Bucket schedule</a></li>
+            <li><a href="#custody">Custody</a></li>
+            <li><a href="#compliance">Disclosures</a></li>
+            <li><a href="#desk">Desk</a></li>
+          </ul>
+          <button
+            type="button"
+            id="motionToggleBtn"
+            data-motion-toggle
+            aria-pressed="false"
+            hidden
+          >
+            Pause motion
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="ledger-sheet page-col" id="ladder" aria-labelledby="treasury-heading">
+        <div class="sheet-heading">
+          <p class="folio-label">Illustrative Sovereign Cash Management Model · Fictional Demo</p>
+          <h1 id="treasury-heading">Structured treasury reserves with transparent maturity ladders.</h1>
+          <p class="hero-lead">
+            Compare four illustrative cash-management sleeves across T-bill and short-duration
+            buckets. All percentages and dollar figures are local demo calculations — not
+            investment advice or a live brokerage service.
+          </p>
+        </div>
+
+        <div class="sheet-split">
+          <figure class="ladder-figure">
+            <svg
+              id="ladder-svg"
+              viewBox="0 0 480 290"
+              role="img"
+              focusable="false"
+              aria-label="Quartz Treasury four-bucket maturity ladder chart and faceted prism showing 30-Day T-Bill Core sleeve"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <rect x="8" y="8" width="464" height="274" rx="14" fill="#fcfaf6" stroke="#cfc6b6" stroke-width="2" />
+              <g id="prism-emblem" transform="translate(86 132) rotate(0)">
+                <polygon points="0,-56 44,0 0,56 -44,0" fill="#eae4d8" stroke="#52234f" stroke-width="2.2" />
+                <polygon points="0,-56 44,0 0,-8" fill="#52234f" opacity="0.88" />
+                <polygon points="0,-56 -44,0 0,-8" fill="#8b5e12" opacity="0.72" />
+                <polygon points="0,56 44,0 0,-8" fill="#6f396b" opacity="0.45" />
+              </g>
+              <text id="svg-prism-tag" x="86" y="218" text-anchor="middle" fill="#592656" font-family="Consolas, monospace" font-size="12">T-BILL CORE</text>
+              <text id="svg-wam-tag" x="86" y="236" text-anchor="middle" fill="#4a3f48" font-family="Consolas, monospace" font-size="12">WAM 34 DAYS</text>
+
+              <g stroke="#d8d0c2" stroke-width="1">
+                <line x1="166" y1="68" x2="444" y2="68" />
+                <line x1="166" y1="118" x2="444" y2="118" />
+                <line x1="166" y1="168" x2="444" y2="168" />
+              </g>
+              <line x1="166" y1="218" x2="444" y2="218" stroke="#1e171d" stroke-width="2" />
+
+              <rect id="bar-0" x="184" y="138" width="44" height="80" rx="4" fill="#52234f" />
+              <rect id="bar-1" x="252" y="106" width="44" height="112" rx="4" fill="#6e366a" />
+              <rect id="bar-2" x="320" y="178" width="44" height="40" rx="4" fill="#8b5e12" />
+              <rect id="bar-3" x="388" y="198" width="44" height="20" rx="4" fill="#a57a2e" />
+
+              <g fill="#1e171d" font-family="Consolas, monospace" font-size="12" text-anchor="middle">
+                <text id="pct-0" x="206" y="128">40%</text>
+                <text id="pct-1" x="274" y="96">45%</text>
+                <text id="pct-2" x="342" y="168">10%</text>
+                <text id="pct-3" x="410" y="188">5%</text>
+                <text x="206" y="238">T+0</text>
+                <text x="274" y="238">30D</text>
+                <text x="342" y="238">90D</text>
+                <text x="410" y="238">180D</text>
+              </g>
+              <text x="305" y="40" text-anchor="middle" fill="#4a3f48" font-family="Consolas, monospace" font-size="13">MATURITY WEIGHT DISTRIBUTION (%)</text>
+            </svg>
+            <figcaption id="ladder-status" role="status">
+              30-Day T-Bill Core · $1,000,000 illustrative reserve · 4.65% demo yield
+            </figcaption>
+          </figure>
+
+          <fieldset class="sleeve-picker" id="alloc-controls" hidden>
+            <legend>Reserve sleeve &amp; capital sizing</legend>
+            <p class="ctrl-title">1. Select reserve sleeve</p>
+            <div class="sleeve-grid" role="group" aria-label="Reserve allocation sleeves">
+              <button type="button" class="sleeve-btn is-active" data-sleeve="tbill" aria-pressed="true">30-Day T-Bill Core</button>
+              <button type="button" class="sleeve-btn" data-sleeve="balanced" aria-pressed="false">Balanced Sovereign</button>
+              <button type="button" class="sleeve-btn" data-sleeve="duration" aria-pressed="false">Duration Ladder</button>
+              <button type="button" class="sleeve-btn" data-sleeve="buffer" aria-pressed="false">Liquidity Buffer</button>
+            </div>
+
+            <p class="ctrl-title">2. Illustrative reserve size</p>
+            <div class="capital-row" role="group" aria-label="Illustrative capital tier">
+              <button type="button" class="cap-btn" data-cap="250000" aria-pressed="false">$250k</button>
+              <button type="button" class="cap-btn" data-cap="500000" aria-pressed="false">$500k</button>
+              <button type="button" class="cap-btn is-active" data-cap="1000000" aria-pressed="true">$1.0M</button>
+              <button type="button" class="cap-btn" data-cap="2500000" aria-pressed="false">$2.5M</button>
+            </div>
+
+            <p class="summary-strip">
+              <span>Demo rate: <strong id="out-apy">4.65%</strong></span>
+              <span>WAM: <strong id="out-wam">34 days</strong></span>
+              <span>Est. quarterly: <strong id="out-qtr">$11,625</strong></span>
+            </p>
+
+            <div class="ctrl-actions">
+              <button type="button" class="btn btn--plum" id="cycle-sleeve-btn" data-next>
+                Next strategy
+              </button>
+              <a class="btn btn--ivory" href="#desk">Request sample memo</a>
+            </div>
+          </fieldset>
+        </div>
+        <noscript>
+          <p class="nojs-strip">JavaScript is turned off. Default 30-Day T-Bill Core maturity table and disclosures remain readable below.</p>
+        </noscript>
+      </article>
+
+      <section class="allocation-table page-col" id="allocation-table" aria-labelledby="table-heading" data-reveal>
+        <h2 id="table-heading">Live four-bucket maturity schedule</h2>
+        <p class="sec-note">Recalculates locally when you switch sleeves or capital tiers. Figures are fictional demo math.</p>
+        <div class="ledger-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Maturity bucket</th>
+                <th scope="col">Instrument type (demo)</th>
+                <th scope="col">Weight</th>
+                <th scope="col">Allocated principal</th>
+                <th scope="col">Est. quarterly yield</th>
+              </tr>
+            </thead>
+            <tbody id="bucket-tbody">
+              <tr>
+                <th scope="row">T+0 Overnight</th>
+                <td>Treasury Repo / Cash</td>
+                <td>40%</td>
+                <td>$400,000</td>
+                <td>$4,650</td>
+              </tr>
+              <tr>
+                <th scope="row">30-Day T-Bill</th>
+                <td>Short Sovereign Bill</td>
+                <td>45%</td>
+                <td>$450,000</td>
+                <td>$5,231</td>
+              </tr>
+              <tr>
+                <th scope="row">90-Day T-Bill</th>
+                <td>Quarterly Bill Ladder</td>
+                <td>10%</td>
+                <td>$100,000</td>
+                <td>$1,163</td>
+              </tr>
+              <tr>
+                <th scope="row">180-Day T-Bill</th>
+                <td>Semi-Annual Sleeve</td>
+                <td>5%</td>
+                <td>$50,000</td>
+                <td>$581</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="custody-matrix page-col" id="custody" aria-labelledby="custody-heading" data-reveal>
+        <h2 id="custody-heading">Institutional ledger safeguards</h2>
+        <p class="sec-note">Illustrative operational disclosures to replace with verified custodian terms before launch.</p>
+        <dl class="custody-dl">
+          <div class="custody-item">
+            <dt>01 · Bankruptcy-remote segregation</dt>
+            <dd>Document how client securities are held in named custodial accounts separate from firm operating cash.</dd>
+          </div>
+          <div class="custody-item">
+            <dt>02 · Published redemption cut-offs</dt>
+            <dd>State exact wire settlement cut-off times and banking holiday calendars instead of unverified instant promises.</dd>
+          </div>
+          <div class="custody-item">
+            <dt>03 · Monthly holdings attestation</dt>
+            <dd>Publish verifiable CUSIP schedules and independent third-party attestation reports once live.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="compliance-notes page-col" id="compliance" aria-labelledby="comp-heading" data-reveal>
+        <h2 id="comp-heading">Regulatory &amp; static-template boundaries</h2>
+        <blockquote class="fiduciary-note">
+          “Quartz Treasury is a static HTML/CSS/JS demonstration template. All interest rates,
+          maturity weights and dollar projections are illustrative demo numbers only and do not
+          constitute financial advice or a live offer of securities.”
+        </blockquote>
+        <ul class="boundary-bullets">
+          <li>Zero wallet connectors, brokerage APIs, KYC portals or live payment endpoints bundled.</li>
+          <li>All sleeve models live in <code>SLEEVE_MODELS</code> inside <code>assets/js/main.js</code> for transparent editing.</li>
+          <li>Follow Prompts 02 and 08 in <code>CUSTOMISE.md</code> to replace all fictional identifiers before launch.</li>
+        </ul>
+      </section>
+
+      <section class="institutional-desk page-col" id="desk" aria-labelledby="desk-heading" data-reveal>
+        <aside class="desk-callout">
+          <div class="desk-text">
+            <h2 id="desk-heading">Contact institutional treasury desk</h2>
+            <p>Replace this fictional demo contact with your licensed firm address or inquiry portal.</p>
+          </div>
+          <address class="desk-btns">
+            <button type="button" class="btn btn--ivory" id="export-memo-btn" hidden>
+              Download memo JSON
+            </button>
+            <a class="btn btn--plum" href="mailto:desk@quartztreasury.example?subject=Treasury%20allocation%20memo">
+              Email desk@quartztreasury.example
+            </a>
+          </address>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer page-col">
+      <p>Quartz Treasury — Fictional financial static template. Demo rates are illustrative only; replace before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

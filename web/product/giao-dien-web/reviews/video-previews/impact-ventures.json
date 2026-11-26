@@ -2,15 +2,15 @@
   "id": "t197",
   "slug": "impact-ventures",
   "browser": "153.0.8010.12",
-  "date": "2026-11-01T08:20:19.585Z",
+  "date": "2026-11-25T13:08:05.538Z",
   "demo": "/demos/impact-ventures/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "d0db0378eae1",
-  "sha256": "d0db0378eae1d185178a714cf7e9d52ed2891a77d4beca95152ec4a92201d8fa",
-  "demoHtmlSha256": "0c2cf325a1776a4c385d6759358ff15e7ea58de749d84b938081858745a8fcb5",
-  "demoSha256": "c27c0eebe4791c4c5a15227a60b03f44c8fc9addef970d1af48280a95356c675",
-  "bytes": 552408,
+  "revision": "6aaf5fda33e0",
+  "sha256": "6aaf5fda33e0d43e7837e68fa0036a953db49dab63d239f3268cf379a375e2a7",
+  "demoHtmlSha256": "d58f3d9bb0cc0aceb636ce269b7459f3b9317fd7b9098db1510b0c7098288a44",
+  "demoSha256": "7c569cea572c6a2125f6beae325f9aaf8260e2470875288d9b5edf7f84f86293",
+  "bytes": 574859,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.467,
+      "seconds": 2.674,
       "action": "click",
       "selector": "<article class=\"imp64-case-card venture-case-btn is-active\" tabindex=\"0\" role=\"button\" data-next-preview=\"true\" data-readout=\"FEATURED CASE: Veloce Autonomous Treasury (+310% Activ"
     },
     {
-      "seconds": 4.824,
+      "seconds": 4.907,
       "action": "click",
       "selector": "<article class=\"imp64-case-card venture-case-btn is-active\" tabindex=\"0\" role=\"button\" data-next-preview=\"true\" data-readout=\"FEATURED CASE: Veloce Autonomous Treasury (+310% Activ"
     },

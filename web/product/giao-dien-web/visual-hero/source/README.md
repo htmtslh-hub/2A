@@ -11,3 +11,8 @@ Welcome to the **MicroVisuals — Boomerang Canvas & Liquid Glass Visual Creatio
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary dark UI and modal surfaces use `--bg: #2a1f32`, `--surface: #281b2d`, `--muted: #D8CCE2`, `--accent: #d59cea`, `--accent-text: #e2bbf1`, and `--on-accent: #19081f`. Keep full-bleed hero media, scrims, and visual artwork unchanged.

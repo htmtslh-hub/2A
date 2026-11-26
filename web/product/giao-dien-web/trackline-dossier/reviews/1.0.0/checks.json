@@ -1,0 +1,745 @@
+{
+  "slug": "trackline-dossier",
+  "version": "1.0.0",
+  "date": "2026-11-26T01:25:14.778Z",
+  "os": "win32",
+  "zipBytes": 18728,
+  "sha256": "332f68221a52358fbc052ee0a0a007fa7c7f23de1d34995679459794250d986e",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to athlete dossier",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#main"
+          },
+          {
+            "label": "Trackline Dossier",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#main"
+          },
+          {
+            "label": "Profile",
+            "href": "#profile",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#profile"
+          },
+          {
+            "label": "Split oval",
+            "href": "#oval-lab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#oval-lab"
+          },
+          {
+            "label": "Season marks",
+            "href": "#marks",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#marks"
+          },
+          {
+            "label": "Training",
+            "href": "#training",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#training"
+          },
+          {
+            "label": "Press desk",
+            "href": "#press-kit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#press-kit"
+          },
+          {
+            "label": "Open press kit",
+            "href": "#press-kit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#press-kit"
+          },
+          {
+            "label": "Compare season meets",
+            "href": "#marks",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#marks"
+          },
+          {
+            "label": "Email press@trackline.example",
+            "href": "mailto:press@trackline.example?subject=Athlete%20press%20inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:press@trackline.example?subject=Athlete%20press%20inquiry"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to athlete dossier",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              21,
+              67,
+              168
+            ],
+            "ratio": 8.75,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Trackline Dossier",
+            "colour": "rgb(18, 23, 32)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.96,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Profile",
+            "colour": "rgb(18, 23, 32)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(18, 59, 150)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 9.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bib-tag",
+            "text": "Lane 04 · Middle & Long Distance Profile",
+            "colour": "rgb(30, 92, 53)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 7.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Sora Takahashi — Pacing every 400m split",
+            "colour": "rgb(18, 23, 32)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 16.13,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bio-lead",
+            "text": "Trackline Dossier showcases race splits,",
+            "colour": "rgb(58, 68, 84)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 8.83,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "pb-kicker",
+            "text": "1500m Metric Mile",
+            "colour": "rgb(18, 59, 150)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 10.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "pb-sub",
+            "text": "57.7 s / 400m avg · 192 spm cadence (dem",
+            "colour": "rgb(58, 68, 84)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 9.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Avg 400m split",
+            "colour": "rgb(30, 92, 53)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Next distance split",
+          "colour": "rgb(18, 23, 32)",
+          "width": "3px",
+          "ratio": 16.13
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to athlete dossier",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#main"
+          },
+          {
+            "label": "Trackline Dossier",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#main"
+          },
+          {
+            "label": "Profile",
+            "href": "#profile",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#profile"
+          },
+          {
+            "label": "Split oval",
+            "href": "#oval-lab",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#oval-lab"
+          },
+          {
+            "label": "Season marks",
+            "href": "#marks",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#marks"
+          },
+          {
+            "label": "Training",
+            "href": "#training",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#training"
+          },
+          {
+            "label": "Press desk",
+            "href": "#press-kit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#press-kit"
+          },
+          {
+            "label": "Open press kit",
+            "href": "#press-kit",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#press-kit"
+          },
+          {
+            "label": "Compare season meets",
+            "href": "#marks",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#marks"
+          },
+          {
+            "label": "Email press@trackline.example",
+            "href": "mailto:press@trackline.example?subject=Athlete%20press%20inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:press@trackline.example?subject=Athlete%20press%20inquiry"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/trackline-dossier/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to athlete dossier",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              21,
+              67,
+              168
+            ],
+            "ratio": 8.75,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Trackline Dossier",
+            "colour": "rgb(18, 23, 32)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.96,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Profile",
+            "colour": "rgb(18, 23, 32)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(18, 59, 150)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 9.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bib-tag",
+            "text": "Lane 04 · Middle & Long Distance Profile",
+            "colour": "rgb(30, 92, 53)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 7.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Sora Takahashi — Pacing every 400m split",
+            "colour": "rgb(18, 23, 32)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 16.13,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bio-lead",
+            "text": "Trackline Dossier showcases race splits,",
+            "colour": "rgb(58, 68, 84)",
+            "background": [
+              242,
+              243,
+              240
+            ],
+            "ratio": 8.83,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "pb-kicker",
+            "text": "1500m Metric Mile",
+            "colour": "rgb(18, 59, 150)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 10.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "pb-sub",
+            "text": "57.7 s / 400m avg · 192 spm cadence (dem",
+            "colour": "rgb(58, 68, 84)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 9.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Avg 400m split",
+            "colour": "rgb(30, 92, 53)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Next distance split",
+          "colour": "rgb(18, 23, 32)",
+          "width": "3px",
+          "ratio": 16.13
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "trackline-dossier/assets/css/style.css",
+    "trackline-dossier/assets/js/main.js",
+    "trackline-dossier/CUSTOMISE.md",
+    "trackline-dossier/index.html",
+    "trackline-dossier/LICENCE.txt",
+    "trackline-dossier/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -10,11 +10,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #EFEFEF;
-      --fg: #111827;
-      --muted: #4b5563;
-      --accent: #F26522;
-      --border: rgba(17, 24, 39, 0.12);
+      --bg: #edf6f5;
+      --fg: #102a2e;
+      --muted: #466165;
+      --accent: #269fb1;
+      --border: rgba(12, 27, 18, 0.12);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { background: var(--bg); color: var(--fg); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; overflow-x: clip; scroll-behavior: smooth; }
@@ -43,7 +43,7 @@
       background: #111827; color: #fff; border: none; border-radius: 999px;
       padding: 7px 8px 7px 18px; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none;
     }
-    .mod30-roll-btn.orange { background: #F26522; padding: 9px 10px 9px 22px; font-size: 14px; }
+    .mod30-roll-btn.orange { background: #35636a; padding: 9px 10px 9px 22px; font-size: 14px; }
     .mod30-roll-window { height: 20px; overflow: hidden; display: inline-block; }
     .mod30-roll-track { display: flex; flex-direction: column; transition: transform 0.5s cubic-bezier(0.25,0.1,0.25,1); }
     .mod30-roll-btn:hover .mod30-roll-track { transform: translateY(-50%); }
@@ -52,7 +52,7 @@
       display: inline-flex; align-items: center; justify-content: center;
       transition: transform 0.5s cubic-bezier(0.25,0.1,0.25,1);
     }
-    .mod30-roll-btn.orange .mod30-roll-arrow { color: #F26522; }
+    .mod30-roll-btn.orange .mod30-roll-arrow { color: #35636a; }
     .mod30-roll-btn:hover .mod30-roll-arrow { transform: rotate(-45deg); }
 
     /* Section 1: Hero with ChromaFlow Orange Shader Gradient */
@@ -340,11 +340,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

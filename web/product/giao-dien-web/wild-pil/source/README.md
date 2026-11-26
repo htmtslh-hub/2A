@@ -11,3 +11,8 @@ Welcome to the **Wild Pil** commercial website template, engineered to the **For
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary paper, ink, rules, and button UI use `--paper: #f8f0f5`, `--ink: #281724`, `--rule: #bea1b1`, and `--btn-bg: #23181e`. Keep `#wpVideo` and `--pill-placeholder` media backing unchanged.

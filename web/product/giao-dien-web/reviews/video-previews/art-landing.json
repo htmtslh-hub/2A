@@ -1,0 +1,48 @@
+{
+  "id": "t334",
+  "slug": "art-landing",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:47.051Z",
+  "demo": "/demos/art-landing/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "6d178cc8025e",
+  "sha256": "6d178cc8025eb4631560cd69b5b76e01f68828bcc5c84288b4be52f33eb095a7",
+  "demoHtmlSha256": "4197347e615a84b379cc6ce2e952903903fe37c85806ba21a44f3ba059740cb4",
+  "demoSha256": "ffe3f6d3c0bc50ea7d332ddf0772226484ee38c3e1c1f3f5ec0ff96a16627184",
+  "bytes": 409447,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.712,
+      "action": "configure-frame",
+      "paper": "a2",
+      "artwork": "tension",
+      "mat": "30"
+    },
+    {
+      "seconds": 5.286,
+      "action": "configure-frame",
+      "paper": "a2",
+      "artwork": "counterform",
+      "mat": "65"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\art-landing-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\art-landing-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\art-landing-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\art-landing-return.jpg"
+  ]
+}

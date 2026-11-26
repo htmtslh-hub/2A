@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary canvas/ink/actions use `--bg: #edf6f5`, `--fg: #102a2e`, `--accent: #215D66`, and `.qs-btn-dark` `#215D66` with `#ffffff` text. Keep the blue hero shapes, dashboard surfaces, and status/orange-selected data values unchanged.

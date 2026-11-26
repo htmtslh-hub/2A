@@ -1,0 +1,78 @@
+{
+  "rights": "Existing reference media; redistribution not certified.",
+  "transform": "8seconds max,640px wide,24fps,H264CRF33,noaudio;WebPposterq82",
+  "assets": [
+    {
+      "origin": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260507_155500_808e6fdd-761f-4acd-b3be-cb7e6e700def.mp4",
+      "file": "story-1.mp4",
+      "bytes": 38235,
+      "sha256": "a4f336c5650103ebe431b020bb4acb4d325ffadff61a4c3b32c5e127e45885b9"
+    },
+    {
+      "origin": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260506_030111_a9e15665-d379-4a7f-8116-695bbe452ad1.mp4",
+      "file": "story-2.mp4",
+      "bytes": 111717,
+      "sha256": "7b0daebeebbbeff11995eb5770fd1fcc9f739775c3b55dbe749d4ca00df82e62"
+    },
+    {
+      "origin": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260508_064122_c4750c0e-7476-4b44-94a2-a85a65c63bf2.mp4",
+      "file": "story-3.mp4",
+      "bytes": 47823,
+      "sha256": "47e2a05668923ea83a8459bb7904a5ef7899601b99d69fe226b2aaf177a6c478"
+    },
+    {
+      "origin": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260507_154232_f8809bd2-a6c3-4a38-908d-2005e5b3cb3e.mp4",
+      "file": "story-4.mp4",
+      "bytes": 48798,
+      "sha256": "50b8045d73c2f990a42383cebe72cba4bf1ad6108dfc41f82589e6ea10a0d111"
+    }
+  ],
+  "packaged": [
+    {
+      "path": "assets\\img\\story-1.webp",
+      "bytes": 6216,
+      "sha256": "2797f885b64d0c3ccafb4c47fbb8f72c9a90d4c230830f9d4cbfa013c02037c9"
+    },
+    {
+      "path": "assets\\img\\story-2.webp",
+      "bytes": 10502,
+      "sha256": "cc8f74eafeff42b9fd20db7a2c14caaad6d5abbcbaa2ffd3cff2883cde734896"
+    },
+    {
+      "path": "assets\\img\\story-3.webp",
+      "bytes": 3370,
+      "sha256": "89865c579a90cd1a82a93bfd2df44fac55395afd3c1b151f5d85b73423b8e871"
+    },
+    {
+      "path": "assets\\img\\story-4.webp",
+      "bytes": 5538,
+      "sha256": "711aa314af43d9f2a01ced39eb2be3536a42b0b21f66592cbbf768346c81f4ec"
+    },
+    {
+      "path": "assets\\img\\viewfinder.webp",
+      "bytes": 5052,
+      "sha256": "783889f392f745d941b4b642ff6f9f89bd122882aed4e2962ac8bf7d34f8e9e0"
+    },
+    {
+      "path": "assets\\media\\story-1.mp4",
+      "bytes": 38235,
+      "sha256": "a4f336c5650103ebe431b020bb4acb4d325ffadff61a4c3b32c5e127e45885b9"
+    },
+    {
+      "path": "assets\\media\\story-2.mp4",
+      "bytes": 111717,
+      "sha256": "7b0daebeebbbeff11995eb5770fd1fcc9f739775c3b55dbe749d4ca00df82e62"
+    },
+    {
+      "path": "assets\\media\\story-3.mp4",
+      "bytes": 47823,
+      "sha256": "47e2a05668923ea83a8459bb7904a5ef7899601b99d69fe226b2aaf177a6c478"
+    },
+    {
+      "path": "assets\\media\\story-4.mp4",
+      "bytes": 48798,
+      "sha256": "50b8045d73c2f990a42383cebe72cba4bf1ad6108dfc41f82589e6ea10a0d111"
+    }
+  ],
+  "viewfinderPoster": "Rendered from the actual procedural canvas at full-frame50mm,f1.8 with motion explicitly paused; no stock photography claim."
+}

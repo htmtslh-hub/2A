@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26d",
+  "date": "2026-11-26",
+  "shift": "D",
+  "deployment": {
+    "id": "dpl_6rpRDmeU8dZrECh9voqxjENUayRs",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": false
+  },
+  "templates": [
+    {
+      "catalogId": "t359",
+      "slug": "oakhaven-dispatch",
+      "accessTier": "free",
+      "category": "commerce",
+      "sourcePromptId": "norva-staffing-hero",
+      "version": "1.0.0",
+      "zipBytes": 17529,
+      "zipSha256": "8de19b67dd950d377dec748e239dab39e1eeb46e1d16f93a0b168f360a0df170",
+      "domSimilarityMax": 0.4129,
+      "forgeScore": 100,
+      "mp4Bytes": 462156,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "fe783ae08341",
+      "liveUrl": "https://forgezone.store/?mau=t359"
+    },
+    {
+      "catalogId": "t360",
+      "slug": "cirrus-passring",
+      "accessTier": "premium",
+      "category": "communication",
+      "sourcePromptId": "card-ring",
+      "version": "1.0.0",
+      "zipBytes": 18201,
+      "zipSha256": "4abc5d4036fae4d2f1b7da404d190b946b34e9b33f0660f91dada1a6c324f82e",
+      "domSimilarityMax": 0.4481,
+      "forgeScore": 100,
+      "mp4Bytes": 590167,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "12cfc2b982b3",
+      "liveUrl": "https://forgezone.store/?mau=t360"
+    },
+    {
+      "catalogId": "t361",
+      "slug": "almanac-twelve",
+      "accessTier": "premium",
+      "category": "entertainment",
+      "sourcePromptId": "year-recap",
+      "version": "1.0.0",
+      "zipBytes": 18444,
+      "zipSha256": "ab49a4dfb5a2d4e881f926d54c0960a2ecd03c0a52577c0d9f6d451035512556",
+      "domSimilarityMax": 0.3909,
+      "forgeScore": 100,
+      "mp4Bytes": 485672,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "88b58c71c89a",
+      "liveUrl": "https://forgezone.store/?mau=t361"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 297,
+    "driveSyncedTotal": 298,
+    "membershipChecks": 2344,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t360/t361"
+    ]
+  }
+}

@@ -12,12 +12,12 @@
     :root {
       --bg: #e9e4dc;
       --fg: #ffffff;
-      --ink: #111111;
-      --muted: rgba(30, 30, 32, 0.72);
+      --ink: #281a14;
+      --muted: rgba(36, 22, 16, 0.72);
       --accent: #ffffff;
       --accent-text: #111111;
       --accent-strong: #f4f2ee;
-      --on-accent: #111111;
+      --on-accent: #15100c;
       --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
       --sans: "Inter", system-ui, -apple-system, sans-serif;
       --MH: min(78vh, 62vw);
@@ -47,7 +47,7 @@
     .skip-link {
       position: fixed; top: -100px; left: 16px; z-index: 10000;
       padding: 10px 18px; border-radius: 999px;
-      background: #111111; color: #ffffff;
+      background: #281A14; color: #FAF3E9;
       font-weight: 600; font-size: 13px; text-decoration: none;
       transition: transform 0.25s var(--ease);
     }
@@ -102,7 +102,7 @@
     }
     .tab-btn.is-active {
       color: var(--ink);
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(243, 226, 206, 0.92);
       box-shadow: 0 4px 14px -6px rgba(0, 0, 0, 0.3);
     }
 
@@ -116,7 +116,7 @@
       display: grid; place-items: center; color: rgba(30, 30, 32, 0.8);
     }
     .rail-btn.is-active {
-      background: rgba(255, 255, 255, 0.9); color: #111111;
+      background: rgba(243, 226, 206, 0.9); color: #281a14;
     }
     .rail-btn:hover:not(.is-active) {
       background: rgba(255, 255, 255, 0.35);
@@ -228,7 +228,7 @@
       background: rgba(255, 255, 255, 0.22); color: #ffffff;
       font-size: 12px; font-weight: 600; display: grid; place-items: center;
     }
-    .chip.is-active { background: #ffffff; color: #111111; }
+    .chip.is-active { background: #F3E2CE; color: #281A14; }
     .dots-row { display: flex; gap: 8px; align-items: center; }
     .color-dot {
       width: 18px; height: 18px; border-radius: 50%;
@@ -282,6 +282,12 @@
       .arrow-btn { display: none; }
       .buy { flex-wrap: wrap; gap: 12px; padding: 12px 16px; }
       .cur { display: none; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 420px) {
+      .tabs { max-width: calc(100vw - 16px) !important; padding: 4px !important; overflow-x: auto; }
+      .tab-btn { padding: 0 9px !important; font-size: 11px !important; height: 30px !important; }
     }
   </style>
 </head>

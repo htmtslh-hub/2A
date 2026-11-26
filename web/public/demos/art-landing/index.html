@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Open Form is a fictional graphic print studio. Explore original studies and calculate the framed dimensions of your selected print."
+    />
+    <title>Open Form: Art out in the open</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap">
+      <a class="brand" href="#main"
+        >Open Form<span>Graphic print studies</span></a
+      ><button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="navigation"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#collection">The collection</a
+        ><a href="#frame">Find your format</a><a href="#notes">Studio notes</a
+        ><button id="motionToggleBtn" aria-pressed="false" hidden>
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="art-hero" aria-labelledby="title">
+        <div class="wrap">
+          <div class="hero-title">
+            <h1 id="title">Art, out<br />in the open.</h1>
+            <div>
+              <p>
+                Graphic studies for walls that could use a different
+                conversation.
+              </p>
+              <a class="primary" href="#frame">Find your format</a>
+            </div>
+          </div>
+          <div class="contact-sheet" id="collection">
+            <figure>
+              <svg
+                data-art="tension"
+                viewBox="0 0 400 500"
+                role="img"
+                focusable="false"
+                aria-label="An orange circle meets a black bar across a pale yellow field."
+              >
+                <rect width="400" height="500" fill="var(--color-yellow)" />
+                <circle cx="200" cy="225" r="142" fill="var(--color-red)" />
+                <path d="M0 190H400V258H0Z" fill="var(--color-ink)" />
+                <text x="28" y="468" fill="var(--color-ink)" font-size="24">
+                  TENSION
+                </text>
+              </svg>
+              <figcaption>
+                <a href="#frame" data-select-art="tension">Tension</a
+                ><span>Original graphic study</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <svg
+                data-art="interval"
+                viewBox="0 0 400 500"
+                role="img"
+                focusable="false"
+                aria-label="Five black uprights alternate with a warm red ground."
+              >
+                <rect width="400" height="500" fill="var(--color-red)" />
+                <g fill="var(--color-ink)">
+                  <path
+                    d="M36 40H78V348H36ZM108 78H150V386H108ZM180 116H222V424H180ZM252 78H294V386H252ZM324 40H366V348H324Z"
+                  />
+                </g>
+                <text x="28" y="468" fill="var(--color-ink)" font-size="24">
+                  INTERVAL
+                </text>
+              </svg>
+              <figcaption>
+                <a href="#frame" data-select-art="interval">Interval</a
+                ><span>Original graphic study</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <svg
+                data-art="counterform"
+                viewBox="0 0 400 500"
+                role="img"
+                focusable="false"
+                aria-label="A pale circular cutout interrupts a black square."
+              >
+                <rect width="400" height="500" fill="var(--color-paper)" />
+                <path d="M38 50H362V374H38Z" fill="var(--color-ink)" />
+                <circle cx="270" cy="212" r="130" fill="var(--color-paper)" />
+                <circle cx="84" cy="306" r="46" fill="var(--color-red)" />
+                <text x="28" y="468" fill="var(--color-ink)" font-size="24">
+                  COUNTERFORM
+                </text>
+              </svg>
+              <figcaption>
+                <a href="#frame" data-select-art="counterform">Counterform</a
+                ><span>Original graphic study</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="statement wrap" aria-labelledby="statement-title">
+        <h2 id="statement-title">A circle.<br />A rhythm.<br />A way in.</h2>
+        <div>
+          <p>
+            Tension, Interval and Counterform are self-initiated studies in
+            shape and interruption. Each starts with a familiar form and changes
+            one relationship.
+          </p>
+          <p>
+            They are original vector works, presented as a fictional print
+            collection. No client, edition size or sales history is implied.
+          </p>
+        </div>
+      </section>
+      <section class="frame-section" id="frame" aria-labelledby="frame-title">
+        <div class="wrap">
+          <div class="frame-heading">
+            <h2 id="frame-title">Measure twice.<br />Make room.</h2>
+            <p>
+              Paper is only part of the picture. Add a mat and a frame to see
+              the space the whole piece would occupy.
+            </p>
+          </div>
+          <div class="frame-workbench">
+            <figure class="wall">
+              <svg
+                id="frame-preview"
+                viewBox="0 0 600 600"
+                role="img"
+                focusable="false"
+                aria-label="Tension on A3 paper, a 30 millimetre mat and 12 millimetre frame. Outer size 38.1 by 50.4 centimetres."
+              >
+                <g
+                  id="framed-content"
+                  transform="translate(128.55 73.2) scale(.9)"
+                >
+                  <rect
+                    id="frame-outline"
+                    width="381"
+                    height="504"
+                    fill="var(--color-ink)"
+                  />
+                  <rect
+                    id="mat-outline"
+                    x="12"
+                    y="12"
+                    width="357"
+                    height="480"
+                    fill="var(--color-mat)"
+                  />
+                  <rect
+                    id="paper-outline"
+                    x="42"
+                    y="42"
+                    width="297"
+                    height="420"
+                    fill="var(--color-paper)"
+                  />
+                  <svg
+                    id="framed-art"
+                    x="42"
+                    y="42"
+                    width="297"
+                    height="420"
+                    viewBox="0 0 400 500"
+                    aria-hidden="true"
+                    focusable="false"
+                    preserveAspectRatio="xMidYMid meet"
+                  >
+                    <rect width="400" height="500" fill="var(--color-yellow)" />
+                    <circle cx="200" cy="225" r="142" fill="var(--color-red)" />
+                    <path d="M0 190H400V258H0Z" fill="var(--color-ink)" />
+                    <text x="28" y="468" fill="var(--color-ink)" font-size="24">
+                      TENSION
+                    </text>
+                  </svg>
+                </g>
+              </svg>
+              <figcaption>
+                <span>Illustrative front view</span
+                ><span>Frame profile: 12 mm</span>
+              </figcaption>
+            </figure>
+            <div class="frame-panel">
+              <div class="frame-controls" hidden>
+                <label for="artwork">Choose a study</label
+                ><select id="artwork">
+                  <option value="tension">Tension</option>
+                  <option value="interval">Interval</option>
+                  <option value="counterform">Counterform</option></select
+                ><label for="paper">Paper format</label
+                ><select id="paper">
+                  <option value="a3">A3 / 297 × 420 mm</option>
+                  <option value="a2">A2 / 420 × 594 mm</option>
+                  <option value="square">Square / 400 × 400 mm</option></select
+                ><label class="mat-label" for="mat"
+                  >Mat on each side
+                  <output id="mat-value" for="mat">30 mm</output></label
+                ><input
+                  id="mat"
+                  type="range"
+                  min="0"
+                  max="80"
+                  value="30"
+                  step="5"
+                /><label for="finish">Frame finish</label
+                ><select id="finish">
+                  <option value="black">Ink black</option>
+                  <option value="natural">Natural wood colour</option>
+                </select>
+              </div>
+              <dl class="dimensions">
+                <div>
+                  <dt>Outer width</dt>
+                  <dd><output id="outer-width">38.1</output> cm</dd>
+                </div>
+                <div>
+                  <dt>Outer height</dt>
+                  <dd><output id="outer-height">50.4</output> cm</dd>
+                </div>
+              </dl>
+              <p id="configuration-caption" aria-live="polite">
+                Tension on A3 paper with a 30 mm mat and an ink-black frame.
+              </p>
+              <p class="demo-note">
+                Demo only. Dimensions are calculated from paper + twice the mat
+                + twice the 12 mm frame profile. Framing is illustrative;
+                confirm the actual profile and fitting allowance with your
+                framer.
+              </p>
+              <div class="plan-tool" hidden>
+                <button id="prepare-plan" class="primary">
+                  Prepare an enquiry
+                </button>
+                <div id="plan-result" hidden>
+                  <h3>Your framing plan</h3>
+                  <pre id="plan-preview"></pre>
+                  <div class="plan-links">
+                    <a
+                      id="download-plan"
+                      href="#plan-preview"
+                      download="open-form-framing-plan.txt"
+                      >Download plan</a
+                    ><a id="email-plan" href="mailto:hello@example.com"
+                      >Open email draft</a
+                    >
+                  </div>
+                </div>
+                <p id="plan-status" role="status" aria-live="polite"></p>
+              </div>
+              <noscript
+                ><p>
+                  This view shows the default A3 configuration. Enable
+                  JavaScript to change it and make a framing plan.
+                </p></noscript
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="formats wrap" aria-labelledby="formats-title">
+        <h2 id="formats-title">Start with<br />the paper.</h2>
+        <div>
+          <p>
+            Compare the three formats before adding a border. The outer sizes
+            below use the default 30 mm mat and 12 mm frame on every side.
+          </p>
+          <div class="table-scroll">
+            <table>
+              <caption>
+                Illustrative dimensions, in centimetres
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Format</th>
+                  <th scope="col">Paper</th>
+                  <th scope="col">With default frame</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">A3</th>
+                  <td>29.7 × 42.0</td>
+                  <td>38.1 × 50.4</td>
+                </tr>
+                <tr>
+                  <th scope="row">A2</th>
+                  <td>42.0 × 59.4</td>
+                  <td>50.4 × 67.8</td>
+                </tr>
+                <tr>
+                  <th scope="row">Square</th>
+                  <td>40.0 × 40.0</td>
+                  <td>48.4 × 48.4</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section
+        class="studio-notes wrap"
+        id="notes"
+        aria-labelledby="notes-title"
+      >
+        <h2 id="notes-title">A little space<br />changes a lot.</h2>
+        <article>
+          <h3>The mat is part of the composition.</h3>
+          <p>
+            More border gives a dense shape room to breathe. Less border makes
+            the printed area feel closer. Use the range to compare both, then
+            look at the outer dimensions.
+          </p>
+        </article>
+        <article>
+          <h3>The frame is a suggestion.</h3>
+          <p>
+            The preview uses a flat 12 mm profile. Real mouldings, glazing,
+            mounts and fitting allowances differ. This diagram helps plan a
+            wall, not specify a finished product.
+          </p>
+        </article>
+        <div class="enquiry-note">
+          <h3>Want to make it yours?</h3>
+          <p>
+            Build a plan above, then adapt the template with your own contact
+            details and verified print specifications. No order, payment or
+            email is sent by this demo.
+          </p>
+          <a href="mailto:hello@example.com">Draft a studio enquiry</a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>
+        Open Form is a fictional studio. Original artwork, illustrative print
+        configurations.
+      </p>
+      <a href="mailto:hello@example.com">hello@example.com</a
+      ><a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

@@ -2,15 +2,15 @@
   "id": "t120",
   "slug": "modern-agency",
   "browser": "153.0.8010.12",
-  "date": "2026-10-26T22:20:30.318Z",
+  "date": "2026-11-25T13:11:50.866Z",
   "demo": "/demos/modern-agency/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "51e9939f11fb",
-  "sha256": "51e9939f11fb2962b8d8c3a1eabd1bdf360d98a6403d1ce427cda2ddfb23dd3c",
-  "demoHtmlSha256": "f9dfef7c49157765bb0787ad078eb1e961e59ae3450f2cfa94a2952d8603494e",
-  "demoSha256": "6f0695418fdd2b036e2b21f732061736bc96bdd667bde3105104389366bed738",
-  "bytes": 621446,
+  "revision": "888451643295",
+  "sha256": "888451643295b33c8ec46d8b590297c9c3365da5b9ef36a160d5000d987ae5e7",
+  "demoHtmlSha256": "8dfcbf6baa8bf6f68c06662e04b7dfa723c21d545bc7981ab6e24d2acaf998be",
+  "demoSha256": "57859c5da02816d18c0b9abc67d27d4225b66797b5f8861db01e1bba012262cd",
+  "bytes": 696227,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.49,
+      "seconds": 2.65,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.896,
+      "seconds": 4.997,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

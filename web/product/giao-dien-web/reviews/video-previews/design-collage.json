@@ -2,15 +2,15 @@
   "id": "t284",
   "slug": "design-collage",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T04:58:11.836Z",
+  "date": "2026-11-25T13:04:58.275Z",
   "demo": "/demos/design-collage/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "4d4fee8360f0",
-  "sha256": "4d4fee8360f09a7327adc61463566ba6b2ba298b33fbe5156c1b118ddabc2eea",
-  "demoHtmlSha256": "fca8f0adfb79be053e1abfc611a86a060a69ecc01cd070e045cb47c5b707cfe7",
-  "demoSha256": "730e1fe0f277939179c183561e7dae195bf7c9567e9105d5ee9d301511b8a5be",
-  "bytes": 994692,
+  "revision": "169999cba98d",
+  "sha256": "169999cba98d04660e6639cd688c65620634020b40642a5c04e159fbd1f3dbfe",
+  "demoHtmlSha256": "c046ebf2775987f8a76ef27ec607428ef82c64984a536ddf94012b504461faaa",
+  "demoSha256": "62485c2822db00ead228af8d051f66015537fc0280515ec624c1a502ba4bcf63",
+  "bytes": 652204,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.735,
+      "seconds": 5.856,
       "action": "click",
       "selector": "#orrinCanvas card"
     },
     {
-      "seconds": 5.062,
+      "seconds": 7.409,
       "action": "click",
       "selector": "#scrollDownBtn"
     },

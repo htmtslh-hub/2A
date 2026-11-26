@@ -11,3 +11,8 @@ Welcome to the **Scanner Comparison** commercial website template, engineered to
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary outer UI uses `--bg: #edf6f5`, `--ink: #102a2e`, `--muted: #466165`, and `.sc-explore-btn` `#2E5F67` with `#ffffff` text. Keep the scanner canvas `PALETTE`, particle/card artwork, and code syntax palette unchanged.

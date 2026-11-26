@@ -1,0 +1,795 @@
+{
+  "slug": "alder-fieldnotes",
+  "version": "1.0.0",
+  "date": "2026-11-26T02:29:01.396Z",
+  "os": "win32",
+  "zipBytes": 20207,
+  "sha256": "b42078f98928cd1c7e5091332d3ca29f91284b306d3e3a38cb926ae4d166c0e2",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#main"
+          },
+          {
+            "label": "Alder Fieldnotes",
+            "href": "#intro",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#intro"
+          },
+          {
+            "label": "Profile",
+            "href": "#intro",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#intro"
+          },
+          {
+            "label": "Field Bento",
+            "href": "#bento",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#bento"
+          },
+          {
+            "label": "Acoustic Rig",
+            "href": "#rig",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#rig"
+          },
+          {
+            "label": "Commission",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#contact"
+          },
+          {
+            "label": "Draft project brief",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#contact"
+          },
+          {
+            "label": "Email soren@alderfieldnotes.example",
+            "href": "mailto:soren@alderfieldnotes.example?subject=Acoustic%20Commission%20Brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:soren@alderfieldnotes.example?subject=Acoustic%20Commission%20Brief"
+          },
+          {
+            "label": "soren@alderfieldnotes.example",
+            "href": "mailto:soren@alderfieldnotes.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:soren@alderfieldnotes.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#intro",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#intro"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "fn-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(16, 23, 32)",
+            "background": [
+              240,
+              180,
+              67
+            ],
+            "ratio": 9.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-brand-name",
+            "text": "Alder Fieldnotes",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 16.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Profile",
+            "colour": "rgb(182, 197, 214)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 10.25,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-btn fn-btn--ghost",
+            "text": "Pause motion",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 14.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-pill",
+            "text": "Available for Q2 Acoustic Commissions",
+            "colour": "rgb(94, 234, 212)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 10.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Soren Vane — Acoustic Architect at Alder",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 16.62,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-kicker",
+            "text": "Live Take Monitor (Demo)",
+            "colour": "rgb(255, 208, 115)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 11.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-chip",
+            "text": "Timber Hall",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              29,
+              45,
+              64
+            ],
+            "ratio": 12.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-cap",
+            "text": "Visual spectrum preview only; switch tak",
+            "colour": "rgb(182, 197, 214)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 9.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-tile-tag",
+            "text": "Experience",
+            "colour": "rgb(255, 208, 115)",
+            "background": [
+              29,
+              45,
+              64
+            ],
+            "ratio": 9.67,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Practice Timeline",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 14.82,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-brief-line",
+            "text": "Selected brief: Concert Room · Take: Fjo",
+            "colour": "rgb(182, 197, 214)",
+            "background": [
+              29,
+              45,
+              64
+            ],
+            "ratio": 7.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "soren@alderfieldnotes.example",
+            "colour": "rgb(255, 208, 115)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 12.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Draft project brief",
+          "colour": "rgb(255, 208, 115)",
+          "width": "2px",
+          "ratio": 12.45
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#main"
+          },
+          {
+            "label": "Alder Fieldnotes",
+            "href": "#intro",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#intro"
+          },
+          {
+            "label": "Profile",
+            "href": "#intro",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#intro"
+          },
+          {
+            "label": "Field Bento",
+            "href": "#bento",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#bento"
+          },
+          {
+            "label": "Acoustic Rig",
+            "href": "#rig",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#rig"
+          },
+          {
+            "label": "Commission",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#contact"
+          },
+          {
+            "label": "Draft project brief",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#contact"
+          },
+          {
+            "label": "Email soren@alderfieldnotes.example",
+            "href": "mailto:soren@alderfieldnotes.example?subject=Acoustic%20Commission%20Brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:soren@alderfieldnotes.example?subject=Acoustic%20Commission%20Brief"
+          },
+          {
+            "label": "soren@alderfieldnotes.example",
+            "href": "mailto:soren@alderfieldnotes.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:soren@alderfieldnotes.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#intro",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/alder-fieldnotes/index.html#intro"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "fn-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(16, 23, 32)",
+            "background": [
+              240,
+              180,
+              67
+            ],
+            "ratio": 9.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-brand-name",
+            "text": "Alder Fieldnotes",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 16.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Profile",
+            "colour": "rgb(182, 197, 214)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 10.25,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-btn fn-btn--ghost",
+            "text": "Pause motion",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 14.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-pill",
+            "text": "Available for Q2 Acoustic Commissions",
+            "colour": "rgb(94, 234, 212)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 10.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Soren Vane — Acoustic Architect at Alder",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 16.62,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-kicker",
+            "text": "Live Take Monitor (Demo)",
+            "colour": "rgb(255, 208, 115)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 11.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-chip",
+            "text": "Timber Hall",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              29,
+              45,
+              64
+            ],
+            "ratio": 12.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-cap",
+            "text": "Visual spectrum preview only; switch tak",
+            "colour": "rgb(182, 197, 214)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 9.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-tile-tag",
+            "text": "Experience",
+            "colour": "rgb(255, 208, 115)",
+            "background": [
+              29,
+              45,
+              64
+            ],
+            "ratio": 9.67,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Practice Timeline",
+            "colour": "rgb(243, 246, 250)",
+            "background": [
+              22,
+              34,
+              49
+            ],
+            "ratio": 14.82,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "fn-brief-line",
+            "text": "Selected brief: Concert Room · Take: Fjo",
+            "colour": "rgb(182, 197, 214)",
+            "background": [
+              29,
+              45,
+              64
+            ],
+            "ratio": 7.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "soren@alderfieldnotes.example",
+            "colour": "rgb(255, 208, 115)",
+            "background": [
+              15,
+              23,
+              34
+            ],
+            "ratio": 12.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Draft project brief",
+          "colour": "rgb(255, 208, 115)",
+          "width": "2px",
+          "ratio": 12.45
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "alder-fieldnotes/assets/css/style.css",
+    "alder-fieldnotes/assets/js/main.js",
+    "alder-fieldnotes/CUSTOMISE.md",
+    "alder-fieldnotes/index.html",
+    "alder-fieldnotes/LICENCE.txt",
+    "alder-fieldnotes/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

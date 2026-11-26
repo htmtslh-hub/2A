@@ -2,15 +2,15 @@
   "id": "t102",
   "slug": "vize-footer",
   "browser": "153.0.8010.12",
-  "date": "2026-10-25T00:07:22.175Z",
+  "date": "2026-11-25T13:10:30.450Z",
   "demo": "/demos/vize-footer/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "c98f2f327ab9",
-  "sha256": "c98f2f327ab99b006c91a7a7c04be65681914c9a305856fccf8ce5a9fb717980",
-  "demoHtmlSha256": "02740a87f9275f17d16c375d7bfd2946239c266bb5a3813b0d0deeaa186a278b",
-  "demoSha256": "fb003ea73f4826c35ab2d6c5c9ad221663f5534bb7d0122a32117ca26a4bb158",
-  "bytes": 103092,
+  "revision": "a34c120e8441",
+  "sha256": "a34c120e8441d3801d91df1f21ebfa6e672489c4081d7caad3944120b622f41e",
+  "demoHtmlSha256": "38bd36c9d2f608db5e62bb929cfe4921907bbef3b6363b465a2cb9d6a753b0a1",
+  "demoSha256": "61629ecb8a1cf945316f393e0f3b5f0544268041c2383ac13e04a154b24f286e",
+  "bytes": 106533,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.457,
+      "seconds": 2.523,
       "action": "click",
       "selector": "#navTouchBtn"
     },
     {
-      "seconds": 4.832,
+      "seconds": 4.856,
       "action": "click",
       "selector": "#navTouchBtn"
     },

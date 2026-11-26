@@ -45,3 +45,8 @@
 - **Continuous `train-bob` PNG Overlay (`z-[1]`):** Full-viewport transparent foreground frame (`scale(1.03)`) gently oscillating between `translateY(0)` and `translateY(-6px)` over `3s ease-in-out infinite`.
 - **Reusable `.liquid-glass` Surfaces:** Uses `background: rgba(255, 255, 255, 0.01)`, `background-blend-mode: luminosity`, `backdrop-filter: blur(4px)`, `box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1)`, and a `1.4px` `::before` gradient border mask (`mask-composite: exclude`).
 - **Scene-Synced `#182C41` Dark Text Mode on "Deep Woods" (Index 2):** Selecting the third scene (`Deep Woods`) smoothly transitions the hero badge, heading, subtext, email input, and scene switcher to `#182C41` over `700ms` while keeping the top navbar and bottom stats bar crisp white.
+
+
+## Current scoped UI palette
+
+The CTA fill is pale lilac `#E7DEE9`, the dark-scene UI ink is plum `#241728`, and the hero fallback is `#222334`. Edit the scoped rules at the end of `src/index.css`. Legacy `#182C41` utility spellings remain literal lookup keys in App.tsx; their rendered dark-phase colors are overridden. Preserve alpha suffixes D9/A6, white-phase text, white border masks, scene logic and media when recoloring.

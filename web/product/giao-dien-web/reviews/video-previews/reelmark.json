@@ -2,15 +2,15 @@
   "id": "t89",
   "slug": "reelmark",
   "browser": "153.0.8010.12",
-  "date": "2026-10-22T01:04:33.253Z",
+  "date": "2026-11-25T13:13:42.579Z",
   "demo": "/demos/reelmark/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "a7c3c0408760",
-  "sha256": "a7c3c040876000dbd4d613358099f83f6974ee2c83949c1cf84f67de4d1f8df9",
-  "demoHtmlSha256": "3adbe9f9f3358990202b868b2e673a81d5d975359a799aab392eb479a5cc7082",
-  "demoSha256": "53394205e8c52916496028fbdb35d95afe4cbdc93607e3d86a47a44b4aba7830",
-  "bytes": 1026652,
+  "revision": "dfd3cab211ed",
+  "sha256": "dfd3cab211ed8f68de25064110a4c9c282884b82bfc131dcdc36fed8796405b7",
+  "demoHtmlSha256": "846a21182c020e237e0d37def7aa9af779ea29011069282f9de4c479333f7696",
+  "demoSha256": "c9fe3a04435edd8df96167eb0b75e5277bb2b6acf765a18b39898875744d9c74",
+  "bytes": 967115,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 3.049,
+      "seconds": 4.504,
       "action": "reelmark-drag-carousel-and-open-spotlight"
     },
     {
-      "seconds": 5.281,
+      "seconds": 5.898,
       "action": "reelmark-switch-clip-and-close"
     },
     {

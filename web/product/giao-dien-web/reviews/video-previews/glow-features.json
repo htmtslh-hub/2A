@@ -2,15 +2,15 @@
   "id": "t108",
   "slug": "glow-features",
   "browser": "153.0.8010.12",
-  "date": "2026-10-25T23:25:04.290Z",
+  "date": "2026-11-25T13:10:27.329Z",
   "demo": "/demos/glow-features/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "2653144f6b46",
-  "sha256": "2653144f6b46eb86c56827421220c88622bb16f900317d0ed50f2504c873067f",
-  "demoHtmlSha256": "ee222ef0f45d3df8e71e8c00c2b0a689b7edd72e82ffa5803f17b5557ab1dbde",
-  "demoSha256": "fdfc4b9a12e67656aa82bc2c8cfd5b337e7eff06561ae602e62f12d1f9dc521f",
-  "bytes": 118933,
+  "revision": "433be58d74b7",
+  "sha256": "433be58d74b7b72389035390fa7c2b4a6ab4a317ce4562d32bfea0af93b54301",
+  "demoHtmlSha256": "72019724e4c15a52ad8c52c1ad5e4e8c0b7ff3d02d03e0806db0bd1b24502851",
+  "demoSha256": "3df2bbae27b37221d4fb35f842703f97f449c5c7e86038a3d04628a82eeb350f",
+  "bytes": 164725,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.46,
+      "seconds": 2.566,
       "action": "click",
       "selector": "#inspectCssBtn"
     },
     {
-      "seconds": 4.823,
+      "seconds": 4.854,
       "action": "click",
       "selector": "#inspectCssBtn"
     },

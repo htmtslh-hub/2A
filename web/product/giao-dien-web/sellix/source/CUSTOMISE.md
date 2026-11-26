@@ -72,3 +72,8 @@ This guide walks you through customising **Sellix — Cross-border finance** in 
 | `index.html` | `#a78bfa` | 1 | `:focus-visible` outline color |
 | `index.html` | `https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_104036_bd6924f6-3c8e-417e-8465-6d03c8c2e9e6.mp4` | 2 | `#bgVideoA` and `#bgVideoB` `<source>` URLs |
 | `index.html` | `https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/82e7eb75-c65f-490a-99b5-f3d1cad54200.webp` | 2 | `#bgVideoA` and `#bgVideoB` `poster` URLs |
+
+
+### Current UI palette
+
+Ordinary UI panels, glass chrome, and CTAs use `--ink-muted: #fbfbfb`, `--panel: #1c1713`, `--btn-ink: #281a14`, `--glass-fill: rgba(40, 26, 20, 0.78)`, and `--glass-line: rgba(250, 243, 233, 0.09)` (exact alphas preserved). Keep background videos and hero media overlays independent.

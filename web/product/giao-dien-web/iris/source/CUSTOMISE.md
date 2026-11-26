@@ -28,11 +28,11 @@ Inside `<div class="copy">`, edit the two-line `<h1>` (`Introducing a / Smart AI
 Modify `:root` CSS variables at the top of `<style>`:
 ```css
 :root {
-  --bg: #0b0b11;
+  --bg: #2a1f32;
   --nav: #12131a;
-  --line: rgba(255,255,255,0.06);
-  --text: #fff;
-  --muted: #a3a3b2;
+  --line: rgba(248, 241, 234, 0.06);
+  --text: #f8f1ea;
+  --muted: #ded5e2;
   --link: #c8c8d4;
   --violet: #7c4dff;
   --violet-2: #8f66ff;
@@ -77,3 +77,8 @@ In `tick(nowMs)`, adjust `head.rotation.y = look.x * 0.5`, `head.rotation.x = lo
 10. **Add Subtle Starfield Particle Layer:** "Add a `THREE.Points` starfield of 120 soft violet particles behind the robot (`z = -4` to `-8`)."
 11. **Localise Copy into Vietnamese or Japanese:** "Translate navbar links, headline, subtitle, modal tabs, and button labels while keeping responsive `clamp()` sizing."
 12. **Export Clean Embeddable Web Component:** "Wrap the Iris Three.js canvas and robot rig into a reusable `<iris-mascot>` custom element."
+
+
+### UI and physical scene colors
+
+The ordinary `.btn-try` and `.iris-send` gradients use `#704272` to `#673867`, with white labels and the original alpha/stops. The CSS page fallback is `#2a1f32`; the WebGL scene and its sphere retain their existing material colors. Edit the action rules separately from scene shaders, media and glow constants.

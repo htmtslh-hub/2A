@@ -204,7 +204,7 @@ export function App() {
             <ShinyText
               text="Product Leader."
               className="block font-medium pb-2"
-              baseColor="#64CEFB"
+              baseColor="#D5E696"
               shineColor="#ffffff"
               speed={3}
               spread={100}

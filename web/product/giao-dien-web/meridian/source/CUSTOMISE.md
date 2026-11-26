@@ -127,3 +127,8 @@ I am editing Meridian. Use the current files I provide, not a remembered old ver
 ## Final checklist
 
 Keep a backup. Check real copy/links, licensed imagery/fonts, responsive layout, video playback, keyboard focus and all documented demo limitations before publication. Do not send passwords, OTPs or API keys to an AI chat.
+
+
+### Current UI palette
+
+The shared `--paper` backing remains unchanged because it participates in the existing multiply effect. Edit ordinary UI colors separately from the paper/material blend.

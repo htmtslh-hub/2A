@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-15",
+  "status": "PASS",
+  "rejection": "DOM uniqueness FAIL for storybook: clothing-rail 48.0%",
+  "unchangedFiles": {
+    "web/product/giao-dien-web/storybook/source/index.html": "b484a11919cd238d6a614efa091b6d82e270c29ebe6b2edfc0d84ae912f89f74",
+    "web/public/demos/storybook/index.html": "b484a11919cd238d6a614efa091b6d82e270c29ebe6b2edfc0d84ae912f89f74",
+    "web/product/giao-dien-web/storybook/storybook.zip": "aac2e6728a06793327a6c109e212457b2679f2263508afe22fc09a3f351b1696",
+    "web/src/lib/real-templates.ts": "baeae35c1d1fb3484a43d678597e32e31b2551ceae86f7b160077e18bbef913f",
+    "web/src/lib/template-categories.ts": "9557b0f8a0729f6e9391fa7a05833769fe6fcfac273ff767e48b0aa673b95d06",
+    "web/tools/agent-motionsites/state.json": "e7f189b893489849955e35f404afc2d76c5f8db5ea273dbf1500ff53e957de8a",
+    "web/tools/agent-motionsites/motionsites-master-bank.json": "3e0668ed5c6ffbd3e7bab91613b3671e94c7c11c26b817f389181853346cee97"
+  },
+  "scope": "Compiler rejects actual duplicate candidate before source/demo/ZIP/catalog/state writes.",
+  "tooling_verification": {
+    "unit_tests_passed": 13,
+    "unit_tests_failed": 0,
+    "eslint_errors": 0,
+    "eslint_existing_warnings": 1,
+    "warning": "auto-compiler.mjs:1133 vidCenter unused; unchanged line",
+    "browser_qa": "NOT TESTED",
+    "production_deployment": "NOT PERFORMED"
+  }
+}

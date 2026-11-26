@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-16",
+  "scope": "Final package documentation-only delta; historical browser report is retained unchanged.",
+  "baselineZip": "E:\\DONG_PHU\\2A\\_design\\motionsites-completion\\technical-baselines\\clothing-rail.zip",
+  "baselineBytes": 323848,
+  "baselineSha256": "69816006ec9b88c73f6d30e298f3edf613bb670262fef62ac719dc324ecdaf5c",
+  "browserEvidence": "checks.json",
+  "finalZip": "E:\\DONG_PHU\\2A\\web\\product\\giao-dien-web\\clothing-rail\\clothing-rail.zip",
+  "finalBytes": 324301,
+  "finalSha256": "4eda34c752940eb255ba8da2bb66e50cf9697296117fba36abc263d285e4851c",
+  "changedFiles": [
+    "LICENCE.txt",
+    "README.md"
+  ],
+  "allOtherEntryBytesUnchanged": true,
+  "zipCrcValid": true,
+  "allFinalEntriesMatchSource": true,
+  "reviewNoticeCoversReferenceDerivedCodeAndMedia": true,
+  "browserRerun": "Not repeated for two documentation changes. Every HTML/CSS/JS/media/vendor/CUSTOMISE byte is identical to the browser-tested baseline."
+}

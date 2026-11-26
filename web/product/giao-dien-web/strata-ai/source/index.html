@@ -9,19 +9,19 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-primary: #0d0c11;
-      --bg-elevated: #14121b;
-      --bg-glass: rgba(255, 255, 255, 0.04);
-      --bg-glass-strong: rgba(255, 255, 255, 0.08);
+      --bg-primary: #07110C;
+      --bg-elevated: #091510;
+      --bg-glass: rgba(243, 247, 239, 0.04);
+      --bg-glass-strong: rgba(243, 247, 239, 0.08);
       --text-primary: #ffffff;
-      --text-secondary: rgba(255, 255, 255, 0.72);
+      --text-secondary: rgba(243, 247, 239, 0.72);
       --text-muted: rgba(255, 255, 255, 0.45);
-      --accent-purple-start: #4d19b1;
-      --accent-purple-end: #6f5adc;
-      --accent-teal: #9ff0ec;
-      --accent-mint: #bdf7ee;
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-highlight: rgba(255, 255, 255, 0.16);
+      --accent-purple-start: #104c27;
+      --accent-purple-end: #1b802f;
+      --accent-teal: #e8e690;
+      --accent-mint: #f3edc4;
+      --border-subtle: rgba(243, 247, 239, 0.08);
+      --border-highlight: rgba(243, 247, 239, 0.16);
       --font-display: 'DM Sans', sans-serif;
       --font-sans: 'Inter', sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -154,8 +154,8 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: var(--accent-teal);
-      box-shadow: 0 0 12px var(--accent-teal);
+      background: #9ff0ec;
+      box-shadow: 0 0 12px #9ff0ec;
     }
     .hero-title {
       font-family: var(--font-display);
@@ -339,12 +339,12 @@
     .bar-fill-teal {
       height: 100%;
       border-radius: 999px;
-      background: linear-gradient(90deg, var(--accent-purple-end), var(--accent-teal));
+      background: linear-gradient(90deg, #6f5adc, #9ff0ec);
     }
     .bar-fill-purple {
       height: 100%;
       border-radius: 999px;
-      background: linear-gradient(90deg, var(--accent-purple-start), var(--accent-purple-end));
+      background: linear-gradient(90deg, #4d19b1, #6f5adc);
     }
     .bastion-grid {
       display: grid;
@@ -552,8 +552,8 @@
       --surface: #15141c;
       --fg: #ffffff;
       --muted: #9a98a6;
-      --accent: #7c5cff;
-      --accent-text: #bdf7ee;
+      --accent: #166B3D;
+      --accent-text: #cef5df;
       --on-accent: #ffffff;
       --font-display: 'DM Sans', sans-serif;
       --font-sans: 'Inter', sans-serif;
@@ -568,6 +568,21 @@
     button:active, a:active { transform: scale(0.97); }
     body[data-motion="paused"] *, body[data-motion="paused"] *::before, body[data-motion="paused"] *::after { animation-play-state: paused !important; transition-duration: 0.01ms !important; }
   
+    /* Multi-device responsive polish */
+    @media (max-width: 1024px) {
+      .hero-grid, .workbench-grid, .cards-3 { grid-template-columns: minmax(0, 1fr); }
+      .hero-grid > *, .workbench-grid > *, .cards-3 > *, .workbench-panel { min-width: 0; max-width: 100%; }
+    }
+    @media (max-width: 768px) {
+      .container { padding: 0 16px; }
+      .navbar { flex-wrap: wrap; gap: 10px; }
+      .nav-links { display: none; }
+      .nav-actions { flex-wrap: wrap; gap: 8px; }
+      .workbench-panel { padding: 18px 14px; overflow-x: auto; }
+      .workbench-panel > div { flex-wrap: wrap; gap: 10px; max-width: 100%; }
+      .workbench-panel pre, .workbench-panel code { max-width: 100%; overflow-x: auto; word-break: break-word; }
+      .stats-row { grid-template-columns: minmax(0, 1fr); }
+    }
   </style>
 </head>
 <body data-motion="active">

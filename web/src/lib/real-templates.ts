@@ -46,6 +46,1258 @@ export interface RealTemplate {
 }
 
 export const REAL_TEMPLATES: Record<string, RealTemplate> = {
+  t368: {
+    "slug": "barometer-bay",
+    "cat": "education",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Barometer Bay: Weather Atlas",
+        "desc": "Bảng quan trắc khí tượng ven biển tông cát hải đồ sáng, xanh hải quân và hổ phách với biểu đồ đường áp suất 6 ngày SVG chạy finite RAF qua 4 trạm khí tượng, nút đổi đơn vị °C/°F toàn trang, bảng tổng hợp 6 ngày và xuất bản tin TXT cục bộ. Không kèm API thời tiết trực tiếp.",
+        "tags": [
+          "Khí tượng hải đồ",
+          "Biểu đồ áp suất SVG",
+          "Chuyển đổi °C/°F"
+        ]
+      },
+      "en": {
+        "name": "Barometer Bay: Weather Atlas",
+        "desc": "A daylight coastal sand ivory, marine navy and amber meteorological observatory featuring an animated six-day barometric pressure spline SVG across four harbour stations, live °C / °F conversion, synoptic forecast ledger and local TXT bulletin export. Static showcase; no live weather feed.",
+        "tags": [
+          "Weather observatory",
+          "Pressure spline SVG",
+          "Unit switcher"
+        ]
+      },
+      "zh": {
+        "name": "Barometer Bay：海岸气象观测站",
+        "desc": "海图沙白、海军蓝与琥珀配色海岸气象观测面板，内置四座港口观测站六日气压曲线矢量动画、全页摄氏/华氏实时换算、天气预报总表及本地 TXT 简报导出。纯静态模板，不含实时气象接口。",
+        "tags": [
+          "气象仪表板",
+          "气压曲线矢量",
+          "温标切换"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t369: {
+    "slug": "foliodeck-stage",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Foliodeck Stage: Pitch Studio",
+        "desc": "Sân khấu trình chiếu pitch deck biên tập tông xanh rừng vân sam đậm, vàng giấy da và xanh ngọc với 5 trang slide tương tác chạy SVG đèn lồng phối cảnh bằng finite RAF, hỗ trợ phím mũi tên, thanh tiến độ, gợi ý diễn giả và khung ghi chú xuất kịch bản Markdown cục bộ.",
+        "tags": [
+          "Trình chiếu pitch deck",
+          "Slide tương tác SVG",
+          "Xuất kịch bản MD"
+        ]
+      },
+      "en": {
+        "name": "Foliodeck Stage: Pitch Studio",
+        "desc": "A deep spruce forest, parchment gold and sage mint keynote presentation showcase featuring five interactive slides with finite SVG lantern motion, keyboard arrow support, live speaker pacing cues, progress bar and local Markdown script export. Static offline bundle.",
+        "tags": [
+          "Pitch deck studio",
+          "Interactive slides",
+          "Markdown script"
+        ]
+      },
+      "zh": {
+        "name": "Foliodeck Stage：编辑风路演舞台",
+        "desc": "深云杉绿、羊皮金与薄荷绿配色在线路演演示模板，内置五页可交互幻灯片与几何灯笼矢量动画、方向键翻页、演讲计时提示、本地笔记区及 Markdown 演讲稿导出。纯静态离线可用。",
+        "tags": [
+          "路演幻灯片",
+          "交互演示舞台",
+          "Markdown 讲稿"
+        ]
+      }
+    }
+  },
+  t370: {
+    "slug": "kinetix-gantry",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Kinetix Gantry: Robotics Cell",
+        "desc": "Trang kỹ thuật tự động hoá công nghiệp tông bê tông sáng, than thép, đỏ son và xanh coban với cánh tay robot 2 khớp nối động học SVG xoay finite RAF qua 4 chế độ trạm, bộ ước tính chu kỳ theo tải trọng & tầm với và xuất cấu hình trạm JSON cục bộ. Không kèm điều khiển PLC.",
+        "tags": [
+          "Cánh tay robot SVG",
+          "Trạm tự động hoá",
+          "Xuất thông số JSON"
+        ]
+      },
+      "en": {
+        "name": "Kinetix Gantry: Robotics Cell",
+        "desc": "A daylight industrial putty, gunmetal charcoal, vermilion and steel cobalt robotics showcase featuring an articulated two-joint kinematic SVG arm across four workcell presets, local payload-and-reach cycle estimator, modular cell specs and live JSON specification export. Static demo; no PLC telemetry.",
+        "tags": [
+          "Kinematic arm SVG",
+          "Workcell robotics",
+          "JSON spec export"
+        ]
+      },
+      "zh": {
+        "name": "Kinetix Gantry：工业机械臂单元",
+        "desc": "工业混凝土灰、枪铁黑、朱红与钴蓝配色自动化工程展示页，内置双关节联动矢量机械臂四工况切换动画、负载与臂展节拍估算器及本地 JSON 工站规格导出。纯静态演示，不含 PLC 通信。",
+        "tags": [
+          "机械臂矢量",
+          "工业自动化",
+          "JSON 规格导出"
+        ]
+      }
+    }
+  },
+  t365: {
+    "slug": "caliper-wrist",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Caliper Wrist: Biometric Pod",
+        "desc": "Trang giới thiệu vòng đeo tay sinh trắc học không màn hình tông sứ linen sáng, đất nung và xanh khuynh diệp với mặt cảm biến quang học SVG xoay 4 kênh đo bằng RAF hữu hạn, bộ mô phỏng chỉ số sẵn sàng bằng 2 thanh trượt và xuất phiếu thông số TXT cục bộ. Không kèm kết nối Bluetooth hay thiết bị y tế.",
+        "tags": [
+          "Vòng đeo sinh trắc",
+          "Cảm biến quang SVG",
+          "Mô phỏng hồi phục"
+        ]
+      },
+      "en": {
+        "name": "Caliper Wrist: Biometric Pod",
+        "desc": "A daylight porcelain linen, terracotta clay and eucalyptus green hardware showcase featuring a rotating four-channel optical sensor dial SVG, dual-slider readiness simulator, three-layer hardware breakdown and local TXT spec card export. Static template; not a medical device.",
+        "tags": [
+          "Biometric band",
+          "Optical dial SVG",
+          "Readiness simulator"
+        ]
+      },
+      "zh": {
+        "name": "Caliper Wrist：无屏光学腕带",
+        "desc": "暖瓷亚麻、赤陶与桉树绿配色无屏生物传感腕带展示页，内置四通道光学传感表盘矢量旋转动画、双滑块每日恢复度模拟器及本地 TXT 规格卡导出。纯静态演示，非医疗设备。",
+        "tags": [
+          "智能穿戴",
+          "光学表盘矢量",
+          "恢复度模拟"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t366: {
+    "slug": "meridian-talent",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Meridian Talent: Hiring Conduit",
+        "desc": "Nền tảng tuyển dụng có cấu trúc tông kem thạch cao, tím mận và hổ phách với sơ đồ dải tuyển dụng 4 chặng SVG chạy finite RAF, bảng ước tính giờ phỏng vấn theo số vị trí và cấp bậc, 3 trụ cột đánh giá và xuất hồ sơ tuyển dụng JSON cục bộ. Không kèm máy chủ ATS.",
+        "tags": [
+          "Quy trình tuyển dụng",
+          "Dải conduit SVG",
+          "Ước tính lịch phỏng vấn"
+        ]
+      },
+      "en": {
+        "name": "Meridian Talent: Hiring Conduit",
+        "desc": "A warm alabaster, aubergine plum and amber ochre recruiting workbench featuring an animated four-stage ribbon conduit SVG, live hiring sprint capacity table by open roles and seniority track, rubric pillars and local JSON brief export. Static showcase; no ATS backend.",
+        "tags": [
+          "Talent pipeline",
+          "Ribbon conduit SVG",
+          "Sprint estimator"
+        ]
+      },
+      "zh": {
+        "name": "Meridian Talent：结构化招聘工作台",
+        "desc": "暖雪花石膏、梅紫与琥珀赭配色结构化招聘展示页，内置四阶段丝带管道矢量动画、按岗位数与职级实时估算的面试工时表及本地 JSON 招聘简报导出。纯静态模板，不含 ATS 后台。",
+        "tags": [
+          "招聘流程",
+          "丝带管道矢量",
+          "工时估算表"
+        ]
+      }
+    }
+  },
+  t367: {
+    "slug": "courtline-pro",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Courtline Pro: Match Basketball",
+        "desc": "Trang giới thiệu bóng thi đấu và thiết bị sân bóng rổ tông đá phiến tối, vàng chanh và đất nung với bản vẽ bóng & cung sân gỗ SVG xoay finite RAF qua 4 phiên bản, bộ chọn mặt sân cập nhật PSI/độ nảy trực tiếp, bảng so sánh thông số và xuất phiếu trang bị đội TXT cục bộ. Không kèm giỏ hàng.",
+        "tags": [
+          "Thiết bị bóng rổ",
+          "Bản vẽ bóng SVG",
+          "Chọn mặt sân PSI"
+        ]
+      },
+      "en": {
+        "name": "Courtline Pro: Match Basketball",
+        "desc": "A midnight pine slate, citron lime and terracotta athletic equipment showcase featuring a rotating four-edition match-ball seam blueprint SVG, interactive court surface and PSI tuner with meter readout, live specification table and local TXT team sheet export. Static showcase; no cart backend.",
+        "tags": [
+          "Court equipment",
+          "Ball blueprint SVG",
+          "Surface PSI tuner"
+        ]
+      },
+      "zh": {
+        "name": "Courtline Pro：比赛篮球工程展示",
+        "desc": "深松石板灰、柠檬黄与赤陶配色篮球装备展示页，内置四款可旋转比赛用球缝线与球场弧线矢量蓝图、按场地切换气压与耐磨仪表的调校面板及本地 TXT 球队装备单导出。纯静态展示，不含购物车。",
+        "tags": [
+          "篮球装备",
+          "球体矢量蓝图",
+          "场地气压调校"
+        ]
+      }
+    }
+  },
+  t362: {
+    "slug": "solstice-colophon",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Solstice Colophon: Studio Directory",
+        "desc": "Danh bạ liên hệ studio kiến trúc và chỉ dẫn không gian tông đá vôi sáng, nâu đồng và xanh thông với vòm quỹ đạo mặt trời SVG 4 văn phòng (Lisbon, Zurich, Kyoto, Montreal), bảng điều hướng 3 cột khắc chữ dọc SOLSTICE và xuất danh thiếp TXT cục bộ. Mẫu tĩnh minh hoạ, không kèm máy chủ biểu mẫu.",
+        "tags": [
+          "Danh bạ studio",
+          "Vòm mặt trời SVG",
+          "Xuất danh thiếp"
+        ]
+      },
+      "en": {
+        "name": "Solstice Colophon: Studio Directory",
+        "desc": "A daylight limestone, copper sienna and pine studio contact hub featuring an animated four-desk solar-arc SVG horizon, three-pane vertical SOLSTICE colophon directory, practice scopes and local TXT contact card export. Static template; no form backend.",
+        "tags": [
+          "Studio directory",
+          "Solar-arc SVG",
+          "Contact card"
+        ]
+      },
+      "zh": {
+        "name": "Solstice Colophon：建筑工作室名录",
+        "desc": "暖石灰岩、铜褐与松林绿配色工作室联络与尾注页，内置四城办公区太阳弧线矢量环、竖排 SOLSTICE 三栏目录、业务范围及本地 TXT 联系卡导出。纯静态模板，不含表单后台。",
+        "tags": [
+          "工作室名录",
+          "太阳弧矢量",
+          "本地联系卡"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t363: {
+    "slug": "maritime-drop",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Maritime Drop: Technical Atelier",
+        "desc": "Trang giới thiệu bộ sưu tập áo kỹ thuật chống thấm tông rêu đậm và vàng cúc tín hiệu với sơ đồ cắt may 4 mẫu áo SVG động bao quanh bởi vòng hạt chạy chữ, bảng chọn kích cỡ S–XL cập nhật thông số trực tiếp và xuất phiếu hỏi hàng TXT cục bộ. Không kèm giỏ hàng hay thanh toán.",
+        "tags": [
+          "Áo kỹ thuật",
+          "Vòng chữ ma trận SVG",
+          "Bảng size trực tiếp"
+        ]
+      },
+      "en": {
+        "name": "Maritime Drop: Technical Atelier",
+        "desc": "A deep moss espresso and signal marigold technical garment showcase featuring four switchable flat-pattern SVG plates encircled by a rotating dot-matrix ticker ring, interactive S–XL measurement table highlighting and local TXT enquiry export. Static showcase; no cart backend.",
+        "tags": [
+          "Technical drop",
+          "Dot-matrix ring",
+          "Live size table"
+        ]
+      },
+      "zh": {
+        "name": "Maritime Drop：机能服饰发布",
+        "desc": "深苔藓墨绿与信号金盏花黄配色机能服饰展示页，内置四款可切换立体裁片矢量图与旋转点阵文字环、S–XL 尺码实时高亮对照表及本地 TXT 询单导出。纯静态展示，不含购物车后台。",
+        "tags": [
+          "机能服饰",
+          "点阵环形字",
+          "尺码对照表"
+        ]
+      }
+    }
+  },
+  t364: {
+    "slug": "bastion-chronicle",
+    "cat": "entertainment",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Bastion Chronicle: Alpine Codex",
+        "desc": "Biên niên sử hư cấu lấy cảm hứng tranh khắc gỗ tông ngà băng sáng, đá phiến sắt và ngọc lục bảo với cầu pháo đài SVG động cùng huy chương 5 hồi xoay mượt, hồ sơ địa danh mở rộng, danh sách tiến độ đọc tích hợp và xuất ghi chú cốt truyện TXT cục bộ. Thế giới giả tưởng minh hoạ tĩnh.",
+        "tags": [
+          "Biên niên sử SVG",
+          "Huy chương 5 hồi",
+          "Tiến độ đọc"
+        ]
+      },
+      "en": {
+        "name": "Bastion Chronicle: Alpine Codex",
+        "desc": "A glacier ivory, ironwood slate and heraldic emerald woodcut-inspired codex featuring an animated alpine watchtower SVG and rotating five-act crest medallion, expandable gazetteer folios, interactive reading progress checklist and local TXT lore notes export. Static fictional world showcase.",
+        "tags": [
+          "Alpine codex",
+          "Five-act crest",
+          "Reading tracker"
+        ]
+      },
+      "zh": {
+        "name": "Bastion Chronicle：冰原要塞编年史",
+        "desc": "冰原象牙白、铁木板岩与纹章翠绿配色版画风奇幻编年史页，内置高山哨塔石桥矢量图与五幕旋转纹章、可展开地名档案、阅读进度清单及本地 TXT 设定笔记导出。纯静态虚构世界观展示。",
+        "tags": [
+          "奇幻编年史",
+          "五幕纹章",
+          "阅读进度"
+        ]
+      }
+    }
+  },
+  t359: {
+    "slug": "oakhaven-dispatch",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Oakhaven Dispatch: Rail Crew",
+        "desc": "Trang điều phối nhân sự đường sắt và hạ tầng tông đá sa thạch sáng và xanh tín hiệu với sơ đồ tuyến 4 phân khu đẳng trục SVG động, bộ ước tính giờ công theo kíp và xuất phiếu gọi kíp TXT cục bộ. Không kèm hệ thống điều độ trực tuyến.",
+        "tags": [
+          "Điều phối nhân sự",
+          "Sơ đồ tuyến SVG",
+          "Ước tính ca kíp"
+        ]
+      },
+      "en": {
+        "name": "Oakhaven Dispatch: Rail Crew",
+        "desc": "A daylight sandstone and forest green rail staffing showcase featuring an animated four-zone isometric SVG corridor map, crew shift estimator table and local TXT callout export. Static template; no live scheduling backend.",
+        "tags": [
+          "Crew dispatch",
+          "Corridor SVG",
+          "Shift estimator"
+        ]
+      },
+      "zh": {
+        "name": "Oakhaven Dispatch：铁路班组调度",
+        "desc": "暖砂岩与铁路信号绿配色基础设施人员调度展示页，内置四分区动态正交线路矢量图、班次工时估算表及本地 TXT 调度单导出。纯静态模板，不含后台调度系统。",
+        "tags": [
+          "人员调度",
+          "线路矢量图",
+          "班次估算"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t360: {
+    "slug": "cirrus-passring",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Cirrus PassRing: Guild Orbit",
+        "desc": "Danh bạ hội thủ công tông chàm đêm và xanh ngọc bạc hà với vòng quỹ đạo 5 thẻ hội viên SVG xoay elip mượt, bảng giới thiệu từng nghệ nhân, so sánh gói thành viên và xuất thông số thẻ JSON cục bộ. Không kèm đăng nhập hay ví số.",
+        "tags": [
+          "Vòng thẻ quỹ đạo",
+          "Danh bạ hội viên",
+          "Xuất thẻ JSON"
+        ]
+      },
+      "en": {
+        "name": "Cirrus PassRing: Guild Orbit",
+        "desc": "A midnight cobalt and mint jade craft guild directory featuring an animated five-card elliptical orbital SVG ring, live member spotlight, illustrative membership tiers and local JSON pass builder. Static showcase; no login backend.",
+        "tags": [
+          "Orbital cards",
+          "Guild directory",
+          "JSON pass"
+        ]
+      },
+      "zh": {
+        "name": "Cirrus PassRing：匠人环形名录",
+        "desc": "午夜钴蓝与薄荷青配色独立工艺协会名录页，内置五张会员卡椭圆轨道矢量旋转动画、成员焦点栏、会员档位对比及本地 JSON 通行证配置导出。纯静态模板，不含登录后台。",
+        "tags": [
+          "环形卡片",
+          "协会名录",
+          "JSON 通行证"
+        ]
+      }
+    }
+  },
+  t361: {
+    "slug": "almanac-twelve",
+    "cat": "entertainment",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Almanac Twelve: Year Recap",
+        "desc": "Niên giám tổng kết văn hoá tông giấy báo kem và đỏ rượu vang với dải 6 áp phích halftone SVG trượt theo thước thời gian và thanh kéo range, đánh dấu chương yêu thích và xuất danh sách đọc TXT cục bộ. Dữ liệu triển lãm minh hoạ tĩnh.",
+        "tags": [
+          "Tổng kết năm",
+          "Dải halftone SVG",
+          "Thước thời gian"
+        ]
+      },
+      "en": {
+        "name": "Almanac Twelve: Year Recap",
+        "desc": "An archival cream newsprint and claret burgundy cultural year recap featuring an animated six-poster halftone SVG strip, graduated timeline ruler scrubber, chapter bookmarks and local TXT reading list export. Illustrative demo data.",
+        "tags": [
+          "Year recap",
+          "Halftone SVG",
+          "Timeline scrubber"
+        ]
+      },
+      "zh": {
+        "name": "Almanac Twelve：年度文化回顾",
+        "desc": "复古米白新闻纸与酒红配色年度文化回顾页，内置六张半调网点矢量海报横带、刻度时间轴滑块、章节收藏及本地 TXT 阅读清单导出。演示数据仅供静态展示。",
+        "tags": [
+          "年度回顾",
+          "半调矢量",
+          "时间轴滑块"
+        ]
+      }
+    }
+  },
+  t356: {
+    "slug": "alder-fieldnotes",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Alder Fieldnotes: Acoustic Bento",
+        "desc": "Hồ sơ kiến trúc âm học dạng bento tông xanh phiến đá đêm và đồng hổ phách với máy hiện sóng 16 dải SVG động, bản đồ địa hình vịnh Bergen, quy trình 4 bước và tải tóm tắt brief TXT cục bộ. Không kèm máy chủ thu âm hay backend.",
+        "tags": [
+          "Hồ sơ bento",
+          "Máy hiện sóng SVG",
+          "Xuất brief TXT"
+        ]
+      },
+      "en": {
+        "name": "Alder Fieldnotes: Acoustic Bento",
+        "desc": "A nocturnal slate indigo and brass amber acoustic architect bento profile featuring an animated 16-band SVG oscilloscope, Bergen fjord contour map, four-step method tabs and local TXT brief export. Static showcase; no audio backend.",
+        "tags": [
+          "Bento profile",
+          "Oscilloscope SVG",
+          "TXT brief"
+        ]
+      },
+      "zh": {
+        "name": "Alder Fieldnotes：声学便当档案",
+        "desc": "深岩蓝与暖黄铜配色声学建筑师便当盒个人页，内置 16 频段动态矢量示波器、卑尔根等高线地图、四步流程切换及本地 TXT 简报导出。纯静态模板，不含音频后端。",
+        "tags": [
+          "便当档案",
+          "示波器矢量",
+          "本地简报"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t357: {
+    "slug": "sable-casedeck",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Sable CaseDeck: Folio Stack",
+        "desc": "Hồ sơ thiết kế công nghiệp và bao bì tông ô-liu khói tối và đỏ son đất nung với chồng 5 tấm dự án đẳng trục SVG tương tác, bộ lọc chuyên ngành, bảng danh mục triển lãm và tải hồ sơ JSON cục bộ. Dữ liệu demo tĩnh.",
+        "tags": [
+          "Thiết kế công nghiệp",
+          "Chồng thẻ SVG",
+          "Xuất JSON"
+        ]
+      },
+      "en": {
+        "name": "Sable CaseDeck: Folio Stack",
+        "desc": "A smoked olive charcoal and terracotta industrial design archive featuring a five-layer animated orthographic SVG case stack, discipline catalogue filter, workshop sequence and local JSON dossier export. Fictional demo plates; no CMS backend.",
+        "tags": [
+          "Industrial folio",
+          "Ortho stack SVG",
+          "JSON dossier"
+        ]
+      },
+      "zh": {
+        "name": "Sable CaseDeck：工业叠卡作品集",
+        "desc": "烟熏橄榄炭黑与赤陶红配色工业及包装设计作品集，内置五层正交矢量叠卡动画、学科筛选器、展览目录表及本地 JSON 档案导出。仅作静态演示。",
+        "tags": [
+          "工业作品集",
+          "叠卡矢量",
+          "JSON 导出"
+        ]
+      }
+    }
+  },
+  t358: {
+    "slug": "vellum-storyboard",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Vellum Storyboard: Motion Lab",
+        "desc": "Trang giới thiệu bộ preset chuyển động biên tập tông sứ sáng và xanh coban với lưới 9 thẻ nghiêng SVG động, đồ thị đường cong cubic-bezier trực tiếp, chọn thời lượng và trình xuất danh sách cảnh JSON cục bộ. Không kèm hệ thống thanh toán.",
+        "tags": [
+          "Preset chuyển động",
+          "Đồ thị Bezier SVG",
+          "Shot-list JSON"
+        ]
+      },
+      "en": {
+        "name": "Vellum Storyboard: Motion Lab",
+        "desc": "A daylight porcelain and ultramarine editorial motion kit page featuring a tilted nine-tile SVG storyboard matrix, live cubic-bezier curve plot, duration controls and local JSON shot-list builder. Static storefront; no checkout backend.",
+        "tags": [
+          "Motion presets",
+          "Bezier curve SVG",
+          "Shot-list JSON"
+        ]
+      },
+      "zh": {
+        "name": "Vellum Storyboard：动效分镜实验室",
+        "desc": "日间瓷白与群青钴蓝配色编排动效预设展示页，内置九格倾斜矢量分镜矩阵、实时贝塞尔曲线图、时长切换与本地 JSON 分镜清单导出。纯静态模板，不含结账后台。",
+        "tags": [
+          "动效预设",
+          "贝塞尔曲线",
+          "分镜清单"
+        ]
+      }
+    }
+  },
+  t353: {
+    "slug": "cipherloom-relay",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Cipherloom Relay: Protocol Board",
+        "desc": "Trang giao thức bảo mật tông rừng thông tối và xanh ngọc bạc hà với bảng mạch định tuyến 3 nút SVG có xung gói tin động, 4 chế độ mã hóa, bộ đo độ mạnh cụm mật khẩu và xuất protocol TXT cục bộ. Mẫu tĩnh, không kèm mạng truyền tin thật.",
+        "tags": ["Giao thức bảo mật", "Sơ đồ SVG", "Đo entropy cục bộ"]
+      },
+      "en": {
+        "name": "Cipherloom Relay: Protocol Board",
+        "desc": "A botanical pine and mint emerald privacy protocol page featuring an animated 3-node SVG relay switchboard, four encryption modes, a local passphrase entropy calculator and TXT brief export. Static showcase; no live network backend.",
+        "tags": ["Privacy protocol", "Relay SVG", "Entropy lab"]
+      },
+      "zh": {
+        "name": "Cipherloom Relay：隐私协议路由台",
+        "desc": "深松绿与薄荷青配色隐私协议展示页，内含动态三节点加密路由矢量图、四种协议模式切换、本地口令熵值测算及 TXT 简报导出。纯前端静态模板，不含真实加密后台。",
+        "tags": ["隐私协议", "矢量路由", "本地熵值测算"]
+      }
+    },
+    "access": "free"
+  },
+  t354: {
+    "slug": "trackline-dossier",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Trackline Dossier: 400m Splits",
+        "desc": "Hồ sơ vận động viên điền kinh tông bê tông sân vận động sáng và xanh coban với đường chạy 400m & đồng hồ bấm giờ SVG quay theo 4 cự ly, bảng thành tích giải đấu và tải hồ sơ báo chí JSON cục bộ. Dữ liệu minh họa tĩnh.",
+        "tags": ["Hồ sơ thể thao", "Đường chạy SVG", "Xuất JSON"]
+      },
+      "en": {
+        "name": "Trackline Dossier: 400m Splits",
+        "desc": "A stadium concrete and cobalt blue track athlete portfolio with an animated 400m oval and chronometer SVG across four race distances, season competition table and local press-card JSON download. Fictional demo data; no live timing feed.",
+        "tags": ["Athlete dossier", "400m oval SVG", "Press JSON"]
+      },
+      "zh": {
+        "name": "Trackline Dossier：400 米田径分段档案",
+        "desc": "体育场浅灰与钴蓝配色田径运动员个人档案，内置四项距离动态 400 米跑道与计时表矢量图、赛季成绩表及本地媒体资料 JSON 导出。演示数据仅供模板展示。",
+        "tags": ["运动员档案", "跑道矢量图", "媒体卡片导出"]
+      }
+    }
+  },
+  t355: {
+    "slug": "quartz-treasury",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Quartz Treasury: Maturity Ledger",
+        "desc": "Trang quản trị nguồn vốn tông giấy ngà và tím mận hoàng gia với biểu đồ thang kỳ hạn 4 bậc & lăng kính SVG động, bảng phân bổ 4 kỳ hạn cập nhật tức thời theo quy mô vốn và xuất memo JSON cục bộ. Số liệu minh họa tĩnh, không phải tư vấn đầu tư.",
+        "tags": ["Tài chính sổ cái", "Thang kỳ hạn SVG", "Xuất JSON"]
+      },
+      "en": {
+        "name": "Quartz Treasury: Maturity Ledger",
+        "desc": "An ivory ledger and sovereign plum treasury model featuring an animated 4-bucket SVG maturity ladder and faceted prism, live recalculating allocation table and local JSON memo export. Illustrative demo math only; not financial advice.",
+        "tags": ["Treasury ledger", "Maturity SVG", "JSON memo"]
+      },
+      "zh": {
+        "name": "Quartz Treasury：国债期限阶梯账本",
+        "desc": "暖象牙纸与绛紫色机构现金管理展示页，内含动态四档期限柱图与棱镜矢量插画、随资金规模实时测算的配置表及本地 JSON 简报导出。仅作静态演示，不构成投资建议。",
+        "tags": ["金融账本", "期限阶梯矢量", "JSON 导出"]
+      }
+    }
+  },
+  t350: {
+    "slug": "loomfield-tapestry",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Loomfield Studio: Woven Tapestry",
+        "desc": "Hồ sơ xưởng dệt kiến trúc tông chàm mực sâu và vàng nghệ với khung dệt Jacquard SVG tự vẽ có vật lý lò xo giảm chấn, 4 họa tiết dệt, bảng thông số sợi và tải file TXT cục bộ. Không backend hay giỏ hàng đi kèm.",
+        "tags": ["Dệt kiến trúc", "Khung dệt SVG", "Xuất TXT"]
+      },
+      "en": {
+        "name": "Loomfield Studio: Woven Tapestry",
+        "desc": "An indigo dye vault and saffron gold textile studio portfolio featuring an interactive inline SVG Jacquard tapestry with damped spring drape physics, four woven motifs, fiber specs and local TXT export. No backend or checkout bundled.",
+        "tags": ["Textile portfolio", "Loom SVG", "TXT export"]
+      },
+      "zh": {
+        "name": "Loomfield Studio：建筑织毯工坊",
+        "desc": "深靛青与藏红花金色织物工作室作品集，内置阻尼弹簧悬垂物理交互矢量织毯、4 种织纹切换、纤维规格表及本地 TXT 导出。纯前端静态模板，不含后台服务。",
+        "tags": ["织物作品集", "矢量织机", "TXT 导出"]
+      }
+    },
+    "access": "free"
+  },
+  t351: {
+    "slug": "cinevault-reels",
+    "cat": "entertainment",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Cinevault Archive: 35mm Reels",
+        "desc": "Trang lưu trữ phim ngắn tông phòng tối espresso và đỏ máy chiếu với máy chiếu 35mm 2 trục quay quán tính SVG, bộ đổi tỷ lệ khung hình 1.37/1.85/2.39, lịch chiếu rạp và xuất cue JSON cục bộ. Minh họa tĩnh, không kèm phát video trực tuyến.",
+        "tags": ["Điện ảnh 35mm", "Máy chiếu SVG", "Xuất JSON"]
+      },
+      "en": {
+        "name": "Cinevault Archive: 35mm Reels",
+        "desc": "A darkroom espresso and projector vermilion short-film archive with an animated twin-spool 35mm SVG projector, live 1.37/1.85/2.39 aperture matte switcher, theatrical screening timetable and local cue-sheet JSON export. Static showcase; no streaming backend.",
+        "tags": ["35mm cinema", "Projector SVG", "JSON export"]
+      },
+      "zh": {
+        "name": "Cinevault Archive：35mm 胶片放映档案",
+        "desc": "暗房浓缩褐与放映红短片展映页，内含双卷轴 35mm 惯性旋转矢量放映机、1.37/1.85/2.39 画幅遮幅切换、展映排片表及本地 JSON 场记导出。纯前端展示，不含流媒体后台。",
+        "tags": ["35mm 电影", "矢量放映机", "JSON 导出"]
+      }
+    }
+  },
+  t352: {
+    "slug": "veranda-levels",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Veranda Levels: Timber Elevation",
+        "desc": "Trang bất động sản kiến trúc tông đá vôi sáng và xanh tuyết tùng với mặt cắt 6 tầng gỗ–đá vôi SVG động, mô phỏng 3 góc nắng, chuyển đổi đơn vị m²/sq ft và tải hồ sơ tầng TXT cục bộ. Dữ liệu minh họa, không kết nối CRM thật.",
+        "tags": ["Kiến trúc gỗ", "Chọn tầng SVG", "Mô phỏng nắng"]
+      },
+      "en": {
+        "name": "Veranda Levels: Timber Elevation",
+        "desc": "A warm architectural limestone ivory and cedar residential showcase with an interactive 6-level SVG timber courtyard cross-section, morning-to-afternoon sun path simulator, metric/imperial unit toggle and local TXT floor brief download. Illustrative demo; no live CRM.",
+        "tags": ["Real estate", "Elevation SVG", "Sun simulator"]
+      },
+      "zh": {
+        "name": "Veranda Levels：木构院落楼层选景",
+        "desc": "暖石灰岩与雪松绿建筑住宅展示页，配备 6 层木构退台剖面交互矢量图、三时段日照轨迹切换、平方米/平方英尺换算及本地 TXT 户型简报导出。仅作前端演示，不含真实房源系统。",
+        "tags": ["建筑住宅", "楼层剖面矢量", "日照模拟"]
+      }
+    }
+  },
+  t347: {
+    "slug": "harborline-404",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Harborline 404: Maritime Signal",
+        "desc": "Trang 404 tông xanh hải đồ đêm và đồng hổ phách với ngọn hải đăng SVG tự vẽ, la bàn chọn 4 góc phương vị và bộ khớp đường dẫn lỗi cục bộ. Không backend hay dịch vụ theo dõi đi kèm.",
+        "tags": ["Trang 404", "Hải đăng SVG", "Dò route cục bộ"]
+      },
+      "en": {
+        "name": "Harborline 404: Maritime Signal",
+        "desc": "An observatory navy and warm amber 404 recovery page featuring an original brass lighthouse SVG beacon, four azimuth bearings and a local broken-path matcher. No backend or tracking bundled.",
+        "tags": ["404 page", "Lighthouse SVG", "Local route matcher"]
+      },
+      "zh": {
+        "name": "Harborline 404：海图信标引导页",
+        "desc": "深海藏青与琥珀铜配色 404 引导页，内含原创灯塔方位罗盘矢量插画、四向方位切换与本地失效路径匹配。纯前端静态模板，不含后台服务。",
+        "tags": ["404 页面", "灯塔矢量", "本地路径匹配"]
+      }
+    },
+    "access": "free"
+  },
+  t348: {
+    "slug": "kilnform-atelier",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Kilnform Atelier: Ceramic Bench",
+        "desc": "Showroom gốm kiến trúc tông giấy cát ấm và đất nung với 4 dáng bình SVG tỷ lệ, 4 lớp men khoáng, 3 cấp kích thước và xuất bản thông số TXT/SVG cục bộ. Minh họa thiết kế, không kèm giỏ hàng hay đặt hàng.",
+        "tags": ["Gốm kiến trúc", "Bàn men SVG", "Xuất TXT/SVG"]
+      },
+      "en": {
+        "name": "Kilnform Atelier: Ceramic Bench",
+        "desc": "A warm sandstone parchment and terracotta ceramics showcase with four proportional SVG vessel silhouettes, four stoneware glazes, three scales and local TXT/SVG spec export. Illustrative studio bench; no cart or checkout bundled.",
+        "tags": ["Ceramics", "Glaze workbench", "TXT/SVG export"]
+      },
+      "zh": {
+        "name": "Kilnform Atelier：建筑陶艺釉面台",
+        "desc": "暖砂纸与窑变陶土色建筑陶艺展示页，内置 4 种比例矢量器型、4 款矿石釉色、3 档尺寸规格及本地 TXT/SVG 参数导出。仅作设计展示，不含商城下单后台。",
+        "tags": ["建筑陶艺", "釉面配置台", "TXT/SVG 导出"]
+      }
+    }
+  },
+  t349: {
+    "slug": "solgrid-dispatch",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Solgrid Dispatch: Microgrid Model",
+        "desc": "Bảng mô phỏng điện mặt trời và pin lưu trữ tông đá bazan ấm và đồng mặt trời với sơ đồ PV – inverter – tủ pin LFP 6 cell SVG động, bảng cân bằng 4 khung giờ và xuất JSON cục bộ. Tính toán minh họa, không kết nối công tơ thật.",
+        "tags": ["Điện mặt trời", "Sơ đồ pin SVG", "Xuất JSON"]
+      },
+      "en": {
+        "name": "Solgrid Dispatch: Microgrid Model",
+        "desc": "A charcoal basalt and solar copper microgrid planner with an animated PV array, hybrid inverter and 6-cell LFP battery SVG schematic, live 4-window kWh dispatch table and local JSON export. Illustrative calculator; no live utility telemetry.",
+        "tags": ["Microgrid", "Solar SVG", "JSON export"]
+      },
+      "zh": {
+        "name": "Solgrid Dispatch：光伏储能调度台",
+        "desc": "炭黑玄武岩与暖铜色微电网规划页，包含动态光伏阵列、逆变器与六节储能电池矢量示意图、四时段 kWh 平衡表及本地 JSON 导出。仅作前端演示测算，不接入真实电表。",
+        "tags": ["微电网", "光伏示意图", "JSON 导出"]
+      }
+    }
+  },
+  t344: {
+    "slug": "faq-cta",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "Clear Desk: Help Index",
+            "desc": "Chỉ mục tám câu hỏi có tìm kiếm theo từ, lọc chủ đề, liên kết đến câu trả lời và tải TXT các đáp án phù hợp. Hoạt động cục bộ; không AI hay dịch vụ hỗ trợ phía sau.",
+            "tags": [
+                "Trợ giúp",
+                "Tìm kiếm cục bộ",
+                "Xuất TXT"
+            ]
+        },
+        "en": {
+            "name": "Clear Desk: Help Index",
+            "desc": "Eight real expandable answers with literal word search, topic filters, answer links and matching-answer TXT download. Runs locally without an AI or support service.",
+            "tags": [
+                "Help index",
+                "Local search",
+                "TXT export"
+            ]
+        },
+        "zh": {
+            "name": "Clear Desk: 帮助索引",
+            "desc": "八个可展开的答案，支持字面词语搜索、主题筛选、答案链接与匹配答案TXT下载。在本地运行，不含AI或客服服务。",
+            "tags": [
+                "帮助索引",
+                "本地搜索",
+                "TXT导出"
+            ]
+        }
+    },
+    "access": "free"
+},
+  t345: {
+    "slug": "wisa-space",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "WISA: Form & Space",
+            "desc": "Cấu hình kệ ba khoang với chiều rộng, chiều cao và ba màu hoàn thiện. Tính kích thước tổng và tải sơ đồ SVG theo tỷ lệ. Minh họa thiết kế, không phải bản vẽ thi công hay hệ thống đặt hàng.",
+            "tags": [
+                "Nội thất",
+                "Cấu hình kệ",
+                "Xuất SVG"
+            ]
+        },
+        "en": {
+            "name": "WISA: Form & Space",
+            "desc": "Compose a three-bay shelf with width, height and finish controls. Read computed dimensions and download a proportional SVG study. An illustration, not construction documentation or an ordering system.",
+            "tags": [
+                "Furniture",
+                "Shelf configurator",
+                "SVG export"
+            ]
+        },
+        "zh": {
+            "name": "WISA: 形与空间",
+            "desc": "配置三格书架的宽度、高度和三种颜色，计算整体尺寸并下载比例SVG示意图。用于设计比较，不是施工图或订购系统。",
+            "tags": [
+                "家具",
+                "书架配置",
+                "SVG导出"
+            ]
+        }
+    }
+},
+  t346: {
+    "slug": "flowmate",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "FlowMate: Local Task Board",
+            "desc": "Bảng việc ba trạng thái: thêm, sửa, chuyển và xóa có xác nhận, đếm thực tế, xuất/nhập JSON được kiểm tra. Dữ liệu trong phiên, cần lưu trước khi đóng; không tài khoản hay đồng bộ đám mây.",
+            "tags": [
+                "Bảng công việc",
+                "JSON cục bộ",
+                "Ba trạng thái"
+            ]
+        },
+        "en": {
+            "name": "FlowMate: Local Task Board",
+            "desc": "A working three-stage task board: add, edit, move and confirm removal, read real counts, save or open validated JSON. Save before closing; no account or cloud sync.",
+            "tags": [
+                "Task board",
+                "Local JSON",
+                "Three stages"
+            ]
+        },
+        "zh": {
+            "name": "FlowMate: 本地任务板",
+            "desc": "三阶段任务板：新增、编辑、移动、确认删除，显示实际计数并保存或打开经过验证的JSON。关闭前需保存，不含账户或云同步。",
+            "tags": [
+                "任务板",
+                "本地JSON",
+                "三个阶段"
+            ]
+        }
+    }
+},
+  t343: {
+    "slug": "logoisum-video-agency",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "Frame Department: Composition Studio",
+            "desc": "Studio motion với ba bố cục đồ họa SVG gốc. Thử khung ngang/vuông/dọc, đặt tên và tải contact sheet SVG tự chứa. Đồ họa được bố cục lại theo tỷ lệ; không dựng hoặc xuất video.",
+            "tags": [
+                "Studio motion",
+                "Ba tỷ lệ",
+                "Contact sheet SVG"
+            ]
+        },
+        "en": {
+            "name": "Frame Department: Composition Studio",
+            "desc": "A fictional motion studio with three original graphic studies that recompose for landscape, square or portrait. Name the study and download a self-contained SVG contact sheet. No video renderer.",
+            "tags": [
+                "Motion studio",
+                "Three frame shapes",
+                "SVG contact sheet"
+            ]
+        },
+        "zh": {
+            "name": "Frame Department: 构图工作室",
+            "desc": "虚构动态设计工作室，含三个原创图形方案，可按横向、正方形及纵向重新构图。支持命名并下载独立SVG联络表，不含视频渲染。",
+            "tags": [
+                "动态设计",
+                "三种画幅",
+                "SVG联络表"
+            ]
+        }
+    }
+},
+  t342: {
+    "slug": "hr-saas-hero",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "Overlap: Team Hours",
+            "desc": "So sánh ba khoảng giờ cùng ngày và múi giờ, tính phần giao theo phút, kiểm tra cuộc họp có vừa và tải kế hoạch TXT. Có timeline 24 giờ, trạng thái không trùng và chặn dữ liệu sai; không kết nối lịch.",
+            "tags": [
+                "Giờ chung của nhóm",
+                "Phút chính xác",
+                "Xuất TXT"
+            ]
+        },
+        "en": {
+            "name": "Overlap: Team Hours",
+            "desc": "A working three-person same-day, same-timezone availability planner with integer-minute overlap, meeting-fit checks, a 24-hour timeline and TXT plan download. Honest empty/invalid states; no calendar connection.",
+            "tags": [
+                "Team overlap",
+                "Integer minutes",
+                "TXT export"
+            ]
+        },
+        "zh": {
+            "name": "Overlap: 团队共同时间",
+            "desc": "三人同日同一时区的可用时间规划工具，按整数分钟计算交集、检查会议时长，提供24小时时间线及TXT下载。含无交集和错误状态，不连接日历。",
+            "tags": [
+                "共同时间",
+                "整数分钟",
+                "TXT导出"
+            ]
+        }
+    }
+},
+  t341: {
+    "slug": "beauty-categories",
+    "cat": "commerce",
+    "access": "free",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "Morrow: Beauty Categories",
+            "desc": "Bộ sưu tập chăm sóc cơ thể minh họa với sáu bao bì SVG gốc, lọc Face/Tools/Body và danh sách quà tải TXT tại máy. Lựa chọn giữ nguyên khi đổi bộ lọc; không có đặt hàng hoặc thanh toán.",
+            "tags": [
+                "Bộ sưu tập",
+                "Lọc danh mục",
+                "Danh sách quà"
+            ]
+        },
+        "en": {
+            "name": "Morrow: Beauty Categories",
+            "desc": "A fictional care collection with six original SVG packages, Face/Tools/Body filters and a working local TXT gift list. Selections persist across filters. No ordering or payments.",
+            "tags": [
+                "Care collection",
+                "Category filters",
+                "Gift list"
+            ]
+        },
+        "zh": {
+            "name": "Morrow: 护理分类系列",
+            "desc": "虚构护理系列，含六款原创SVG包装、Face/Tools/Body分类筛选与本地TXT礼物清单。切换分类保留选择，不含订购或付款服务。",
+            "tags": [
+                "护理系列",
+                "分类筛选",
+                "礼物清单"
+            ]
+        }
+    }
+},
+  t340: {
+    "slug": "acreage-farming",
+    "cat": "education",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "Acreage: Bed Planner",
+            "desc": "Công cụ bố trí luống chữ nhật theo sáu kích thước mét: đếm luống, diện tích, khoảng đi và lề; xuất sơ đồ SVG đúng tỷ lệ. Tính hình học tại máy, không dự báo cây trồng hay năng suất.",
+            "tags": [
+                "Bố trí luống",
+                "Sơ đồ tỷ lệ",
+                "Xuất SVG"
+            ]
+        },
+        "en": {
+            "name": "Acreage: Bed Planner",
+            "desc": "A working six-dimension rectangular bed layout tool. Counts beds, measures bed/outside area, preserves paths and margins, and exports a scaled SVG. Local geometry only; no crop or yield prediction.",
+            "tags": [
+                "Bed layout",
+                "Scaled diagram",
+                "SVG export"
+            ]
+        },
+        "zh": {
+            "name": "Acreage: 菜床布局工具",
+            "desc": "可使用的矩形菜床规划工具，输入六项米制尺寸，计算数量与内外面积，保留通道和边距，并导出按比例 SVG。仅本地几何计算，不预测作物或产量。",
+            "tags": [
+                "菜床布局",
+                "比例图",
+                "SVG导出"
+            ]
+        }
+    }
+},
+  t339: {
+    "slug": "clearinvoice-saas-hero",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "ClearInvoice: Quote Studio",
+            "desc": "Soạn bản nháp báo giá cục bộ với ba dòng, số học cent chính xác, hai vùng tổng trực tiếp và tải văn bản. USD/EUR/GBP chỉ đổi nhãn; không có thuế, chuyển đổi tiền hay thanh toán.",
+            "tags": [
+                "Báo giá",
+                "Số học cent",
+                "Xuất văn bản"
+            ]
+        },
+        "en": {
+            "name": "ClearInvoice: Quote Studio",
+            "desc": "A local three-line quote draft editor with exact cent arithmetic, live receipt and editor totals, reset and text download. USD/EUR/GBP labels only; no tax, conversion or payments.",
+            "tags": [
+                "Quote draft",
+                "Exact cents",
+                "Text export"
+            ]
+        },
+        "zh": {
+            "name": "ClearInvoice: 报价工作室",
+            "desc": "本地三行报价草稿编辑器，使用整数分精确计算，含实时收据、编辑区总额、重置及文本下载。USD/EUR/GBP 仅更换标签，不含税务、汇率或付款服务。",
+            "tags": [
+                "报价草稿",
+                "精确计算",
+                "文本导出"
+            ]
+        }
+    }
+},
+  t338: {
+    "slug": "pixel-grid-hover",
+    "cat": "portfolio",
+    "access": "free",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+        "vi": {
+            "name": "Square Practice: Pixel Grid Hover",
+            "desc": "Portfolio studio nhận diện với ba bộ SVG gốc, chuyển cảnh pixel, chọn dự án và ghi chú mở rộng. Mã thuần chạy offline; các dự án là concept hư cấu.",
+            "tags": [
+                "Portfolio",
+                "Pixel motion",
+                "SVG gốc"
+            ]
+        },
+        "en": {
+            "name": "Square Practice: Pixel Grid Hover",
+            "desc": "An identity studio portfolio with three original SVG concept studies, a cancellable pixel-wipe viewer, project choices and expandable case notes. Works offline; all projects are fictional concepts.",
+            "tags": [
+                "Portfolio",
+                "Pixel motion",
+                "Original SVG"
+            ]
+        },
+        "zh": {
+            "name": "Square Practice: 像素作品集",
+            "desc": "品牌设计工作室作品集，含三个原创 SVG 概念项目、可中断像素切换、项目选择与可展开说明。支持离线使用；全部项目均为虚构概念。",
+            "tags": [
+                "作品集",
+                "像素动效",
+                "原创SVG"
+            ]
+        }
+    }
+},
+  t337: {
+    slug: 'codercrest', cat: 'education', video: true, version: '1.0.0',
+    copy: {
+      vi: { name: 'CoderCrest: Local JSON workbench', desc: 'Công cụ JSON cục bộ: kiểm tra cú pháp, định dạng 2/4 dấu cách, minify, đếm byte UTF-8 và tải .json. Giữ nguyên số lớn, thứ tự và khóa trùng, chuỗi escape; có bốn ví dụ tương tác. Không có API hoặc tài khoản.', tags: ['Công cụ JSON', 'Xử lý cục bộ', 'Giữ nguyên giá trị'] },
+      en: { name: 'CoderCrest: Local JSON workbench', desc: 'A working local JSON syntax checker, 2/4-space formatter, minifier, UTF-8 byte counter and download tool. Preserves number literals, key order, duplicate keys and escapes; includes four loadable cases. No API or account.', tags: ['JSON workbench', 'Local processing', 'Value preservation'] },
+      zh: { name: 'CoderCrest: 本地 JSON 工作台', desc: '可实际使用的本地 JSON 语法检查、2/4 空格格式化、压缩、UTF-8 字节统计与下载工具。保留数值原文、键顺序、重复键及转义，含四个可加载示例；不含 API 或账户。', tags: ['JSON 工作台', '本地处理', '保留原始值'] }
+    }
+  },
+  t336: {
+    slug: 'urban-jungle', cat: 'commerce', video: true, version: '1.0.0',
+    copy: {
+      vi: { name: 'Urban Jungle: Room studies', desc: 'Studio cây minh họa với công cụ bố trí ba chậu trong sơ đồ phòng. Kéo, dùng bàn phím hoặc nút hướng, xem vị trí phần trăm, kiểm tra tâm chậu chồng sofa và tải SVG cục bộ. Sơ đồ không có tỷ lệ đo thực.', tags: ['Studio cây', 'Bố trí phòng', 'Xuất SVG'] },
+      en: { name: 'Urban Jungle: Room studies', desc: 'An illustrated plant studio with a three-planter room tool. Drag, use arrow keys or direction buttons, inspect percentage positions and sofa-centre overlap, then download a local SVG. An illustrative diagram, not a scaled plan.', tags: ['Plant studio', 'Room planner', 'SVG export'] },
+      zh: { name: 'Urban Jungle: 房间布局研究', desc: '植物工作室插画模板，含三个花盆的房间布局工具。支持拖动、键盘或方向按钮，显示百分比位置与沙发中心重叠提示，并在本地下载 SVG；示意图不代表真实尺寸。', tags: ['植物工作室', '房间布局', 'SVG 导出'] }
+    }
+  },
+  t335: {
+    slug: 'audio-showcase', cat: 'entertainment', access: 'free', video: true, version: '1.0.0',
+    copy: {
+      vi: { name: 'Tonefield: Audio Showcase', desc: 'Nhãn âm thanh giả định với ba đoạn synth gốc bốn giây. Bộ nghe thực có chọn bài, phát/dừng, tua, âm lượng và tải WAV; waveform đo từ audio cục bộ. Không có giỏ hàng hoặc đăng ký.', tags: ['Âm thanh gốc', 'Bộ nghe offline', 'WAV'] },
+      en: { name: 'Tonefield: Audio Showcase', desc: 'A fictional sound label with three original four-second synth studies. Play, pause, seek, adjust volume and download local WAVs; waveform artwork is measured from the actual audio. No checkout or subscription.', tags: ['Original audio', 'Offline player', 'WAV files'] },
+      zh: { name: 'Tonefield: 声音展示', desc: '虚构唱片品牌模板，含三段原创四秒合成声音。可切换、播放、暂停、拖动进度、调音量及下载本地 WAV；波形取自真实音频。不含购物或订阅服务。', tags: ['原创音频', '离线播放器', 'WAV 文件'] }
+    }
+  },
+  t334: {
+    slug: 'art-landing', cat: 'commerce', video: true, version: '1.0.0',
+    copy: {
+      vi: { name: 'Open Form: Art Landing', desc: 'Studio tranh đồ họa với ba tác phẩm tự tạo. Chọn khổ A3/A2/vuông, độ rộng mat và màu khung để xem kích thước ngoài tính theo mm, rồi tải kế hoạch hoặc mở email nháp; không nhận đơn hay thanh toán.', tags: ['Studio tranh', 'Tính kích thước khung', 'Kế hoạch treo tranh'] },
+      en: { name: 'Open Form: Art Landing', desc: 'A graphic print studio with three original studies. Choose A3/A2/Square paper, mat width and frame finish, calculate the outer footprint and download a framing plan or open an email draft. No orders or checkout.', tags: ['Print studio', 'Frame configurator', 'Framing plan'] },
+      zh: { name: 'Open Form: Art Landing', desc: '平面版画工作室模板，含三件原创作品。可选择 A3/A2/方形纸张、卡纸宽度与框色，计算外部尺寸并下载装框方案或打开邮件草稿；不含下单与支付。', tags: ['版画工作室', '画框配置', '装框方案'] }
+    }
+  },
+  t333: {
+    slug: 'dreamcore-landing', cat: 'entertainment', video: true, version: '1.0.0',
+    copy: {
+      vi: { name: 'Dreamcore: Rooms without an address', desc: 'Triển lãm tưởng tượng gồm ba căn phòng SVG tự tạo, chuyển cảnh hai chiều và ba bảng màu. Khách viết lời nhắn rồi tải postcard SVG ngay trên máy; không có vé hoặc dịch vụ gửi dữ liệu.', tags: ['Nghệ thuật tương tác', 'Chuyển phòng', 'Postcard SVG'] },
+      en: { name: 'Dreamcore: Rooms without an address', desc: 'An imaginary exhibition of three original SVG rooms with bidirectional scene transitions and three palettes. Add a message and download a self-contained postcard locally. No tickets or delivery service.', tags: ['Interactive art', 'Room transitions', 'SVG postcard'] },
+      zh: { name: 'Dreamcore: 无地址的房间', desc: '由三个原创 SVG 房间组成的虚拟展览，支持双向场景切换及三种配色。填写留言后可在本地下载独立明信片文件；不含售票或发送服务。', tags: ['互动艺术', '场景切换', 'SVG 明信片'] }
+    }
+  },
+  t332: {
+    slug: 'vision-reveal', cat: 'portfolio', access: 'free', video: true, version: '1.0.0',
+    copy: {
+      vi: { name: 'Vision Reveal', desc: 'Studio đồ họa với ba nghiên cứu tự tạo, thanh kéo so sánh bản dựng và poster hoàn chỉnh. Bộ soạn brief tạo văn bản, tệp tải xuống và email nháp ngay trên máy; không gửi dữ liệu.', tags: ['Studio đồ họa', 'So sánh tác phẩm', 'Soạn brief'] },
+      en: { name: 'Vision Reveal', desc: 'A graphic studio with three original studies and a draggable construction-to-poster comparison. Compose local project briefs, download text and open an email draft; no data is sent.', tags: ['Graphic studio', 'Artwork comparison', 'Brief composer'] },
+      zh: { name: 'Vision Reveal', desc: '平面设计工作室模板，含三个原创研究及可拖动的草图与成品对比。可在本地编写项目简报、下载文本并打开邮件草稿；不发送数据。', tags: ['平面设计', '作品对比', '简报编辑'] }
+    }
+  },
+  t331: {
+    slug: 'equilibrium',
+    cat: 'commerce',
+    version: "1.0.1",
+    video: true,
+    copy: {
+      vi: {
+        name: 'Equilibrium — Liquid Glass Wellness',
+        desc: "Trang wellness với nền video kính lỏng, bộ đếm nhịp thở 60 giây và lịch hoạt động tính tổng phút; form chỉ minh họa cục bộ.",
+        tags: ['Liquid Glass', 'Wellness App', 'Breathwork Canvas']
+      },
+      en: {
+        name: 'Equilibrium — Liquid Glass Wellness',
+        desc: "Liquid-glass video landing page with a sixty-second breathing timer and a daily activity planner that totals selected minutes. Forms are local demos.",
+        tags: ['Liquid Glass', 'Wellness App', 'Breathwork Canvas']
+      },
+      zh: {
+        name: 'Equilibrium — 液态玻璃身心健康主页',
+        desc: "液态玻璃视频落地页，提供六十秒呼吸计时与每日活动分钟统计；表单仅为本地演示。",
+        tags: ['液态玻璃', '身心健康', '呼吸冥想画布']
+      }
+    }
+  },
+
+  t330: {
+    slug: 'blog-showcase',
+    cat: 'portfolio',
+    version: "1.0.1",
+    video: true,
+    copy: {
+      vi: {
+        name: 'Behind the Lens — Photography Journal',
+        desc: "Tạp chí nhiếp ảnh với bốn bài mẫu, video cục bộ, bộ lọc chủ đề và cửa sổ đọc bài; viewfinder minh họa hệ số crop 1,5× và góc nhìn, form chỉ kiểm tra cục bộ.",
+        tags: ['Photography Blog', 'Video Cards', 'Optical Viewfinder']
+      },
+      en: {
+        name: 'Behind the Lens — Photography Journal',
+        desc: "A photography journal with four local-video essays, category filters and an accessible reader; an illustrative 1.5× crop viewfinder with angle readouts and a local-only form.",
+        tags: ['Photography Blog', 'Video Cards', 'Optical Viewfinder']
+      },
+      zh: {
+        name: 'Behind the Lens — 摄影师视觉日志',
+        desc: "摄影日志含四篇本地视频示例文章、分类筛选与无障碍阅读弹窗，并提供1.5倍裁切取景示意、视角计算及本地表单演示。",
+        tags: ['摄影博客', '视频卡片', '光学取景模拟']
+      }
+    }
+  },
+
+  t329: {
+    slug: 'balloon-drop',
+    cat: 'commerce',
+    access: 'free',
+    version: "1.0.1",
+    video: true,
+    copy: {
+      vi: {
+        name: 'olla — Stack-Smart Kitchenware',
+        desc: "Cảnh grill treo bằng bóng bay hạ xuống bếp theo cuộn, với 48 khung hình cục bộ, bộ tính không gian minh họa và hộp xem sản phẩm mẫu.",
+        tags: ['Scroll Physics', 'Dual-Canvas Clip', 'Kitchenware D2C']
+      },
+      en: {
+        name: 'olla — Stack-Smart Kitchenware',
+        desc: "A balloon-lifted folding grill lands on a kitchen counter as you scroll, using 48 local frames, an illustrative space planner and a demo product-preview dialog.",
+        tags: ['Scroll Physics', 'Dual-Canvas Clip', 'Kitchenware D2C']
+      },
+      zh: {
+        name: 'olla — 叠放式智能厨具落地页',
+        desc: "气球悬挂的折叠烤盘随滚动落到厨房台面，含48帧本地动画、示例空间规划器和产品预览弹窗。",
+        tags: ['滚动重力物理', '双画布遮罩', '智能厨具电商']
+      }
+    }
+  },
+
+  t328: {
+    slug: 'fashion-lookbook',
+    cat: 'commerce',
+    version: "1.0.1",
+    video: true,
+    copy: {
+      vi: {
+        name: 'NOWHERE® — 3D Ring & Receipt Lookbook',
+        desc: "Lookbook chín bộ đồ với vòng xoay 3D, chế độ lưới, chọn size và hóa đơn minh họa; giỏ hàng chỉ lưu trong phiên mở trang.",
+        tags: ['3D Spring Ring', 'Thermal Receipt', 'Fashion Lookbook']
+      },
+      en: {
+        name: 'NOWHERE® — 3D Ring & Receipt Lookbook',
+        desc: "Nine-look clothing carousel with Ring/Grid views, garment sizing and itemised demo receipts; a local bag and three-piece price estimator.",
+        tags: ['3D Spring Ring', 'Thermal Receipt', 'Fashion Lookbook']
+      },
+      zh: {
+        name: 'NOWHERE® — 3D 环形秀场与热敏小票画册',
+        desc: "九套穿搭的环形与网格展示，提供尺码选择、演示明细收据、本地购物袋和三件搭配价格计算器。",
+        tags: ['3D 弹簧转环', '热敏小票交互', '时装画册']
+      }
+    }
+  },
+
+  t327: {
+    slug: 'clothing-rail',
+    cat: 'commerce',
+    version: "1.0.1",
+    video: true,
+    copy: {
+      vi: {
+        name: 'Offcut — 3D Streetwear Drop Rail',
+        desc: "Showroom streetwear với giàn treo 3D gồm 10 mẫu, xem chi tiết hai chiều, bảng size minh họa và danh mục đọc được khi tắt JavaScript.",
+        tags: ["Giàn treo 3D","10 thiết kế","Bảng size"]
+      },
+      en: {
+        name: 'Offcut — 3D Streetwear Drop Rail',
+        desc: "A ten-piece CSS 3D streetwear rail with directional detail views, an illustrative size chart and a readable collection ledger.",
+        tags: ["3D Garment Rail","Ten-Piece Collection","Fit Chart"]
+      },
+      zh: {
+        name: 'Offcut — 3D 街头服饰挂衣杆展厅',
+        desc: "十件街头服装的CSS 3D展示衣架，支持双向细节浏览、示例尺码表及可直接阅读的产品目录。",
+        tags: ["3D衣架","十件系列","尺码表"]
+      }
+    }
+  },
+
+  t326: {
+    slug: 'storybook',
+    cat: 'portfolio',
+    access: 'free',
+    version: "1.0.1",
+    video: true,
+    copy: {
+      vi: {
+        name: 'Little Lantern — 3D Interactive Storybook',
+        desc: "Sách tranh 3D bốn chương, lật trang bằng cuộn, chuột và bàn phím; kèm bộ chỉnh ánh sáng đèn lồng và hộp thoại hỏi về ấn bản.",
+        tags: ["Sách 3D","Lật trang","Đèn lồng"]
+      },
+      en: {
+        name: 'Little Lantern — 3D Interactive Storybook',
+        desc: "A four-spread 3D picture book with scroll, pointer and keyboard page turns, a lantern inspector and edition enquiry dialog.",
+        tags: ["3D Storybook","Page Turns","Lantern Lab"]
+      },
+      zh: {
+        name: 'Little Lantern — 3D 交互立体绘本',
+        desc: "四个跨页的3D绘本，支持滚动、鼠标和键盘翻页，配有灯笼光色调节和版本咨询窗口。",
+        tags: ["3D绘本","翻页互动","灯笼实验室"]
+      }
+    }
+  },
+
   t325: {
     slug: 'curved-reel',
     cat: 'portfolio',
@@ -5887,6 +7139,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t76: {
     "slug": "sellix",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -5978,6 +7231,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t75: {
     "slug": "camper",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6069,6 +7323,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t74: {
     "slug": "viktor",
     "cat": "portfolio",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6160,6 +7415,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t73: {
     "slug": "cinematic",
     "cat": "entertainment",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6251,6 +7507,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t72: {
     "slug": "designpro",
     "cat": "education",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6342,6 +7599,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t71: {
     "slug": "prmpt",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6433,6 +7691,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t70: {
     "slug": "halden",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6524,6 +7783,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t69: {
     "slug": "vectrus-energy",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6615,6 +7875,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t68: {
     "slug": "toonhub",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6706,6 +7967,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t67: {
     "slug": "nexlayer",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6797,6 +8059,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t66: {
     "slug": "aethera",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6888,6 +8151,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t65: {
     "slug": "cyber-ronin",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -6979,6 +8243,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t64: {
     "slug": "veyra",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {
@@ -7070,6 +8335,7 @@ export const REAL_TEMPLATES: Record<string, RealTemplate> = {
   t63: {
     "slug": "vertex-shops",
     "cat": "commerce",
+
     "version": "1.0.0",
     "video": true,
     "copy": {

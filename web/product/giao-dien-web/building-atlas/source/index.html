@@ -1187,6 +1187,23 @@
       color: currentColor;
       opacity: 0.36;
     }
+    /* Ordinary home chrome only; preserve all book/plate material variables. */
+    html[data-theme="dark"] body:not(.pln-reading) .pln-header #plnLogo,
+    html[data-theme="dark"] body:not(.pln-reading) #homeView #heroContent > h1 {
+      color: #c2dbaa;
+    }
+    html[data-theme="light"] body:not(.pln-reading) .pln-header #plnLogo,
+    html[data-theme="light"] body:not(.pln-reading) #homeView #heroContent > h1 {
+      color: #286242;
+    }
+    body:not(.pln-reading) #homeView #plnSearchForm > .pln-sub-btn {
+      background: #49d88a;
+      color: #0e1813;
+    }
+    body:not(.pln-reading) #homeView #plnSearchForm > .pln-sub-btn:hover {
+      background: #78e2a8;
+      color: #0e1813;
+    }
   </style>
 </head>
 <body>

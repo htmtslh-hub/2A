@@ -2,15 +2,15 @@
   "id": "t97",
   "slug": "aetheris-voyage",
   "browser": "153.0.8010.12",
-  "date": "2026-10-24T13:50:55.397Z",
+  "date": "2026-11-25T13:11:23.426Z",
   "demo": "/demos/aetheris-voyage/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "c775bc14e2c4",
-  "sha256": "c775bc14e2c4e71d3b2ea00343c55bd39d93e32d61e532f703db78a6165ac462",
-  "demoHtmlSha256": "7e11becaf7159a8cf1d9c0acf5dbccc48aa80d6c7d3690ca554d0c4cb792ae83",
-  "demoSha256": "25fec6a5874843468b0dc0e4754b542d6a80a35c2af027e7fd6689d438db3581",
-  "bytes": 1124271,
+  "revision": "e1f11a834498",
+  "sha256": "e1f11a834498ae289e6ed9d560df9b16eef7fc7bcaca26bc8323ac70d5935e1d",
+  "demoHtmlSha256": "7977dc3b8092aaabf2df6340cb3a6f230d0f36dd925d01a79bc71dc1163b2f60",
+  "demoSha256": "3cc71e3516e083f5c56de83e7527aa9aa8a309bc7c5fef8e1153aa9d1823a7be",
+  "bytes": 1015980,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.466,
+      "seconds": 2.54,
       "action": "aetheris-open-claim-modal"
     },
     {
-      "seconds": 5.243,
+      "seconds": 5.413,
       "action": "aetheris-view-specs-and-close"
     },
     {
@@ -35,7 +31,7 @@
       "target": 1400
     },
     {
-      "seconds": 10.155,
+      "seconds": 10.555,
       "action": "aetheris-switch-lunar-sector"
     }
   ],

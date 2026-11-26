@@ -2,15 +2,15 @@
   "id": "t53",
   "slug": "atrium-mtl",
   "browser": "153.0.8010.12",
-  "date": "2026-10-18T00:59:13.701Z",
+  "date": "2026-11-25T14:19:57.514Z",
   "demo": "/demos/atrium-mtl/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "a239421817d7",
-  "sha256": "a239421817d744660675a196577ed2e1e9464847a05f89e1b21837d99782a12c",
-  "demoHtmlSha256": "8ae7f35a8407872f5cde6fdadfe1fe477c7a5281f652f6deb2fab91943577fdb",
-  "demoSha256": "debc8e56f8e683f12424d6ceae8064603cfde641601e2c5ae6ada04e2e0ebf61",
-  "bytes": 375035,
+  "revision": "59ce30cbc69e",
+  "sha256": "59ce30cbc69e90090d4e712920c229f70ac9afb6d239b1187059a4db9715913e",
+  "demoHtmlSha256": "8c8a2e4ffbab06be76048f459454d2b4cce7cc4872a17dd16fced7fe03b3f05f",
+  "demoSha256": "b37fc41ec6f7c8683988e2a6204d1f4278428542b66cf6987e74d1951f4f6ae8",
+  "bytes": 512165,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.483,
+      "seconds": 2.558,
       "action": "click",
       "selector": "<button type=\"button\" class=\"search-btn\" aria-label=\"Search archive\" data-next=\"\">\n            <svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\">\n          "
     },
     {
-      "seconds": 4.858,
+      "seconds": 4.933,
       "action": "click",
       "selector": "<button type=\"button\" class=\"search-btn\" aria-label=\"Search archive\" data-next=\"\">\n            <svg viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\">\n          "
     },

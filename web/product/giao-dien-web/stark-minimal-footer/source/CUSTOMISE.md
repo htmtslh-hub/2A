@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary oxblood-espresso grounds (`#241615`/`#301C1B`), muted text (`rgba(250, 240, 234, 0.72)` and `--text-subtle: rgba(250, 240, 234, 0.56)`), `--accent: #A43828`, and `--accent-text: #fae8e5` preserve all original alphas. Keep `.footer-dots` mask and `.site-footer__mark-wave` clip-path unchanged.

@@ -10,9 +10,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ffffff;
-      --fg: #0a0a0a;
-      --muted: #52525b;
+      --bg: #F9F9FE;
+      --fg: #202039;
+      --muted: #5b587f;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { background: var(--bg); color: var(--fg); font-family: 'Inter', sans-serif; overflow-x: clip; }
@@ -22,7 +22,7 @@
       display: flex; align-items: center; justify-content: space-between;
     }
     .ste86-btn-black {
-      background: #000; color: #fff; padding: 11px 24px; border-radius: 999px;
+      background: #26244A; color: #fff; padding: 11px 24px; border-radius: 999px;
       font-size: 14px; font-weight: 500; border: none; cursor: pointer;
     }
     .ste86-hero {
@@ -33,21 +33,21 @@
       letter-spacing: -0.03em; margin: 22px auto 18px; max-width: 920px;
     }
     .ste86-grad-line {
-      background: linear-gradient(90deg, #000000 0%, #6b7280 55%, #9ca3af 100%);
+      background: linear-gradient(90deg, #202039 0%, #4E4A7D 55%, #666392 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
 
     /* 4-Tab Bar (Analyse | Train | Testing | Deploy) */
     .ste86-tab-bar {
       display: inline-flex; align-items: center; gap: 6px; padding: 6px;
-      background: #f4f4f5; border-radius: 12px; margin: 32px auto 24px; flex-wrap: wrap; justify-content: center;
+      background: #E6E7F5; border-radius: 12px; margin: 32px auto 24px; flex-wrap: wrap; justify-content: center;
     }
     .ste86-tab-btn {
       padding: 10px 22px; border-radius: 8px; border: none; background: transparent;
-      color: #52525b; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s;
+      color: #47446B; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s;
     }
     .ste86-tab-btn.is-active {
-      background: #ffffff; color: #000000; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      background: #ffffff; color: #202039; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
     }
 
     /* Video + Conditional Overlay Stage */
@@ -68,6 +68,14 @@
     .ste86-seamless-overlay { position: fixed; inset: 0; z-index: 900; background: rgba(0,0,0,0.55); backdrop-filter: blur(16px); display: none; align-items: center; justify-content: center; padding: 20px; }
     .ste86-seamless-overlay.is-open { display: flex; }
     .ste86-seamless-box { max-width: 500px; width: 100%; border-radius: 24px; background: #fff; padding: 32px; }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 820px) {
+      .ste86-nav { padding: 12px 14px !important; gap: 8px !important; }
+      .ste86-nav nav { display: none !important; }
+      .ste86-nav > div:last-child { gap: 6px !important; }
+      .ste86-nav button, .ste86-nav a { padding: 7px 10px !important; font-size: 11.5px !important; white-space: nowrap; }
+    }
   </style>
 </head>
 <body>
@@ -266,11 +274,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

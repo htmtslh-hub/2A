@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-15",
+  "status": "PASS",
+  "exitCode": 1,
+  "error": "file:///E:/DONG_PHU/2A/web/tools/agent-motionsites/qa-verifier.mjs:96\r\n    throw new Error(`DOM uniqueness ${report.status} for ${slug}: ${detail || 'no comparison baseline'}`);\r\n          ^\r\n\r\nError: DOM uniqueness FAIL for storybook: clothing-rail 48.0%\r\n    at assertTemplateDomUniqueness (file:///E:/DONG_PHU/2A/web/tools/agent-motionsites/qa-verifier.mjs:96:11)\r\n    at file:///E:/DONG_PHU/2A/web/tools/agent-motionsites/generate-previews.mjs:29:3\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)\r\n    at async node:internal/modules/esm/loader:643:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)\r\n\r\nNode.js v24.18.0\r\n",
+  "unchangedPreviewFiles": 995
+}

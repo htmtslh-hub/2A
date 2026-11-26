@@ -1,0 +1,102 @@
+{
+  "slug": "dreamcore-landing",
+  "status": "PASS",
+  "algorithm": "dom-ancestry-multiset-dice-v1",
+  "threshold": 0.45,
+  "limit": 15,
+  "compared": 15,
+  "comparisons": [
+    {
+      "slug": "vision-reveal",
+      "similarity": 0.30650684931506855,
+      "structural": 0.363013698630137,
+      "classSimilarity": 0.136986301369863
+    },
+    {
+      "slug": "art-landing",
+      "similarity": 0.20122100122100123,
+      "structural": 0.2153846153846154,
+      "classSimilarity": 0.15873015873015872
+    },
+    {
+      "slug": "blog-showcase",
+      "similarity": 0.12401652242328876,
+      "structural": 0.16129032258064516,
+      "classSimilarity": 0.012195121951219513
+    },
+    {
+      "slug": "clothing-rail",
+      "similarity": 0.11704845286639481,
+      "structural": 0.15303430079155672,
+      "classSimilarity": 0.00909090909090909
+    },
+    {
+      "slug": "equilibrium",
+      "similarity": 0.11319522209779768,
+      "structural": 0.14619883040935672,
+      "classSimilarity": 0.014184397163120567
+    },
+    {
+      "slug": "storybook",
+      "similarity": 0.10972287828688396,
+      "structural": 0.14246575342465753,
+      "classSimilarity": 0.011494252873563218
+    },
+    {
+      "slug": "balloon-drop",
+      "similarity": 0.10566905005107252,
+      "structural": 0.1348314606741573,
+      "classSimilarity": 0.01818181818181818
+    },
+    {
+      "slug": "venture-fund",
+      "similarity": 0.09375,
+      "structural": 0.125,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "fashion-lookbook",
+      "similarity": 0.08958259838323487,
+      "structural": 0.11713665943600868,
+      "classSimilarity": 0.006920415224913495
+    },
+    {
+      "slug": "halftone-faq",
+      "similarity": 0.08073654390934844,
+      "structural": 0.10764872521246459,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "halo-prism",
+      "similarity": 0.08,
+      "structural": 0.10666666666666667,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "curved-reel",
+      "similarity": 0.07167235494880547,
+      "structural": 0.09556313993174062,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "mars-trips",
+      "similarity": 0.06912442396313365,
+      "structural": 0.09216589861751152,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "pixel-garden",
+      "similarity": 0.06818181818181818,
+      "structural": 0.09090909090909091,
+      "classSimilarity": 0
+    },
+    {
+      "slug": "building-atlas",
+      "similarity": 0.05729166666666667,
+      "structural": 0.0763888888888889,
+      "classSimilarity": 0
+    }
+  ],
+  "conflicts": [],
+  "limitation": "Static DOM heuristic only; does not certify visual uniqueness or runtime behaviour."
+}

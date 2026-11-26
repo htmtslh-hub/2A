@@ -11,3 +11,8 @@ Welcome to the **Hale Moor — Frontier Venture Fund** commercial website templa
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary chrome, header/drawer controls, filter pills, portfolio cards, and pager use `--bg: #edf6f5`, `--ink: #102a2e`, `--accent: #1d707d`, and `--accent-text: #183236` (original alphas preserved). Keep `.hmr-stage` pastel canvas stage, `#hmrCanvas` particle sphere/crystal, and JS partner dots unchanged.

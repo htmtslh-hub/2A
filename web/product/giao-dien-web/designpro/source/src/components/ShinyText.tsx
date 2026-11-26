@@ -13,7 +13,7 @@ export interface ShinyTextProps {
 export const ShinyText: React.FC<ShinyTextProps> = ({
   text,
   className = '',
-  baseColor = '#64CEFB',
+  baseColor = '#D5E696',
   shineColor = '#ffffff',
   speed = 3,
   spread = 100,

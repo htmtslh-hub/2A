@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26g",
+  "date": "2026-11-26",
+  "shift": "G",
+  "deployment": {
+    "id": "dpl_DB2VHJN3A4okPNTGESJQdj8GEtyt",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": false
+  },
+  "templates": [
+    {
+      "catalogId": "t368",
+      "slug": "barometer-bay",
+      "accessTier": "free",
+      "category": "education",
+      "sourcePromptId": "forecast-center",
+      "version": "1.0.0",
+      "zipBytes": 17921,
+      "zipSha256": "491d85124d927a9a6ba8f4c376079ab57bf72fe47ec89c2fba055ee2cf0aaea7",
+      "domSimilarityMax": 0.3345,
+      "forgeScore": 100,
+      "mp4Bytes": 479796,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "91a099b88f84",
+      "liveUrl": "https://forgezone.store/?mau=t368"
+    },
+    {
+      "catalogId": "t369",
+      "slug": "foliodeck-stage",
+      "accessTier": "premium",
+      "category": "communication",
+      "sourcePromptId": "pro-ai-deck",
+      "version": "1.0.0",
+      "zipBytes": 17965,
+      "zipSha256": "21b2814959ebbe476c6c5873e633b50330a2afd919dda93f4592675d085a929f",
+      "domSimilarityMax": 0.436,
+      "forgeScore": 100,
+      "mp4Bytes": 521729,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "a7331cebced3",
+      "liveUrl": "https://forgezone.store/?mau=t369"
+    },
+    {
+      "catalogId": "t370",
+      "slug": "kinetix-gantry",
+      "accessTier": "premium",
+      "category": "portfolio",
+      "sourcePromptId": "automation-machines-hero",
+      "version": "1.0.0",
+      "zipBytes": 17917,
+      "zipSha256": "049079dd805d0b0fc032df7211486865e99e64e242185fa14f3b21f8182bba34",
+      "domSimilarityMax": 0.3345,
+      "forgeScore": 100,
+      "mp4Bytes": 428486,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "ded1278675a5",
+      "liveUrl": "https://forgezone.store/?mau=t370"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 306,
+    "driveSyncedTotal": 307,
+    "membershipChecks": 2413,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t369/t370"
+    ]
+  }
+}

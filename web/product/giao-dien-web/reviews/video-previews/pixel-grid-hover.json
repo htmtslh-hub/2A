@@ -1,0 +1,44 @@
+{
+  "id": "t338",
+  "slug": "pixel-grid-hover",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:22.230Z",
+  "demo": "/demos/pixel-grid-hover/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "240634f4bb3e",
+  "sha256": "240634f4bb3e53e6e6ef85b11e0d033cfb57ac338ebb2a9049aa72221c568512",
+  "demoHtmlSha256": "56339b53e3e492bf4bb6e91e00adbd99966aadc3f20d9442abfe24df6b9dac3e",
+  "demoSha256": "b8a80033e9dd2543d2f40d97bb5518af8f343b7c1f6c511b7b9b956eccfea60c",
+  "bytes": 308005,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.473,
+      "action": "select-study",
+      "selector": "#next"
+    },
+    {
+      "seconds": 4.844,
+      "action": "select-study",
+      "selector": "#next"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\pixel-grid-hover-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\pixel-grid-hover-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\pixel-grid-hover-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\pixel-grid-hover-return.jpg"
+  ]
+}

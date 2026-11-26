@@ -471,7 +471,7 @@ export function App() {
             }}
             onMouseEnter={() => setDownloadHovered(true)}
             onMouseLeave={() => setDownloadHovered(false)}
-            whileHover={{ scale: 1.03, backgroundColor: '#e2e2e6' }}
+            whileHover={{ scale: 1.03, backgroundColor: '#CCE6DB' }}
             whileTap={{ scale: 0.97 }}
             className="h-12 px-6 bg-white rounded-full text-black flex items-center gap-2.5 text-[15px] font-normal cursor-pointer"
           >

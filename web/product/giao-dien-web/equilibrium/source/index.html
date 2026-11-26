@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b1315" />
+<title>Equilibrium — Live Better, Feel Whole Every Day</title>
+<meta name="description" content="Take charge of how you feel with Equilibrium—build steady circadian routines, guided breathwork, and tailored insights for a vibrant life each day." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="eqb-header">
+  <nav class="eqb-nav" aria-label="Equilibrium primary navigation">
+    <a href="#home" class="eqb-logo">
+      <!-- Lucide Infinity icon (size 22, strokeWidth 1.5) -->
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"></path>
+      </svg>
+      <span>Equilibrium</span>
+    </a>
+
+    <div id="eqbDesktopNav" class="liquid-glass eqb-nav-pill" >
+      <a href="#home" class="eqb-nav-item is-active">Home</a>
+      <button type="button" id="eqbWellnessTrigger" class="eqb-nav-item" aria-expanded="false" aria-controls="eqbWellnessPopover">
+        <span>Wellness</span>
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-style="equilibrium-1" focusable="false">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </button>
+      <a href="#routine" class="eqb-nav-item">Routine</a>
+      <a href="#our-team" class="eqb-nav-item">Approach</a>
+    </div>
+
+    <div class="eqb-nav-ctas">
+      <button type="button" id="motionToggleBtn" class="liquid-glass eqb-glass-btn" aria-pressed="false" aria-label="Toggle motion" data-style="equilibrium-2">
+        Motion: ON
+      </button>
+      <a href="#wellness" class="liquid-glass eqb-glass-btn eqb-desktop-only" data-open-auth="Log in to Equilibrium">Log in</a>
+      <a href="#wellness" class="eqb-btn-white eqb-desktop-only" data-open-auth="Begin Your Daily Baseline">Begin Now</a>
+      <button type="button" id="eqbMobileBtn" class="liquid-glass eqb-mobile-toggle nav-toggle" aria-expanded="false" aria-controls="eqbMobileMenu" data-desktop-controls="eqbDesktopNav" aria-label="Toggle navigation menu">
+        <svg id="eqbMobileIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div id="eqbWellnessPopover" class="liquid-glass eqb-wellness-popover" role="region" aria-label="Wellness practices">
+    <a href="#wellness" class="eqb-pop-link">
+      <strong data-style="equilibrium-3">Coherent Breath Pacer</strong>
+      <span data-style="equilibrium-4">A gentle timed breathing preview</span>
+    </a>
+    <a href="#routine" class="eqb-pop-link">
+      <strong data-style="equilibrium-5">Circadian Habit Loops</strong>
+      <span data-style="equilibrium-6">Light, movement, and wind-down anchors</span>
+    </a>
+    <a href="#membership" class="eqb-pop-link">
+      <strong data-style="equilibrium-7">Daily Routine Preview</strong>
+      <span data-style="equilibrium-8">Plan your day at a comfortable pace</span>
+    </a>
+  </div>
+
+  <div id="eqbMobileMenu" class="liquid-glass eqb-mobile-menu">
+    <a href="#home" class="eqb-mobile-link is-active"><span>Home</span></a>
+    <a href="#wellness" class="eqb-mobile-link">
+      <span>Wellness</span>
+      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"></path></svg>
+    </a>
+    <a href="#routine" class="eqb-mobile-link"><span>Routine</span></a>
+    <a href="#our-team" class="eqb-mobile-link"><span>Approach</span></a>
+    <div class="eqb-mobile-ctas">
+      <a href="#wellness" class="liquid-glass eqb-glass-btn" data-style="equilibrium-9" data-open-auth="Log in to Equilibrium">Log in</a>
+      <a href="#wellness" class="eqb-btn-white" data-style="equilibrium-10" data-open-auth="Begin Your Daily Baseline">Begin Now</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- SECTION 1: FULL-BLEED LIQUID GLASS ATMOSPHERIC VIDEO HERO -->
+  <section id="home" class="eqb-hero" aria-label="Equilibrium hero">
+    <video
+      id="eqbBgVideo"
+      class="eqb-hero-video"
+      src="assets/media/wellness.mp4" poster="assets/img/wellness-poster.webp" preload="metadata" aria-hidden="true"
+      autoplay
+      muted
+      loop
+      playsinline
+    ></video>
+    <div class="eqb-hero-vignette" aria-hidden="true"></div>
+
+    <div class="eqb-hero-content">
+      <h1 class="eqb-h1">Live Better, Feel Whole Every Day</h1>
+      <p class="eqb-hero-lead">Take charge of how you feel with a companion built for your journey—build routines, follow your growth, and unlock tailored insights for a steadier, more vibrant life each day.</p>
+      <div class="eqb-hero-actions">
+        <a href="#wellness" class="eqb-btn-white eqb-cta-lg" data-open-auth="Start Your 14-Day Guided Journey">Start Today</a>
+        <a href="#wellness" class="liquid-glass eqb-glass-btn eqb-cta-lg" data-next-preview>Discover How</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: INTERACTIVE COHERENT BREATHWORK & HRV PACER -->
+  <section id="wellness" class="eqb-section eqb-reveal" aria-labelledby="eqbWellnessHeading">
+    <span class="eqb-eyebrow">01 · Nervous System Regulation</span>
+    <h2 id="eqbWellnessHeading" class="eqb-h2">Find a Comfortable Rhythm</h2>
+    <p class="eqb-sub">Explore a sixty-second breathing timer at a comfortable pace. This is a wellness interface demo, with no biometric measurement or medical assessment.</p>
+
+    <div class="eqb-breath-grid">
+      <div class="eqb-canvas-panel">
+        <svg class="eqb-breath-static" viewBox="0 0 680 400" role="img" aria-label="A still breathing timer preview" focusable="false"><defs><radialGradient id="eqbStillGlow"><stop stop-color="#ebfff9"/><stop offset="1" stop-color="#2a625c" stop-opacity=".1"/></radialGradient></defs><circle cx="340" cy="190" r="105" fill="url(#eqbStillGlow)"/><text x="340" y="350" fill="#a9f0db" text-anchor="middle" font-size="18">A quiet moment, at your own pace</text></svg><canvas id="eqbBreathCanvas" width="680" height="400" aria-label="Interactive breathwork sphere animation"></canvas>
+      </div>
+
+      <div class="eqb-breath-side">
+        <div>
+          <div data-style="equilibrium-11">
+            <span data-style="equilibrium-12">Protocol Cadence</span>
+            <span id="eqbPhaseLabel" class="tabular-nums" data-style="equilibrium-13">INHALE · 5.0s</span>
+          </div>
+          <div class="eqb-mode-list" role="group" aria-label="Breathing cadence">
+            <button type="button" class="eqb-mode-btn" data-cadence="coherent" aria-pressed="true">
+              <span><strong>Coherent Resonance</strong><br /><small data-style="equilibrium-14">5s inhale · 5s exhale</small></span>
+              <span class="tabular-nums" data-style="equilibrium-15">6.0 bpm</span>
+            </button>
+            <button type="button" class="eqb-mode-btn" data-cadence="calm" aria-pressed="false">
+              <span><strong>Evening Downshift</strong><br /><small data-style="equilibrium-16">4s inhale · 7s hold · 8s exhale</small></span>
+              <span class="tabular-nums" data-style="equilibrium-17">4-7-8</span>
+            </button>
+            <button type="button" class="eqb-mode-btn" data-cadence="box" aria-pressed="false">
+              <span><strong>Box Clarity</strong><br /><small data-style="equilibrium-18">4s inhale · 4s hold · 4s exhale · 4s rest</small></span>
+              <span class="tabular-nums" data-style="equilibrium-19">4×4</span>
+            </button>
+          </div>
+        </div>
+
+        <div data-style="equilibrium-20">
+          <div>
+            <div data-style="equilibrium-21">Completed Cycles</div>
+            <div id="eqbCyclesCount" class="tabular-nums" data-style="equilibrium-22">0 completed</div>
+          </div>
+          <button type="button" id="eqbStartPacer" class="eqb-btn-white" aria-pressed="false">Start 60 Seconds</button>
+          <button type="button" id="eqbResetPacer" class="liquid-glass eqb-glass-btn">Reset Session</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CIRCADIAN ROUTINE ARCHITECT -->
+  <section id="routine" class="eqb-section eqb-reveal" aria-labelledby="eqbRoutineHeading">
+    <span class="eqb-eyebrow">02 · Daily Rhythm</span>
+    <h2 id="eqbRoutineHeading" class="eqb-h2">Small Anchors, Compounding Steadiness</h2>
+    <p class="eqb-sub">Build an example day from the habits below. The preview counts selected activities and their planned minutes; it does not predict recovery or sleep.</p>
+
+    <div class="eqb-routine-layout">
+      <div id="eqbHabitList" class="eqb-habit-list"><ul class="eqb-static-habits"><li>07:30 · Outdoor daylight · 10 minutes</li><li>13:15 · A short walk · 8 minutes</li><li>17:45 · Workday break · 2 minutes</li><li>21:30 · Screen downshift · 10 minutes</li></ul></div>
+
+      <div class="eqb-score-card">
+        <div>
+          <span class="eqb-eyebrow">Routine Coverage</span>
+          <div id="eqbScoreNum" class="tabular-nums" data-style="equilibrium-23">75%</div>
+          <p id="eqbScoreCaption" data-style="equilibrium-24">3 of 4 sample activities selected.</p>
+        </div>
+        <div data-style="equilibrium-25">
+          <div data-style="equilibrium-26">
+            <span>Planned Activity Time</span>
+            <strong id="eqbSleepGain" class="tabular-nums" data-style="equilibrium-27">28 min</strong>
+          </div>
+          <a href="#wellness" class="eqb-btn-white" data-style="equilibrium-28" data-open-auth="Save My Circadian Routine">Save This Routine</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: OUR TEAM & CLINICAL STEWARDSHIP -->
+  <section id="our-team" class="eqb-section eqb-reveal" aria-labelledby="eqbTeamHeading">
+    <span class="eqb-eyebrow">03 · Our Team</span>
+    <h2 id="eqbTeamHeading" class="eqb-h2">A Quieter Approach to Daily Habits</h2>
+    <p class="eqb-sub">A fictional companion designed around clear choices, gentle feedback and quieter screens.</p>
+
+    <div class="eqb-team-grid">
+      <article class="eqb-team-card">
+        <span class="eqb-eyebrow" data-style="equilibrium-29">Simple Rhythms</span>
+        <h3 data-style="equilibrium-30">Make Room for Daylight</h3>
+        <p data-style="equilibrium-31">Choose a sample morning activity and make the timing work for your day.</p>
+      </article>
+      <article class="eqb-team-card">
+        <span class="eqb-eyebrow" data-style="equilibrium-32">Clear Feedback</span>
+        <h3 data-style="equilibrium-33">Plan a Small Break</h3>
+        <p data-style="equilibrium-34">See exactly which activities are selected and how many minutes you have planned.</p>
+      </article>
+      <article class="eqb-team-card">
+        <span class="eqb-eyebrow" data-style="equilibrium-35">Calmer Interfaces</span>
+        <h3 data-style="equilibrium-36">Wind Down Gently</h3>
+        <p data-style="equilibrium-37">Use a quiet layout and a visible motion switch to explore at your own pace.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 5: MEMBERSHIP CTA -->
+  <section id="membership" class="eqb-section eqb-reveal" aria-labelledby="eqbMemberHeading" data-style="equilibrium-38">
+    <div data-style="equilibrium-39">
+      <div data-style="equilibrium-40">
+        <span class="eqb-eyebrow">Begin With Clarity</span>
+        <h2 id="eqbMemberHeading" class="eqb-h2">Your Steadier Days Start Tonight</h2>
+        <p data-style="equilibrium-41">Explore the interface preview. No account, trial subscription or wearable service is created.</p>
+      </div>
+      <div data-style="equilibrium-42">
+        <a href="#wellness" class="eqb-btn-white eqb-cta-lg" data-open-auth="Start Your 14-Day Guided Journey">Begin Now</a>
+        <a href="#home" class="liquid-glass eqb-glass-btn eqb-cta-lg">Back to Top</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ONBOARDING / AUTH MODAL -->
+<div id="eqbModalBackdrop" class="eqb-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="eqbModalTitle" aria-hidden="true">
+  <div class="eqb-modal">
+    <div data-style="equilibrium-43">
+      <span class="eqb-eyebrow" data-style="equilibrium-44">Equilibrium Companion</span>
+      <button type="button" id="eqbModalClose" data-style="equilibrium-45">Close</button>
+    </div>
+    <h2 id="eqbModalTitle" data-style="equilibrium-46">Begin Your Daily Baseline</h2>
+    <p data-style="equilibrium-47">Demo only. Try the local form preview; no email is sent and no account is created.</p>
+    <form id="eqbAuthForm" data-style="equilibrium-48">
+      <label for="eqbAuthEmail" data-style="equilibrium-49">Email</label>
+      <input id="eqbAuthEmail" type="email" required placeholder="name@domain.com" data-style="equilibrium-50" />
+      <button type="submit" class="eqb-btn-white" data-style="equilibrium-51">Preview Form</button>
+      <p id="eqbAuthMsg" role="status" data-style="equilibrium-52"></p>
+    </form>
+  </div>
+</div>
+
+<footer class="eqb-footer">
+  <span><strong>Equilibrium</strong> — Mindful routines &amp; circadian recovery companion</span>
+  <span>Fictional wellness demo · © 2026 Equilibrium Labs</span>
+</footer>
+
+<script defer src="assets/js/main.js"></script>
+</body>
+</html>

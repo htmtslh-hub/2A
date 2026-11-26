@@ -1,0 +1,38 @@
+[
+  {
+    "browser": "chromium",
+    "version": "153.0.8010.12",
+    "width": 320,
+    "headerBottom": 152,
+    "logoTop": 178,
+    "pass": true,
+    "overflow": false
+  },
+  {
+    "browser": "chromium",
+    "version": "153.0.8010.12",
+    "width": 375,
+    "headerBottom": 96,
+    "logoTop": 122,
+    "pass": true,
+    "overflow": false
+  },
+  {
+    "browser": "firefox",
+    "version": "155.0",
+    "width": 320,
+    "headerBottom": 153,
+    "logoTop": 179,
+    "pass": true,
+    "overflow": false
+  },
+  {
+    "browser": "firefox",
+    "version": "155.0",
+    "width": 375,
+    "headerBottom": 97,
+    "logoTop": 123,
+    "pass": true,
+    "overflow": false
+  }
+]

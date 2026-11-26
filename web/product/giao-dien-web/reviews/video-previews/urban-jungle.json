@@ -1,0 +1,50 @@
+{
+  "id": "t336",
+  "slug": "urban-jungle",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:57:08.416Z",
+  "demo": "/demos/urban-jungle/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "b11e169696f5",
+  "sha256": "b11e169696f595ec109e4a95e20d4e96385e7430baa661aab2e986364dde5119",
+  "demoHtmlSha256": "5151ee5dfa831e08e5ee30e144f504217b7fef145fb88082a132cd6af3e7980a",
+  "demoSha256": "0f910bea81ab80443ac05c0773e9def0e7de13cf7431e0a189b6417f5eb7e994",
+  "bytes": 410159,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.577,
+      "action": "move-planter",
+      "directions": [
+        "left",
+        "down"
+      ]
+    },
+    {
+      "seconds": 4.925,
+      "action": "move-planter",
+      "directions": [
+        "left",
+        "down"
+      ]
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\urban-jungle-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\urban-jungle-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\urban-jungle-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\urban-jungle-return.jpg"
+  ]
+}

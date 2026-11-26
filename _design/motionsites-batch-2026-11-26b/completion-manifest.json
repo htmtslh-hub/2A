@@ -1,0 +1,65 @@
+{
+  "batchId": "manual-original-batch-2026-11-26b",
+  "date": "2026-11-26T01:35:00.000Z",
+  "deploymentId": "dpl_5WT26XX4gJPB6Jh3QLbpUZnNDggf",
+  "productionUrl": "https://forgezone.store",
+  "method": "independent_source_with_color_object_and_20pct_feature_transformation",
+  "templates": [
+    {
+      "id": "t353",
+      "slug": "cipherloom-relay",
+      "tier": "free",
+      "category": "communication",
+      "promptId": "vela-terms-hero",
+      "promptOriginalSlug": "vela-terms-hero",
+      "version": "1.0.0",
+      "colorTransformation": "Pastel peach/orange #F8B682 + cream -> Deep Botanical Pine #0E1A18 + Mint Emerald #1B7A5C/#7BE3BC + Electric Chartreuse #D8E874",
+      "objectTransformation": "3D orange glossy icons -> Original inline SVG 3-Node Encrypted Relay Switchboard with finite RAF packet pulse, 4 protocol modes, local passphrase entropy lab & TXT brief export",
+      "zipBytes": 19023,
+      "sha256": "8f727ea3bf44542f49343206159af8174cbb32113ae9b900d48c8b6cab2d49a1",
+      "domSimilarityMax": 0.4259,
+      "forgeScore": 100,
+      "mp4Bytes": 510254,
+      "mp4Clicks": 2
+    },
+    {
+      "id": "t354",
+      "slug": "trackline-dossier",
+      "tier": "premium",
+      "category": "portfolio",
+      "promptId": "athlete-profile",
+      "promptOriginalSlug": "athlete-profile",
+      "version": "1.0.0",
+      "colorTransformation": "Blush pink #E8BFC3 + burgundy #7A1424 -> Stadium Concrete Off-White #F2F3F0 + Cobalt Track Blue #1543A8 + Signal Green #1E5C35",
+      "objectTransformation": "Football portrait & rookie card -> Original inline SVG 400m Running Track Oval & Split Chronometer Dial with finite RAF motion across 4 race distances, season mark table & press JSON export",
+      "zipBytes": 18728,
+      "sha256": "332f68221a52358fbc052ee0a0a007fa7c7f23de1d34995679459794250d986e",
+      "domSimilarityMax": 0.436,
+      "forgeScore": 100,
+      "mp4Bytes": 461440,
+      "mp4Clicks": 2
+    },
+    {
+      "id": "t355",
+      "slug": "quartz-treasury",
+      "tier": "premium",
+      "category": "commerce",
+      "promptId": "crystal-scroll",
+      "promptOriginalSlug": "crystal-scroll",
+      "version": "1.0.0",
+      "colorTransformation": "Pitch charcoal black #0B0B0C + pale lavender -> Warm Ivory Ledger #F6F3EC + Sovereign Plum #52234F + Burnished Ochre #7A4F0A",
+      "objectTransformation": "Dark monochrome floating crystal -> Original inline SVG 4-Bucket Maturity Ladder & Faceted Allocation Prism with finite RAF bar/prism interpolation, live recalculating maturity table & JSON memo export",
+      "zipBytes": 19494,
+      "sha256": "f3ddec8b95f51e19074247ec696e0a8e9c0a8c36e590091c910caef67dbc6a20",
+      "domSimilarityMax": 0.3537,
+      "forgeScore": 100,
+      "mp4Bytes": 609972,
+      "mp4Clicks": 2
+    }
+  ],
+  "limits": [
+    "No real Safari/WebKit or physical iPhone/iPad/Android hardware test on this Windows workstation",
+    "No real paid checkout or external mail client launch tested",
+    "No git push performed per established batch convention"
+  ]
+}

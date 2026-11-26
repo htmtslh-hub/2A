@@ -10,15 +10,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #eef3ec;
-      --surface: #e3ece0;
-      --surface-elevated: #ffffff;
-      --fg: #1f2a1d;
-      --muted: #3d5039;
-      --border: rgba(31, 42, 29, 0.16);
-      --accent: #1f2a1d;
-      --accent-text: #274d33;
-      --accent-soft: #85ab8b;
+      --bg: #faf0ea;
+      --surface: #f0ded5;
+      --surface-elevated: #f0ded5;
+      --fg: #301c1b;
+      --muted: #735550;
+      --border: rgba(30, 40, 53, 0.16);
+      --accent: #82463C;
+      --accent-text: #653a33;
+      --accent-soft: #9aa0c6;
       --on-accent: #ffffff;
       --font-display: 'Plus Jakarta Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
       --font-sans: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -96,11 +96,11 @@
       color: #1f2a1d; font-weight: 600;
     }
     .aiw48-btn-dark {
-      background: #1f2a1d; color: #ffffff; border: 0; border-radius: 999px;
+      background: var(--accent); color: var(--bg); border: 0; border-radius: 999px;
       padding: 10px 20px; font-size: 13.5px; font-weight: 500; cursor: pointer;
       margin-left: 8px;
     }
-    .aiw48-btn-dark:hover { background: #2a3827; }
+    .aiw48-btn-dark:hover { background: var(--accent-text); }
 
     .aiw48-auth-links {
       display: flex; align-items: center; gap: 20px; color: #2d3a2a;
@@ -120,9 +120,9 @@
       font-family: var(--font-display);
       font-size: clamp(2.4rem, 5.4vw, 5.25rem);
       font-weight: 400; line-height: 0.95; letter-spacing: -0.035em;
-      color: #336443; max-width: 980px;
+      color: var(--fg); max-width: 980px;
     }
-    .aiw48-h1-accent { color: #85AB8B; }
+    .aiw48-h1-accent { color: var(--accent); }
     .aiw48-subtitle {
       margin-top: 26px; color: #4b5b47;
       font-size: clamp(15px, 1.25vw, 18px); line-height: 1.6;
@@ -151,7 +151,7 @@
     }
     .aiw48-flux-actions { display: flex; align-items: center; gap: 16px; }
     .aiw48-btn-white {
-      background: #ffffff; color: #1f2a1d; border: 0; border-radius: 999px;
+      background: var(--surface); color: var(--fg); border: 0; border-radius: 999px;
       padding: 11px 22px; font-size: 13.5px; font-weight: 600; cursor: pointer;
     }
     .aiw48-btn-text {

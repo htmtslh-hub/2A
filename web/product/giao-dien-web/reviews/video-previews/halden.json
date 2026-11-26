@@ -2,15 +2,15 @@
   "id": "t70",
   "slug": "halden",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T03:20:10.006Z",
+  "date": "2026-11-25T13:15:32.195Z",
   "demo": "/demos/halden/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "ee7144608125",
-  "sha256": "ee714460812544ff9c87d55c3c4a5a17b977a11f3c9e4f3ec06b8a76e4760800",
-  "demoHtmlSha256": "7cdc24a6aa730410f5bdd9c918e708636fd73bd42a3e0ffb1590c43e536368c9",
-  "demoSha256": "1699d6e01a2db1aa75da81ff714465eb9df81c74176b14fb961e3559a0a3abab",
-  "bytes": 329350,
+  "revision": "3ec21272e703",
+  "sha256": "3ec21272e7033a9574beef43a0e1c7f397dba59c60a8995d43ad4ae02a8af11d",
+  "demoHtmlSha256": "dd61fc939373c975fac4421f6a2fb9d8c560e5e21b4240cf4c0cee3724f411a9",
+  "demoSha256": "3e72061e9db45c9f95f6c754132ef572e959b413e96997fbc87af6f89b152690",
+  "bytes": 374677,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,11 +18,7 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 3.112,
+      "seconds": 3.287,
       "action": "halden-open-discover-volcanoes"
     },
     {

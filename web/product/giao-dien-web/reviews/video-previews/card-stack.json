@@ -2,15 +2,15 @@
   "id": "t294",
   "slug": "card-stack",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T13:32:33.551Z",
+  "date": "2026-11-25T14:18:27.214Z",
   "demo": "/demos/card-stack/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "780740068df2",
-  "sha256": "780740068df2b7e153aec7a1d14290ba17f9b2dc2bd18171b49f49ac54f49031",
-  "demoHtmlSha256": "b40fc2bb1248c166ba172f9e06f13482004a5af194f5bdf933287b0dfb5b30c6",
-  "demoSha256": "092df15697d9328db8b526416470988dc7aaee4c6003ba1d5ec6e62e32b72393",
-  "bytes": 705374,
+  "revision": "4dc16c742a04",
+  "sha256": "4dc16c742a04d5241dd102aefcde342fc0e9a70da585ba902428ad42b5f78203",
+  "demoHtmlSha256": "ee9d5b9a4194aebf49f81cd701e23f655386ef896907e59fed40b600b6173efe",
+  "demoSha256": "ef7b4330a885de93f6eba0ccfb008d1a6a8d04fbae83007b3e3a06e88b5bf8ff",
+  "bytes": 796463,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.004,
+      "seconds": 3.155,
       "action": "click",
       "selector": "#openSelectedBtn"
     },
     {
-      "seconds": 4.984,
+      "seconds": 5.337,
       "action": "click",
       "selector": "#home"
     },

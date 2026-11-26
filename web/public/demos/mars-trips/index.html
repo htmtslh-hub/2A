@@ -180,7 +180,8 @@
     }
     #card a {
       position: absolute; left: -26px; bottom: 18%;
-      background: var(--red);
+      background: #2e5f67;
+      color: #edf6f5;
       font-weight: 600; font-size: 10.5px;
       letter-spacing: 0.09em; text-transform: uppercase;
       padding: 9px 15px; border-radius: 2px;
@@ -267,11 +268,11 @@
       color: #2b1a12; background: none;
     }
     #bar button {
-      background: var(--red); color: #fff;
+      background: #2e5f67; color: #edf6f5;
       border-radius: 0 3px 3px 0; font-size: 22px;
       transition: background-color 0.25s var(--ease-out);
     }
-    #bar button:hover { background: #c41426; }
+    #bar button:hover { background: #356a73; }
 
     /* Top Chrome */
     .mrs-header {
@@ -380,6 +381,18 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+    }
+  
+    /* Multi-device responsive polish */
+    #bar { transform: translate(-50%, 34px); }
+    @media (max-width: 760px) {
+      #bar { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      #bar > * { min-width: 0; }
+      .mrs-header { padding: 12px 10px !important; gap: 6px !important; flex-wrap: wrap !important; }
+      .logo { font-size: 14px !important; gap: 6px !important; }
+      .logo svg { width: 24px !important; height: 22px !important; }
+      .mrs-nav { gap: 5px !important; flex-shrink: 0; flex-wrap: wrap; }
+      .mrs-pill-btn, .mrs-nav button { padding: 5px 8px !important; font-size: 9.5px !important; letter-spacing: 0.04em !important; white-space: nowrap; }
     }
   </style>
 </head>

@@ -1,0 +1,44 @@
+{
+  "id": "t333",
+  "slug": "dreamcore-landing",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:55:59.664Z",
+  "demo": "/demos/dreamcore-landing/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "07c988650d4d",
+  "sha256": "07c988650d4dda38ddfe1bfd5c108e4c7a55d282b4f64407ae16e238fa649e2a",
+  "demoHtmlSha256": "74181df635d9ded47e0ed3907ea06ef73ac8affd20265ae5672a7d00debe0042",
+  "demoSha256": "d8aa17e56e03cb4c0e960a59d700cf554e7967d410a6398cb0943d4a0bc81f6b",
+  "bytes": 340175,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.497,
+      "action": "click",
+      "selector": "#next"
+    },
+    {
+      "seconds": 4.834,
+      "action": "click",
+      "selector": "#next"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\dreamcore-landing-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\dreamcore-landing-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\dreamcore-landing-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\dreamcore-landing-return.jpg"
+  ]
+}

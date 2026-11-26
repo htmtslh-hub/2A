@@ -2,15 +2,15 @@
   "id": "t286",
   "slug": "virtual-fitting",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T04:58:31.580Z",
+  "date": "2026-11-25T14:16:36.378Z",
   "demo": "/demos/virtual-fitting/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "f3dc6f3e8b3a",
-  "sha256": "f3dc6f3e8b3aa546132d926e892a143ba407d55383562e1da03e38e2bb7549a4",
-  "demoHtmlSha256": "80f1a909e83138c0d682e2d8031b92c6a41d0d5c780da974017c9993999b64f9",
-  "demoSha256": "4c95ce47da46f2d5a2f25196d95f4be86c60c7fda0c78562aadc0d6abd201c90",
-  "bytes": 457776,
+  "revision": "df114cd2d95e",
+  "sha256": "df114cd2d95e369a2d1d5f002340d62e7f8c2d77c85f5271edbedf2ce1a598d0",
+  "demoHtmlSha256": "94dedcc22e058d94e1c9d01b66d8d2cd901459bd26a28ff2fdd53f2af04d450b",
+  "demoSha256": "263c726121289212433b0f2423d0d1c6cf283cc53db00718b0f97e9fd5c901e3",
+  "bytes": 458403,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.201,
+      "seconds": 5.016,
       "action": "click",
       "selector": "#nextBtn"
     },
     {
-      "seconds": 5.176,
+      "seconds": 6.68,
       "action": "click",
       "selector": "#nextBtn + .chip"
     },

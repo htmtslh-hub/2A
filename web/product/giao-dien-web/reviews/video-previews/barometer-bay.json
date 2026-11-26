@@ -1,0 +1,44 @@
+{
+  "id": "t368",
+  "slug": "barometer-bay",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T09:03:09.426Z",
+  "demo": "/demos/barometer-bay/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "91a099b88f84",
+  "sha256": "91a099b88f846cf8812602a2c825ce9c23350e78b1ac06d77071eea9167861cc",
+  "demoHtmlSha256": "93875ee0bd1eb65ef114142cc07bb879b51c5a996efebb300e276661471472b9",
+  "demoSha256": "933073f59b3964e412a356f6f74b8cf1d049bd85d9087aadeaf84ff40527c505",
+  "bytes": 479796,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.456,
+      "action": "click",
+      "selector": "#bbNextStationBtn"
+    },
+    {
+      "seconds": 4.838,
+      "action": "click",
+      "selector": "#bbNextStationBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1418
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\barometer-bay-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\barometer-bay-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\barometer-bay-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\barometer-bay-return.jpg"
+  ]
+}

@@ -23,7 +23,7 @@ This guide walks you through customising **Camper — Overnight Camp** in 10 ste
 8. **Configure the Primary `Explore` CTA (`a.explore`):**
    Update `<a class="explore" href="#">Explore</a>` text and target URL.
 9. **Adjust Brand Colors (`:root`):**
-   In `:root`, change `--orange: #ec4f30`, `--orange-hi: #f15a3c`, `--underline: #7e80d7`, and `--night: #0b1a2b` to match your visual identity.
+   In `:root`, change `--orange: #ec4f30`, `--orange-hi: #f15a3c`, `--underline: #7e80d7`, and `--night: #10231b` to match your visual identity.
 10. **Tune Canvas Proportions & Breakpoint Constants (`<script>`):**
     Adjust `DW = 1280`, `DH = 960`, `U_DESK = 0.874`, or `PHONE_W = 600` in the layout script if using a different video aspect ratio.
 
@@ -67,6 +67,11 @@ This guide walks you through customising **Camper — Overnight Camp** in 10 ste
 | `index.html` | `Overnight` | 3 | `<title>`, `#hero` `aria-label`, and `h1` line 1 |
 | `index.html` | `Companions` | 1 | 4th navigation item |
 | `index.html` | `Sign up` | 1 | Header bordered CTA |
-| `index.html` | `Explore` | 1 | Hero primary orange CTA |
+| `index.html` | `Explore` | 1 | Hero primary mint CTA |
 | `index.html` | `#ec4f30` | 1 | `--orange` token in `:root` |
 | `index.html` | `#7e80d7` | 1 | `--underline` token in `:root` |
+
+
+### Visible action palette
+
+The visible `a.explore` action uses mint `#bdd7c2`, forest ink `#10231b`, and hover `#d3e8d7`. These scoped rules are independent of the original orange scene/effect tokens. The page fallback uses `--night: #10231b`; preserve the video, alpha, geometry and existing focus behavior.

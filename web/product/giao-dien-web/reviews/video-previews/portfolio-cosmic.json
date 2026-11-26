@@ -2,15 +2,15 @@
   "id": "t129",
   "slug": "portfolio-cosmic",
   "browser": "153.0.8010.12",
-  "date": "2026-10-26T22:39:32.072Z",
+  "date": "2026-11-25T13:10:39.079Z",
   "demo": "/demos/portfolio-cosmic/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "a42f80443338",
-  "sha256": "a42f80443338c4fe8be427aa3c2cfbe10cb766b9225d35599993f9de9bb0fadb",
-  "demoHtmlSha256": "77d0fedbb162d84deebb6364aaa562644e243375cc844d8e81e7de382d63ea86",
-  "demoSha256": "21767d2f3d50c6097addabd1650d7c08224b36857a16e833bee35b1505104c53",
-  "bytes": 459399,
+  "revision": "86b98eb6ec4a",
+  "sha256": "86b98eb6ec4a06a36f9d747d27067e34ebf8a1ad692b6830d9c97f5e4782c577",
+  "demoHtmlSha256": "f006e308ae6d5e87c92b0b968165bbbe703f4c2f72456d664b802ca852d68746",
+  "demoSha256": "7785a69186e9912e7118fdb28bdcdde3c375a3673eea6fbaf6a7ac548ed85eb0",
+  "bytes": 426234,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.564,
+      "seconds": 2.615,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.955,
+      "seconds": 5.337,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

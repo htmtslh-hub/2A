@@ -20,3 +20,8 @@ Open `index.html` directly in any modern browser or serve the directory over a l
 ```bash
 npx serve .
 ```
+
+
+### Current UI palette
+
+Ordinary UI panels, glass chrome, and CTAs use `--ink-muted: #fbfbfb`, `--panel: #1c1713`, `--btn-ink: #281a14`, `--glass-fill: rgba(40, 26, 20, 0.78)`, and `--glass-line: rgba(250, 243, 233, 0.09)` (exact alphas preserved). Keep background videos and hero media overlays independent.

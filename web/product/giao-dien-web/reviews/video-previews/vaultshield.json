@@ -2,15 +2,15 @@
   "id": "t253",
   "slug": "vaultshield",
   "browser": "153.0.8010.12",
-  "date": "2026-11-05T23:41:31.736Z",
+  "date": "2026-11-25T14:18:23.660Z",
   "demo": "/demos/vaultshield/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "2f1c7b2fd564",
-  "sha256": "2f1c7b2fd56436607284d32c062294ae384b4f8e7d28170d0f75885f2f617df9",
-  "demoHtmlSha256": "3fe9d5bd3c6e9c6693de31a7d9587192c7780cf086e3b11964da9451749cda8d",
-  "demoSha256": "3da30d67bcaa8c55b72781e86d8571d732e07f5439f765395da1cffa31ba5045",
-  "bytes": 481111,
+  "revision": "66660acf3b25",
+  "sha256": "66660acf3b25ae81c69778b0056679c39dc0f200caaaaa6364175df1c8cafc0e",
+  "demoHtmlSha256": "834a9ae0dec445a23ae5c3bcff00d1319aa6d6fd77a2bcc856488775d1312190",
+  "demoSha256": "aebe452df66611560120ea58b00e769b1ffe1aacd008d74c6cc84642b720c8e6",
+  "bytes": 549491,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.433,
+      "seconds": 2.517,
       "action": "click",
       "selector": "#regenKeyBtn"
     },
     {
-      "seconds": 4.818,
+      "seconds": 4.87,
       "action": "click",
       "selector": "#regenKeyBtn"
     },

@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary warm linen surfaces and ink use `--bg: #faf3e9`, warm ivory/linen card surfaces (`#FBF5EC` / `#F7EFE3`), `--fg: #281a14`, `--muted: #6b594a`, and `--border: rgba(12, 10, 8, 0.1)`. Keep semantic `--live-green-text` (`#0E793C`) and media unchanged.

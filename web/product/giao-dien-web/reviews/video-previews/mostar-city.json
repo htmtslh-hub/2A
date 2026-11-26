@@ -2,15 +2,15 @@
   "id": "t55",
   "slug": "mostar-city",
   "browser": "153.0.8010.12",
-  "date": "2026-10-18T06:51:21.543Z",
+  "date": "2026-11-25T13:13:19.671Z",
   "demo": "/demos/mostar-city/index.html",
   "status": "recorded",
   "productVersion": "1.0.1",
-  "revision": "ab04036778cc",
-  "sha256": "ab04036778ccaf81080b5db32d8f5a9ee6dea02a963df413d6d34383cc662bc9",
-  "demoHtmlSha256": "ee7d2a8382b52b209e7a2ad03c622a804590905075ff6abd9baa5c689232eb18",
-  "demoSha256": "5fc5184cf58696a32949e746ee96f498b7a1ec3c61ceced52f4478aa1f41b5f9",
-  "bytes": 1653457,
+  "revision": "bffca95ad7b9",
+  "sha256": "bffca95ad7b9bf1618cd9518e74941372fa66a7954285ca790ff7d3543540019",
+  "demoHtmlSha256": "c4379ecb652e573da3ad0a428b1abdc0360fcdc9a944819dc97b9daa50dc3fe8",
+  "demoSha256": "cfa1c15ffbbb2331159871ed701616cf74e76675d3650c782bdf21f2c50ab016",
+  "bytes": 1717922,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.407,
+      "seconds": 2.436,
       "action": "chapter",
       "y": 1060
     },
     {
-      "seconds": 4.806,
+      "seconds": 5.416,
       "action": "chapter",
       "y": 2320
     },

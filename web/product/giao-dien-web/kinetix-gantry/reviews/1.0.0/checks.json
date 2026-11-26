@@ -1,0 +1,719 @@
+{
+  "slug": "kinetix-gantry",
+  "version": "1.0.0",
+  "date": "2026-11-26T09:00:36.352Z",
+  "os": "win32",
+  "zipBytes": 17917,
+  "sha256": "049079dd805d0b0fc032df7211486865e99e64e242185fa14f3b21f8182bba34",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#main"
+          },
+          {
+            "label": "Kinetix Gantry",
+            "href": "#workcell",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#workcell"
+          },
+          {
+            "label": "Kinematic Cell",
+            "href": "#workcell",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#workcell"
+          },
+          {
+            "label": "Cycle Estimator",
+            "href": "#calculator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#calculator"
+          },
+          {
+            "label": "Cell Matrix",
+            "href": "#modules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#modules"
+          },
+          {
+            "label": "Tolerances",
+            "href": "#tolerances",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#tolerances"
+          },
+          {
+            "label": "Spec JSON",
+            "href": "#specsheet",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#specsheet"
+          },
+          {
+            "label": "Export cell JSON",
+            "href": "#specsheet",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#specsheet"
+          },
+          {
+            "label": "Email engineering@kinetixgantry.example",
+            "href": "mailto:engineering@kinetixgantry.example?subject=Kinetix%20Gantry%20Workcell",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:engineering@kinetixgantry.example?subject=Kinetix%20Gantry%20Workcell"
+          },
+          {
+            "label": "engineering@kinetixgantry.example",
+            "href": "mailto:engineering@kinetixgantry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:engineering@kinetixgantry.example"
+          },
+          {
+            "label": "Back to cell",
+            "href": "#workcell",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#workcell"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              179,
+              54,
+              22
+            ],
+            "ratio": 6.08,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Kinetix Gantry",
+            "colour": "rgb(30, 36, 41)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 13.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-btn kg-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(30, 36, 41)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 14.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-kicker",
+            "text": "Six-Axis Industrial Cell Architecture (D",
+            "colour": "rgb(156, 44, 16)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 7.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Precision Motion Cells Engineered for Re",
+            "colour": "rgb(30, 36, 41)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 14.88,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-lead",
+            "text": "Kinetix pairs rigid cast-alloy links wit",
+            "colour": "rgb(77, 86, 94)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 7.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-mono kg-accent-label",
+            "text": "KINEMATIC BLUEPRINT",
+            "colour": "rgb(30, 77, 122)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 7.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-chip is-active",
+            "text": "01 Weld Seam",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              30,
+              77,
+              122
+            ],
+            "ratio": 8.76,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-kicker",
+            "text": "Calculated Cell Output",
+            "colour": "rgb(156, 44, 16)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 6.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-meter-label",
+            "text": "Harmonic Drive Duty Margin",
+            "colour": "rgb(77, 86, 94)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 6.33,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle arm posture",
+          "colour": "rgb(30, 77, 122)",
+          "width": "3px",
+          "ratio": 8.31
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#main"
+          },
+          {
+            "label": "Kinetix Gantry",
+            "href": "#workcell",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#workcell"
+          },
+          {
+            "label": "Kinematic Cell",
+            "href": "#workcell",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#workcell"
+          },
+          {
+            "label": "Cycle Estimator",
+            "href": "#calculator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#calculator"
+          },
+          {
+            "label": "Cell Matrix",
+            "href": "#modules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#modules"
+          },
+          {
+            "label": "Tolerances",
+            "href": "#tolerances",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#tolerances"
+          },
+          {
+            "label": "Spec JSON",
+            "href": "#specsheet",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#specsheet"
+          },
+          {
+            "label": "Export cell JSON",
+            "href": "#specsheet",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#specsheet"
+          },
+          {
+            "label": "Email engineering@kinetixgantry.example",
+            "href": "mailto:engineering@kinetixgantry.example?subject=Kinetix%20Gantry%20Workcell",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:engineering@kinetixgantry.example?subject=Kinetix%20Gantry%20Workcell"
+          },
+          {
+            "label": "engineering@kinetixgantry.example",
+            "href": "mailto:engineering@kinetixgantry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:engineering@kinetixgantry.example"
+          },
+          {
+            "label": "Back to cell",
+            "href": "#workcell",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/kinetix-gantry/index.html#workcell"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              179,
+              54,
+              22
+            ],
+            "ratio": 6.08,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Kinetix Gantry",
+            "colour": "rgb(30, 36, 41)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 13.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-btn kg-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(30, 36, 41)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 14.88,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-kicker",
+            "text": "Six-Axis Industrial Cell Architecture (D",
+            "colour": "rgb(156, 44, 16)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 7.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Precision Motion Cells Engineered for Re",
+            "colour": "rgb(30, 36, 41)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 14.88,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-lead",
+            "text": "Kinetix pairs rigid cast-alloy links wit",
+            "colour": "rgb(77, 86, 94)",
+            "background": [
+              250,
+              249,
+              245
+            ],
+            "ratio": 7.1,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-mono kg-accent-label",
+            "text": "KINEMATIC BLUEPRINT",
+            "colour": "rgb(30, 77, 122)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 7.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-chip is-active",
+            "text": "01 Weld Seam",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              30,
+              77,
+              122
+            ],
+            "ratio": 8.76,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-kicker",
+            "text": "Calculated Cell Output",
+            "colour": "rgb(156, 44, 16)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 6.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "kg-meter-label",
+            "text": "Harmonic Drive Duty Margin",
+            "colour": "rgb(77, 86, 94)",
+            "background": [
+              238,
+              236,
+              230
+            ],
+            "ratio": 6.33,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle arm posture",
+          "colour": "rgb(30, 77, 122)",
+          "width": "3px",
+          "ratio": 8.31
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "kinetix-gantry/assets/css/style.css",
+    "kinetix-gantry/assets/js/main.js",
+    "kinetix-gantry/CUSTOMISE.md",
+    "kinetix-gantry/index.html",
+    "kinetix-gantry/LICENCE.txt",
+    "kinetix-gantry/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

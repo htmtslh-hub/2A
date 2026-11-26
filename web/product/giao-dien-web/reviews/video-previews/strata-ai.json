@@ -2,15 +2,15 @@
   "id": "t240",
   "slug": "strata-ai",
   "browser": "153.0.8010.12",
-  "date": "2026-11-05T14:41:12.935Z",
+  "date": "2026-11-25T14:19:16.957Z",
   "demo": "/demos/strata-ai/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "9a43dbb7cfcf",
-  "sha256": "9a43dbb7cfcfc9234a6fa568f7693eb726cd2820d964ef9115372e7cd1096573",
-  "demoHtmlSha256": "308338248a8b5088cee22c8fef139ba2d0fee531006a1cb5f0b3586d4c72501a",
-  "demoSha256": "66586eee91917c7ae975c1c435394af1be344040245cc636543b485c8d8434b6",
-  "bytes": 721389,
+  "revision": "1e1d7bec32b5",
+  "sha256": "1e1d7bec32b595d304d34945864b228a6ab1b65a867ac69b1517006ad45c6db8",
+  "demoHtmlSha256": "498f29b0c85c7968320e6c1cb9fe41b9198b27f562a133803669c353fa23f236",
+  "demoSha256": "0359be7bea0b6cca65f8dc4082293de2497980e16b44bae16348e0d99fc4c8d3",
+  "bytes": 752416,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.514,
+      "seconds": 2.576,
       "action": "click",
       "selector": "#meetStrataBtn"
     },
     {
-      "seconds": 4.854,
+      "seconds": 4.924,
       "action": "click",
       "selector": "#meetStrataBtn"
     },

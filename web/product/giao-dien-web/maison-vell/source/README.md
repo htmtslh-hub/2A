@@ -11,3 +11,8 @@ Welcome to the **Maison Vell — Runway Depth Lookbook** (`maison-vell` / `t279`
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary UI ink and muted labels use the updated plum-ink palette (`--mid`/`--dim: #6d5377`) while rendered `html, body, .page` remain `#ffffff`. Keep the clothing photo atlas, models, SVG crops, physical shadows, and product/cart data unchanged.

@@ -11,3 +11,8 @@ Welcome to the **Oda Hero** commercial website template, engineered to the **For
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+The ordinary suit/motion controls and locked HUD chip use pale mint `#e4f9ed` with dark ink `#210d32` in their active states. The `.oda-cream-sec` scene backing uses `#f2ecd9` (while `--cream-bg` remains `#FAF3E9`); keep scene backings separate from UI controls.

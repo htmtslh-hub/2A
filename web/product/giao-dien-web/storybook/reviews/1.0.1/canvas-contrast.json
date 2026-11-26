@@ -1,0 +1,33 @@
+{
+  "method": "Same local canvas with and without printed text; compare bright opaque glyph pixels against the exact underlying picture, static paused frame at neutral pointer.",
+  "reports": [
+    {
+      "spread": 1,
+      "minimumGlyphPixelContrast": 9.851234875010844,
+      "glyphPixels": 1372,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "spread": 2,
+      "minimumGlyphPixelContrast": 11.45146019190069,
+      "glyphPixels": 1292,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "spread": 3,
+      "minimumGlyphPixelContrast": 10.683474332947437,
+      "glyphPixels": 1547,
+      "threshold": 4.5,
+      "pass": true
+    },
+    {
+      "spread": 4,
+      "minimumGlyphPixelContrast": 6.497573137794136,
+      "glyphPixels": 1051,
+      "threshold": 4.5,
+      "pass": true
+    }
+  ]
+}

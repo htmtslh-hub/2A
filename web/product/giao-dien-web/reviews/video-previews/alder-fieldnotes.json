@@ -1,0 +1,44 @@
+{
+  "id": "t356",
+  "slug": "alder-fieldnotes",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T02:37:58.653Z",
+  "demo": "/demos/alder-fieldnotes/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "028cdc676eca",
+  "sha256": "028cdc676eca9ada9e9ec69e4b4e91e7572d20b265af8b1e064b13905b1eb0ca",
+  "demoHtmlSha256": "2ed8cbfd4d69740b77d713eee68a4415f22bf056712f323658b8ed1bec300bf6",
+  "demoSha256": "b9536b27173c13f79bb421c64f8220c2f9ee2c48ccc97726b78a97579e031b6f",
+  "bytes": 543723,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.459,
+      "action": "click",
+      "selector": "#fnNextTakeBtn"
+    },
+    {
+      "seconds": 4.837,
+      "action": "click",
+      "selector": "#fnNextTakeBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1540
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\alder-fieldnotes-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\alder-fieldnotes-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\alder-fieldnotes-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\alder-fieldnotes-return.jpg"
+  ]
+}

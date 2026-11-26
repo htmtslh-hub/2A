@@ -14,18 +14,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f3eeff;
-      --fg: #1b133c;
+      --bg: #edf6f5;
+      --fg: #102a2e;
       --muted: rgba(27, 19, 60, 0.72);
-      --border: rgba(27, 19, 60, 0.12);
-      --accent: #f97316;
+      --border: rgba(9, 29, 27, 0.12);
+      --accent: #28a9bd;
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     ::selection { background: #1b133c; color: #ffffff; }
     html, body {
       font-family: 'Inter', sans-serif; color: var(--fg);
-      background: linear-gradient(180deg, #ede9fe 0%, #ddd6fe 50%, #f5f3ff 100%);
+      background: linear-gradient(180deg, #e8f1f0 0%, #d4e8e6 50%, #f0f6f5 100%);
       overflow-x: clip; scroll-behavior: smooth; -webkit-font-smoothing: antialiased;
     }
     .skip-link {
@@ -346,11 +346,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

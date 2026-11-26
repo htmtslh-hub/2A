@@ -17,3 +17,16 @@
     -moz-osx-font-smoothing: grayscale;
   }
 }
+
+/* Palette refresh: exact UI role overrides, same version; masks/media/blend operators unchanged. */
+body { background-color: #E6F0ED; color: #233D37; }
+.bg-\[\#000000\] { background-color: #35594F; }
+.hover\:text-\[\#000000\]:hover { color: #233D37; }
+.placeholder\:text-\[\#6F6F6F\]\/60::placeholder { color: rgba(79, 104, 96, 0.6); }
+.text-\[\#000000\] { color: #233D37; }
+.text-\[\#6F6F6F\] { color: #4F6860; }
+
+.bg-background { background-color: rgb(230 240 237 / var(--tw-bg-opacity, 1)); }
+.text-foreground { color: rgb(35 61 55 / var(--tw-text-opacity, 1)); }
+.from-background { --tw-gradient-from: #E6F0ED var(--tw-gradient-from-position); --tw-gradient-to: rgb(230 240 237 / 0) var(--tw-gradient-to-position); }
+.to-background { --tw-gradient-to: #E6F0ED var(--tw-gradient-to-position); }

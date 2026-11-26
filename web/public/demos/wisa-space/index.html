@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>WISA: A shelf, your size</title>
+    <meta
+      name="description"
+      content="A fictional modular shelf studio with a working three-bay dimension and finish configurator. Inspect a proportional front view and export an illustrative SVG study."
+    />
+    <meta property="og:title" content="WISA modular shelf study" />
+    <meta
+      property="og:description"
+      content="Compose three bays from a measured set of dimensions."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main">WISA<span>Form &amp; space</span></a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#shelf">Shape a shelf</a
+        ><a href="#dimensions">The dimensions</a
+        ><a href="#notes">Before you build</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <h1 id="hero-title">A shelf.<br />Your size.</h1>
+        <div>
+          <p>Compose three bays from a measured set of dimensions.</p>
+          <a class="primary" href="#shelf">Shape your shelf</a>
+        </div>
+      </section>
+      <section
+        class="shelf-study wrap"
+        id="shelf"
+        aria-labelledby="shelf-title"
+      >
+        <div class="study-heading">
+          <h2 id="shelf-title">Three bays.<br />Room to choose.</h2>
+          <p>
+            An illustrative modular system. Front view, with depth noted
+            separately.
+          </p>
+        </div>
+        <div class="config-layout">
+          <figure>
+            <div class="diagram">
+              <svg
+                id="shelf-svg"
+                viewBox="-20 -20 1960 1240"
+                role="img"
+                focusable="false"
+                aria-label="WISA sample front view: 1920mm wide, 1200mm high, three 600mm clear bays, warm ash finish"
+                preserveAspectRatio="xMidYMid meet"
+              >
+                <rect
+                  x="0"
+                  y="0"
+                  width="1920"
+                  height="30"
+                  fill="var(--finish-ash)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="0"
+                  y="535"
+                  width="1920"
+                  height="30"
+                  fill="var(--finish-ash)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="0"
+                  y="1070"
+                  width="1920"
+                  height="30"
+                  fill="var(--finish-ash)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="0"
+                  y="0"
+                  width="30"
+                  height="1100"
+                  fill="var(--finish-ash)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="0"
+                  y="1100"
+                  width="30"
+                  height="100"
+                  fill="var(--frame-outline)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="630"
+                  y="0"
+                  width="30"
+                  height="1100"
+                  fill="var(--finish-ash)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="630"
+                  y="1100"
+                  width="30"
+                  height="100"
+                  fill="var(--frame-outline)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="1260"
+                  y="0"
+                  width="30"
+                  height="1100"
+                  fill="var(--finish-ash)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="1260"
+                  y="1100"
+                  width="30"
+                  height="100"
+                  fill="var(--frame-outline)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="1890"
+                  y="0"
+                  width="30"
+                  height="1100"
+                  fill="var(--finish-ash)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+                <rect
+                  x="1890"
+                  y="1100"
+                  width="30"
+                  height="100"
+                  fill="var(--frame-outline)"
+                  stroke="var(--frame-outline)"
+                  stroke-width="2"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
+            </div>
+            <figcaption>
+              <dl class="measurements">
+                <div>
+                  <dt>Width, mm</dt>
+                  <dd id="overall-width">1,920</dd>
+                </div>
+                <div>
+                  <dt>Height, mm</dt>
+                  <dd id="overall-height">1,200</dd>
+                </div>
+                <div>
+                  <dt>Depth, mm</dt>
+                  <dd>350</dd>
+                </div>
+              </dl>
+              <p id="shelf-caption">
+                Warm ash. Three 600 mm clear bays and six compartments.
+              </p>
+            </figcaption>
+          </figure>
+          <div class="configuration" data-ui>
+            <fieldset id="shelf-fields" disabled>
+              <legend>Your configuration</legend>
+              <label for="bay-0"
+                >Bay 1, clear width<select id="bay-0" data-bay>
+                  <option value="600" selected>600 mm</option>
+                  <option value="900">900 mm</option>
+                </select></label
+              ><label for="bay-1"
+                >Bay 2, clear width<select id="bay-1" data-bay>
+                  <option value="600" selected>600 mm</option>
+                  <option value="900">900 mm</option>
+                </select></label
+              ><label for="bay-2"
+                >Bay 3, clear width<select id="bay-2" data-bay>
+                  <option value="600" selected>600 mm</option>
+                  <option value="900">900 mm</option>
+                </select></label
+              ><label for="height"
+                >Overall height<select id="height">
+                  <option value="1200" selected>1,200 mm / two rows</option>
+                  <option value="1800">1,800 mm / three rows</option>
+                </select></label
+              ><label for="finish"
+                >Finish study<select id="finish">
+                  <option value="ash" selected>Warm ash</option>
+                  <option value="clay">Clay</option>
+                  <option value="charcoal">Charcoal</option>
+                </select></label
+              >
+            </fieldset>
+            <p id="config-feedback" role="status">
+              Enable JavaScript to change this sample or export a study. The
+              default view remains readable.
+            </p>
+            <div class="config-actions" hidden>
+              <button class="primary" id="export-shelf">
+                Download SVG study</button
+              ><button id="reset-shelf">Reset sample</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="dimensions"
+        id="dimensions"
+        aria-labelledby="dimensions-title"
+      >
+        <div class="wrap">
+          <h2 id="dimensions-title">Know the<br />outside edges.</h2>
+          <table>
+            <caption>
+              How this drawing is sized
+            </caption>
+            <tbody>
+              <tr>
+                <th scope="row">Clear bays</th>
+                <td>
+                  Each opening is 600 or 900 mm wide. There are always three
+                  vertical bays.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Frame</th>
+                <td>
+                  Four vertical posts, each 30 mm wide, add 120 mm to the sum of
+                  the three clear bay widths.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Overall height</th>
+                <td>
+                  1,200 or 1,800 mm includes the 100 mm feet. The front drawing
+                  shows two or three rows.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Depth</th>
+                <td>
+                  350 mm is recorded in the study. It is not represented by the
+                  flat front projection.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <aside class="notes wrap" id="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">A shared<br />starting point.</h2>
+        <div>
+          <p>
+            This is a fictional shelf system, drawn to compare proportions and
+            colour. The SVG includes your selected dimensions and an
+            illustrative front view.
+          </p>
+          <p>
+            It is not a cutting list, installation drawing or load rating.
+            Verify materials, joinery, stability, fixings and real-site
+            clearance with the people building or supplying your furniture.
+          </p>
+          <p>
+            No order is placed and nothing is uploaded. Refreshing returns to
+            the default shelf. Keep your SVG before leaving.
+          </p>
+          <a href="mailto:hello@example.com">Email about this template</a>
+          <p class="small">Demo address. Replace before publishing.</p>
+        </div>
+      </aside>
+    </main>
+    <footer class="wrap">
+      <p>WISA / A fictional shelf studio</p>
+      <a href="#shelf">Back to the study</a>
+      <p>Original vector work. No reference media.</p>
+    </footer>
+  </body>
+</html>

@@ -2,15 +2,15 @@
   "id": "t76",
   "slug": "sellix",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T08:14:00.941Z",
+  "date": "2026-11-25T13:13:05.938Z",
   "demo": "/demos/sellix/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "734f374f8745",
-  "sha256": "734f374f8745db1f82275130a12635fbdcb527b41fe7f1af327baffa898a7f44",
-  "demoHtmlSha256": "615ad7517a612d3923031a1a344fa269bc35ac8918cf58454578d1b84e489f66",
-  "demoSha256": "47fc7b48e0d9a52bac0802505e033dfba51d1ffe444d05f6011ddbe2efbb4603",
-  "bytes": 1573910,
+  "revision": "b02659e85823",
+  "sha256": "b02659e858238bb03771db8b818f4c8b51e9fb44418335da70ae4d71110f1772",
+  "demoHtmlSha256": "76136cf50c959d9e14a10c26da83d21f8579685acd53db7a8d4d96d034b72a18",
+  "demoSha256": "21d0c13cac0a3836db6f583f789220c64891e45e35b5a4efaa094a1330a8badc",
+  "bytes": 1633566,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.477,
+      "seconds": 2.494,
       "action": "sellix-hover-primary-cta"
     },
     {
-      "seconds": 4.911,
+      "seconds": 4.886,
       "action": "sellix-hover-ghost-cta"
     },
     {

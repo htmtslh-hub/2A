@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26e",
+  "date": "2026-11-26",
+  "shift": "E",
+  "deployment": {
+    "id": "dpl_5CGdpqDRKTnNX8bTMvo6r3HtpTYD",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": false
+  },
+  "templates": [
+    {
+      "catalogId": "t362",
+      "slug": "solstice-colophon",
+      "accessTier": "free",
+      "category": "communication",
+      "sourcePromptId": "vantix-footer",
+      "version": "1.0.0",
+      "zipBytes": 17192,
+      "zipSha256": "952bc11fd9130c88b103bd4dc29f5d2c127dd47c84ecd7e7c79e1ba6ec1d0537",
+      "domSimilarityMax": 0.4065,
+      "forgeScore": 100,
+      "mp4Bytes": 495902,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "b71ad705e7ad",
+      "liveUrl": "https://forgezone.store/?mau=t362"
+    },
+    {
+      "catalogId": "t363",
+      "slug": "maritime-drop",
+      "accessTier": "premium",
+      "category": "commerce",
+      "sourcePromptId": "sale-ring",
+      "version": "1.0.0",
+      "zipBytes": 17981,
+      "zipSha256": "6ef51df78216807b9da5b5f5f776d594d84efac24e41af66169834d140b1883f",
+      "domSimilarityMax": 0.4089,
+      "forgeScore": 98.5,
+      "mp4Bytes": 451497,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "be76d3fefa99",
+      "liveUrl": "https://forgezone.store/?mau=t363"
+    },
+    {
+      "catalogId": "t364",
+      "slug": "bastion-chronicle",
+      "accessTier": "premium",
+      "category": "entertainment",
+      "sourcePromptId": "dragon-knight",
+      "version": "1.0.0",
+      "zipBytes": 18024,
+      "zipSha256": "10e16deb8a2eb94b26ee95eef020f2b3c5cea345836eaac75c025365d4c9a8b8",
+      "domSimilarityMax": 0.4292,
+      "forgeScore": 98.5,
+      "mp4Bytes": 388298,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "19ddac973054",
+      "liveUrl": "https://forgezone.store/?mau=t364"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 300,
+    "driveSyncedTotal": 301,
+    "membershipChecks": 2367,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t363/t364"
+    ]
+  }
+}

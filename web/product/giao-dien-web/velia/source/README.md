@@ -11,3 +11,8 @@ Welcome to the **Velia** commercial website template, engineered to the **Forge 
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary outer chrome, headings, footer, and legal UI use `--bg: #edf6f5`, `--ink: #102a2e`, `--glass-b: rgba(237, 246, 245, 0.55)`, and Marine/mist controls. Keep all three videos, photography, `.prod-shell` sky behind masked `.hand`, green `#7fb07a` status dot, amber progress checks, and SVG gauges unchanged.

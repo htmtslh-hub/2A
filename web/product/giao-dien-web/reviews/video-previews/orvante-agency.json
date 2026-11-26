@@ -2,15 +2,15 @@
   "id": "t305",
   "slug": "orvante-agency",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T10:19:04.200Z",
+  "date": "2026-11-25T14:17:30.614Z",
   "demo": "/demos/orvante-agency/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "ea4b8a9e51f4",
-  "sha256": "ea4b8a9e51f40b33d86b8f3652bd7ebed71d56e7a98176d87f2cd4ca5159576d",
-  "demoHtmlSha256": "62244e6bb8fee1fee41350337fba442e4df8adaf7a85778e66f341bc9dd6e663",
-  "demoSha256": "ac4005ba24bd082dde688fcae8b0c5a59c4cecbd54a21cc3add88ade8a0a2d81",
-  "bytes": 573697,
+  "revision": "eaab64eb047b",
+  "sha256": "eaab64eb047bbe6a7c73545f5280f3ea37f7f6c4a7757d32ace5bdf1a4069ea1",
+  "demoHtmlSha256": "d9fc028d41e5dae7c0ec4ff503d1c4a84c7a586c2d82acaa209d09f8ab39c5d2",
+  "demoSha256": "39dd90d66ad6f9f3e0c490bcc4e58dc6f381964fce7b28326aadfd0ad82ca4b8",
+  "bytes": 431550,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.609,
+      "seconds": 4.417,
       "action": "click",
       "selector": "#bookCallHero"
     },
     {
-      "seconds": 4.988,
+      "seconds": 6.397,
       "action": "click",
       "selector": "#worksNavBtn"
     },

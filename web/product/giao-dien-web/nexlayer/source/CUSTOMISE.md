@@ -41,4 +41,9 @@ Copy one prompt below and attach `index.html` and `CUSTOMISE.md`. Every prompt p
 | `View Architecture` | 2 | `index.html` `.menu-foot .ghost` and `.actions .ghost` |
 | `<span class="word">logoipsum` | 4 | `index.html` 4 partner wordmarks in `.logos` (`.lg1`–`.lg4`) |
 | `hf_20260808_112712_da9d53df-6d27-4b12-bdf6-aa9dc2622bdf.mp4` | 1 | `index.html` `<video class="plate-video">` MP4 source URL |
-| `--ink: #fafafa;` | 1 | `index.html` `:root` primary text color token |
+| `--ink: #ffffff;` | 1 | `index.html` `:root` primary text color token |
+
+
+### Current UI palette
+
+Ordinary UI tokens use `--ink: #ffffff` and `--pill: #d1e5d4`. Keep the `#050505` video frame and CloudFront video plate unchanged.

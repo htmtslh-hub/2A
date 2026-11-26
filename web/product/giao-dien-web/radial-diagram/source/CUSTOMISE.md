@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary canvas and metric panels use `--bg-primary: #10231b`, `--bg-surface: #15231c`, `--text-primary: #f3f7ef`, `--text-secondary: #ccdcd3`, `--text-muted: #ccdcd3`, `--border-subtle: #1c2922`, `--accent: #21663F`, and `--accent-text: #cef5df`. Keep the white data diagram SVG strokes and metric datasets independent.

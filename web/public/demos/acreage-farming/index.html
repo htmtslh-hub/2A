@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Acreage: Every bed counts</title>
+    <meta
+      name="description"
+      content="A local garden bed layout tool. Fit rectangular beds to a measured plot, inspect paths and margins, and download a scaled SVG diagram."
+    />
+    <meta property="og:title" content="Acreage bed planner" />
+    <meta
+      property="og:description"
+      content="Measure the plot. Make room for the paths."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main">Acreage<span>Bed planner</span></a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#planner">Plan a plot</a><a href="#measure">Measure first</a
+        ><a href="#reading">Read the plan</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <h1 id="hero-title">Every bed counts.</h1>
+        <div>
+          <p>Fit rectangular beds to your plot, with room for the paths.</p>
+          <a class="primary" href="#planner">Lay out a plot</a>
+        </div>
+      </section>
+      <section
+        class="planner wrap"
+        id="planner"
+        aria-labelledby="planner-title"
+      >
+        <div class="plan-head">
+          <h2 id="planner-title">A little ground.<br />A considered plan.</h2>
+          <p>Metres in. A scaled diagram out.</p>
+        </div>
+        <div class="planning-grid">
+          <div class="field-view">
+            <div class="plan-key">
+              <span><i class="key-bed" aria-hidden="true"></i>Bed area</span
+              ><span
+                ><i class="key-path" aria-hidden="true"></i>Paths and
+                space</span
+              >
+            </div>
+            <div class="diagram">
+              <svg
+                id="plot-svg"
+                viewBox="0 0 100 80"
+                role="img"
+                focusable="false"
+                aria-label="Default plot: 10 by 8 metres with 10 beds in 5 columns and 2 rows"
+                preserveAspectRatio="xMidYMid meet"
+              >
+                <rect class="plot-ground" width="100" height="80" />
+                <rect x="8" y="17" width="12" height="20" rx=".3" class="bed" />
+                <rect
+                  x="26"
+                  y="17"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+                <rect
+                  x="44"
+                  y="17"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+                <rect
+                  x="62"
+                  y="17"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+                <rect
+                  x="80"
+                  y="17"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+                <rect x="8" y="43" width="12" height="20" rx=".3" class="bed" />
+                <rect
+                  x="26"
+                  y="43"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+                <rect
+                  x="44"
+                  y="43"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+                <rect
+                  x="62"
+                  y="43"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+                <rect
+                  x="80"
+                  y="43"
+                  width="12"
+                  height="20"
+                  rx=".3"
+                  class="bed"
+                />
+              </svg>
+            </div>
+            <p id="plan-caption">
+              10 × 8 m plot. 5 columns × 2 rows. Beds: 1.2 × 2 m.
+            </p>
+          </div>
+          <fieldset id="plan-fields" disabled>
+            <legend>Set your dimensions</legend>
+            <label for="plot-width"
+              >Plot width<span class="input-unit"
+                ><input
+                  id="plot-width"
+                  value="10"
+                  inputmode="decimal"
+                  aria-describedby="dimension-help"
+                /><span aria-hidden="true">m</span></span
+              ></label
+            ><label for="plot-length"
+              >Plot length<span class="input-unit"
+                ><input
+                  id="plot-length"
+                  value="8"
+                  inputmode="decimal"
+                  aria-describedby="dimension-help"
+                /><span aria-hidden="true">m</span></span
+              ></label
+            ><label for="bed-width"
+              >Bed width<span class="input-unit"
+                ><input
+                  id="bed-width"
+                  value="1.2"
+                  inputmode="decimal"
+                  aria-describedby="dimension-help"
+                /><span aria-hidden="true">m</span></span
+              ></label
+            ><label for="bed-length"
+              >Bed length<span class="input-unit"
+                ><input
+                  id="bed-length"
+                  value="2"
+                  inputmode="decimal"
+                  aria-describedby="dimension-help"
+                /><span aria-hidden="true">m</span></span
+              ></label
+            ><label for="path-width"
+              >Path between beds<span class="input-unit"
+                ><input
+                  id="path-width"
+                  value="0.6"
+                  inputmode="decimal"
+                  aria-describedby="dimension-help"
+                /><span aria-hidden="true">m</span></span
+              ></label
+            ><label for="border-width"
+              >Minimum edge margin<span class="input-unit"
+                ><input
+                  id="border-width"
+                  value="0.5"
+                  inputmode="decimal"
+                  aria-describedby="dimension-help"
+                /><span aria-hidden="true">m</span></span
+              ></label
+            >
+            <p id="dimension-help" class="small">
+              Use metres with a decimal point and at most one decimal place.
+              Bounds are listed below.
+            </p>
+            <button id="reset-plan" type="button" hidden>
+              Reset dimensions
+            </button>
+          </fieldset>
+        </div>
+        <div class="results" aria-live="polite">
+          <p>
+            <strong id="bed-count">10</strong><span>Beds in this layout</span>
+          </p>
+          <p>
+            <strong id="bed-area">24.0 m²</strong
+            ><span>Area inside the beds</span>
+          </p>
+          <p>
+            <strong id="open-area">56.0 m²</strong
+            ><span>Area outside the beds</span>
+          </p>
+        </div>
+        <div class="plan-actions">
+          <p id="plan-feedback" role="status">
+            Enable JavaScript to change the layout. The initial diagram is a
+            readable example.
+          </p>
+          <button id="export-plan" class="primary" type="button" hidden>
+            Download layout SVG
+          </button>
+        </div>
+        <noscript
+          ><p>
+            The diagram above is an illustrative sample, not a layout calculated
+            from editable fields. All measurements and notes remain readable.
+          </p></noscript
+        >
+      </section>
+      <section class="measure" id="measure" aria-labelledby="measure-title">
+        <div class="wrap">
+          <h2 id="measure-title">Leave room<br />to walk.</h2>
+          <dl>
+            <div>
+              <dt>Measure the usable rectangle.</dt>
+              <dd>
+                Enter plot width from 2 to 30 m and length from 2 to 40 m.
+                Include only the area you can actually use.
+              </dd>
+            </div>
+            <div>
+              <dt>Keep the bed orientation.</dt>
+              <dd>
+                Bed width runs across the plot; bed length runs down it. Width
+                may be 0.5 to 3 m and length 1 to 10 m. The planner does not
+                rotate beds to maximise the count.
+              </dd>
+            </div>
+            <div>
+              <dt>Protect the empty space.</dt>
+              <dd>
+                Paths may be 0.3 to 2 m. Edge margins may be 0.2 to 2 m. These
+                are editable drawing bounds, not accessibility or growing
+                recommendations.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section
+        class="reading wrap"
+        id="reading"
+        aria-labelledby="reading-title"
+      >
+        <div>
+          <h2 id="reading-title">What the plan<br />can tell you.</h2>
+          <p>
+            Count, spacing and area. A useful starting point for a real
+            conversation about your ground.
+          </p>
+        </div>
+        <ul>
+          <li>
+            <h3>Complete beds only.</h3>
+            <p>
+              The tool places a regular grid of complete rectangles. It centres
+              that grid while preserving at least your requested edge margin.
+            </p>
+          </li>
+          <li>
+            <h3>Empty space is counted honestly.</h3>
+            <p>
+              Area outside the beds includes paths, edge margins and leftover
+              strips. It is not all usable walking space.
+            </p>
+          </li>
+          <li>
+            <h3>A drawing, not a growing forecast.</h3>
+            <p>
+              The plan ignores slope, drainage, access, services, plant spacing
+              and seasons. It makes no prediction about crops or yield.
+            </p>
+          </li>
+        </ul>
+      </section>
+      <section class="keep-plan wrap" aria-labelledby="keep-title">
+        <h2 id="keep-title">Take the sketch<br />to the ground.</h2>
+        <p>
+          Download your SVG, then check its measurements on site. Nothing is
+          uploaded or kept between visits.
+        </p>
+        <a href="#planner">Return to the planner</a>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Acreage / A fictional planning studio</p>
+      <a href="mailto:hello@example.com">Email about the template</a>
+      <p>Demo address. Replace before publishing.</p>
+    </footer>
+  </body>
+</html>

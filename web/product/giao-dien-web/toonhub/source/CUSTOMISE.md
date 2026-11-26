@@ -26,8 +26,8 @@ Mở `src/App.tsx`, tìm mảng hằng số `IMAGES` ở đầu file:
 const IMAGES: FigurineItem[] = [
   {
     src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/1.02464a56.png',
-    bg: '#F4845F',
-    panel: '#F79B7F',
+    bg: '#455B7A',
+    panel: '#526A8A',
   },
   // ...
 ];
@@ -141,11 +141,16 @@ Mọi chuỗi dưới đây đã được kiểm tra khớp chính xác số l�
 | `https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/2.b977faab.png` | `src/App.tsx` | `1` | URL ảnh nhân vật 2 (Xanh lá) |
 | `https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/3.4df853b4.png` | `src/App.tsx` | `1` | URL ảnh nhân vật 3 (Hồng pastel) |
 | `https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/4.4457fbce.png` | `src/App.tsx` | `1` | URL ảnh nhân vật 4 (Xanh dương) |
-| `#F4845F` | `src/App.tsx` | `1` | Màu nền nhân vật 1 |
-| `#6BBF7A` | `src/App.tsx` | `1` | Màu nền nhân vật 2 |
-| `#E882B4` | `src/App.tsx` | `1` | Màu nền nhân vật 3 |
-| `#6EB5FF` | `src/App.tsx` | `1` | Màu nền nhân vật 4 |
+| `#455B7A` | `src/App.tsx` | `1` | Màu nền nhân vật 1 |
+| `#76583B` | `src/App.tsx` | `1` | Màu nền nhân vật 2 |
+| `#5E486F` | `src/App.tsx` | `1` | Màu nền nhân vật 3 |
+| `#355F59` | `src/App.tsx` | `1` | Màu nền nhân vật 4 |
 | `3D SHAPE` | `src/App.tsx` | `1` | Chữ khổng lồ phía sau nhân vật (`Anton`) |
 | `TOONHUB FIGURINES` | `src/App.tsx` | `1` | Tiêu đề khối thông tin góc dưới trái |
 | `The artwork is stunning, shipped fully prepared. The finish is a` | `src/App.tsx` | `1` | Dòng mở đầu đoạn mô tả góc dưới trái |
 | `DISCOVER IT` | `src/App.tsx` | `1` | Nhãn liên kết hành động góc dưới phải |
+
+
+## Current UI palette
+
+The four carousel backgrounds now use slate `#455B7A`, brown `#76583B`, violet `#5E486F`, and teal `#355F59`. Their matching `panel` values are stored only as `data-panel-color`, not as a rendered panel fill. Preserve character images, grain matte, opacity, transition timing and transforms.

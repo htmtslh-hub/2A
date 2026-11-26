@@ -9,14 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-primary: #0f0f0f;
-      --bg-surface: #161616;
-      --text-primary: #ffffff;
-      --text-secondary: #8a8a8a;
-      --text-muted: #6e6e6e;
-      --border-subtle: #262626;
+      --bg-primary: #10231b;
+      --bg-surface: #15231c;
+      --text-primary: #f3f7ef;
+      --text-secondary: #ccdcd3;
+      --text-muted: #ccdcd3;
+      --border-subtle: #1c2922;
       --diagram-line: #3a3a3a;
-      --accent-white: #ffffff;
+      --accent-white: #f3f7ef;
       --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -267,8 +267,8 @@
       --surface: #15141c;
       --fg: #ffffff;
       --muted: #9a98a6;
-      --accent: #7c5cff;
-      --accent-text: #bdf7ee;
+      --accent: #21663F;
+      --accent-text: #cef5df;
       --on-accent: #ffffff;
       --font-display: 'DM Sans', sans-serif;
       --font-sans: 'Inter', sans-serif;
@@ -283,6 +283,21 @@
     button:active, a:active { transform: scale(0.97); }
     body[data-motion="paused"] *, body[data-motion="paused"] *::before, body[data-motion="paused"] *::after { animation-play-state: paused !important; transition-duration: 0.01ms !important; }
   
+    /* Multi-device responsive polish */
+    @media (max-width: 640px) {
+      .page-shell { padding: 28px 16px; overflow-x: clip; }
+      .main-grid, .metrics-bar { grid-template-columns: minmax(0, 1fr); }
+      .main-grid > *, .diagram-column { min-width: 0; max-width: 100%; width: 100%; }
+      .radial-stage { width: min(100%, 340px); height: auto; aspect-ratio: 1 / 1; }
+      .node-btn { font-size: 0.84rem; padding: 4px 8px; }
+      .node-brands { right: 2%; }
+      .node-websites { left: 2%; }
+    }
+    @media (max-width: 380px) {
+      .page-shell { padding: 22px 12px; }
+      .radial-stage { width: min(100%, 272px); }
+      .node-btn { font-size: 0.76rem; padding: 3px 6px; }
+    }
   </style>
 </head>
 <body data-motion="active">

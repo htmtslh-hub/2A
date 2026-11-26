@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kilnform Atelier: Architectural Ceramics &amp; Glaze Bench</title>
+    <meta
+      name="description"
+      content="An architectural ceramic vessel showcase with an interactive silhouette, glaze and scale studio bench, proportional SVG specimens and local spec sheet export."
+    />
+    <meta property="og:title" content="Kilnform Atelier: Architectural Ceramics" />
+    <meta
+      property="og:description"
+      content="Inspect four ceramic silhouettes across four stoneware glazes and three scale editions."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to kiln workbench</a>
+    <header class="atelier-bar shell">
+      <a class="atelier-mark" href="#main">
+        <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <path d="M12 6h12l-2 7c4 3 6 8 5 14a9 9 0 0 1-18 0c-1-6 1-11 5-14z" fill="none" stroke="currentColor" stroke-width="2.2" />
+          <line x1="11" y1="31" x2="25" y2="31" stroke="currentColor" stroke-width="2.2" />
+        </svg>
+        <span>Kilnform Atelier</span>
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" class="site-nav" aria-label="Studio navigation">
+        <a href="#workbench">Glaze bench</a>
+        <a href="#firing">Firing stages</a>
+        <a href="#commission">Studio desk</a>
+        <button
+          type="button"
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <article class="atelier-masthead shell" aria-labelledby="masthead-title">
+        <div class="masthead-left">
+          <p class="folio-tag">Stoneware Specimen Index · Cone 6 &amp; Cone 10</p>
+          <h1 id="masthead-title">Turned clay forms shaped for light and shadow.</h1>
+        </div>
+        <div class="masthead-right">
+          <p>
+            Kilnform Atelier pairs hand-thrown architectural vessels with mineral glazes.
+            Compare four vessel silhouettes, four stoneware finishes and three measured
+            editions directly in the specimen bench below.
+          </p>
+          <div class="masthead-actions">
+            <a class="btn btn--clay" href="#workbench">Open glaze bench</a>
+            <a class="btn btn--outline" href="#firing">Read firing log</a>
+          </div>
+        </div>
+      </article>
+
+      <section class="kiln-workbench shell" id="workbench" aria-labelledby="bench-title">
+        <div class="bench-intro">
+          <h2 id="bench-title">Specimen &amp; glaze bench</h2>
+          <p>
+            Select a vessel object, mineral glaze and firing scale. Dimensions and weight
+            are illustrative stoneware estimates — not structural engineering drawings.
+          </p>
+        </div>
+
+        <div class="bench-split">
+          <figure class="vessel-chamber">
+            <div class="chamber-stage">
+              <svg
+                id="vessel-svg"
+                viewBox="0 0 420 440"
+                role="img"
+                focusable="false"
+                aria-label="Kilnform Atelier stoneware specimen: Amphora Tall in Oxblood Clay glaze, Table scale, 310mm tall"
+                preserveAspectRatio="xMidYMid meet"
+              >
+                <defs>
+                  <linearGradient id="vesselBodyGrad" x1="0.15" y1="0" x2="0.88" y2="1">
+                    <stop id="grad-stop-1" offset="0%" stop-color="#c95b3c" />
+                    <stop id="grad-stop-2" offset="55%" stop-color="#9e381b" />
+                    <stop id="grad-stop-3" offset="100%" stop-color="#5a1e0e" />
+                  </linearGradient>
+                  <linearGradient id="rimDripGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop id="drip-stop-1" offset="0%" stop-color="#f2dcc6" />
+                    <stop id="drip-stop-2" offset="100%" stop-color="#c95b3c" stop-opacity="0.12" />
+                  </linearGradient>
+                </defs>
+                <rect x="20" y="20" width="380" height="400" rx="14" fill="#f6f0e4" stroke="#cbbca4" stroke-width="1.5" />
+                <g stroke="#d5c8b2" stroke-width="1">
+                  <line x1="56" y1="74" x2="56" y2="372" />
+                  <line x1="48" y1="74" x2="64" y2="74" />
+                  <line x1="51" y1="148" x2="61" y2="148" />
+                  <line x1="51" y1="223" x2="61" y2="223" />
+                  <line x1="51" y1="297" x2="61" y2="297" />
+                  <line x1="48" y1="372" x2="64" y2="372" />
+                </g>
+                <text id="ruler-top" x="56" y="60" text-anchor="middle" fill="#31453a" font-family="Consolas, monospace" font-size="13">310 mm</text>
+                <text x="56" y="392" text-anchor="middle" fill="#31453a" font-family="Consolas, monospace" font-size="12">0 mm</text>
+                <ellipse cx="228" cy="376" rx="82" ry="12" fill="#d9ccb6" />
+                <g id="vessel-group">
+                  <path
+                    id="vessel-silhouette"
+                    d="M190 78 L266 78 L254 114 C300 144 312 222 290 296 C276 340 262 362 258 370 L198 370 C194 362 180 340 166 296 C144 222 156 144 202 114 Z"
+                    fill="url(#vesselBodyGrad)"
+                    stroke="#18271f"
+                    stroke-width="2.2"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    id="vessel-drip"
+                    d="M192 80 L264 80 L256 112 C240 124 232 108 220 128 C208 112 200 120 198 110 Z"
+                    fill="url(#rimDripGrad)"
+                  />
+                  <path
+                    id="vessel-highlight"
+                    d="M188 148 C176 196 176 248 190 296"
+                    fill="none"
+                    stroke="#fbf6ee"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    opacity="0.42"
+                  />
+                  <ellipse id="vessel-rim" cx="228" cy="78" rx="38" ry="7" fill="#44180d" stroke="#18271f" stroke-width="2" />
+                </g>
+              </svg>
+            </div>
+            <figcaption id="vessel-caption" role="status">
+              Amphora Tall · Oxblood Clay glaze · Table scale (310 mm × 146 mm)
+            </figcaption>
+          </figure>
+
+          <aside class="glaze-panel" aria-label="Vessel specification controls">
+            <div class="control-block" id="vessel-controls" hidden>
+              <h3>1. Vessel object</h3>
+              <div class="choice-grid" role="group" aria-label="Vessel silhouette">
+                <button type="button" class="choice-btn is-selected" data-vessel="amphora" aria-pressed="true">Amphora Tall</button>
+                <button type="button" class="choice-btn" data-vessel="bowl" aria-pressed="false">Fluted Bowl</button>
+                <button type="button" class="choice-btn" data-vessel="carafe" aria-pressed="false">Tapered Carafe</button>
+                <button type="button" class="choice-btn" data-vessel="pitcher" aria-pressed="false">Ash Pitcher</button>
+              </div>
+
+              <h3>2. Mineral glaze</h3>
+              <div class="choice-grid" role="group" aria-label="Stoneware glaze">
+                <button type="button" class="choice-btn is-selected" data-glaze="oxblood" aria-pressed="true">Oxblood Clay</button>
+                <button type="button" class="choice-btn" data-glaze="celadon" aria-pressed="false">Moss Celadon</button>
+                <button type="button" class="choice-btn" data-glaze="ochre" aria-pressed="false">Ochre Ash</button>
+                <button type="button" class="choice-btn" data-glaze="basalt" aria-pressed="false">Basalt Iron</button>
+              </div>
+
+              <h3>3. Edition scale</h3>
+              <div class="scale-row" role="group" aria-label="Edition scale">
+                <button type="button" class="choice-btn" data-scale="studio" aria-pressed="false">Studio</button>
+                <button type="button" class="choice-btn is-selected" data-scale="table" aria-pressed="true">Table</button>
+                <button type="button" class="choice-btn" data-scale="gallery" aria-pressed="false">Gallery</button>
+              </div>
+            </div>
+
+            <dl class="spec-ledger" aria-label="Measured ceramic specification">
+              <div>
+                <dt>Fired height</dt>
+                <dd id="spec-height">310 mm</dd>
+              </div>
+              <div>
+                <dt>Rim diameter</dt>
+                <dd id="spec-rim">146 mm</dd>
+              </div>
+              <div>
+                <dt>Clay weight</dt>
+                <dd id="spec-weight">1,420 g</dd>
+              </div>
+              <div>
+                <dt>Kiln atmosphere</dt>
+                <dd id="spec-cone">Cone 10 · 1260 °C</dd>
+              </div>
+              <div>
+                <dt>Clay shrinkage</dt>
+                <dd id="spec-shrink">11.5% stoneware</dd>
+              </div>
+              <div>
+                <dt>Base body</dt>
+                <dd id="spec-body">Iron-flecked buff</dd>
+              </div>
+            </dl>
+
+            <div class="export-bar" id="export-bar" hidden>
+              <button type="button" class="btn btn--clay" id="export-txt-btn">Download spec TXT</button>
+              <button type="button" class="btn btn--outline" id="export-svg-btn">Download SVG</button>
+            </div>
+            <noscript>
+              <p class="nojs-banner">
+                JavaScript is disabled. The default Amphora Tall specification in Oxblood
+                Clay is shown above.
+              </p>
+            </noscript>
+          </aside>
+        </div>
+      </section>
+
+      <section class="firing-notes shell" id="firing" aria-labelledby="firing-title" data-reveal>
+        <h2 id="firing-title">Three kiln stages behind every vessel</h2>
+        <ol class="firing-steps">
+          <li>
+            <h3>01 · Wheel throwing &amp; trimming</h3>
+            <p>
+              Each stoneware body is thrown over a measured wooden rib, leather-hard
+              trimmed for a recessed foot ring and slow-dried under linen for seven days.
+            </p>
+          </li>
+          <li>
+            <h3>02 · Bisque &amp; mineral glaze dip</h3>
+            <p>
+              First firing reaches 980 °C to stabilise pore absorption. Vessels are then
+              hand-dipped in wood-ash, iron-oxide or celadon mineral suspensions.
+            </p>
+          </li>
+          <li>
+            <h3>03 · Reduction kiln cycle</h3>
+            <p>
+              High firing peaks at 1240–1260 °C in controlled reduction, drawing warm
+              terracotta iron speckles to the rim while vitrifying the clay wall.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="commission-band shell" id="commission" aria-labelledby="commission-title" data-reveal>
+        <div class="commission-card">
+          <div>
+            <h2 id="commission-title">Request a studio glaze test tile</h2>
+            <p>
+              Kilnform Atelier is a fictional studio demonstration. Replace the demo email
+              address below with your own inquiry contact or studio booking link.
+            </p>
+          </div>
+          <a class="btn btn--clay" href="mailto:kiln@kilnform.example?subject=Specimen%20inquiry">
+            Email kiln@kilnform.example
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="atelier-footer shell">
+      <p>Kilnform Atelier — Fictional architectural ceramics static template. Replace demo specs and email before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

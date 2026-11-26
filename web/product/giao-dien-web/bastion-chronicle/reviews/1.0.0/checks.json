@@ -1,0 +1,765 @@
+{
+  "slug": "bastion-chronicle",
+  "version": "1.0.0",
+  "date": "2026-11-26T06:32:48.605Z",
+  "os": "win32",
+  "zipBytes": 18024,
+  "sha256": "10e16deb8a2eb94b26ee95eef020f2b3c5cea345836eaac75c025365d4c9a8b8",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#main"
+          },
+          {
+            "label": "Bastion Chronicle",
+            "href": "#chronicle",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#chronicle"
+          },
+          {
+            "label": "Five Acts",
+            "href": "#chronicle",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#chronicle"
+          },
+          {
+            "label": "Gazetteer",
+            "href": "#gazetteer",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#gazetteer"
+          },
+          {
+            "label": "Reading Log",
+            "href": "#maplog",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#maplog"
+          },
+          {
+            "label": "Lore Notes",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#edition"
+          },
+          {
+            "label": "Export lore notes",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#edition"
+          },
+          {
+            "label": "Email lore@ironbridgechronicle.example",
+            "href": "mailto:lore@ironbridgechronicle.example?subject=Bastion%20Chronicle%20Edition%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:lore@ironbridgechronicle.example?subject=Bastion%20Chronicle%20Edition%20Enquiry"
+          },
+          {
+            "label": "lore@ironbridgechronicle.example",
+            "href": "mailto:lore@ironbridgechronicle.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:lore@ironbridgechronicle.example"
+          },
+          {
+            "label": "Return to summit",
+            "href": "#chronicle",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#chronicle"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "bc-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              34,
+              53,
+              74
+            ],
+            "ratio": 12.53,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Bastion Chronicle",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 16.02,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Five Acts",
+            "colour": "rgb(70, 83, 98)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 7.19,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-btn",
+            "text": "Pause motion",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-super",
+            "text": "THE CHRONICLE OF IRONBRIDGE · FIVE-ACT A",
+            "colour": "rgb(19, 94, 84)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 6.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Five Chapters, One Arch — The High Pass ",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 16.02,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-mono",
+            "text": "YEAR 412 · NORTH GORGE",
+            "colour": "rgb(19, 94, 84)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“Before the first toll bell rang in the ",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              227,
+              232,
+              238
+            ],
+            "ratio": 14.21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-cap",
+            "text": "Original woodcut-style vector plate; sel",
+            "colour": "rgb(70, 83, 98)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-mono",
+            "text": "1 / 5 read",
+            "colour": "rgb(19, 94, 84)",
+            "background": [
+              227,
+              232,
+              238
+            ],
+            "ratio": 6.18,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Save Your Chronicle Field Notes",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "lore@ironbridgechronicle.example",
+            "colour": "rgb(28, 47, 68)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 12.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Turn chapter",
+          "colour": "rgb(19, 94, 84)",
+          "width": "2px",
+          "ratio": 6.97
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#main"
+          },
+          {
+            "label": "Bastion Chronicle",
+            "href": "#chronicle",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#chronicle"
+          },
+          {
+            "label": "Five Acts",
+            "href": "#chronicle",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#chronicle"
+          },
+          {
+            "label": "Gazetteer",
+            "href": "#gazetteer",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#gazetteer"
+          },
+          {
+            "label": "Reading Log",
+            "href": "#maplog",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#maplog"
+          },
+          {
+            "label": "Lore Notes",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#edition"
+          },
+          {
+            "label": "Export lore notes",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#edition"
+          },
+          {
+            "label": "Email lore@ironbridgechronicle.example",
+            "href": "mailto:lore@ironbridgechronicle.example?subject=Bastion%20Chronicle%20Edition%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:lore@ironbridgechronicle.example?subject=Bastion%20Chronicle%20Edition%20Enquiry"
+          },
+          {
+            "label": "lore@ironbridgechronicle.example",
+            "href": "mailto:lore@ironbridgechronicle.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:lore@ironbridgechronicle.example"
+          },
+          {
+            "label": "Return to summit",
+            "href": "#chronicle",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/bastion-chronicle/index.html#chronicle"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "bc-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              34,
+              53,
+              74
+            ],
+            "ratio": 12.53,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Bastion Chronicle",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 16.02,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Five Acts",
+            "colour": "rgb(70, 83, 98)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 7.19,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-btn",
+            "text": "Pause motion",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-super",
+            "text": "THE CHRONICLE OF IRONBRIDGE · FIVE-ACT A",
+            "colour": "rgb(19, 94, 84)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 6.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Five Chapters, One Arch — The High Pass ",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 16.02,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-mono",
+            "text": "YEAR 412 · NORTH GORGE",
+            "colour": "rgb(19, 94, 84)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“Before the first toll bell rang in the ",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              227,
+              232,
+              238
+            ],
+            "ratio": 14.21,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-cap",
+            "text": "Original woodcut-style vector plate; sel",
+            "colour": "rgb(70, 83, 98)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "bc-mono",
+            "text": "1 / 5 read",
+            "colour": "rgb(19, 94, 84)",
+            "background": [
+              227,
+              232,
+              238
+            ],
+            "ratio": 6.18,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Save Your Chronicle Field Notes",
+            "colour": "rgb(20, 26, 33)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "lore@ironbridgechronicle.example",
+            "colour": "rgb(28, 47, 68)",
+            "background": [
+              243,
+              245,
+              247
+            ],
+            "ratio": 12.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Turn chapter",
+          "colour": "rgb(19, 94, 84)",
+          "width": "2px",
+          "ratio": 6.97
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "bastion-chronicle/assets/css/style.css",
+    "bastion-chronicle/assets/js/main.js",
+    "bastion-chronicle/CUSTOMISE.md",
+    "bastion-chronicle/index.html",
+    "bastion-chronicle/LICENCE.txt",
+    "bastion-chronicle/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

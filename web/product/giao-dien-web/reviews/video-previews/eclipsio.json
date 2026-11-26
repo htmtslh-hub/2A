@@ -2,15 +2,15 @@
   "id": "t84",
   "slug": "eclipsio",
   "browser": "153.0.8010.12",
-  "date": "2026-10-21T01:32:09.127Z",
+  "date": "2026-11-25T13:12:32.665Z",
   "demo": "/demos/eclipsio/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "471e87fe40af",
-  "sha256": "471e87fe40af3b21d03b6a2f464df9e9152a3677ea150e5ebff85b58c1b40be7",
-  "demoHtmlSha256": "1dc1d6f965d45e3a3b75063a4a11d48fa66d7f52abcfce5a3276094061ca81c5",
-  "demoSha256": "e94737d895bc9913a987fbe1c8436c4be63b199ed87fb684d498991466011931",
-  "bytes": 620533,
+  "revision": "f0287ccdde8a",
+  "sha256": "f0287ccdde8a978c5da0763dd0661af983c218cce59e7e4b82c4413c4d4e2e46",
+  "demoHtmlSha256": "cdc6b20cd4cddf0b33896cff016ca2ebedb2d1f70dac13e56840b5c2aa789fbd",
+  "demoSha256": "14f590699c6ab6d9927958c3ab6716e1ab74e79abbeec4404f10bc84d493af98",
+  "bytes": 582697,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.501,
+      "seconds": 2.535,
       "action": "eclipsio-open-samples-modal"
     },
     {
-      "seconds": 5.236,
+      "seconds": 5.342,
       "action": "eclipsio-switch-sample-and-close"
     },
     {

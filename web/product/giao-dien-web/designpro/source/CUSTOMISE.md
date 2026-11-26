@@ -19,7 +19,7 @@ Every string below has been counted against the source files so you can locate a
 | Main Heading Line 1 | `src/App.tsx` | `Become` | `1` |
 | Main Heading Line 2 (`ShinyText`) | `src/App.tsx` | `Product Leader.` | `1` |
 | Primary CTA Button & Modal Heading | `src/App.tsx` | `Apply for Next Enrollment` | `2` |
-| Default `ShinyText` Base Color | `src/components/ShinyText.tsx` | `#64CEFB` | `1` |
+| Default `ShinyText` Base Color | `src/components/ShinyText.tsx` | `#D5E696` | `1` |
 | Default `ShinyText` Shine Color | `src/components/ShinyText.tsx` | `#ffffff` | `1` |
 
 ---
@@ -67,7 +67,7 @@ In `src/App.tsx`, locate `#hero-eyebrow` (`Seats for Next Program Opening Soon`)
 
 ### Step 7 — Tune the `ShinyText` Gradient Colors, Angle, and Speed
 In `src/App.tsx` (or defaults in `src/components/ShinyText.tsx`), adjust the props on `<ShinyText />`:
-- `baseColor="#64CEFB"` — base text colour
+- `baseColor="#D5E696"` — base text colour
 - `shineColor="#ffffff"` — moving highlight colour
 - `speed={3}` — sweep duration in seconds (lower = faster)
 - `spread={100}` — linear gradient angle in degrees
@@ -113,3 +113,6 @@ Upload the generated `dist/` directory to Vercel, Netlify, Cloudflare Pages, AWS
     > "In `src/App.tsx`, extract all UI copy into a dictionary (`en` and `vi`) and add a compact `EN | VI` pill toggle in the header next to the navigation bar."
 12. **Export Prebuilt Static Bundle to `built/` Automatically:**
     > "In `package.json`, add a `postbuild` script that copies `dist/*` into `built/` so the prebuilt static snapshot always stays in sync after `npm run build`."
+
+
+The current deep-navy/lime UI is controlled by the scoped overrides at the end of `src/index.css`. Legacy utility class names retain their original spelling. Update override values together with the ShinyText prop/default instead of renaming classes or changing alpha, clipping or motion.

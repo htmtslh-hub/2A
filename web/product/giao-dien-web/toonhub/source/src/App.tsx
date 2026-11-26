@@ -10,23 +10,23 @@ interface FigurineItem {
 const IMAGES: FigurineItem[] = [
   {
     src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/1.02464a56.png',
-    bg: '#F4845F',
-    panel: '#F79B7F',
+    bg: '#455B7A',
+    panel: '#526A8A',
   },
   {
     src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/2.b977faab.png',
-    bg: '#6BBF7A',
-    panel: '#85CC92',
+    bg: '#76583B',
+    panel: '#876846',
   },
   {
     src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/3.4df853b4.png',
-    bg: '#E882B4',
-    panel: '#ED9DC4',
+    bg: '#5E486F',
+    panel: '#725A82',
   },
   {
     src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/4.4457fbce.png',
-    bg: '#6EB5FF',
-    panel: '#8DC4FF',
+    bg: '#355F59',
+    panel: '#456F68',
   },
 ];
 

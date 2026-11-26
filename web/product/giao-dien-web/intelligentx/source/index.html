@@ -10,14 +10,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #EDEEF5;
-      --surface: #ffffff;
-      --fg: #1a1a1a;
-      --muted: #6e6e77;
-      --accent: #9fff00;
-      --accent-text: #1a1a1a;
+      --bg: #f8f1ea;
+      --surface: #ece1d6;
+      --fg: #2a1f32;
+      --muted: #6d5377;
+      --accent: #f2e0f8;
+      --accent-text: #221626;
       --on-accent: #000000;
-      --border: rgba(26, 26, 26, 0.1);
+      --border: rgba(31, 23, 34, 0.1);
       --font-display: 'Outfit', sans-serif;
       --font-sans: 'Inter', sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -51,7 +51,7 @@
       color: #1a1a1a; text-decoration: none; font-size: 0.82rem; text-transform: lowercase;
     }
     .mn-cta-dark {
-      background: #1a1a1a; color: #ffffff; border: none; border-radius: 999px;
+      background: #473054; color: #ffffff; border: none; border-radius: 999px;
       padding: 9px 18px; font-size: 0.8rem; font-weight: 500; cursor: pointer;
     }
 
@@ -95,7 +95,7 @@
 
     /* Search Capsule */
     .mn-search-capsule {
-      background: #ffffff; border-radius: 999px; border: 1px solid rgba(0, 0, 0, 0.08);
+      background: var(--surface); border-radius: 999px; border: 1px solid rgba(0, 0, 0, 0.08);
       padding: 6px 6px 6px 20px; display: flex; align-items: center;
       max-width: 440px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
     }
@@ -126,14 +126,14 @@
     /* Interactive Wellbeing Check-In Section (One Live Thing) */
     .mn-sec { max-width: 1120px; margin: 0 auto; padding: 64px 32px; }
     .mn-checkin-box {
-      background: #ffffff; border-radius: 26px; padding: 36px;
+      background: var(--surface); border-radius: 26px; padding: 36px;
       border: 1px solid var(--border); display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center;
     }
     .mn-mood-btn {
       padding: 9px 18px; border-radius: 999px; border: 1px solid var(--border);
       background: #EDEEF5; color: #1a1a1a; font-size: 0.82rem; font-weight: 500; cursor: pointer;
     }
-    .mn-mood-btn.is-active { background: #9fff00; color: #000000; font-weight: 600; border-color: #1a1a1a; }
+    .mn-mood-btn.is-active { background: #553861; color: #ffffff; font-weight: 600; border-color: #553861; }
 
     .mn-modal {
       position: fixed; inset: 0; z-index: 200; background: rgba(26, 26, 26, 0.6);
@@ -160,6 +160,21 @@
   
       @media (max-width: 900px) { .resp-stack { grid-template-columns: 1fr !important; } }
     @media (max-width: 560px) { html { font-size: 14px; } }
+    #mnQueryInput::placeholder { color: #6d5377; }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 900px) {
+      .mn-checkin-box { grid-template-columns: minmax(0, 1fr); }
+      .mn-checkin-box > * { min-width: 0; max-width: 100%; }
+    }
+    @media (max-width: 440px) {
+      .mn-navbar { padding: 10px 10px !important; }
+      .mn-nav-grid { gap: 6px !important; flex-wrap: wrap !important; }
+      .mn-brand { font-size: 1rem !important; gap: 6px !important; }
+      .mn-nav-grid > div:last-child { gap: 5px !important; flex-wrap: wrap; }
+      .mn-cta-dark, .mn-navbar button { padding: 6px 8px !important; font-size: 10.5px !important; white-space: nowrap; }
+      .mn-checkin-box { padding: 20px 14px !important; }
+    }
   </style>
 </head>
 <body data-motion="active">

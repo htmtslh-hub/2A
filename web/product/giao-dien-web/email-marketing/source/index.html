@@ -10,17 +10,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #050505;
-      --surface: #111111;
-      --surface-elevated: #191919;
-      --glass: rgba(17, 17, 17, 0.84);
-      --fg: #F2F2F2;
-      --muted: #8F8E88;
-      --border: rgba(255, 255, 255, 0.12);
-      --accent: #DCFF00;
-      --accent-text: #D8F90A;
-      --accent-strong: #c9ea00;
-      --on-accent: #0A0A0A;
+      --bg: #2a1f32;
+      --surface: #281b2d;
+      --surface-elevated: #281b2d;
+      --glass: rgba(20, 15, 22, 0.84);
+      --fg: #ffffff;
+      --muted: #fbfbfb;
+      --border: rgba(248, 241, 234, 0.12);
+      --accent: #f7ecfb;
+      --accent-text: #f4e5fa;
+      --accent-strong: #c1e893;
+      --on-accent: #0d080f;
       --font-display: 'Instrument Serif', Georgia, serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -441,11 +441,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

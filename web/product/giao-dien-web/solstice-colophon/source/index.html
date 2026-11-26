@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solstice Colophon — Architectural Studio Directory &amp; Footer Hub</title>
+  <meta name="description" content="Daylight limestone and copper sienna studio directory hub with an animated inline SVG solar-arc timezone ribbon, vertical wordmark divider and local contact card export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="sf-skip" href="#main">Skip to main content</a>
+
+  <header class="sf-top">
+    <div class="sf-top-in">
+      <a class="sf-brand" href="#horizon">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="26" height="26" rx="13" fill="#1c3b32"/>
+          <path d="M5 19 Q15 9 25 19" fill="none" stroke="#f4f1ea" stroke-width="2"/>
+          <circle cx="15" cy="14" r="3.5" fill="#d96b38"/>
+        </svg>
+        <span>Solstice Colophon</span>
+      </a>
+
+      <nav class="sf-nav-wrap" aria-label="Primary navigation">
+        <ul class="sf-nav" id="sfNavList">
+          <li><a href="#horizon">Solar Arc</a></li>
+          <li><a href="#directory">Studio Hub</a></li>
+          <li><a href="#engagements">Scopes</a></li>
+          <li><a href="#desk">Contact Card</a></li>
+        </ul>
+      </nav>
+
+      <div class="sf-tools">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="sf-btn" aria-pressed="false">Pause motion</button>
+        <button type="button" id="sfMenuBtn" class="sf-btn sf-menu-btn menu-toggle" aria-expanded="false" aria-controls="sfNavList" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="sf-wrap">
+    <section id="horizon" class="sf-horizon" aria-labelledby="sfHeroTitle">
+      <div class="sf-hero-row">
+        <div>
+          <p class="sf-kicker">Brand &amp; Wayfinding Studio Directory (Demo)</p>
+          <h1 id="sfHeroTitle">One Architectural Hub Across Four Desks.</h1>
+        </div>
+        <div class="sf-hero-side">
+          <p>Solstice Colophon pairs a live solar-arc office horizon with a structured three-pane directory built for clear client routing.</p>
+          <div class="sf-cta-row">
+            <button type="button" class="sf-btn sf-btn--copper" id="sfNextDeskBtn" data-next>Shift solar arc</button>
+            <a class="sf-btn" href="mailto:hello@solsticefoundry.example?subject=Studio%20Call%20Request">Book a studio call</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="sf-arc-stage" aria-labelledby="sfArcCap">
+        <div class="sf-arc-meta">
+          <strong id="sfOfficeName">01 · Lisbon Studio</strong>
+          <span class="sf-mono" id="sfOfficeClock">UTC+00 · 09:00 – 18:00 · Architecture &amp; Print</span>
+        </div>
+
+        <svg id="sfArcSvg" class="sf-svg" viewBox="0 0 760 204" role="img" focusable="false" aria-label="Copper and pine harmonic solar arc with movable astrolabe ring across four studio desks">
+          <rect x="1" y="1" width="758" height="202" rx="14" fill="#ebe5d8" stroke="#cfc6b5" stroke-width="1.5"/>
+          <path d="M24 144 Q210 26 380 112 T736 92" fill="none" stroke="#d96b38" stroke-width="18" opacity="0.16" stroke-linecap="round"/>
+          <path d="M24 156 Q240 52 440 122 T736 106" fill="none" stroke="#1c3b32" stroke-width="10" opacity="0.14" stroke-linecap="round"/>
+          <path d="M32 138 Q380 58 728 138" fill="none" stroke="#a63d14" stroke-width="2"/>
+
+          <g fill="#1c3b32">
+            <circle cx="120" cy="117" r="4.5"/>
+            <circle cx="294" cy="100" r="4.5"/>
+            <circle cx="468" cy="100" r="4.5"/>
+            <circle cx="642" cy="117" r="4.5"/>
+          </g>
+
+          <g id="sfAstrolabe" transform="translate(120, 117)">
+            <circle cx="0" cy="0" r="30" fill="#fffdf9" fill-opacity="0.45" stroke="#a63d14" stroke-width="2.5"/>
+            <circle cx="0" cy="0" r="18" fill="none" stroke="#1c3b32" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <circle cx="0" cy="0" r="5" fill="#a63d14"/>
+          </g>
+
+          <g class="sf-svg-lbls">
+            <text x="120" y="176" text-anchor="middle">LISBON · UTC+0</text>
+            <text x="294" y="176" text-anchor="middle">ZURICH · UTC+1</text>
+            <text x="468" y="176" text-anchor="middle">KYOTO · UTC+9</text>
+            <text x="642" y="176" text-anchor="middle">MONTREAL · UTC-5</text>
+          </g>
+        </svg>
+
+        <div class="sf-desk-row" role="group" aria-label="Select studio office desk">
+          <button type="button" class="sf-chip is-active" data-office="0" aria-pressed="true">Lisbon Desk</button>
+          <button type="button" class="sf-chip" data-office="1" aria-pressed="false">Zurich Desk</button>
+          <button type="button" class="sf-chip" data-office="2" aria-pressed="false">Kyoto Desk</button>
+          <button type="button" class="sf-chip" data-office="3" aria-pressed="false">Montreal Desk</button>
+        </div>
+        <figcaption id="sfArcCap" class="sf-cap">Illustrative solar-arc desk selector; switch cities or click Shift solar arc to glide the astrolabe ring.</figcaption>
+      </figure>
+    </section>
+
+    <section id="directory" class="sf-hub" aria-labelledby="sfHubHeading">
+      <div class="sf-hub-grid">
+        <div class="sf-hub-pitch">
+          <span class="sf-kicker">Direct Partner Desk</span>
+          <h2 id="sfHubHeading">Build an Enduring Identity Without Agency Noise.</h2>
+          <p id="sfOfficeSummary">Lisbon handles architectural signage systems, exhibition identity and tactile print supervision across Western Europe.</p>
+          <a class="sf-btn sf-btn--copper" href="mailto:hello@solsticefoundry.example?subject=Project%20Discovery%20Call">Email hello@solsticefoundry.example</a>
+        </div>
+
+        <div class="sf-spine-col" aria-hidden="true">
+          <span class="sf-vertical-mark">SOLSTICE</span>
+        </div>
+
+        <div class="sf-link-cols">
+          <div>
+            <h3>Practice</h3>
+            <ul class="sf-col-list">
+              <li><a href="#horizon">Solar Desk Horizon</a></li>
+              <li><a href="#engagements">Engagement Scopes</a></li>
+              <li><a href="#desk">Studio Contact Card</a></li>
+              <li><a href="#facts">Operating Facts</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Governance</h3>
+            <ul class="sf-col-list">
+              <li><a href="#desk">Demo Notice &amp; Terms</a></li>
+              <li><a href="#facts">Accessibility Policy</a></li>
+              <li><a href="mailto:hello@solsticefoundry.example">Direct Email Desk</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="engagements" class="sf-scopes" aria-labelledby="sfScopeHeading">
+      <div class="sf-sec-head">
+        <h2 id="sfScopeHeading">Engagement Scopes &amp; Operating Facts</h2>
+        <p>Sample practice overview provided for buyer customisation—replace with your verified studio disciplines and terms.</p>
+      </div>
+
+      <div class="sf-scope-grid">
+        <article class="sf-scope">
+          <span class="sf-mono">01 · IDENTITY</span>
+          <h3>Design Systems &amp; Type</h3>
+          <p>Typographic hierarchies, colour tokens and production-ready brand manuals delivered as clean static documentation.</p>
+        </article>
+        <article class="sf-scope">
+          <span class="sf-mono">02 · WAYFINDING</span>
+          <h3>Environmental Signage</h3>
+          <p>Civic corridor maps, exhibition plaques and weather-resistant architectural legibility schedules.</p>
+        </article>
+        <article class="sf-scope">
+          <span class="sf-mono">03 · DIGITAL</span>
+          <h3>Static Web Flagships</h3>
+          <p>Fast, accessible HTML/CSS/JS interfaces engineered to run cleanly offline and across modern browsers.</p>
+        </article>
+      </div>
+
+      <dl id="facts" class="sf-facts">
+        <div>
+          <dt>Response Window (Demo)</dt>
+          <dd>Within two business days from the studio desk matching your region.</dd>
+        </div>
+        <div>
+          <dt>Accessibility Baseline</dt>
+          <dd>Keyboard navigation, high contrast ratios and clear pause controls for motion.</dd>
+        </div>
+        <div>
+          <dt>Static Delivery</dt>
+          <dd>Zero tracking scripts, no hidden form submissions and clean editable source files.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="desk" class="sf-desk" aria-labelledby="sfDeskHeading">
+      <div class="sf-desk-box">
+        <div>
+          <span class="sf-kicker">Local Contact Export (No Server)</span>
+          <h2 id="sfDeskHeading">Save Active Studio Desk Details</h2>
+          <p id="sfDeskPreview">Active desk selected: Lisbon Studio (UTC+00) · hello@solsticefoundry.example.</p>
+        </div>
+        <div class="sf-cta-row">
+          <button type="button" class="sf-btn sf-btn--copper" id="sfExportCardBtn">Download Studio Card (.txt)</button>
+          <a class="sf-btn" href="mailto:hello@solsticefoundry.example">Write directly</a>
+        </div>
+        <p class="sf-status" id="sfStatusMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sf-base">
+    <div class="sf-base-in">
+      <p><strong>Solstice Colophon</strong> — Fictional creative directory demo (<a href="mailto:hello@solsticefoundry.example">hello@solsticefoundry.example</a>). Replace demo offices before launch.</p>
+      <a href="#horizon">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

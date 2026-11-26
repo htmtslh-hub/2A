@@ -1,0 +1,839 @@
+{
+  "slug": "caliper-wrist",
+  "version": "1.0.0",
+  "date": "2026-11-26T07:54:55.387Z",
+  "os": "win32",
+  "zipBytes": 17663,
+  "sha256": "99bcf2b893cef3e066195b882b93b6c28c149b7a36f6e5dd991ce67d1f062fa5",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#main"
+          },
+          {
+            "label": "Caliper Wrist",
+            "href": "#device",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#device"
+          },
+          {
+            "label": "Instrument",
+            "href": "#device",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#device"
+          },
+          {
+            "label": "Readiness",
+            "href": "#telemetry",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#telemetry"
+          },
+          {
+            "label": "Hardware",
+            "href": "#hardware",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#hardware"
+          },
+          {
+            "label": "Protocol",
+            "href": "#science",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#science"
+          },
+          {
+            "label": "Reserve",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#reserve"
+          },
+          {
+            "label": "Save spec card",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#reserve"
+          },
+          {
+            "label": "Email hello@caliperinstrument.example",
+            "href": "mailto:hello@caliperinstrument.example?subject=Caliper%20Wrist%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@caliperinstrument.example?subject=Caliper%20Wrist%20Enquiry"
+          },
+          {
+            "label": "hello@caliperinstrument.example",
+            "href": "mailto:hello@caliperinstrument.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@caliperinstrument.example"
+          },
+          {
+            "label": "Back to instrument",
+            "href": "#device",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#device"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              158,
+              58,
+              30
+            ],
+            "ratio": 6.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Caliper Wrist",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 15.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-btn cw-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 16.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-kicker",
+            "text": "Screenless Optical Wrist Band (Illustrat",
+            "colour": "rgb(138, 46, 20)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 7.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Quiet Recovery, Measured Without Glowing",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 15.61,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-lead",
+            "text": "Caliper pairs a brushed titanium sensor ",
+            "colour": "rgb(86, 77, 67)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 7.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-mode-metric",
+            "text": "91 / 100 · DEEP 1h 54m",
+            "colour": "rgb(31, 91, 72)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-chip is-active",
+            "text": "Sleep Recovery",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              31,
+              91,
+              72
+            ],
+            "ratio": 7.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-caption",
+            "text": "Illustrative optical pod diagram. Select",
+            "colour": "rgb(86, 77, 67)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-kicker",
+            "text": "Simulated Daily Band",
+            "colour": "rgb(138, 46, 20)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-big-score cw-num",
+            "text": "86 / 100",
+            "colour": "rgb(31, 91, 72)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Three-Layer Sensor Architecture",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              239,
+              234,
+              224
+            ],
+            "ratio": 14.42,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Replace sample hardware materials and ba",
+            "colour": "rgb(86, 77, 67)",
+            "background": [
+              239,
+              234,
+              224
+            ],
+            "ratio": 6.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Bead-Blasted Grade-5 Titanium",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 16.29,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle sensor mode",
+          "colour": "rgb(158, 58, 30)",
+          "width": "3px",
+          "ratio": 6.16
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#main"
+          },
+          {
+            "label": "Caliper Wrist",
+            "href": "#device",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#device"
+          },
+          {
+            "label": "Instrument",
+            "href": "#device",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#device"
+          },
+          {
+            "label": "Readiness",
+            "href": "#telemetry",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#telemetry"
+          },
+          {
+            "label": "Hardware",
+            "href": "#hardware",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#hardware"
+          },
+          {
+            "label": "Protocol",
+            "href": "#science",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#science"
+          },
+          {
+            "label": "Reserve",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#reserve"
+          },
+          {
+            "label": "Save spec card",
+            "href": "#reserve",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#reserve"
+          },
+          {
+            "label": "Email hello@caliperinstrument.example",
+            "href": "mailto:hello@caliperinstrument.example?subject=Caliper%20Wrist%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@caliperinstrument.example?subject=Caliper%20Wrist%20Enquiry"
+          },
+          {
+            "label": "hello@caliperinstrument.example",
+            "href": "mailto:hello@caliperinstrument.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@caliperinstrument.example"
+          },
+          {
+            "label": "Back to instrument",
+            "href": "#device",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/caliper-wrist/index.html#device"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              158,
+              58,
+              30
+            ],
+            "ratio": 6.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Caliper Wrist",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 15.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-btn cw-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 16.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-kicker",
+            "text": "Screenless Optical Wrist Band (Illustrat",
+            "colour": "rgb(138, 46, 20)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 7.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Quiet Recovery, Measured Without Glowing",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 15.61,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-lead",
+            "text": "Caliper pairs a brushed titanium sensor ",
+            "colour": "rgb(86, 77, 67)",
+            "background": [
+              246,
+              243,
+              237
+            ],
+            "ratio": 7.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-mode-metric",
+            "text": "91 / 100 · DEEP 1h 54m",
+            "colour": "rgb(31, 91, 72)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-chip is-active",
+            "text": "Sleep Recovery",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              31,
+              91,
+              72
+            ],
+            "ratio": 7.93,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-caption",
+            "text": "Illustrative optical pod diagram. Select",
+            "colour": "rgb(86, 77, 67)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-kicker",
+            "text": "Simulated Daily Band",
+            "colour": "rgb(138, 46, 20)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cw-big-score cw-num",
+            "text": "86 / 100",
+            "colour": "rgb(31, 91, 72)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 7.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Three-Layer Sensor Architecture",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              239,
+              234,
+              224
+            ],
+            "ratio": 14.42,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Replace sample hardware materials and ba",
+            "colour": "rgb(86, 77, 67)",
+            "background": [
+              239,
+              234,
+              224
+            ],
+            "ratio": 6.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Bead-Blasted Grade-5 Titanium",
+            "colour": "rgb(30, 26, 22)",
+            "background": [
+              250,
+              248,
+              243
+            ],
+            "ratio": 16.29,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle sensor mode",
+          "colour": "rgb(158, 58, 30)",
+          "width": "3px",
+          "ratio": 6.16
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "caliper-wrist/assets/css/style.css",
+    "caliper-wrist/assets/js/main.js",
+    "caliper-wrist/CUSTOMISE.md",
+    "caliper-wrist/index.html",
+    "caliper-wrist/LICENCE.txt",
+    "caliper-wrist/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary pricing cards and primary CTA use `--bg-card: #0c0a08`, `--ink: #faf3e9`, `--accent-text: #f6e3d4`, and `.rk-cta-light` `#F2D3BD` (hover `#E9C4A8`) with `#281A14` text. Keep the black rocket/media backing, translucent text alphas, and spotlight effects unchanged.

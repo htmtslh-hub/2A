@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary dark backing, CTA pill, and modal box use `--bg: #081b1f`, `.wan49-cta-white` (`#CFEAE6` / `#0B2226`), and tinted `.wan49-modal-box`. Keep hero video, scrims, and destination photography unchanged.

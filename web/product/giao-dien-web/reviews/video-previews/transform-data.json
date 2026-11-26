@@ -2,15 +2,15 @@
   "id": "t143",
   "slug": "transform-data",
   "browser": "153.0.8010.12",
-  "date": "2026-10-29T00:30:16.022Z",
+  "date": "2026-11-25T14:20:07.849Z",
   "demo": "/demos/transform-data/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "00bcc1fc4398",
-  "sha256": "00bcc1fc43982794ef8bce35acdac9c04b87eb567b18e29fe2e628aed5ea072e",
-  "demoHtmlSha256": "a7f61745a6dd3a4be5251a784f3611f8947d1be65717cd15fd0a33c5545702e1",
-  "demoSha256": "8786a7c6017cbd7b6efe15f4bcf4a88cba6c0b649398d60b8f77b16fe7a35243",
-  "bytes": 493488,
+  "revision": "246010e23893",
+  "sha256": "246010e238935310007112cf08261f4bd3202a6136f869232e243dc60743852e",
+  "demoHtmlSha256": "ebac72d719faeebe238dd3c1bd5ba7422ba1d97cc1ed5f12b7e5bcc3aae6b23f",
+  "demoSha256": "93833dee584d248cc8f8560db7aee0186b73a0f26d587a162d2f41fa74102d60",
+  "bytes": 567387,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.506,
+      "seconds": 2.803,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.883,
+      "seconds": 5.26,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

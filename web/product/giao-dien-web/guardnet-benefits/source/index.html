@@ -13,13 +13,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-black: #000000;
-      --bg-card: #0a0a0a;
+      --bg-black: #10231b;
+      --bg-card: #080b09;
       --blue-glow: #1e3a8a;
       --ink: #ffffff;
-      --ink-soft: #a3a3a3;
-      --accent: #2563eb;
-      --accent-text: #93c5fd;
+      --ink-soft: #fbfbfb;
+      --accent: #1a7d47;
+      --accent-text: #4dd98c;
       --font-display: 'Space Grotesk', sans-serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -218,6 +218,14 @@
       .gn-grid { grid-template-columns: 1fr; }
     }
       @media (max-width: 560px) { html { font-size: 14px; } }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 768px) {
+      .gn-header { padding: 12px 14px !important; flex-wrap: wrap; gap: 8px; }
+      .gn-nav { flex-wrap: wrap; gap: 6px !important; justify-content: flex-end; }
+      .gn-nav > a { display: none !important; }
+      .gn-btn { padding: 7px 10px !important; font-size: 11.5px !important; }
+    }
   </style>
 </head>
 <body>

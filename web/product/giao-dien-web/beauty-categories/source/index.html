@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Morrow: A shelf of daily rituals</title>
+    <meta
+      name="description"
+      content="A fictional care collection with original illustrated packaging. Browse face, tools and body, then keep a local gift list."
+    />
+    <meta property="og:title" content="Morrow care collection" />
+    <meta
+      property="og:description"
+      content="Build a small ritual from six illustrated concept products."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main">morrow</a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#collection">The collection</a
+        ><a href="#gift-list">Your list</a
+        ><a href="#objects">About the objects</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">A daily<br />care shelf.</h1>
+          <p>Six everyday care objects. A little room for what you like.</p>
+          <a class="primary" href="#collection">Choose your set</a>
+        </div>
+        <div
+          class="hero-shelf"
+          aria-label="Three original illustrated care products"
+        >
+          <div>
+            <svg
+              viewBox="0 0 280 300"
+              role="img"
+              focusable="false"
+              aria-label="Original illustrated concept packaging for Day balm"
+            >
+              <rect
+                x="68"
+                y="122"
+                width="144"
+                height="110"
+                rx="10"
+                fill="var(--jar)"
+              />
+              <rect
+                x="63"
+                y="106"
+                width="154"
+                height="32"
+                rx="6"
+                fill="var(--cap)"
+              />
+              <rect
+                x="88"
+                y="160"
+                width="104"
+                height="40"
+                fill="var(--label)"
+              />
+            </svg>
+          </div>
+          <div>
+            <svg
+              viewBox="0 0 280 300"
+              role="img"
+              focusable="false"
+              aria-label="Original illustrated concept packaging for Body wash"
+            >
+              <path
+                d="M117 46H162V65H117Z M155 46V35H218V48H169"
+                fill="var(--cap)"
+              />
+              <rect
+                x="101"
+                y="65"
+                width="77"
+                height="31"
+                rx="5"
+                fill="var(--cap)"
+              />
+              <rect
+                x="77"
+                y="91"
+                width="125"
+                height="172"
+                rx="18"
+                fill="var(--wash)"
+              />
+              <rect x="97" y="144" width="85" height="68" fill="var(--label)" />
+            </svg>
+          </div>
+          <div>
+            <svg
+              viewBox="0 0 280 300"
+              role="img"
+              focusable="false"
+              aria-label="Original illustrated concept packaging for Hand cream"
+            >
+              <path d="M76 67H204L185 240H95Z" fill="var(--cream)" />
+              <rect
+                x="94"
+                y="238"
+                width="92"
+                height="27"
+                rx="3"
+                fill="var(--cap)"
+              />
+              <path d="M77 78H203" stroke="var(--cap)" stroke-width="2" />
+              <rect
+                x="105"
+                y="130"
+                width="70"
+                height="62"
+                fill="var(--label)"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section
+        class="collection wrap"
+        id="collection"
+        aria-labelledby="collection-title"
+      >
+        <div class="collection-heading">
+          <h2 id="collection-title">One shelf.<br />Three ways to care.</h2>
+          <p>Illustrated concept products for a fictional collection.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter collection" hidden>
+          <button data-filter="all" aria-pressed="true">All objects</button
+          ><button data-filter="face" aria-pressed="false">Face</button
+          ><button data-filter="tools" aria-pressed="false">Tools</button
+          ><button data-filter="body" aria-pressed="false">Body</button>
+        </div>
+        <p id="filter-count" class="small" role="status">
+          Six objects in the collection.
+        </p>
+        <ul class="product-grid">
+          <li data-category="face">
+            <article>
+              <div class="product-art">
+                <svg
+                  viewBox="0 0 280 300"
+                  role="img"
+                  focusable="false"
+                  aria-label="Original illustrated concept packaging for Day balm"
+                >
+                  <rect
+                    x="68"
+                    y="122"
+                    width="144"
+                    height="110"
+                    rx="10"
+                    fill="var(--jar)"
+                  />
+                  <rect
+                    x="63"
+                    y="106"
+                    width="154"
+                    height="32"
+                    rx="6"
+                    fill="var(--cap)"
+                  />
+                  <rect
+                    x="88"
+                    y="160"
+                    width="104"
+                    height="40"
+                    fill="var(--label)"
+                  />
+                </svg>
+              </div>
+              <div class="product-heading">
+                <h3>Day balm</h3>
+                <span>30 ml</span>
+              </div>
+              <p>For the face shelf</p>
+              <label class="pick"
+                ><input type="checkbox" data-product="day-balm" disabled /><span
+                  >Add day balm to your list</span
+                ></label
+              >
+            </article>
+          </li>
+          <li data-category="face">
+            <article>
+              <div class="product-art">
+                <svg
+                  viewBox="0 0 280 300"
+                  role="img"
+                  focusable="false"
+                  aria-label="Original illustrated concept packaging for Rinse oil"
+                >
+                  <rect
+                    x="100"
+                    y="44"
+                    width="80"
+                    height="34"
+                    rx="5"
+                    fill="var(--cap)"
+                  />
+                  <path
+                    d="M106 78H174L194 111V258H86V111Z"
+                    fill="var(--bottle)"
+                  />
+                  <rect
+                    x="101"
+                    y="145"
+                    width="78"
+                    height="70"
+                    fill="var(--label)"
+                  />
+                </svg>
+              </div>
+              <div class="product-heading">
+                <h3>Rinse oil</h3>
+                <span>100 ml</span>
+              </div>
+              <p>For the face shelf</p>
+              <label class="pick"
+                ><input
+                  type="checkbox"
+                  data-product="rinse-oil"
+                  disabled
+                /><span>Add rinse oil to your list</span></label
+              >
+            </article>
+          </li>
+          <li data-category="tools">
+            <article>
+              <div class="product-art">
+                <svg
+                  viewBox="0 0 280 300"
+                  role="img"
+                  focusable="false"
+                  aria-label="Original illustrated concept packaging for Loop comb"
+                >
+                  <path d="M88 52H192V88H113V252H88Z" fill="var(--comb)" />
+                  <path d="M110 98H181V107H110Z" fill="var(--comb)" />
+                  <path d="M110 118H181V127H110Z" fill="var(--comb)" />
+                  <path d="M110 138H181V147H110Z" fill="var(--comb)" />
+                  <path d="M110 158H181V167H110Z" fill="var(--comb)" />
+                  <path d="M110 178H181V187H110Z" fill="var(--comb)" />
+                  <path d="M110 198H181V207H110Z" fill="var(--comb)" />
+                  <path d="M110 218H181V227H110Z" fill="var(--comb)" />
+                  <path d="M110 238H181V247H110Z" fill="var(--comb)" />
+                </svg>
+              </div>
+              <div class="product-heading">
+                <h3>Loop comb</h3>
+                <span>One piece</span>
+              </div>
+              <p>A useful daily object</p>
+              <label class="pick"
+                ><input
+                  type="checkbox"
+                  data-product="loop-comb"
+                  disabled
+                /><span>Add loop comb to your list</span></label
+              >
+            </article>
+          </li>
+          <li data-category="tools">
+            <article>
+              <div class="product-art">
+                <svg
+                  viewBox="0 0 280 300"
+                  role="img"
+                  focusable="false"
+                  aria-label="Original illustrated concept packaging for Daily cloth"
+                >
+                  <path d="M58 82H218V244H58Z" fill="var(--cloth)" />
+                  <path
+                    d="M58 82L194 106V270L58 244Z"
+                    fill="var(--cloth-fold)"
+                  />
+                  <path
+                    d="M76 102V227L176 247"
+                    fill="none"
+                    stroke="var(--cap)"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <div class="product-heading">
+                <h3>Daily cloth</h3>
+                <span>One piece</span>
+              </div>
+              <p>A useful daily object</p>
+              <label class="pick"
+                ><input
+                  type="checkbox"
+                  data-product="daily-cloth"
+                  disabled
+                /><span>Add daily cloth to your list</span></label
+              >
+            </article>
+          </li>
+          <li data-category="body">
+            <article>
+              <div class="product-art">
+                <svg
+                  viewBox="0 0 280 300"
+                  role="img"
+                  focusable="false"
+                  aria-label="Original illustrated concept packaging for Body wash"
+                >
+                  <path
+                    d="M117 46H162V65H117Z M155 46V35H218V48H169"
+                    fill="var(--cap)"
+                  />
+                  <rect
+                    x="101"
+                    y="65"
+                    width="77"
+                    height="31"
+                    rx="5"
+                    fill="var(--cap)"
+                  />
+                  <rect
+                    x="77"
+                    y="91"
+                    width="125"
+                    height="172"
+                    rx="18"
+                    fill="var(--wash)"
+                  />
+                  <rect
+                    x="97"
+                    y="144"
+                    width="85"
+                    height="68"
+                    fill="var(--label)"
+                  />
+                </svg>
+              </div>
+              <div class="product-heading">
+                <h3>Body wash</h3>
+                <span>250 ml</span>
+              </div>
+              <p>For the body shelf</p>
+              <label class="pick"
+                ><input
+                  type="checkbox"
+                  data-product="body-wash"
+                  disabled
+                /><span>Add body wash to your list</span></label
+              >
+            </article>
+          </li>
+          <li data-category="body">
+            <article>
+              <div class="product-art">
+                <svg
+                  viewBox="0 0 280 300"
+                  role="img"
+                  focusable="false"
+                  aria-label="Original illustrated concept packaging for Hand cream"
+                >
+                  <path d="M76 67H204L185 240H95Z" fill="var(--cream)" />
+                  <rect
+                    x="94"
+                    y="238"
+                    width="92"
+                    height="27"
+                    rx="3"
+                    fill="var(--cap)"
+                  />
+                  <path d="M77 78H203" stroke="var(--cap)" stroke-width="2" />
+                  <rect
+                    x="105"
+                    y="130"
+                    width="70"
+                    height="62"
+                    fill="var(--label)"
+                  />
+                </svg>
+              </div>
+              <div class="product-heading">
+                <h3>Hand cream</h3>
+                <span>75 ml</span>
+              </div>
+              <p>For the body shelf</p>
+              <label class="pick"
+                ><input
+                  type="checkbox"
+                  data-product="hand-cream"
+                  disabled
+                /><span>Add hand cream to your list</span></label
+              >
+            </article>
+          </li>
+        </ul>
+        <noscript
+          ><p>
+            The full collection is visible. Enable JavaScript to filter objects
+            or create a gift list.
+          </p></noscript
+        >
+      </section>
+      <section
+        class="gift-list"
+        id="gift-list"
+        aria-labelledby="gift-title"
+        data-ui
+      >
+        <div class="wrap list-layout">
+          <div>
+            <h2 id="gift-title">A list to<br />make your own.</h2>
+            <p>
+              Select the objects you would put together. Download a text list to
+              keep or share yourself.
+            </p>
+            <p class="small">
+              This is a local list builder. No order, payment or delivery
+              service is connected.
+            </p>
+          </div>
+          <div class="list-sheet">
+            <h3>Your selection</h3>
+            <p id="selection-count" aria-live="polite">0 of 6 selected</p>
+            <ul id="selected-list">
+              <li>No objects selected yet.</li>
+            </ul>
+            <div class="list-actions" hidden>
+              <button class="primary" id="download-list" disabled>
+                Download list</button
+              ><button id="clear-list" disabled>Clear selection</button>
+            </div>
+            <p id="list-feedback" class="small" role="status">
+              Choose objects in the collection above.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="objects wrap"
+        id="objects"
+        aria-labelledby="objects-title"
+      >
+        <h2 id="objects-title">Objects first.<br />Claims later.</h2>
+        <dl>
+          <div>
+            <dt>A coherent collection.</dt>
+            <dd>
+              Face, tools and body share one quiet packaging language. Each
+              shape and colour is original artwork made for this template.
+            </dd>
+          </div>
+          <div>
+            <dt>A starting point for your brand.</dt>
+            <dd>
+              Names, sizes and containers are fictional examples. Replace them
+              with your actual range, ingredients, usage information and
+              approved claims.
+            </dd>
+          </div>
+          <div>
+            <dt>Your choices stay here.</dt>
+            <dd>
+              The list lives only in this page. Refreshing clears it. Download
+              your text copy before leaving; nothing is uploaded.
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <section class="contact wrap" aria-labelledby="contact-title">
+        <h2 id="contact-title">Make room<br />for your collection.</h2>
+        <a href="mailto:hello@example.com">Email about this template</a>
+        <p class="small">Demo email address. Replace before publishing.</p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>morrow / A fictional care collection</p>
+      <a href="#collection">Back to the shelf</a>
+    </footer>
+  </body>
+</html>

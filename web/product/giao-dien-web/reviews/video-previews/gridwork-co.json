@@ -2,15 +2,15 @@
   "id": "t93",
   "slug": "gridwork-co",
   "browser": "153.0.8010.12",
-  "date": "2026-10-22T08:21:25.199Z",
+  "date": "2026-11-25T13:11:55.510Z",
   "demo": "/demos/gridwork-co/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "ba07922a0246",
-  "sha256": "ba07922a02469c238be357c285e43032cd9be18e93f4840003a0aaf04e2fbb58",
-  "demoHtmlSha256": "d225349c8205fe16501b33b995f8b91dcbb5cdcfbccf2b2d6480c01a03aff7f9",
-  "demoSha256": "f497f7a9c4fcd17eb9706cdc41172959ca3d9d7eb1e46e4bf59a6be854b9cf63",
-  "bytes": 2031443,
+  "revision": "e3412c3f6d23",
+  "sha256": "e3412c3f6d231d0bd8d8441a21f75a3b8bd03dcf9a84a1897069a173c5eb870c",
+  "demoHtmlSha256": "dec2756124b5d569e4683b13e9c4cf58c34e51df10b4fdf7c317eb1d8207488e",
+  "demoSha256": "825f7ba9ea1fbd19181080eaf18816d0deb19a8ee1e9c0b8b0e4baffb105ef3c",
+  "bytes": 2050696,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.899,
+      "seconds": 2.886,
       "action": "gridwork-co-toggle-framer-and-next-testimonial"
     },
     {
-      "seconds": 5.309,
+      "seconds": 5.38,
       "action": "gridwork-co-prev-testimonial-and-hover-create"
     },
     {

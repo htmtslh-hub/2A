@@ -18,8 +18,8 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
           <div style={{ height: "100%", width: "100%", transform: "scaleX(0)", transformOrigin: "0 50%", background: "linear-gradient(90deg, rgba(255,255,255,.25) 0%, var(--acc) 55%, #ffffff 100%)", boxShadow: "0 0 12px -2px var(--acc)" }} id="scroll-progress" />
         </div>
         {/* ===== DYNAMIC ISLAND NAV ===== */}
-        <header style={{ position: "fixed", top: "32px", left: "0", right: "0", zIndex: "50", display: "flex", justifyContent: "center", padding: "0 16px", pointerEvents: "none" }}>
-          <div style={{ position: "absolute", left: "50%", top: "28px", transform: "translate(-120px,44px)", width: "52px", height: "52px", margin: "-26px 0 0 -26px", pointerEvents: "none", willChange: "transform", transition: "transform 2.4s cubic-bezier(.42,0,.35,1)" }} ref={vm.botRef} data-bot="" aria-hidden="true">
+        <header className="forge-header" style={{ position: "fixed", top: "32px", left: "0", right: "0", zIndex: "50", display: "flex", justifyContent: "center", padding: "0 16px", pointerEvents: "none" }}>
+          <div style={{ position: "absolute", left: "50%", top: "28px", transform: "translate(120px,0px)", width: "52px", height: "52px", margin: "-26px 0 0 -26px", pointerEvents: "none", willChange: "transform", transition: "transform 2.4s cubic-bezier(.42,0,.35,1)" }} ref={vm.botRef} data-bot="" aria-hidden="true">
             <div style={{ width: "100%", height: "100%", transition: "transform .22s ease" }} data-bot-flip="">
               <div style={{ width: "100%", height: "100%", animation: "botBob 2.8s ease-in-out infinite", filter: "drop-shadow(0 6px 14px rgba(0,0,0,.45))" }}>
                 <svg style={{ width: "100%", height: "100%", display: "block", overflow: "visible" }} viewBox="0 0 100 100">
@@ -39,7 +39,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
               </div>
             </div>
           </div>
-          <div style={{ position: "relative", isolation: "isolate", pointerEvents: "auto", maxWidth: "min(100%,980px)", overflow: "hidden", borderRadius: "34px", background: "rgba(10,11,13,.82)", border: "1px solid rgba(255,255,255,.13)", boxShadow: "inset 0 1px 0 rgba(255,255,255,.16), 0 18px 44px rgba(0,0,0,.5)", animation: "islandIn .5s cubic-bezier(.22,1,.36,1) both", transition: "max-height .9s cubic-bezier(.19,1,.22,1), border-radius .8s cubic-bezier(.19,1,.22,1), box-shadow .8s ease" }} data-island="" onMouseEnter={vm.openIsland} onMouseLeave={vm.closeIsland}>
+          <div style={{ position: "relative", isolation: "isolate", pointerEvents: "auto", maxWidth: "min(100%,980px)", overflow: "hidden", borderRadius: "34px", background: "rgba(10,11,13,.82)", border: "1px solid rgba(255,255,255,.13)", boxShadow: "inset 0 1px 0 rgba(255,255,255,.16), 0 18px 44px rgba(0,0,0,.5)", animation: "islandIn .5s cubic-bezier(.22,1,.36,1) both", transition: "max-height .9s cubic-bezier(.19,1,.22,1), border-radius .8s cubic-bezier(.19,1,.22,1), box-shadow .8s ease" }} data-island="" onPointerEnter={(e) => { if (e.pointerType === 'mouse') vm.openIsland(); }} onPointerLeave={(e) => { if (e.pointerType === 'mouse') vm.closeIsland(); }}>
             <span style={{ position: "absolute", inset: "0", zIndex: "3", borderRadius: "inherit", padding: "1.5px", overflow: "hidden", pointerEvents: "none", WebkitMask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", WebkitMaskComposite: "xor", mask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", maskComposite: "exclude" }} aria-hidden="true">
               <span style={{ position: "absolute", top: "50%", left: "50%", width: "130%", aspectRatio: "1", transform: "translate(-50%,-50%)", background: "conic-gradient(from 0deg, rgba(255,255,255,0) 0deg, var(--acc-a00) 300deg, var(--acc-a45) 340deg, var(--acc) 353deg, #ffffff 360deg)", animation: "islandLed 4.5s linear infinite" }} />
             </span>
@@ -126,7 +126,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
           {/* ===== TAB: HOME — hero only ===== */}
           {(vm.isHome) ? (
             <>
-              <section className="forge-hero" style={{ position: "relative", zIndex: "5", minHeight: "100vh", padding: "clamp(96px,14vh,150px) clamp(20px,4vw,56px) clamp(36px,5vh,56px)" }} id="top">
+              <section className="forge-hero" style={{ position: "relative", zIndex: "5", minHeight: "100vh", padding: "clamp(88px,11vh,128px) clamp(20px,4vw,56px) clamp(148px,17vh,176px)" }} id="top">
                 <button className="forge-hero-brand" onClick={vm.goHome} aria-label="Forge Zone"><span>FORGE ZONE</span></button>
                 <div style={{ position: "absolute", inset: "0", overflow: "hidden", zIndex: "0" }}>
                   <div style={{ position: "absolute", top: "-14%", left: "-4%", right: "-4%", bottom: "-2%", zIndex: "0", willChange: "transform" }} id="hero-bg-wrap">
@@ -149,18 +149,18 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                   <span style={{ position: "absolute", bottom: "26px", left: "-1px", width: "2px", height: "clamp(50px,9vh,110px)", background: "linear-gradient(180deg, transparent, var(--acc-a55))" }} />
                   <span style={{ position: "absolute", bottom: "26px", right: "-1px", width: "2px", height: "clamp(50px,9vh,110px)", background: "linear-gradient(180deg, transparent, var(--acc-a55))" }} />
                 </div>
-                <div style={{ position: "relative", zIndex: "2", maxWidth: "1440px", margin: "0 auto", display: "flex", flexWrap: "wrap", gap: "40px", alignItems: "flex-end", minHeight: "calc(100vh - 200px)" }}>
-                  <div style={{ flex: "1 1 420px", minWidth: "min(100%,420px)", animation: "riseIn .7s ease both" }} ref={vm.copyRef}>
-                    <div style={{ display: "flex", alignItems: "center", gap: "14px", marginBottom: "22px" }}>
-                      <span style={{ width: "40px", height: "1px", background: "var(--acc)" }} />
-                      <span style={{ fontSize: "13px", letterSpacing: ".24em", textTransform: "uppercase", color: "#ffffff" }}>
+                <div className="forge-hero-grid" style={{ position: "relative", zIndex: "2", maxWidth: "1440px", margin: "0 auto", display: "flex", flexWrap: "wrap", gap: "clamp(28px,3.2vw,44px)", alignItems: "flex-end", minHeight: "calc(100vh - 304px)" }}>
+                  <div className="forge-hero-copy" style={{ flex: "1 1 420px", minWidth: "min(100%,420px)", animation: "riseIn .7s ease both" }} ref={vm.copyRef}>
+                    <div className="forge-hero-eyebrow" style={{ display: "flex", alignItems: "center", gap: "14px", marginBottom: "22px" }}>
+                      <span style={{ width: "40px", height: "1px", flex: "none", background: "var(--acc)" }} />
+                      <span style={{ fontSize: "clamp(11px,1.2vw,13px)", letterSpacing: ".22em", textTransform: "uppercase", color: "#ffffff" }}>
                         {vm.t.heroEyebrow}
                       </span>
                     </div>
                     <p style={{ margin: "0 0 14px", fontSize: "clamp(15px,2vw,20px)", fontWeight: "500", color: "#ffffff", letterSpacing: ".02em" }}>
                       {vm.activeKicker}
                     </p>
-                    <p style={{ margin: "0", paddingTop: ".06em", fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.018em", fontSize: "clamp(44px,8.2vw,108px)", lineHeight: "1.02", textWrap: "balance" }}>
+                    <p className="forge-hero-title" style={{ margin: "0", paddingTop: ".06em", fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.018em", fontSize: "clamp(34px,5.3vw,82px)", lineHeight: "1.04", textWrap: "balance", overflowWrap: "break-word" }}>
                       {vm.activeTitle}
                     </p>
                     <p style={{ maxWidth: "440px", margin: "26px 0 0", fontSize: "clamp(14px,1.4vw,16px)", lineHeight: "1.65", color: "#ffffff" }}>
@@ -257,7 +257,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                   </div>
                   {(vm.showWebProducts) ? (
                     <>
-                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(300px,1fr))", gap: "22px" }}>
+                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(min(100%,300px),1fr))", gap: "22px" }}>
                         {(vm.homeTemplates ?? []).map((hp: any, hp_i: number) => (
                               <div key={hp_i} className="product-card-wrap" style={{ position: "relative", minWidth: "0", display: "flex" }} onMouseEnter={vm.ledOn} onMouseLeave={vm.ledOff}>
                                 <span style={{ position: "absolute", inset: "0", zIndex: "6", borderRadius: "24px", padding: "2px", opacity: "0", overflow: "hidden", pointerEvents: "none", transition: "opacity .35s ease", WebkitMask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", WebkitMaskComposite: "xor", mask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", maskComposite: "exclude" }} data-led="">
@@ -415,7 +415,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                                 </p>
                             ))}
                         </div>
-                        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(300px,1fr))", gap: "22px" }}>
+                        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(min(100%,300px),1fr))", gap: "22px" }}>
                           {(vm.templates ?? []).map((tp: any, tp_i: number) => (
                                 <div key={tp_i} className="product-card-wrap" style={{ position: "relative", minWidth: "0", display: "flex" }} onMouseEnter={vm.ledOn} onMouseLeave={vm.ledOff}>
                                   <span style={{ position: "absolute", inset: "0", zIndex: "6", borderRadius: "24px", padding: "2px", opacity: "0", overflow: "hidden", pointerEvents: "none", transition: "opacity .35s ease", WebkitMask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", WebkitMaskComposite: "xor", mask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", maskComposite: "exclude" }} data-led="">
@@ -520,12 +520,12 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                     <button className="hv8" style={{ display: "inline-flex", alignItems: "center", gap: "9px", marginBottom: "clamp(22px,3vw,32px)", padding: "9px 16px 9px 12px", borderRadius: "100px", cursor: "pointer", fontFamily: "inherit", fontSize: "13px", fontWeight: "600", color: "#ffffff", background: "rgba(255,255,255,.06)", border: "1px solid rgba(236,238,241,.16)", transition: "background .25s ease, border-color .25s ease" }} onClick={vm.closeDetail}>
                       ← {vm.t.dBack}
                     </button>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(320px,1fr))", gap: "clamp(28px,4vw,52px)", alignItems: "start" }}>
-                      <div style={{ position: "relative", aspectRatio: "16/11", borderRadius: "26px", overflow: "hidden", border: "1px solid rgba(236,238,241,.16)", boxShadow: "inset 0 1px 0 rgba(255,255,255,.18), 0 30px 70px -30px rgba(0,0,0,.8)" }} data-reveal="">
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,320px),1fr))", gap: "clamp(28px,4vw,52px)", alignItems: "start" }}>
+                      <div style={{ position: "relative", minWidth: "0", aspectRatio: "16/11", borderRadius: "26px", overflow: "hidden", border: "1px solid rgba(236,238,241,.16)", boxShadow: "inset 0 1px 0 rgba(255,255,255,.18), 0 30px 70px -30px rgba(0,0,0,.8)" }} data-reveal="">
                         <ImageSlot videoControls id={vm.detail.slotId} presentation="stage" shape="rect" fit="cover" placeholder={vm.detail.demoTitle} />
                       </div>
-                      <div style={{ display: "flex", flexDirection: "column" }}>
-                        <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "16px" }}>
+                      <div style={{ display: "flex", flexDirection: "column", minWidth: "0" }}>
+                        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "10px", marginBottom: "16px" }}>
                           <span style={{ padding: "6px 13px", borderRadius: "100px", background: "rgba(255,255,255,.09)", border: "1px solid rgba(236,238,241,.14)", fontSize: "11px", fontWeight: "600", letterSpacing: ".1em", textTransform: "uppercase", color: "#ffffff" }}>
                             {vm.detail.catLabel}
                           </span>
@@ -537,7 +537,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                             </>
                           ) : null}
                         </div>
-                        <p style={{ margin: "0 0 14px", paddingTop: ".06em", fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.025em", fontSize: "clamp(36px,5vw,60px)", lineHeight: "1.04" }}>
+                        <p style={{ margin: "0 0 14px", paddingTop: ".06em", fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.025em", fontSize: "clamp(28px,5vw,60px)", lineHeight: "1.06", overflowWrap: "anywhere" }}>
                           {vm.detail.name}
                         </p>
                         <p style={{ margin: "0 0 26px", fontSize: "clamp(15px,1.4vw,17px)", lineHeight: "1.65", color: "#949ba4", maxWidth: "46ch", textWrap: "pretty" }}>
@@ -551,7 +551,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                             ))}
                         </div>
                         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: "10px", rowGap: "4px", marginBottom: "24px" }}>
-                          <span style={{ fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.02em", fontSize: "clamp(34px,4.4vw,52px)", color: "var(--gold)", whiteSpace: "nowrap", display: "inline-flex", alignItems: "center" }}>
+                          <span style={{ fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.02em", fontSize: "clamp(26px,4.4vw,52px)", color: "var(--gold)", whiteSpace: "nowrap", display: "inline-flex", alignItems: "center" }}>
                             {vm.detail.premium ? <a href={vm.detail.tierHref} title={vm.detail.tierActionLabel} aria-label={vm.detail.tierActionLabel} onClick={vm.detail.onTierClick} style={{ display: "inline-flex", alignItems: "center", cursor: "pointer" }}><PremiumWingIcon size={54} title={vm.detail.tierActionLabel} /></a> : vm.detail.free ? <a href={vm.detail.tierHref} title={vm.detail.tierActionLabel} aria-label={vm.detail.tierActionLabel} onClick={vm.detail.onTierClick} style={{ display: "inline-flex", alignItems: "center", cursor: "pointer" }}><FreeGiftIcon size={54} title={vm.detail.tierActionLabel} /></a> : vm.detail.price}
                           </span>
                           <span style={{ fontSize: "13px", color: "#949ba4", whiteSpace: "nowrap" }}>
@@ -583,7 +583,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                         {vm.t.dSpecs}
                       </span>
                     </div>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: "1px", borderRadius: "24px", overflow: "hidden", background: "rgba(236,238,241,.12)", border: "1px solid rgba(236,238,241,.12)" }}>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,240px),1fr))", gap: "1px", borderRadius: "24px", overflow: "hidden", background: "rgba(236,238,241,.12)", border: "1px solid rgba(236,238,241,.12)" }}>
                       {(vm.detail.specs ?? []).map((sp: any, sp_i: number) => (
                             <div key={sp_i} style={{ background: "#191b20", padding: "clamp(22px,2.6vw,30px)", display: "flex", flexDirection: "column", gap: "8px" }} data-reveal="">
                               <span style={{ fontSize: "12px", letterSpacing: ".14em", textTransform: "uppercase", color: "#949ba4" }}>
@@ -605,7 +605,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                         {vm.detail.group === 'agent' ? ({ vi: 'Tool / Agent tương tự', en: 'Related tools & agents', zh: '相关工具与智能体' }[vm.guideLang as 'vi' | 'en' | 'zh']) : vm.t.dRelated}
                       </span>
                     </div>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))", gap: "22px" }}>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,280px),1fr))", gap: "22px" }}>
                       {(vm.detail.related ?? []).map((rp: any, rp_i: number) => (
                             <div key={rp_i} className="product-card-wrap" style={{ position: "relative", minWidth: "0", display: "flex" }} onMouseEnter={vm.ledOn} onMouseLeave={vm.ledOff}>
                               <span style={{ position: "absolute", inset: "0", zIndex: "6", borderRadius: "24px", padding: "2px", opacity: "0", overflow: "hidden", pointerEvents: "none", transition: "opacity .35s ease", WebkitMask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", WebkitMaskComposite: "xor", mask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)", maskComposite: "exclude" }} data-led="">
@@ -679,7 +679,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                         {vm.t.howIntro}
                       </p>
                     </div>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: "clamp(20px,2.5vw,32px)" }}>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,240px),1fr))", gap: "clamp(20px,2.5vw,32px)" }}>
                       {(vm.steps ?? []).map((st: any, st_i: number) => (
                             <div key={st_i} style={{ display: "flex", flexDirection: "column", gap: "12px", paddingTop: "22px", borderTop: "2px solid rgba(236,238,241,.28)" }} data-reveal="">
                               <span style={{ fontFamily: "var(--display)", fontWeight: "700", fontSize: "clamp(34px,4vw,48px)", lineHeight: "1", color: "var(--gold)" }}>
@@ -694,7 +694,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                             </div>
                         ))}
                     </div>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(140px,1fr))", gap: "24px", borderTop: "1px solid rgba(236,238,241,.13)", marginTop: "clamp(40px,5vw,64px)", paddingTop: "30px" }}>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,140px),1fr))", gap: "24px", borderTop: "1px solid rgba(236,238,241,.13)", marginTop: "clamp(40px,5vw,64px)", paddingTop: "30px" }}>
                       {(vm.stats ?? []).map((s: any, s_i: number) => (
                             <div key={s_i}>
                               <div style={{ fontFamily: "var(--display)", fontWeight: "700", fontSize: "clamp(34px,4vw,52px)", lineHeight: "1", color: "#ffffff" }}>
@@ -720,7 +720,7 @@ export default function AgenticMarkup({ vm }: { vm: View }) {
                     <h2 style={{ margin: "0 0 clamp(36px,5vw,56px)", fontFamily: "var(--display)", fontWeight: "700", letterSpacing: "-.02em", fontSize: "clamp(34px,5vw,64px)", lineHeight: "1.06", maxWidth: "16ch" }}>
                       {vm.t.incTitle}
                     </h2>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))", gap: "1px", borderRadius: "24px", overflow: "hidden", background: "linear-gradient(152deg, rgba(255,255,255,.11) 0%, rgba(255,255,255,.045) 46%, rgba(255,255,255,.028) 100%)", border: "1px solid rgba(236,238,241,.14)", boxShadow: "inset 0 1px 0 rgba(255,255,255,.20), inset 0 -1px 0 rgba(0,0,0,.18)" }}>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,260px),1fr))", gap: "1px", borderRadius: "24px", overflow: "hidden", background: "linear-gradient(152deg, rgba(255,255,255,.11) 0%, rgba(255,255,255,.045) 46%, rgba(255,255,255,.028) 100%)", border: "1px solid rgba(236,238,241,.14)", boxShadow: "inset 0 1px 0 rgba(255,255,255,.20), inset 0 -1px 0 rgba(0,0,0,.18)" }}>
                       {(vm.includes ?? []).map((inc: any, inc_i: number) => (
                             <div key={inc_i} className="hv11" style={{ background: "rgba(255,255,255,.012)", padding: "clamp(24px,3vw,34px)", display: "flex", flexDirection: "column", gap: "10px", transition: "background .3s ease" }} data-reveal="">
                               <span style={{ fontFamily: "var(--display)", fontWeight: "700", fontSize: "15px", color: "var(--gold)", letterSpacing: ".1em" }}>

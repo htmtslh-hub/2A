@@ -1,0 +1,761 @@
+{
+  "slug": "cipherloom-relay",
+  "version": "1.0.0",
+  "date": "2026-11-26T01:23:27.471Z",
+  "os": "win32",
+  "zipBytes": 19023,
+  "sha256": "8f727ea3bf44542f49343206159af8174cbb32113ae9b900d48c8b6cab2d49a1",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to relay switchboard",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#main"
+          },
+          {
+            "label": "Cipherloom Relay",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#main"
+          },
+          {
+            "label": "Switchboard",
+            "href": "#switchboard",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#switchboard"
+          },
+          {
+            "label": "Entropy lab",
+            "href": "#entropy",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#entropy"
+          },
+          {
+            "label": "Architecture",
+            "href": "#pillars",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#pillars"
+          },
+          {
+            "label": "Boundaries",
+            "href": "#guarantees",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#guarantees"
+          },
+          {
+            "label": "Security desk",
+            "href": "#audit-desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#audit-desk"
+          },
+          {
+            "label": "Test passphrase strength",
+            "href": "#entropy",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#entropy"
+          },
+          {
+            "label": "Email security@cipherloom.example",
+            "href": "mailto:security@cipherloom.example?subject=Security%20audit%20brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:security@cipherloom.example?subject=Security%20audit%20brief"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to relay switchboard",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              27,
+              122,
+              92
+            ],
+            "ratio": 5.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Cipherloom Relay",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 16.15,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Switchboard",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 16.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(123, 227, 188)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 10.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "proto-tag",
+            "text": "Protocol 01 / 04 · Ephemeral Key Exchang",
+            "colour": "rgb(216, 232, 116)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 13.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Whisper",
+            "colour": "rgb(123, 227, 188)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 11.49,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "board-lead",
+            "text": "Cipherloom Relay demonstrates a calm, ze",
+            "colour": "rgb(191, 212, 203)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 11.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--pine",
+            "text": "Test passphrase strength",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 14.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Ephemeral session ratchets",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 14.29,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Each conversation turn rotates forward-s",
+            "colour": "rgb(191, 212, 203)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 10.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(123, 227, 188)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 11.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle relay mode",
+          "colour": "rgb(216, 232, 116)",
+          "width": "3px",
+          "ratio": 13.32
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to relay switchboard",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#main"
+          },
+          {
+            "label": "Cipherloom Relay",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#main"
+          },
+          {
+            "label": "Switchboard",
+            "href": "#switchboard",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#switchboard"
+          },
+          {
+            "label": "Entropy lab",
+            "href": "#entropy",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#entropy"
+          },
+          {
+            "label": "Architecture",
+            "href": "#pillars",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#pillars"
+          },
+          {
+            "label": "Boundaries",
+            "href": "#guarantees",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#guarantees"
+          },
+          {
+            "label": "Security desk",
+            "href": "#audit-desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#audit-desk"
+          },
+          {
+            "label": "Test passphrase strength",
+            "href": "#entropy",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#entropy"
+          },
+          {
+            "label": "Email security@cipherloom.example",
+            "href": "mailto:security@cipherloom.example?subject=Security%20audit%20brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:security@cipherloom.example?subject=Security%20audit%20brief"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cipherloom-relay/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to relay switchboard",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              27,
+              122,
+              92
+            ],
+            "ratio": 5.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Cipherloom Relay",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 16.15,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Switchboard",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 16.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(123, 227, 188)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 10.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "proto-tag",
+            "text": "Protocol 01 / 04 · Ephemeral Key Exchang",
+            "colour": "rgb(216, 232, 116)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 13.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Whisper",
+            "colour": "rgb(123, 227, 188)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 11.49,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "board-lead",
+            "text": "Cipherloom Relay demonstrates a calm, ze",
+            "colour": "rgb(191, 212, 203)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 11.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--pine",
+            "text": "Test passphrase strength",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 14.29,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Ephemeral session ratchets",
+            "colour": "rgb(240, 245, 242)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 14.29,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Each conversation turn rotates forward-s",
+            "colour": "rgb(191, 212, 203)",
+            "background": [
+              21,
+              38,
+              35
+            ],
+            "ratio": 10.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(123, 227, 188)",
+            "background": [
+              14,
+              26,
+              24
+            ],
+            "ratio": 11.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle relay mode",
+          "colour": "rgb(216, 232, 116)",
+          "width": "3px",
+          "ratio": 13.32
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "cipherloom-relay/assets/css/style.css",
+    "cipherloom-relay/assets/js/main.js",
+    "cipherloom-relay/CUSTOMISE.md",
+    "cipherloom-relay/index.html",
+    "cipherloom-relay/LICENCE.txt",
+    "cipherloom-relay/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

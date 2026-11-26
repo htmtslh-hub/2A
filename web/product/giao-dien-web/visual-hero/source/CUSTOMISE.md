@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary dark UI and modal surfaces use `--bg: #2a1f32`, `--surface: #281b2d`, `--muted: #D8CCE2`, `--accent: #d59cea`, `--accent-text: #e2bbf1`, and `--on-accent: #19081f`. Keep full-bleed hero media, scrims, and visual artwork unchanged.

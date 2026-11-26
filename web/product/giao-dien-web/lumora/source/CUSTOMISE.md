@@ -20,8 +20,8 @@ This guide walks you through customising **Lumora** in 10 structured steps, foll
    Update `#lumora-badge` (`Over 10,000 minds already finding their clarity`), `#lumora-heading` (`Clarity in an Endlessly` / `Noisy Universe`), and `#lumora-subtext`.
 7. **Configure the Email Input Pill & Early Access CTA (`src/App.tsx`):**
    Update `#lumora-email-form`, placeholder `Your Best Email`, button text `Get Early Access`, and `handleEarlyAccessSubmit` to connect to your waitlist endpoint.
-8. **Tune Scene-Specific Text Contrast (`#182C41` on Scene 3, `src/App.tsx`):**
-   In `src/App.tsx`, `isDeepWoods = activeVideo === 2` transitions hero text to `#182C41` over `700ms` for bright daylight scenes. Adjust the index or hex color to match your video brightness.
+8. **Tune Scene-Specific Text Contrast (Scene 3):**
+   Keep `isDeepWoods = activeVideo === 2` and its `700ms` transition in `src/App.tsx`. The current plum ink `#241728` is controlled by scoped rules in `src/index.css`; retain the legacy `#182C41` utility spellings and D9/A6 alpha suffixes when changing only the color. Adjust the scene index separately if your licensed replacement video needs it.
 9. **Edit the Bottom Stats Bar (`src/App.tsx`):**
    Update `STATS` (`60+ Deep Sessions`, `12,000+ Creators`, `4.8 User Satisfaction`, `Intentional-First Design`) at the top of `src/App.tsx`.
 10. **Rebuild & Sync Production Bundle (`built/`):**
@@ -74,3 +74,8 @@ This guide walks you through customising **Lumora** in 10 structured steps, foll
 | `src/App.tsx` | `Quiet Dawn` | 1 | Scene 4 switcher label |
 | `src/App.tsx` | `#182C41` | 8 | Dark text color classes for `Deep Woods` (scene index 2) |
 | `src/index.css` | `train-bob` | 3 | Keyframe animation name & `.animate-train-bob` utility |
+
+
+## Current scoped UI palette
+
+The CTA fill is pale lilac `#E7DEE9`, the dark-scene UI ink is plum `#241728`, and the hero fallback is `#222334`. Edit the scoped rules at the end of `src/index.css`. Legacy `#182C41` utility spellings remain literal lookup keys in App.tsx; their rendered dark-phase colors are overridden. Preserve alpha suffixes D9/A6, white-phase text, white border masks, scene logic and media when recoloring.

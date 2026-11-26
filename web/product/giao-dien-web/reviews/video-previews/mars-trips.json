@@ -2,15 +2,15 @@
   "id": "t319",
   "slug": "mars-trips",
   "browser": "153.0.8010.12",
-  "date": "2026-11-10T09:10:39.054Z",
+  "date": "2026-11-25T14:17:29.198Z",
   "demo": "/demos/mars-trips/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "82156ed5f201",
-  "sha256": "82156ed5f201fd3c4a39ad9ec6bf390a1acdd84f93f2fe64cc69736923b651ce",
-  "demoHtmlSha256": "fa39b045115288d76e341fed31a385690146e3b971b6326c0098fe23ac2bf8ee",
-  "demoSha256": "60fcddd01caa55417910b782e4b4d74ab1a3e96f74c6764dc4a83dfa8cd447d0",
-  "bytes": 784186,
+  "revision": "bc7cbc0d12c8",
+  "sha256": "bc7cbc0d12c83cbd1988b4cf66211a6bec4dfb7d462be82b1afba3f8fe2bc226",
+  "demoHtmlSha256": "312c263dada598d45f6b250d981e6a2f5c91cf4a1b51740545053896a53aff51",
+  "demoSha256": "d3f28e400114239f9cb216f52ea889c603852da53d0b255ba14e2142b9666294",
+  "bytes": 731106,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.213,
+      "seconds": 3.677,
       "action": "click",
       "selector": "#nextStepBtn"
     },
     {
-      "seconds": 5.454,
+      "seconds": 5.902,
       "action": "click",
       "selector": "#nextStepBtn"
     },

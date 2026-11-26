@@ -2,15 +2,15 @@
   "id": "t80",
   "slug": "cozypaws",
   "browser": "153.0.8010.12",
-  "date": "2026-10-20T07:50:40.316Z",
+  "date": "2026-11-25T13:12:37.293Z",
   "demo": "/demos/cozypaws/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "ca797f3efdde",
-  "sha256": "ca797f3efddeeda05f5f7eaf0d165290f6431fe584801b325675a30773eb9c5f",
-  "demoHtmlSha256": "06a22076ab3eb78cfa5c56c9428dfddff65212d2477caa3c70d292ff87cbf0cb",
-  "demoSha256": "92af10cbb2c86a0727da2256a99bb30ff6b898008f61adde3b2d52b977cd52d1",
-  "bytes": 247663,
+  "revision": "f66fc31aeef3",
+  "sha256": "f66fc31aeef3add8c75befdb8fc9f885c1921d8a9fc743eafad35a69016f936e",
+  "demoHtmlSha256": "998a016f58aa04ce5954e08d4b2c5c831b255d25fd279791084cd2274f043ffc",
+  "demoSha256": "cd3f39efbd6207112b57c2f14888146a0a03ba047f05355991c25f1d5eb8898d",
+  "bytes": 251420,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.511,
+      "seconds": 2.607,
       "action": "cozypaws-inspect-and-add-cat-house"
     },
     {
-      "seconds": 4.899,
+      "seconds": 4.92,
       "action": "cozypaws-open-video-reviews"
     },
     {
@@ -35,7 +31,7 @@
       "target": 0
     },
     {
-      "seconds": 10.223,
+      "seconds": 10.289,
       "action": "cozypaws-return-hero"
     }
   ],

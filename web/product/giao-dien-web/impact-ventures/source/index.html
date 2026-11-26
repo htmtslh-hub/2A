@@ -11,10 +11,10 @@
   <style>
     :root {
       --bg: #08080c;
-      --surface: rgba(255, 255, 255, 0.06);
+      --surface: rgba(248, 241, 234, 0.06);
       --text: #ffffff;
       --muted: rgba(255, 255, 255, 0.68);
-      --border: rgba(255, 255, 255, 0.16);
+      --border: rgba(248, 241, 234, 0.16);
       --font-serif: 'Instrument Serif', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -70,7 +70,7 @@
       backdrop-filter: blur(12px); transition: all 0.22s ease;
     }
     .imp64-pill:hover, .imp64-pill.is-active {
-      background: #ffffff; color: #08080c; border-color: #ffffff;
+      background: #edd2e6; color: #2a1f32; border-color: #edd2e6;
     }
 
     .imp64-hero-center {
@@ -103,7 +103,7 @@
     .imp64-modal.is-open { display: flex; }
     .imp64-modal-box {
       max-width: 520px; width: 100%; border-radius: 28px; padding: 32px;
-      background: #12121a; border: 1px solid var(--border);
+      background: #2a1f32; border: 1px solid var(--border);
     }
     @media (max-width: 920px) {
       .imp64-case-grid { grid-template-columns: 1fr; }
@@ -313,11 +313,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

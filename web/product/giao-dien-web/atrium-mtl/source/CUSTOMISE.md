@@ -15,7 +15,7 @@ Every occurrence count below has been verified against the shipped files:
 | `index.html` | `Studio Exhibitions : 418` | 1 | Second utility strip phone label (`tel:+14188386001`). |
 | `index.html` | `Tickets` | 6 | Header CTA `aria-label` and pill label, expandable menu link, and hero CTA `aria-label` and pill label. |
 | `index.html` | `Installations` | 3 | Header navigation link, expandable menu link, and hero secondary CTA link. |
-| `assets/css/style.css` | `--paper:` | 1 | Warm off-white background token (`#f5f4ef`). Also update `:root` inside `index.html`. |
+| `index.html` | `--paper:` | 1 | Cool page background token (`#E7EEF0`) in the active inline `:root`. The CSS file in assets is a companion reference. |
 | `assets/css/style.css` | `--red:` | 1 | Brutalist coral-red mosaic tile token (`#ef5d44`). Also update `:root` inside `index.html`. |
 | `assets/css/style.css` | `--yellow:` | 1 | Warm ochre-yellow mosaic tile token (`#fcdd71`). Also update `:root` inside `index.html`. |
 | `assets/css/style.css` | `--blue:` | 1 | Sky-blue mosaic tile token (`#9fd5f7`). Also update `:root` inside `index.html`. |

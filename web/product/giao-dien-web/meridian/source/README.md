@@ -20,3 +20,8 @@ Brand, copy and links are in index.html; inline styles/scripts remain inside it 
 
 ## Terms
 See LICENCE.txt. Remote third-party media and proprietary font rights are not granted by the template code licence.
+
+
+### Current UI palette
+
+The shared `--paper` backing remains unchanged because it participates in the existing multiply effect. Edit ordinary UI colors separately from the paper/material blend.

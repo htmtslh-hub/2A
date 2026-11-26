@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barometer Bay — Coastal Weather Observatory (Demo)</title>
+  <meta name="description" content="Daylight maritime weather observatory template featuring an animated SVG pressure spline chart, live Celsius/Fahrenheit conversion, synoptic log table and local bulletin export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="bb-header">
+    <a class="bb-brand" href="#station">
+      <svg class="bb-emblem" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+        <circle cx="14" cy="14" r="12" fill="#12324A"/>
+        <path d="M7 16 Q11 9 15 14 T22 11" fill="none" stroke="#F4F2EC" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="15" cy="14" r="2.6" fill="#E39A46"/>
+      </svg>
+      <span>Barometer Bay</span>
+    </a>
+
+    <nav class="bb-nav" aria-label="Primary navigation">
+      <ul id="bbNavLinks" class="bb-nav-links">
+        <li><a href="#station">Observatory</a></li>
+        <li><a href="#synoptic">6-Day Log</a></li>
+        <li><a href="#instruments">Instruments</a></li>
+        <li><a href="#methodology">Calibration</a></li>
+        <li><a href="#bulletin">Bulletin</a></li>
+      </ul>
+    </nav>
+
+    <div class="bb-bar-ctrl">
+      <button id="bbUnitBtn" class="bb-btn bb-btn-ghost" type="button" aria-pressed="false">Switch to °F</button>
+      <button id="motionToggleBtn" class="bb-btn bb-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button id="bbMenuBtn" class="bb-btn bb-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="bbNavLinks">Menu</button>
+    </div>
+  </header>
+
+  <main id="main" class="bb-dashboard">
+    <section id="station" class="bb-board">
+      <article class="bb-main-pane">
+        <p class="bb-kicker">Maritime Synoptic Chart (Illustrative Demo) · <span id="bbPressureBadge" class="bb-badge bb-num">1004 hPa · FALLING</span></p>
+        <h1 id="bbHeadline">North Atlantic Squall Line</h1>
+        <p id="bbSummary" class="bb-lead">Steep barometric trough tracking east-northeast at 18 knots. Moderate coastal showers with clearing gusts expected after dusk.</p>
+
+        <figure class="bb-chart-box">
+          <svg class="bb-chart-svg" viewBox="0 0 680 270" role="img" aria-label="Animated six-day coastal pressure and temperature spline curve" focusable="false">
+            <rect x="0" y="0" width="680" height="270" rx="12" fill="#EAE6DC"/>
+            <line x1="40" y1="68" x2="640" y2="68" stroke="#D3CDBE" stroke-width="1" stroke-dasharray="4 6"/>
+            <line x1="40" y1="136" x2="640" y2="136" stroke="#D3CDBE" stroke-width="1" stroke-dasharray="4 6"/>
+            <line x1="40" y1="204" x2="640" y2="204" stroke="#D3CDBE" stroke-width="1"/>
+
+            <path d="M 60 156 C 145 124, 215 110, 290 138 C 365 166, 445 86, 520 112 C 565 128, 600 144, 625 130" fill="none" stroke="#12324A" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M 60 156 C 145 124, 215 110, 290 138 C 365 166, 445 86, 520 112 C 565 128, 600 144, 625 130 L 625 204 L 60 204 Z" fill="#12324A" fill-opacity="0.09"/>
+
+            <g id="bbMarkerNode" transform="translate(175, 124)">
+              <line x1="0" y1="-44" x2="0" y2="78" stroke="#9B4F00" stroke-width="2" stroke-dasharray="3 4"/>
+              <circle cx="0" cy="0" r="14" fill="#F4F2EC" stroke="#9B4F00" stroke-width="3"/>
+              <circle cx="0" cy="0" r="5" fill="#12324A"/>
+            </g>
+
+            <text x="60" y="232" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A3945">MON</text>
+            <text x="175" y="232" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A3945">TUE</text>
+            <text x="290" y="232" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A3945">WED</text>
+            <text x="405" y="232" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A3945">THU</text>
+            <text x="520" y="232" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A3945">FRI</text>
+            <text x="625" y="232" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#2A3945">SAT</text>
+            <text id="bbSvgReadout" x="340" y="256" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#12324A">STATION 01 · REYKJAVIK HARBOUR · 1004 HPA · WIND WNW 24 KT</text>
+          </svg>
+          <figcaption class="bb-caption">Click any coastal station card or press Cycle harbour station to glide the barometric probe.</figcaption>
+        </figure>
+
+        <menu class="bb-cta-row">
+          <li><button id="bbNextStationBtn" class="bb-btn bb-btn-primary" type="button" data-next>Cycle harbour station</button></li>
+          <li><a class="bb-btn bb-btn-outline" href="#bulletin">Export station log</a></li>
+        </menu>
+      </article>
+
+      <aside class="bb-rail" aria-label="Coastal station selector">
+        <p id="bbActiveCity" class="bb-city-tag">Reykjavik Harbour, IS</p>
+        <p id="bbMainTemp" class="bb-temp-big bb-num">9° C</p>
+        <p id="bbWindHum" class="bb-sub-stats bb-num">Wind 24 kt · Rain 65% · Dew 4° C</p>
+
+        <ul class="bb-station-list">
+          <li><button class="bb-st-btn is-active" type="button" data-st="0" aria-pressed="true"><span><strong>Reykjavik Harbour</strong><em>Squall Line · 1004 hPa</em></span><strong class="bb-num" data-temp-c="9">9° C</strong></button></li>
+          <li><button class="bb-st-btn" type="button" data-st="1" aria-pressed="false"><span><strong>Bergen Fjord</strong><em>Coastal Mist · 1012 hPa</em></span><strong class="bb-num" data-temp-c="12">12° C</strong></button></li>
+          <li><button class="bb-st-btn" type="button" data-st="2" aria-pressed="false"><span><strong>Halifax Point</strong><em>Clear Ridge · 1021 hPa</em></span><strong class="bb-num" data-temp-c="16">16° C</strong></button></li>
+          <li><button class="bb-st-btn" type="button" data-st="3" aria-pressed="false"><span><strong>Ushuaia Channel</strong><em>Brisk Gale · 996 hPa</em></span><strong class="bb-num" data-temp-c="6">6° C</strong></button></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="synoptic" class="bb-panel">
+      <h2>Six-Day Synoptic Forecast Table (Sample Data)</h2>
+      <p class="bb-sub-copy">Toggle °C / °F in the top bar to convert every temperature value across the observatory and forecast ledger.</p>
+
+      <div class="bb-table-wrap">
+        <table class="bb-table">
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Sky Condition</th>
+              <th scope="col">High</th>
+              <th scope="col">Low</th>
+              <th scope="col">Barometer</th>
+              <th scope="col">Precip Chance</th>
+            </tr>
+          </thead>
+          <tbody id="bbForecastBody">
+            <tr><td>Monday</td><td>Broken cumulus</td><td class="bb-num" data-temp-c="11">11° C</td><td class="bb-num" data-temp-c="5">5° C</td><td class="bb-num">1009 hPa</td><td class="bb-num">30%</td></tr>
+            <tr><td>Tuesday</td><td>Heavy squall</td><td class="bb-num" data-temp-c="9">9° C</td><td class="bb-num" data-temp-c="4">4° C</td><td class="bb-num">1004 hPa</td><td class="bb-num">65%</td></tr>
+            <tr><td>Wednesday</td><td>Passing showers</td><td class="bb-num" data-temp-c="12">12° C</td><td class="bb-num" data-temp-c="6">6° C</td><td class="bb-num">1011 hPa</td><td class="bb-num">40%</td></tr>
+            <tr><td>Thursday</td><td>Bright intervals</td><td class="bb-num" data-temp-c="15">15° C</td><td class="bb-num" data-temp-c="7">7° C</td><td class="bb-num">1018 hPa</td><td class="bb-num">15%</td></tr>
+            <tr><td>Friday</td><td>High cirrus</td><td class="bb-num" data-temp-c="14">14° C</td><td class="bb-num" data-temp-c="8">8° C</td><td class="bb-num">1021 hPa</td><td class="bb-num">10%</td></tr>
+            <tr><td>Saturday</td><td>Onshore breeze</td><td class="bb-num" data-temp-c="13">13° C</td><td class="bb-num" data-temp-c="7">7° C</td><td class="bb-num">1016 hPa</td><td class="bb-num">25%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="instruments" class="bb-panel">
+      <h2>Observatory Instrument Suite</h2>
+      <p class="bb-sub-copy">Sample educational modules describing coastal weather sensors—replace with your verified station hardware.</p>
+
+      <ol class="bb-inst-list">
+        <li class="bb-card">
+          <h3>01 · Aneroid Barograph Array</h3>
+          <p>Logs 3-hour tendency deltas to distinguish passing coastal troughs from steady high-pressure ridges.</p>
+        </li>
+        <li class="bb-card">
+          <h3>02 · Ultrasonic Mast Anemometer</h3>
+          <p>Measures sustained gusts and true bearing without moving bearings susceptible to winter salt spray.</p>
+        </li>
+        <li class="bb-card">
+          <h3>03 · Optical Scatter Ceilometer</h3>
+          <p>Estimates cloud base altitude and harbour fog density for local sailing clubs and maritime classrooms.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="methodology" class="bb-panel bb-two-col">
+      <div>
+        <h2>Calibration Datum &amp; Static Scope</h2>
+        <p class="bb-sub-copy">1013.25 hPa sea-level datum calibrated quarterly against harbour tide gauges (illustrative demo only).</p>
+        <blockquote class="bb-note-quote">
+          <p>“All forecasts, wind vectors and barometric logs in this template are self-contained sample fixtures ready to be wired to your station feed.”</p>
+        </blockquote>
+      </div>
+
+      <div class="bb-faq">
+        <details>
+          <summary>Can I wire this template to a live weather API later?</summary>
+          <p>Yes. Replace the static <code>STATIONS</code> array inside <code>assets/js/main.js</code> with your own fetch response mapper.</p>
+        </details>
+        <details>
+          <summary>Are the coastal forecasts real-time maritime advisories?</summary>
+          <p>No. All temperatures, wind speeds and pressure readings are fictional demo placeholders for layout preview only.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="bulletin" class="bb-panel bb-export-box">
+      <p class="bb-kicker">Local Synoptic Bulletin (No Server)</p>
+      <h2>Download Active Coastal Station Report</h2>
+      <p id="bbBulletinSummary">Active station: Reykjavik Harbour, IS · 9° C · 1004 hPa · desk@barometerbay.example.</p>
+      <menu class="bb-cta-row">
+        <li><button id="bbDownloadBtn" class="bb-btn bb-btn-primary" type="button">Download Bulletin (.txt)</button></li>
+        <li><a class="bb-btn bb-btn-outline" href="mailto:desk@barometerbay.example?subject=Barometer%20Bay%20Observatory">Email desk@barometerbay.example</a></li>
+      </menu>
+      <p id="bbStatusMsg" class="bb-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="bb-footer">
+    <p><strong>Barometer Bay</strong> — Fictional meteorological dashboard demo (<a href="mailto:desk@barometerbay.example">desk@barometerbay.example</a>). Not for maritime navigation.</p>
+    <a href="#station">Back to observatory</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

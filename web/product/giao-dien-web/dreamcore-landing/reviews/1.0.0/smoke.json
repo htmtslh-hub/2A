@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "browser": "153.0.8010.12",
+  "cssWAAPIDisabled": "WAAPI removed; no CSS animation in runtime",
+  "reducedMotion": "reduce, motion starts ON",
+  "bidirectionalWrap": true,
+  "rapidLatestIntent": true,
+  "idlePendingRAF": 0,
+  "postcard": {
+    "filename": "dreamcore-postcard.svg",
+    "xmlSafe": true,
+    "selfContained": true,
+    "dusk": true
+  },
+  "errors": []
+}

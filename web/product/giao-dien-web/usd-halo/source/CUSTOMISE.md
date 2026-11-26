@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary page/ink UI uses `--bg: #faf0ea`, `--fg: #301c1b`, and `--muted: rgba(42, 22, 20, 0.65)` (preserving original `0.65` alpha) with matching brick/sand interactive buttons. Keep visual/media artwork and modal surface legibility intact.

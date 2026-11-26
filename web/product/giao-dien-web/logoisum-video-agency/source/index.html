@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Frame Department: One idea, three frames</title>
+    <meta
+      name="description"
+      content="A fictional graphic motion studio with three original composition studies. Try landscape, square and portrait, then export a self-contained SVG contact sheet."
+    />
+    <meta property="og:title" content="Frame Department composition studio" />
+    <meta
+      property="og:description"
+      content="Three graphic studies that recompose for the frame."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main">frame<br />department</a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#board">Try the frame</a><a href="#approach">The approach</a
+        ><a href="#questions">Studio notes</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <h1 id="hero-title">One idea.<br />3 frames.</h1>
+        <div>
+          <p>Graphic motion starts with a composition that holds its shape.</p>
+          <a class="primary" href="#board">Try the frame</a>
+        </div>
+      </section>
+      <section class="board" id="board" aria-labelledby="board-title">
+        <div class="wrap">
+          <div class="board-heading">
+            <h2 id="board-title">The same idea.<br />A different canvas.</h2>
+            <p>
+              Original, self-initiated graphic studies. No client work implied.
+            </p>
+          </div>
+          <div class="board-tools" data-ui>
+            <label for="project-name"
+              >Study name<input
+                id="project-name"
+                value="Field Notes"
+                maxlength="60"
+                disabled
+                autocomplete="off"
+            /></label>
+            <div class="ratio-picker" role="group" aria-label="Frame shape">
+              <button data-ratio="wide" aria-pressed="true" disabled>
+                Landscape 16:9</button
+              ><button data-ratio="square" aria-pressed="false" disabled>
+                Square 1:1</button
+              ><button data-ratio="tall" aria-pressed="false" disabled>
+                Portrait 9:16
+              </button>
+            </div>
+            <button class="primary" id="export-board" disabled>
+              Download SVG sheet
+            </button>
+          </div>
+          <div class="study-title">
+            <h3 id="project-title">Field Notes</h3>
+            <p id="ratio-label">Landscape 16:9</p>
+          </div>
+          <div class="scene-grid">
+            <figure>
+              <svg
+                class="scene-art"
+                viewBox="0 0 320 180"
+                role="img"
+                focusable="false"
+                aria-label="Original Signal composition in a 16:9 frame"
+              >
+                <rect width="320" height="180" fill="var(--art-paper)" />
+                <circle cx="160" cy="90" r="57.6" fill="var(--signal)" />
+                <rect
+                  x="149.2"
+                  y="18"
+                  width="21.6"
+                  height="144"
+                  fill="var(--art-ink)"
+                />
+              </svg>
+              <figcaption>
+                <h3>Signal</h3>
+                <p>A circle interrupted by a single cut.</p>
+              </figcaption>
+            </figure>
+            <figure>
+              <svg
+                class="scene-art"
+                viewBox="0 0 320 180"
+                role="img"
+                focusable="false"
+                aria-label="Original Shift composition in a 16:9 frame"
+              >
+                <rect width="320" height="180" fill="var(--art-ink)" />
+                <rect
+                  x="95.2"
+                  y="28.8"
+                  width="25.2"
+                  height="122.4"
+                  fill="var(--signal)"
+                />
+                <rect
+                  x="138.4"
+                  y="28.8"
+                  width="25.2"
+                  height="122.4"
+                  fill="var(--art-paper)"
+                />
+                <rect
+                  x="181.60000000000002"
+                  y="28.8"
+                  width="25.2"
+                  height="122.4"
+                  fill="var(--signal)"
+                />
+              </svg>
+              <figcaption>
+                <h3>Shift</h3>
+                <p>Three vertical beats across the frame.</p>
+              </figcaption>
+            </figure>
+            <figure>
+              <svg
+                class="scene-art"
+                viewBox="0 0 320 180"
+                role="img"
+                focusable="false"
+                aria-label="Original Resolve composition in a 16:9 frame"
+              >
+                <rect width="320" height="180" fill="var(--signal)" />
+                <rect
+                  x="21.6"
+                  y="21.6"
+                  width="276.8"
+                  height="136.8"
+                  fill="var(--art-ink)"
+                />
+                <rect
+                  x="43.2"
+                  y="43.2"
+                  width="233.6"
+                  height="93.6"
+                  fill="var(--art-paper)"
+                />
+                <circle cx="160" cy="90" r="14.4" fill="var(--art-ink)" />
+              </svg>
+              <figcaption>
+                <h3>Resolve</h3>
+                <p>A border gives the signal a place.</p>
+              </figcaption>
+            </figure>
+          </div>
+          <p id="board-status" role="status">
+            Enable JavaScript to change frame shape, name a study or download a
+            sheet. These default illustrations remain visible.
+          </p>
+          <noscript
+            ><p>
+              The three landscape compositions above are the static example.
+              Navigation and studio notes work without JavaScript.
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section
+        class="approach wrap"
+        id="approach"
+        aria-labelledby="approach-title"
+      >
+        <h2 id="approach-title">The frame<br />sets the rules.</h2>
+        <table class="frame-table">
+          <caption>
+            Three canvases for one idea
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Frame</th>
+              <th scope="col">What changes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Landscape 16:9</th>
+              <td>
+                Space opens on either side. The signal stays compact and the
+                three beats sit close together.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Square 1:1</th>
+              <td>
+                The centre becomes the anchor. Shapes grow with the shorter side
+                of the frame.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Portrait 9:16</th>
+              <td>
+                The vertical beats lengthen. Borders keep an even inset and the
+                signal stays fully visible.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section
+        class="questions wrap"
+        id="questions"
+        aria-labelledby="questions-title"
+      >
+        <h2 id="questions-title">Before the<br />first keyframe.</h2>
+        <div>
+          <details>
+            <summary>Does this export an animated video?</summary>
+            <p>
+              No. The download is a static, self-contained SVG contact sheet of
+              the three final compositions in the selected shape. It does not
+              render, encode or edit video.
+            </p>
+          </details>
+          <details>
+            <summary>Is my study name sent anywhere?</summary>
+            <p>
+              No. It lives in the current page and in the SVG you choose to
+              download. Refreshing returns to the example name and landscape
+              frames.
+            </p>
+          </details>
+          <details>
+            <summary>Can I replace the graphic studies?</summary>
+            <p>
+              Yes. The delivered HTML contains the default frames; JavaScript
+              builds the responsive compositions. Keep both versions aligned
+              when replacing the artwork.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="contact wrap" aria-labelledby="contact-title">
+        <h2 id="contact-title">What needs<br />a frame?</h2>
+        <div>
+          <a class="primary" href="mailto:hello@example.com"
+            >Email the studio</a
+          >
+          <p class="small">Demo email address. Replace before publishing.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Frame Department / Fictional motion studio</p>
+      <p>Original graphic studies</p>
+      <a href="#board">Back to the board</a>
+    </footer>
+  </body>
+</html>

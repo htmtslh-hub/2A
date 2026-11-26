@@ -11,3 +11,8 @@ Welcome to the **Mars Trips** commercial website template, engineered to the **F
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+The real `#card a` and `#bar button` booking actions use marine `#2e5f67` with pale ink `#edf6f5`; the bar hover uses `#356a73`. Keep Mars gradients and physical material colors independent from these scoped rules.

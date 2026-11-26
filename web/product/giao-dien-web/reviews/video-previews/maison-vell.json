@@ -2,15 +2,15 @@
   "id": "t279",
   "slug": "maison-vell",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T00:51:56.134Z",
+  "date": "2026-11-25T13:05:24.783Z",
   "demo": "/demos/maison-vell/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "dd0fd80574a1",
-  "sha256": "dd0fd80574a1124a65ea7a546db5f8d9276fae32e960ed905d839f9ab4cb1160",
-  "demoHtmlSha256": "28933b97eb425303e96ce9e88a6660904717c8fbf04b6e302b309517af88c5e5",
-  "demoSha256": "9282642471c1e20fc981b61b5fe9ad125fd2880a046e630227add82e23013dae",
-  "bytes": 454413,
+  "revision": "ba26b3586896",
+  "sha256": "ba26b3586896192227da9d241e064f503f57d52160ef265070b7ac5edd69b353",
+  "demoHtmlSha256": "7d9e4a16cbd0b0d7f7d257e4dfdac90fba0117310b41cce181b031a31b040ea0",
+  "demoSha256": "f52a04535501a808a57e1f09af3ce0d2d850309c5db44714fbf3044d87275a1c",
+  "bytes": 599514,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.894,
+      "seconds": 3.71,
       "action": "click",
       "selector": "#stage drag + .rail .fav"
     },
     {
-      "seconds": 4.82,
+      "seconds": 4.851,
       "action": "click",
       "selector": ".rail .add + ArrowRight"
     },
@@ -33,7 +33,7 @@
       "target": 0
     },
     {
-      "seconds": 10.48,
+      "seconds": 11.365,
       "action": "click",
       "selector": "#stage runway advance"
     }

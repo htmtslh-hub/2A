@@ -14,19 +14,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f3f7ef;
       --surface: #ffffff;
-      --fg: #0f172a;
-      --muted: #475569;
-      --border: rgba(15, 23, 42, 0.1);
-      --accent: #0f172a;
+      --fg: #10231b;
+      --muted: #456352;
+      --border: rgba(14, 27, 10, 0.1);
+      --accent: #0a1b11;
       --on-accent: #ffffff;
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
-    ::selection { background: #0f172a; color: #ffffff; }
+    ::selection { background: #10231b; color: #ffffff; }
     html, body {
-      background: radial-gradient(circle at 50% 20%, #ffffff 0%, #f1f5f9 100%);
+      background: radial-gradient(circle at 50% 20%, #f5f9f1 0%, #e4eee0 100%);
       color: var(--fg); overflow-x: clip; scroll-behavior: smooth; -webkit-font-smoothing: antialiased;
     }
     .skip-link {
@@ -35,7 +35,7 @@
       font-weight: 700; text-decoration: none;
     }
     .skip-link:focus-visible { transform: translate3d(0, 116px, 0); outline: 2px solid var(--fg); }
-    button:focus-visible, a:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+    button:focus-visible, a:focus-visible { outline: 2px solid #2f6e4e; outline-offset: 2px; }
     button { transition: transform 0.2s var(--ease-out), opacity 0.2s var(--ease-out); }
     button:active { transform: scale(0.97); }
     .tabular-nums { font-variant-numeric: tabular-nums; }
@@ -166,7 +166,7 @@
 
     .tra51-modal {
       position: fixed; inset: 0; z-index: 5000; display: flex; align-items: center; justify-content: center;
-      background: rgba(15, 23, 42, 0.62); padding: 20px; opacity: 0; pointer-events: none;
+      background: rgba(16, 35, 27, 0.62); padding: 20px; opacity: 0; pointer-events: none;
       transition: opacity 0.25s var(--ease-out); backdrop-filter: blur(10px);
     }
     .tra51-modal.is-open { opacity: 1; pointer-events: auto; }
@@ -446,11 +446,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

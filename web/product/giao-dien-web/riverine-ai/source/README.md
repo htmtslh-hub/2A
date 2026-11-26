@@ -20,3 +20,8 @@ Brand, copy and links are in index.html; inline styles/scripts remain inside it 
 
 ## Terms
 See LICENCE.txt. Remote third-party media and proprietary font rights are not granted by the template code licence.
+
+
+### Current UI palette
+
+Ordinary navigation/actions use `.navigation` `#173329` and `.partner`/`.cta` `#D4E8C9` with dark ink. Keep shared white video foregrounds, river footage, shade alphas, and icon/sound indicators separate from ordinary UI actions.

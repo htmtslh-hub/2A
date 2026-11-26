@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vellum Storyboard — Editorial Motion Presets &amp; Shot-List Lab</title>
+  <meta name="description" content="Daylight porcelain and ultramarine editorial motion preset storefront with a tilted inline SVG story-tile matrix, live cubic-bezier graph and local JSON shot-list builder.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="vs-skip" href="#main">Skip to main content</a>
+
+  <header class="vs-mast">
+    <div class="vs-mast-inner">
+      <a class="vs-brand" href="#stage">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="26" height="26" rx="6" fill="#1d3c8a"/>
+          <rect x="7" y="8" width="9" height="14" rx="2" fill="#f7f4ee" transform="rotate(-10 11 15)"/>
+          <rect x="15" y="8" width="8" height="14" rx="2" fill="#a82424" transform="rotate(-10 19 15)"/>
+        </svg>
+        <span>Vellum Storyboard</span>
+      </a>
+
+      <nav class="vs-links-wrap" aria-label="Main navigation">
+        <div class="vs-links" id="vsNavLinks">
+          <a href="#stage">Preset Stage</a>
+          <a href="#beats">Chapter Beats</a>
+          <a href="#specs">Kit Specs</a>
+          <a href="#composer">Shot-List Lab</a>
+        </div>
+      </nav>
+
+      <div class="vs-mast-controls">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="vs-btn vs-btn--ghost" aria-pressed="false">Pause motion</button>
+        <button type="button" id="vsMenuBtn" class="vs-btn vs-btn--menu menu-toggle" aria-expanded="false" aria-controls="vsNavLinks" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="vs-page">
+    <section id="stage" class="vs-split" aria-labelledby="vsHeroTitle">
+      <figure class="vs-matrix-pane" aria-labelledby="vsMatrixCap">
+        <svg id="vsMatrixSvg" class="vs-matrix-svg" viewBox="0 0 540 500" role="img" focusable="false" aria-label="Tilted diagonal grid of nine editorial storyboard motion cards">
+          <defs>
+            <clipPath id="vsPaneClip">
+              <rect x="8" y="8" width="524" height="444" rx="14"/>
+            </clipPath>
+          </defs>
+          <rect x="8" y="8" width="524" height="444" rx="14" fill="#ece7dc" stroke="#c8c0af" stroke-width="1.5"/>
+
+          <g clip-path="url(#vsPaneClip)">
+            <g id="vsDiagonalGrid" transform="translate(0, 0) rotate(-14 270 230)">
+              <g id="vsTile0" transform="translate(26, 20)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <rect x="14" y="14" width="116" height="46" rx="5" fill="#1d3c8a"/>
+                <circle cx="44" cy="37" r="14" fill="#f7f4ee"/>
+                <rect x="14" y="72" width="76" height="10" rx="3" fill="#171a22"/>
+                <rect x="14" y="90" width="54" height="8" rx="3" fill="#6d7382"/>
+              </g>
+
+              <g id="vsTile1" transform="translate(188, 20)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <rect x="14" y="14" width="116" height="46" rx="5" fill="#a82424"/>
+                <path d="M30 48l18-22 18 16 24-22 22 28" fill="none" stroke="#f7f4ee" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="14" y="72" width="90" height="10" rx="3" fill="#171a22"/>
+                <rect x="14" y="90" width="48" height="8" rx="3" fill="#6d7382"/>
+              </g>
+
+              <g id="vsTile2" transform="translate(350, 20)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <rect x="14" y="14" width="116" height="46" rx="5" fill="#ece7dc"/>
+                <line x1="26" y1="28" x2="114" y2="28" stroke="#1d3c8a" stroke-width="4" stroke-linecap="round"/>
+                <line x1="26" y1="44" x2="92" y2="44" stroke="#a82424" stroke-width="4" stroke-linecap="round"/>
+                <rect x="14" y="72" width="84" height="10" rx="3" fill="#171a22"/>
+                <rect x="14" y="90" width="60" height="8" rx="3" fill="#6d7382"/>
+              </g>
+
+              <g id="vsTile3" transform="translate(26, 158)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <rect x="14" y="14" width="52" height="90" rx="5" fill="#171a22"/>
+                <circle cx="40" cy="48" r="14" fill="none" stroke="#f7f4ee" stroke-width="2"/>
+                <rect x="76" y="20" width="52" height="12" rx="3" fill="#1d3c8a"/>
+                <rect x="76" y="42" width="44" height="8" rx="3" fill="#6d7382"/>
+                <rect x="76" y="58" width="38" height="8" rx="3" fill="#6d7382"/>
+              </g>
+
+              <g id="vsTile4" transform="translate(188, 158)">
+                <rect id="vsFocusCard" width="144" height="118" rx="10" fill="#1d3c8a" stroke="#171a22" stroke-width="2"/>
+                <rect x="14" y="14" width="116" height="48" rx="5" fill="#f7f4ee"/>
+                <polygon points="36,52 58,24 80,52" fill="#a82424"/>
+                <circle cx="98" cy="38" r="12" fill="#1d3c8a"/>
+                <rect x="14" y="74" width="96" height="10" rx="3" fill="#ffffff"/>
+                <rect x="14" y="92" width="62" height="8" rx="3" fill="#d5e0ff"/>
+              </g>
+
+              <g id="vsTile5" transform="translate(350, 158)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <rect x="14" y="14" width="116" height="46" rx="5" fill="#1d3c8a"/>
+                <rect x="26" y="26" width="16" height="24" rx="2" fill="#f7f4ee"/>
+                <rect x="50" y="20" width="16" height="30" rx="2" fill="#f7f4ee"/>
+                <rect x="74" y="30" width="16" height="20" rx="2" fill="#a82424"/>
+                <rect x="98" y="24" width="16" height="26" rx="2" fill="#f7f4ee"/>
+                <rect x="14" y="72" width="88" height="10" rx="3" fill="#171a22"/>
+                <rect x="14" y="90" width="52" height="8" rx="3" fill="#6d7382"/>
+              </g>
+
+              <g id="vsTile6" transform="translate(26, 296)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <circle cx="72" cy="46" r="24" fill="none" stroke="#a82424" stroke-width="3"/>
+                <circle cx="72" cy="46" r="10" fill="#1d3c8a"/>
+                <rect x="24" y="84" width="96" height="10" rx="3" fill="#171a22"/>
+              </g>
+
+              <g id="vsTile7" transform="translate(188, 296)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <rect x="14" y="14" width="116" height="46" rx="5" fill="#171a22"/>
+                <path d="M26 37h92" stroke="#f7f4ee" stroke-width="2" stroke-dasharray="6 5"/>
+                <circle cx="72" cy="37" r="9" fill="#a82424"/>
+                <rect x="14" y="72" width="76" height="10" rx="3" fill="#171a22"/>
+                <rect x="14" y="90" width="60" height="8" rx="3" fill="#6d7382"/>
+              </g>
+
+              <g id="vsTile8" transform="translate(350, 296)">
+                <rect width="144" height="118" rx="10" fill="#ffffff" stroke="#c8c0af" stroke-width="1.5"/>
+                <rect x="14" y="14" width="116" height="46" rx="5" fill="#ece7dc"/>
+                <rect x="24" y="22" width="38" height="30" rx="4" fill="#1d3c8a"/>
+                <rect x="70" y="22" width="48" height="12" rx="3" fill="#171a22"/>
+                <rect x="70" y="40" width="34" height="12" rx="3" fill="#a82424"/>
+                <rect x="14" y="72" width="92" height="10" rx="3" fill="#171a22"/>
+                <rect x="14" y="90" width="44" height="8" rx="3" fill="#6d7382"/>
+              </g>
+            </g>
+          </g>
+
+          <text x="16" y="480" fill="#18347a" font-size="13" font-weight="700" font-family="ui-monospace, monospace" id="vsMatrixStatus">PRESET 01 · DIAGONAL DRIFT · 440 MS</text>
+          <text x="404" y="480" fill="#4b5263" font-size="13" font-family="ui-monospace, monospace">9-TILE MATRIX</text>
+        </svg>
+        <figcaption id="vsMatrixCap" class="vs-cap">Illustrative vector storyboard matrix; switch choreography presets to inspect diagonal glide and easing response.</figcaption>
+      </figure>
+
+      <div class="vs-editorial-pane">
+        <p class="vs-kicker">Editorial Motion Library · Static Kit (Demo)</p>
+        <h1 id="vsHeroTitle">Compose chapters before the first frame.</h1>
+        <p class="vs-lead">Vellum Storyboard pairs calibrated card choreography with inspectable cubic-bezier curves so design teams ship launch narratives without blank-canvas friction.</p>
+
+        <div class="vs-cta-row">
+          <button type="button" class="vs-btn vs-btn--primary" id="vsNextPresetBtn" data-next>Cycle preset</button>
+          <a class="vs-btn" href="#composer">Build shot-list</a>
+        </div>
+
+        <div class="vs-preset-block">
+          <span class="vs-label">Choreography presets</span>
+          <div class="vs-chip-row" role="group" aria-label="Motion choreography presets">
+            <button type="button" class="vs-chip is-active" data-preset="0" aria-pressed="true">Diagonal Drift</button>
+            <button type="button" class="vs-chip" data-preset="1" aria-pressed="false">Accordion Fold</button>
+            <button type="button" class="vs-chip" data-preset="2" aria-pressed="false">Pinch Zoom</button>
+            <button type="button" class="vs-chip" data-preset="3" aria-pressed="false">Curtain Wipe</button>
+          </div>
+        </div>
+
+        <figure class="vs-curve-box" aria-labelledby="vsCurveCap">
+          <div class="vs-curve-top">
+            <div>
+              <strong id="vsPresetName">Diagonal Drift</strong>
+              <span class="vs-mono" id="vsCurveFormula">cubic-bezier(0.22, 1.00, 0.36, 1.00)</span>
+            </div>
+            <div class="vs-dur-row" role="group" aria-label="Select transition duration">
+              <button type="button" class="vs-dur" data-dur="280" aria-pressed="false">280ms</button>
+              <button type="button" class="vs-dur is-active" data-dur="440" aria-pressed="true">440ms</button>
+              <button type="button" class="vs-dur" data-dur="680" aria-pressed="false">680ms</button>
+            </div>
+          </div>
+
+          <svg class="vs-curve-svg" viewBox="0 0 380 120" role="img" focusable="false" aria-label="Cubic bezier easing curve plot">
+            <rect x="1" y="1" width="378" height="118" rx="8" fill="#f7f4ee" stroke="#c8c0af" stroke-width="1.2"/>
+            <line x1="28" y1="98" x2="352" y2="98" stroke="#c8c0af" stroke-width="1"/>
+            <line x1="28" y1="22" x2="28" y2="98" stroke="#c8c0af" stroke-width="1"/>
+            <line x1="28" y1="98" x2="352" y2="22" stroke="#d5cfc1" stroke-width="1" stroke-dasharray="4 4"/>
+            <path id="vsCurvePath" d="M 28 98 C 99 22, 145 22, 352 22" fill="none" stroke="#1d3c8a" stroke-width="3" stroke-linecap="round"/>
+            <circle id="vsCurveDot" cx="352" cy="22" r="6" fill="#a82424"/>
+            <text x="34" y="112" fill="#4b5263" font-size="11" font-family="ui-monospace, monospace">t=0</text>
+            <text x="322" y="112" fill="#4b5263" font-size="11" font-family="ui-monospace, monospace">t=1</text>
+          </svg>
+          <figcaption id="vsCurveCap" class="vs-cap">Shears the nine-card field along a 14-degree diagonal while lifting the focal chapter card.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="beats" class="vs-beats" aria-labelledby="vsBeatsHeading">
+      <div class="vs-sec-head">
+        <h2 id="vsBeatsHeading">Four-Beat Storyboard Ribbon</h2>
+        <p>Each beat maps directly to a choreography preset above. Click any chapter beat to preview its curve and card motion.</p>
+      </div>
+
+      <ol class="vs-ribbon">
+        <li>
+          <time datetime="PT0S">00:00</time>
+          <h3>Opening Establish</h3>
+          <p>Introduce the nine-card visual world with Diagonal Drift before narrowing reader attention.</p>
+          <button type="button" class="vs-beat-btn" data-jump-preset="0">Load Diagonal Drift</button>
+        </li>
+        <li>
+          <time datetime="PT4S">00:04</time>
+          <h3>Chapter Collapse</h3>
+          <p>Compress peripheral tiles into tight editorial stacks using Accordion Fold timing.</p>
+          <button type="button" class="vs-beat-btn" data-jump-preset="1">Load Accordion Fold</button>
+        </li>
+        <li>
+          <time datetime="PT9S">00:09</time>
+          <h3>Detail Emphasis</h3>
+          <p>Scale the central showcase tile cleanly forward with Pinch Zoom and zero layout shift.</p>
+          <button type="button" class="vs-beat-btn" data-jump-preset="2">Load Pinch Zoom</button>
+        </li>
+        <li>
+          <time datetime="PT14S">00:14</time>
+          <h3>Closing Resolve</h3>
+          <p>Sweep the deck back to crisp reading alignment with Curtain Wipe before the primary CTA.</p>
+          <button type="button" class="vs-beat-btn" data-jump-preset="3">Load Curtain Wipe</button>
+        </li>
+      </ol>
+    </section>
+
+    <section id="specs" class="vs-kit" aria-labelledby="vsKitHeading">
+      <div class="vs-sec-head">
+        <h2 id="vsKitHeading">Kit Specifications &amp; Safeguards</h2>
+        <p>Illustrative feature summary for the Vellum Storyboard static template—replace pricing and licensing terms with your verified product details.</p>
+      </div>
+
+      <div class="vs-spec-grid">
+        <article class="vs-spec">
+          <span class="vs-badge">01 · Motion Engine</span>
+          <h3>Finite RAF Choreography</h3>
+          <p>Every preset completes cleanly within 280–680 ms, cancels stale frames on rapid clicks and never leaves background loops running.</p>
+        </article>
+        <article class="vs-spec">
+          <span class="vs-badge">02 · Token Architecture</span>
+          <h3>Daylight Editorial Scale</h3>
+          <p>Porcelain ground, ultramarine cobalt ink and crimson stamps live in <code>:root</code> custom properties for fast re-branding.</p>
+        </article>
+        <article class="vs-spec">
+          <span class="vs-badge">03 · Delivery Scope</span>
+          <h3>Zero-Dependency Static Pack</h3>
+          <p>Pure HTML, CSS and vanilla JS open over <code>file://</code> with offline fallback; connect your own checkout or account backend later.</p>
+        </article>
+      </div>
+
+      <div class="vs-notes-row">
+        <details class="vs-note">
+          <summary>Does this template include an automated checkout or file upload server?</summary>
+          <p>No. This is a static storefront showcase. The Shot-List Lab exports a local JSON outline in your browser, and purchasing links use direct <code>mailto:</code> contact until you attach your own billing URL.</p>
+        </details>
+        <details class="vs-note">
+          <summary>Can I replace the inline SVG cards with my own product screenshots?</summary>
+          <p>Yes. Follow Prompt 05 in CUSTOMISE.md to replace vector tiles with local WebP or PNG assets while keeping relative paths and aspect ratios intact.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="composer" class="vs-composer" aria-labelledby="vsCompHeading">
+      <div class="vs-composer-card">
+        <div class="vs-comp-copy">
+          <span class="vs-kicker">Local Shot-List Composer (No Server)</span>
+          <h2 id="vsCompHeading">Assemble Your Chapter Sequence</h2>
+          <p>Toggle chapters below to calculate sequence runtime and download a clean <code>.json</code> shot-list file locally, or email the licensing desk directly.</p>
+        </div>
+
+        <fieldset class="vs-check-grid">
+          <legend>Include storyboard chapters</legend>
+          <label class="vs-check"><input type="checkbox" data-shot="Opening Establish" data-sec="4" checked><span>Opening Establish (4s)</span></label>
+          <label class="vs-check"><input type="checkbox" data-shot="Chapter Collapse" data-sec="5" checked><span>Chapter Collapse (5s)</span></label>
+          <label class="vs-check"><input type="checkbox" data-shot="Detail Emphasis" data-sec="5" checked><span>Detail Emphasis (5s)</span></label>
+          <label class="vs-check"><input type="checkbox" data-shot="Closing Resolve" data-sec="3" checked><span>Closing Resolve (3s)</span></label>
+        </fieldset>
+
+        <p class="vs-summary" id="vsShotSummary">Sequence ready: 4 chapters · 17 s total runtime · Active preset: Diagonal Drift (440 ms).</p>
+
+        <div class="vs-cta-row">
+          <button type="button" class="vs-btn vs-btn--primary" id="vsExportShotBtn">Download Shot-List (.json)</button>
+          <a class="vs-btn" href="mailto:hello@vellumstoryboard.example?subject=Vellum%20Storyboard%20Licence%20Enquiry">Email hello@vellumstoryboard.example</a>
+        </div>
+        <p class="vs-status" id="vsStatusMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vs-end">
+    <div class="vs-end-inner">
+      <p><strong>Vellum Storyboard</strong> — Fictional motion preset kit demo (<a href="mailto:hello@vellumstoryboard.example">hello@vellumstoryboard.example</a>). Replace all demo names and specs before publishing.</p>
+      <a href="#stage">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

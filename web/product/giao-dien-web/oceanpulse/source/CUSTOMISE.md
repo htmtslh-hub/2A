@@ -21,9 +21,9 @@ Nếu muốn đổi phông chữ, hãy cập nhật liên kết Google Fonts và
 Ở đầu thẻ `<style>`, khối `:root` quản lý toàn bộ màu sắc, độ bo góc, khoảng đệm và ảnh nền trong chữ `Oceans,`:
 ```css
 :root {
-  --ink: #111417;
-  --muted: #6b7178;
-  --bg: #ffffff;
+  --ink: #2a1f32;
+  --muted: #6d5377;
+  --bg: #f8f1ea;
   --radius-card: 26px;
   --pad: clamp(20px, 2.2vw, 34px);
   --ease-out: cubic-bezier(.16,1,.3,1);

@@ -1,0 +1,969 @@
+{
+  "slug": "balloon-drop",
+  "version": "1.0.1",
+  "date": "2026-11-15T23:47:24.302Z",
+  "os": "win32",
+  "zipBytes": 770624,
+  "sha256": "6859f2c097297f5c1b4d2490024d899c4ea7c4eeb5c503f183062f44fbb958c5",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#main"
+          },
+          {
+            "label": "olla",
+            "href": "#hero",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#hero"
+          },
+          {
+            "label": "Shop",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "olla",
+            "href": "#kitchen",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#kitchen"
+          },
+          {
+            "label": "olla PRO",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Simply Good",
+            "href": "#space-calculator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#space-calculator"
+          },
+          {
+            "label": "Collection",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "Design Notes",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Shop All",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "Stack-smart™",
+            "href": "#space-calculator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#space-calculator"
+          },
+          {
+            "label": "EverCoat™",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Family Sized",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "Pro Performance",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Shop Stack-smart™",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 1440,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "persistent-drawer",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              22,
+              25,
+              58
+            ],
+            "ratio": 17.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "logo",
+            "text": "olla",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-motion-pill",
+            "text": "Motion: ON",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              243,
+              241,
+              234
+            ],
+            "ratio": 15.05,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tag",
+            "text": "Stack-smart™kitchenware",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              2,
+              29,
+              90
+            ],
+            "ratio": 15.84,
+            "threshold": 3,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "new",
+            "text": "NEW",
+            "colour": "rgb(20, 26, 74)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 16.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Say hello to simplicity.Introducing Stac",
+            "colour": "rgb(20, 26, 74)",
+            "background": [
+              247,
+              206,
+              64
+            ],
+            "ratio": 10.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Cooks for your family. Fits your space.",
+            "colour": "rgb(27, 27, 27)",
+            "background": [
+              233,
+              227,
+              211
+            ],
+            "ratio": 13.45,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-eyebrow",
+            "text": "Interactive Cupboard Audit",
+            "colour": "rgb(58, 73, 201)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-h2",
+            "text": "See How Much Shelf Width You Reclaim",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.01,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-lead",
+            "text": "Explore an illustrative model, not a mea",
+            "colour": "rgb(85, 88, 117)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 6.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Illustrative Stack Width",
+            "colour": "rgb(85, 88, 117)",
+            "background": [
+              243,
+              241,
+              234
+            ],
+            "ratio": 6.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Conventional Cookware Width",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              20,
+              26,
+              74
+            ],
+            "ratio": 16.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "olla Stack-smart™ Nested Width",
+            "colour": "rgb(247, 210, 58)",
+            "background": [
+              20,
+              26,
+              74
+            ],
+            "ratio": 11.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "$118",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              243,
+              241,
+              234
+            ],
+            "ratio": 15.05,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-badge",
+            "text": "Sample Set",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              247,
+              210,
+              58
+            ],
+            "ratio": 11.53,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "olla — Stack-smart™ kitchenware · EverCo",
+            "colour": "rgb(85, 88, 117)",
+            "background": [
+              233,
+              231,
+              223
+            ],
+            "ratio": 5.58,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Shop Stack-smart™",
+          "colour": "rgb(58, 73, 201)",
+          "width": "2px",
+          "ratio": 4.66
+        },
+        "overImageNeedsManualCheck": [
+          "Stack-smart™kitchenware",
+          "Cooks for your family. Fits your space."
+        ]
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#main"
+          },
+          {
+            "label": "olla",
+            "href": "#hero",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#hero"
+          },
+          {
+            "label": "Shop",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "olla",
+            "href": "#kitchen",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#kitchen"
+          },
+          {
+            "label": "olla PRO",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Simply Good",
+            "href": "#space-calculator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#space-calculator"
+          },
+          {
+            "label": "Collection",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "Design Notes",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Shop All",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "Stack-smart™",
+            "href": "#space-calculator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#space-calculator"
+          },
+          {
+            "label": "EverCoat™",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Family Sized",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          },
+          {
+            "label": "Pro Performance",
+            "href": "#evercoat-specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#evercoat-specs"
+          },
+          {
+            "label": "Shop Stack-smart™",
+            "href": "#stack-collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/balloon-drop/index.html#stack-collection"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 1440,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "persistent-drawer",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              22,
+              25,
+              58
+            ],
+            "ratio": 17.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "logo",
+            "text": "olla",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.01,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-motion-pill",
+            "text": "Motion: ON",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              243,
+              241,
+              234
+            ],
+            "ratio": 15.05,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tag",
+            "text": "Stack-smart™kitchenware",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              2,
+              29,
+              90
+            ],
+            "ratio": 15.84,
+            "threshold": 3,
+            "overImage": true,
+            "method": "pixels",
+            "pass": true
+          },
+          {
+            "element": "new",
+            "text": "NEW",
+            "colour": "rgb(20, 26, 74)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 16.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Say hello to simplicity.Introducing Stac",
+            "colour": "rgb(20, 26, 74)",
+            "background": [
+              247,
+              206,
+              64
+            ],
+            "ratio": 10.86,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Cooks for your family. Fits your space.",
+            "colour": "rgb(27, 27, 27)",
+            "background": [
+              233,
+              227,
+              211
+            ],
+            "ratio": 13.45,
+            "threshold": 4.5,
+            "overImage": true,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-eyebrow",
+            "text": "Interactive Cupboard Audit",
+            "colour": "rgb(58, 73, 201)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-h2",
+            "text": "See How Much Shelf Width You Reclaim",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.01,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-lead",
+            "text": "Explore an illustrative model, not a mea",
+            "colour": "rgb(85, 88, 117)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 6.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Illustrative Stack Width",
+            "colour": "rgb(85, 88, 117)",
+            "background": [
+              243,
+              241,
+              234
+            ],
+            "ratio": 6.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Conventional Cookware Width",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              20,
+              26,
+              74
+            ],
+            "ratio": 16.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "olla Stack-smart™ Nested Width",
+            "colour": "rgb(247, 210, 58)",
+            "background": [
+              20,
+              26,
+              74
+            ],
+            "ratio": 11.15,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "tabular-nums",
+            "text": "$118",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              243,
+              241,
+              234
+            ],
+            "ratio": 15.05,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "oll-badge",
+            "text": "Sample Set",
+            "colour": "rgb(22, 25, 58)",
+            "background": [
+              247,
+              210,
+              58
+            ],
+            "ratio": 11.53,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "olla — Stack-smart™ kitchenware · EverCo",
+            "colour": "rgb(85, 88, 117)",
+            "background": [
+              233,
+              231,
+              223
+            ],
+            "ratio": 5.58,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "",
+          "colour": "rgb(22, 25, 58)",
+          "width": "2px",
+          "ratio": 11.23
+        },
+        "overImageNeedsManualCheck": [
+          "Stack-smart™kitchenware",
+          "Cooks for your family. Fits your space."
+        ]
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "balloon-drop/assets/css/style.css",
+    "balloon-drop/assets/img/balloons.webp",
+    "balloon-drop/assets/img/grill-atlas-1.webp",
+    "balloon-drop/assets/img/grill-atlas-2.webp",
+    "balloon-drop/assets/img/grill-atlas-3.webp",
+    "balloon-drop/assets/img/grill-still.webp",
+    "balloon-drop/assets/img/kitchen.webp",
+    "balloon-drop/assets/img/pots-poster.webp",
+    "balloon-drop/assets/img/sky.webp",
+    "balloon-drop/assets/js/main.js",
+    "balloon-drop/assets/media/pots.mp4",
+    "balloon-drop/assets/vendor/geistmono-OFL.txt",
+    "balloon-drop/assets/vendor/jost-OFL.txt",
+    "balloon-drop/CUSTOMISE.md",
+    "balloon-drop/index.html",
+    "balloon-drop/LICENCE.txt",
+    "balloon-drop/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/img/balloons.webp",
+    "assets/img/grill-atlas-1.webp",
+    "assets/img/grill-atlas-2.webp",
+    "assets/img/grill-atlas-3.webp",
+    "assets/img/grill-still.webp",
+    "assets/img/kitchen.webp",
+    "assets/img/pots-poster.webp",
+    "assets/img/sky.webp",
+    "assets/js/main.js",
+    "assets/media/pots.mp4",
+    "assets/vendor/geistmono-OFL.txt",
+    "assets/vendor/jost-OFL.txt",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

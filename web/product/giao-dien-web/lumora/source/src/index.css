@@ -71,3 +71,17 @@ body {
   outline: 2px solid rgba(255, 255, 255, 0.85);
   outline-offset: 2px;
 }
+
+/* Palette refresh: scoped UI paint only. White masks, video, overlay opacity and scene logic remain unchanged. */
+#lumora-hero { background-color: #222334; }
+#lumora-nav-cta, #lumora-early-access-btn, #lumora-mobile-cta { background-color: #E7DEE9; color: #241728; }
+@media (hover: hover) {
+  #lumora-nav-cta:hover, #lumora-early-access-btn:hover { background-color: rgba(231, 222, 233, 0.9); }
+}
+#lumora-badge.text-\[\#182C41\],
+#lumora-heading.text-\[\#182C41\],
+#lumora-email-input.text-\[\#182C41\],
+#lumora-video-switcher .text-\[\#182C41\] { color: #241728; }
+#lumora-subtext.text-\[\#182C41\]\/85 { color: #241728D9; }
+#lumora-email-input.placeholder-\[\#182C41\]\/65::placeholder { color: #241728A6; }
+#lumora-video-switcher .border-\[\#182C41\] { border-color: #241728; }

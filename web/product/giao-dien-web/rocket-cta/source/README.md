@@ -11,3 +11,8 @@ Welcome to the **UI Rocket & Velorah® — Liquid-Glass AI Product & Design Cour
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary primary actions use `.btn-white-pill` and `.send-btn-28` (`#F1D1B9` with `#301C1B` text), plus `--accent: #9B4235` and `--accent-text: #fae8e5`. Keep shared white video foregrounds, dark body gradient, video shading, and liquid-glass masks unchanged.

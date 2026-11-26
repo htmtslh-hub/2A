@@ -9,7 +9,7 @@ This template is delivered as a single self-contained file (`index.html`) with p
 1. **Update Page Metadata (`<head>`):**
    Edit `<title>` and `<meta name="description">` in `index.html` (lines 7–8) to match your podcast show name and daily format.
 2. **Adjust Color Tokens (`:root`):**
-   Modify `--lavender` (`#dfe3fb`), `--label` (`#b9c4ea`), `--date` (`#7583bd`), `--navy-card` (`rgba(8, 21, 62, .84)`), `--card-border` (`rgba(132, 146, 255, .38)`), and the waveform stops (`#5560FF`, `#86A2FF`, `#A083FF`).
+   Modify `--lavender` (`#F0DAE8`), `--label` (`#D9BAD0`), `--date` (`#C9AFC1`), `--navy-card` (`rgba(45, 29, 52, .84)`), `--card-border` (`rgba(206, 164, 202, .38)`), and the waveform stops (`#5560FF`, `#86A2FF`, `#A083FF`).
 3. **Swap Typography (`<head>` & `:root`):**
    Update the Google Fonts stylesheet for `Newsreader` (`500`), `Inter` (`400/500`), and `IBM Plex Mono` (`400`), or point `--font-serif`, `--font-sans`, and `--font-mono` to self-hosted `.woff2` files.
 4. **Replace Rainy-Window Background Plate & Mirror-Padded Video (`.scene`):**

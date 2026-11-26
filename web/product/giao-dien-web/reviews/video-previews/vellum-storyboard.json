@@ -1,0 +1,44 @@
+{
+  "id": "t358",
+  "slug": "vellum-storyboard",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T02:38:38.046Z",
+  "demo": "/demos/vellum-storyboard/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "7a8b06e615af",
+  "sha256": "7a8b06e615afb83d6337af1e485ddfea5a2eb66039b10aec64496dc69b0226a3",
+  "demoHtmlSha256": "e12adebad65357858bb4c533b8e9af376bdaedfd19a5cbd7c984aec01acd7d92",
+  "demoSha256": "51aa7abedcf771482fd196b6de0e551dd1439b27750d638458556c031a476186",
+  "bytes": 671467,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.465,
+      "action": "click",
+      "selector": "#vsNextPresetBtn"
+    },
+    {
+      "seconds": 4.827,
+      "action": "click",
+      "selector": "#vsNextPresetBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1513
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vellum-storyboard-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vellum-storyboard-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vellum-storyboard-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\vellum-storyboard-return.jpg"
+  ]
+}

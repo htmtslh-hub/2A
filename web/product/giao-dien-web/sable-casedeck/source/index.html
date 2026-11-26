@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sable CaseDeck — Industrial &amp; Packaging Folio Stack</title>
+  <meta name="description" content="Smoked olive and terracotta industrial design folio featuring a five-layer animated inline SVG orthographic case deck, discipline filter and local JSON dossier export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="cd-skip" href="#main">Skip to main content</a>
+
+  <header class="cd-bar">
+    <div class="cd-bar-inner">
+      <a class="cd-logo" href="#deck">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="26" height="26" rx="5" fill="#21241e" stroke="#ff9a76" stroke-width="1.5"/>
+          <path d="M7 11h16M9 15h12M11 19h8" stroke="#b7c99a" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Sable CaseDeck</span>
+      </a>
+
+      <nav class="cd-nav-wrap" aria-label="Main navigation">
+        <ul class="cd-nav" id="cdNavList">
+          <li><a href="#deck">Case Stack</a></li>
+          <li><a href="#disciplines">Capabilities</a></li>
+          <li><a href="#index">Catalogue</a></li>
+          <li><a href="#process">Method</a></li>
+          <li><a href="#inquiry">Commission</a></li>
+        </ul>
+      </nav>
+
+      <div class="cd-bar-tools">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="cd-btn cd-btn--ghost" aria-pressed="false">Pause motion</button>
+        <button type="button" id="cdMenuBtn" class="cd-btn cd-btn--menu menu-toggle" aria-expanded="false" aria-controls="cdNavList" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="cd-shell">
+    <section id="deck" class="cd-stage" aria-labelledby="cdHeroTitle">
+      <div class="cd-hero-banner">
+        <div>
+          <p class="cd-stamp">Zurich &amp; Kyoto · Industrial &amp; Print Practice (Demo)</p>
+          <h1 id="cdHeroTitle">Tactile Objects, Stacked by Discipline.</h1>
+        </div>
+        <div class="cd-hero-lead">
+          <p>Sable CaseDeck is an archive of milled instruments, structural ceramic packaging and civic signage engineered for physical permanence.</p>
+          <div class="cd-hero-btns">
+            <button type="button" class="cd-btn cd-btn--accent" id="cdNextBtn" data-next>Advance stack</button>
+            <a class="cd-btn" href="#inquiry">Commission brief</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="cd-workbench">
+        <aside class="cd-rail" aria-label="Select case study">
+          <div class="cd-rail-head">
+            <span>Archive Plates</span>
+            <span class="cd-mono" id="cdCountBadge">05 works</span>
+          </div>
+          <ul class="cd-list">
+            <li><button type="button" class="cd-item is-active" data-case="0" aria-pressed="true"><span>01</span>Kestrel Field Meter</button></li>
+            <li><button type="button" class="cd-item" data-case="1" aria-pressed="false"><span>02</span>Ochre Vessel Carton</button></li>
+            <li><button type="button" class="cd-item" data-case="2" aria-pressed="false"><span>03</span>Ferry Pier Wayfinder</button></li>
+            <li><button type="button" class="cd-item" data-case="3" aria-pressed="false"><span>04</span>Tactile Loom Dial</button></li>
+            <li><button type="button" class="cd-item" data-case="4" aria-pressed="false"><span>05</span>Monograph Box 09</button></li>
+          </ul>
+        </aside>
+
+        <figure class="cd-deck-stage" aria-labelledby="cdStageCaption">
+          <svg id="cdStackSvg" class="cd-stack-svg" viewBox="0 0 560 390" role="img" focusable="false" aria-label="Interactive five-layer stacked industrial design folio deck">
+            <rect x="1" y="1" width="558" height="388" rx="14" fill="#131511" stroke="#3b4035" stroke-width="1.5"/>
+            <line x1="24" y1="354" x2="536" y2="354" stroke="#2d3128" stroke-width="1"/>
+
+            <g id="cdPlate4" transform="translate(86, 26) scale(0.84)">
+              <rect width="388" height="172" rx="12" fill="#232720" stroke="#626958" stroke-width="1.5"/>
+              <rect x="20" y="20" width="96" height="132" rx="6" fill="#2e332a" stroke="#b7c99a" stroke-width="1.5"/>
+              <line x1="36" y1="46" x2="100" y2="46" stroke="#ff9a76" stroke-width="2"/>
+              <line x1="36" y1="62" x2="88" y2="62" stroke="#c6c1b4" stroke-width="1.5"/>
+              <text x="138" y="54" class="cd-svg-title">05 · MONOGRAPH BOX 09</text>
+              <text x="138" y="80" class="cd-svg-sub">EDITORIAL · LINEN CLAMSHELL · 2026</text>
+              <rect x="138" y="102" width="146" height="32" rx="6" fill="#171915" stroke="#6f7565"/>
+              <text x="152" y="123" class="cd-svg-tag">240 × 310 × 28 mm</text>
+            </g>
+
+            <g id="cdPlate3" transform="translate(74, 56) scale(0.88)">
+              <rect width="388" height="172" rx="12" fill="#252922" stroke="#626958" stroke-width="1.5"/>
+              <circle cx="72" cy="86" r="44" fill="#171915" stroke="#b7c99a" stroke-width="2"/>
+              <circle cx="72" cy="86" r="26" fill="none" stroke="#ff9a76" stroke-width="2" stroke-dasharray="6 5"/>
+              <line x1="72" y1="86" x2="96" y2="64" stroke="#f3efe6" stroke-width="2.5" stroke-linecap="round"/>
+              <text x="138" y="54" class="cd-svg-title">04 · TACTILE LOOM DIAL</text>
+              <text x="138" y="80" class="cd-svg-sub">HARDWARE · KNURLED BRASS · 2025</text>
+              <rect x="138" y="102" width="146" height="32" rx="6" fill="#171915" stroke="#6f7565"/>
+              <text x="152" y="123" class="cd-svg-tag">64 DETENTS · CNC</text>
+            </g>
+
+            <g id="cdPlate2" transform="translate(62, 86) scale(0.92)">
+              <rect width="388" height="172" rx="12" fill="#272b23" stroke="#6c7461" stroke-width="1.5"/>
+              <rect x="26" y="24" width="84" height="124" rx="8" fill="#191c17" stroke="#ff9a76" stroke-width="2"/>
+              <path d="M44 58h48M44 78h34M44 106l14 14 26-26" fill="none" stroke="#b7c99a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="134" y="54" class="cd-svg-title">03 · FERRY PIER WAYFINDER</text>
+              <text x="134" y="80" class="cd-svg-sub">WAYFINDING · ENAMEL STEEL · 2025</text>
+              <rect x="134" y="102" width="154" height="32" rx="6" fill="#171915" stroke="#6f7565"/>
+              <text x="148" y="123" class="cd-svg-tag">SALT-SPRAY GRADE</text>
+            </g>
+
+            <g id="cdPlate1" transform="translate(50, 118) scale(0.96)">
+              <rect width="388" height="172" rx="12" fill="#292e25" stroke="#7c856f" stroke-width="1.5"/>
+              <polygon points="68,28 112,52 112,126 68,148 24,126 24,52" fill="#1b1f19" stroke="#b7c99a" stroke-width="2"/>
+              <polyline points="24,52 68,76 112,52" fill="none" stroke="#ff9a76" stroke-width="1.8"/>
+              <line x1="68" y1="76" x2="68" y2="148" stroke="#ff9a76" stroke-width="1.8"/>
+              <text x="134" y="54" class="cd-svg-title">02 · OCHRE VESSEL CARTON</text>
+              <text x="134" y="80" class="cd-svg-sub">PACKAGING · MOLDED PULP · 2026</text>
+              <rect x="134" y="102" width="160" height="32" rx="6" fill="#171915" stroke="#6f7565"/>
+              <text x="148" y="123" class="cd-svg-tag">ZERO GLUE DIELINE</text>
+            </g>
+
+            <g id="cdPlate0" transform="translate(36, 154) scale(1)">
+              <rect width="488" height="184" rx="14" fill="#2d3228" stroke="#ff9a76" stroke-width="2"/>
+              <rect x="20" y="22" width="118" height="140" rx="10" fill="#171915" stroke="#b7c99a" stroke-width="1.8"/>
+              <rect x="34" y="38" width="90" height="44" rx="4" fill="#22271e" stroke="#ff9a76" stroke-width="1.5"/>
+              <path d="M44 62h16l8-12 10 20 8-8h28" fill="none" stroke="#ff9a76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="56" cy="122" r="14" fill="none" stroke="#b7c99a" stroke-width="2"/>
+              <circle cx="100" cy="122" r="14" fill="none" stroke="#b7c99a" stroke-width="2"/>
+              <text x="160" y="56" class="cd-svg-kicker">ACTIVE PLATE · 01 / 05</text>
+              <text x="160" y="86" class="cd-svg-hero">Kestrel Field Meter</text>
+              <text x="160" y="114" class="cd-svg-sub">Bead-blasted 6061 aluminium enclosure</text>
+              <rect x="160" y="130" width="136" height="30" rx="6" fill="#c83e1b"/>
+              <text x="176" y="150" class="cd-svg-pill">HARDWARE · 2026</text>
+            </g>
+
+            <text x="26" y="376" class="cd-svg-sub" id="cdSvgReadout">PLATE 01 · KESTREL FIELD METER · HARDWARE</text>
+            <text x="412" y="376" class="cd-svg-tag">ORTHO DECK 5:1</text>
+          </svg>
+          <figcaption id="cdStageCaption" class="cd-caption">Select any archive plate or click Advance stack to animate the orthographic folio order.</figcaption>
+        </figure>
+
+        <aside class="cd-inspector" aria-live="polite">
+          <span class="cd-kicker" id="cdCaseDisc">Hardware · 2026</span>
+          <h2 id="cdCaseTitle">Kestrel Field Meter</h2>
+          <p id="cdCaseSummary">Pocket environmental meter housed in bead-blasted 6061 aluminium with tactile recessed switches for wet-weather surveys.</p>
+
+          <dl class="cd-meta">
+            <div>
+              <dt>Primary Material</dt>
+              <dd id="cdCaseMat">Anodised 6061 Aluminium</dd>
+            </div>
+            <div>
+              <dt>Envelope</dt>
+              <dd id="cdCaseDim" class="cd-mono">118 × 68 × 21 mm</dd>
+            </div>
+            <div>
+              <dt>Production Run</dt>
+              <dd id="cdCaseRun" class="cd-mono">1,200 numbered units</dd>
+            </div>
+            <div>
+              <dt>Deliverables</dt>
+              <dd id="cdCaseDeliv">CAD tooling, surface finish spec, packaging dieline</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="disciplines" class="cd-filter-band" aria-labelledby="cdCapHeading">
+      <div class="cd-head-row">
+        <div>
+          <h2 id="cdCapHeading">Disciplines &amp; Stack Filter</h2>
+          <p>Filter the exhibition catalogue below by craft discipline or jump straight to a physical specialty.</p>
+        </div>
+        <fieldset class="cd-filters">
+          <legend class="cd-sr-only">Filter catalogue by discipline</legend>
+          <button type="button" class="cd-chip is-active" data-filter="All" aria-pressed="true">All (5)</button>
+          <button type="button" class="cd-chip" data-filter="Hardware" aria-pressed="false">Hardware</button>
+          <button type="button" class="cd-chip" data-filter="Packaging" aria-pressed="false">Packaging</button>
+          <button type="button" class="cd-chip" data-filter="Wayfinding" aria-pressed="false">Wayfinding</button>
+          <button type="button" class="cd-chip" data-filter="Editorial" aria-pressed="false">Editorial</button>
+        </fieldset>
+      </div>
+
+      <div class="cd-pillar-grid">
+        <article class="cd-pillar">
+          <span class="cd-pillar-no">01</span>
+          <h3>Instrument Enclosures</h3>
+          <p>Machined housings, knurled rotary controls and thermal gaskets designed alongside workshop machinists.</p>
+        </article>
+        <article class="cd-pillar">
+          <span class="cd-pillar-no">02</span>
+          <h3>Structural Pulp &amp; Board</h3>
+          <p>Zero-glue interlocking cartons and blind-debossed sleeves engineered to survive freight without foam.</p>
+        </article>
+        <article class="cd-pillar">
+          <span class="cd-pillar-no">03</span>
+          <h3>Architectural Signage</h3>
+          <p>Vitreous enamel transit totems and weather-tested typography built for marine and civic corridors.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="index" class="cd-ledger" aria-labelledby="cdIndexHeading">
+      <div class="cd-head-row">
+        <div>
+          <h2 id="cdIndexHeading">Exhibition Catalogue</h2>
+          <p>Select any row to bring its orthographic plate to the top of the case stack.</p>
+        </div>
+        <span class="cd-mono" id="cdFilterCount">Showing 5 of 5 works</span>
+      </div>
+
+      <div class="cd-table-wrap">
+        <table class="cd-table">
+          <thead>
+            <tr>
+              <th scope="col">Plate</th>
+              <th scope="col">Project</th>
+              <th scope="col">Discipline</th>
+              <th scope="col">Material</th>
+              <th scope="col">Year</th>
+              <th scope="col">Inspect</th>
+            </tr>
+          </thead>
+          <tbody id="cdTableBody">
+            <tr data-disc="Hardware" data-row-idx="0">
+              <td class="cd-mono">01</td>
+              <td><strong>Kestrel Field Meter</strong></td>
+              <td>Hardware</td>
+              <td>Anodised 6061 Aluminium</td>
+              <td class="cd-mono">2026</td>
+              <td><button type="button" class="cd-row-btn" data-select-row="0">Focus plate</button></td>
+            </tr>
+            <tr data-disc="Packaging" data-row-idx="1">
+              <td class="cd-mono">02</td>
+              <td><strong>Ochre Vessel Carton</strong></td>
+              <td>Packaging</td>
+              <td>Molded Cotton-Rag Pulp</td>
+              <td class="cd-mono">2026</td>
+              <td><button type="button" class="cd-row-btn" data-select-row="1">Focus plate</button></td>
+            </tr>
+            <tr data-disc="Wayfinding" data-row-idx="2">
+              <td class="cd-mono">03</td>
+              <td><strong>Ferry Pier Wayfinder</strong></td>
+              <td>Wayfinding</td>
+              <td>Vitreous Enamel Steel</td>
+              <td class="cd-mono">2025</td>
+              <td><button type="button" class="cd-row-btn" data-select-row="2">Focus plate</button></td>
+            </tr>
+            <tr data-disc="Hardware" data-row-idx="3">
+              <td class="cd-mono">04</td>
+              <td><strong>Tactile Loom Dial</strong></td>
+              <td>Hardware</td>
+              <td>Knurled Naval Brass</td>
+              <td class="cd-mono">2025</td>
+              <td><button type="button" class="cd-row-btn" data-select-row="3">Focus plate</button></td>
+            </tr>
+            <tr data-disc="Editorial" data-row-idx="4">
+              <td class="cd-mono">05</td>
+              <td><strong>Monograph Box 09</strong></td>
+              <td>Editorial</td>
+              <td>Bookcloth &amp; Millboard</td>
+              <td class="cd-mono">2026</td>
+              <td><button type="button" class="cd-row-btn" data-select-row="4">Focus plate</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="process" class="cd-atelier" aria-labelledby="cdProcHeading">
+      <h2 id="cdProcHeading">Workshop Sequence</h2>
+      <div class="cd-proc-grid">
+        <ol class="cd-phases">
+          <li><strong>01 · Material Audit</strong> — Test sheet gauges, finishes and fastener tolerances in hand before drawing final forms.</li>
+          <li><strong>02 · Full-Scale Mockups</strong> — Mill or fold 1:1 physical proofs to validate ergonomics, weight distribution and seam clearances.</li>
+          <li><strong>03 · Tooling &amp; Press Pack</strong> — Deliver clean STEP files, dieline vectors and Pantone/RAL drawdowns to partner fabricators.</li>
+          <li><strong>04 · First-Article Signoff</strong> — Inspect pilot production units on-site before full batch release.</li>
+        </ol>
+        <blockquote class="cd-quote">
+          <p>“Every layer in a product stack should earn its material weight—nothing painted on to disguise weak joinery.”</p>
+          <footer>— Sable CaseDeck Studio Principle (Demo Copy)</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="inquiry" class="cd-brief" aria-labelledby="cdBriefHeading">
+      <div class="cd-brief-box">
+        <div>
+          <span class="cd-kicker">Direct Studio Desk (No Backend)</span>
+          <h2 id="cdBriefHeading">Export Active Dossier or Write Directly</h2>
+          <p id="cdExportPreview">Active plate queued for local export: 01 · Kestrel Field Meter (Hardware, 2026). All case studies shown are illustrative demo works.</p>
+        </div>
+        <div class="cd-brief-actions">
+          <a class="cd-btn cd-btn--accent" href="mailto:studio@sablecasedeck.example?subject=Sable%20CaseDeck%20Commission">Email studio@sablecasedeck.example</a>
+          <button type="button" class="cd-btn" id="cdExportJsonBtn">Download Dossier (.json)</button>
+        </div>
+        <p class="cd-status" id="cdStatusMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cd-foot">
+    <div class="cd-foot-inner">
+      <p><strong>Sable CaseDeck</strong> — Fictional industrial design archive (<a href="mailto:studio@sablecasedeck.example">studio@sablecasedeck.example</a>). Replace demo plates and specs before publishing.</p>
+      <a href="#deck">Return to stack</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary header, dialog, right `.rw__panel` / `.rw__bundle` / mobile `.rw__picker` (`#f8f1ea`), primary buttons (`#6b487d` with `#fff` text), and muted labels/prices (`--rw-muted: #5b4b63`) use the Aubergine/sand UI palette. Keep the left `#ffffff` model stage (`--rw-stage`), `.rw__spot`/`.rw__haze`/`.rw__reflect`, and garment photography unchanged.

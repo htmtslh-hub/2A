@@ -1,0 +1,44 @@
+{
+  "id": "t355",
+  "slug": "quartz-treasury",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T01:31:01.167Z",
+  "demo": "/demos/quartz-treasury/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "34922c6ff517",
+  "sha256": "34922c6ff517308251ecc3903e6f8e779584d4c5465d3f4d6dbaeefeb15dfa8a",
+  "demoHtmlSha256": "eeab536545cff07b8d444ecd002872cc6d69d803d95e57e40a92b66f519391cb",
+  "demoSha256": "9a9c19e04a80639974fa267ade62a8a02a12fa781536bae9649f3ffc55bb08e1",
+  "bytes": 609972,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.464,
+      "action": "click",
+      "selector": "#cycle-sleeve-btn"
+    },
+    {
+      "seconds": 4.84,
+      "action": "click",
+      "selector": "#cycle-sleeve-btn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\quartz-treasury-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\quartz-treasury-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\quartz-treasury-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\quartz-treasury-return.jpg"
+  ]
+}

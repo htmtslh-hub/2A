@@ -17,14 +17,14 @@
       --bg: #010101;
       --surface: #080d0e;
       --surface-elevated: #0f191b;
-      --glass: rgba(255, 255, 255, 0.08);
+      --glass: rgba(250, 243, 233, 0.08);
       --fg: #ffffff;
       --muted: rgba(255, 255, 255, 0.72);
-      --border: rgba(255, 255, 255, 0.16);
-      --accent: #5eead4;
-      --accent-text: #99f6e4;
+      --border: rgba(250, 243, 233, 0.16);
+      --accent: #efceb5;
+      --accent-text: #f5e1d2;
       --accent-strong: #2dd4bf;
-      --on-accent: #021714;
+      --on-accent: #1e1106;
       --font-display: 'EB Garamond', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -55,7 +55,7 @@
       100% { opacity: 1; transform: translateY(0); }
     }
     .liquid-glass {
-      background: rgba(255, 255, 255, 0.08);
+      background: var(--glass);
       backdrop-filter: blur(20px) saturate(180%);
       border: 1px solid rgba(255, 255, 255, 0.18);
       box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.22);
@@ -110,11 +110,11 @@
       max-width: 580px; margin: 28px auto 40px;
     }
     .org30-cta-btn {
-      padding: 15px 38px; border-radius: 999px; color: #ffffff;
+      padding: 15px 38px; border-radius: 999px; color: #f5e1d2;
       font-size: 14px; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase;
       cursor: pointer;
     }
-    .org30-cta-btn:hover { background: rgba(255, 255, 255, 0.14); border-color: rgba(153, 246, 228, 0.45); }
+    .org30-cta-btn:hover { background: rgba(255, 255, 255, 0.14); border-color: rgba(245, 225, 210, 0.45); }
 
     .org30-section {
       max-width: 1280px; margin: 0 auto; padding: 76px clamp(20px, 4vw, 48px);
@@ -396,11 +396,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

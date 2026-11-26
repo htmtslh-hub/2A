@@ -107,3 +107,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary ink, outer page gradient (`#F6F5FD` to `#DFDDF2`), focus rings (`#4B4799`), and side-card border/shadow RGB (exact `0.08`/`0.06` alphas preserved) use the updated indigo UI palette while `.wel12-side-card` remains `#FFFFFF`. Keep the iPhone mockup and `.liquid-glass` masks unchanged.

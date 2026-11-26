@@ -2,15 +2,15 @@
   "id": "t307",
   "slug": "oda-hero",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T10:19:47.669Z",
+  "date": "2026-11-25T13:02:41.493Z",
   "demo": "/demos/oda-hero/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "9a29bf2da9da",
-  "sha256": "9a29bf2da9da5a9889671c85594bfb8094189178b6437624844ae84c3255cb8f",
-  "demoHtmlSha256": "277610908c4be7cb3aaf623561a601e4605d1b5c49e19dd578a4613af854024d",
-  "demoSha256": "09e4eded53a4c1f36660b49ab581c12f8ca1189fee6afae7a53ee2612f2d5467",
-  "bytes": 643408,
+  "revision": "9f45ae847b90",
+  "sha256": "9f45ae847b90ade5f3d29ec0816353713196bdd6e5bf79be2bea24f8f582ad2d",
+  "demoHtmlSha256": "4f9b361d336fcb52f20dca00c502c52d6cee2a34d0da17a99612f66b98088236",
+  "demoSha256": "a94c92a2cb8b684f02dc48f693e1eed341ed9d28e7f1dfd8366d9d25c3497a2f",
+  "bytes": 401825,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.669,
+      "seconds": 6.208,
       "action": "click",
       "selector": "#suitToggleBtn"
     },
     {
-      "seconds": 5.021,
+      "seconds": 8.952,
       "action": "click",
       "selector": "#bioJumpBtn"
     },

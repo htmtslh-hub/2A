@@ -11,20 +11,20 @@
     :root {
       --bg-footer: #000000;
       --text-primary: #ffffff;
-      --text-muted: rgba(255, 255, 255, 0.72);
-      --text-subtle: rgba(255, 255, 255, 0.56);
+      --text-muted: rgba(250, 240, 234, 0.72);
+      --text-subtle: rgba(250, 240, 234, 0.56);
       --dot-bright: rgba(255, 255, 255, 0.85);
       --dot-mid: rgba(255, 255, 255, 0.55);
       --dot-faint: rgba(255, 255, 255, 0.35);
-      --border-hairline: rgba(255, 255, 255, 0.16);
+      --border-hairline: rgba(250, 240, 234, 0.16);
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      background-color: #000000;
-      color: #ffffff;
+      background-color: #241615;
+      color: #FAF0EA;
       font-family: var(--font-sans);
       -webkit-font-smoothing: antialiased;
       overflow-x: clip;
@@ -70,8 +70,8 @@
       cursor: pointer;
     }
     .stark-btn.is-active, .stark-btn:hover {
-      background: #ffffff;
-      color: #000000;
+      background: #F4DCD1;
+      color: #241615;
     }
     /* Propulsion Hero & Signature Footer Showcase */
     .propulsion-hero {
@@ -107,7 +107,7 @@
     .telemetry-readout {
       border: 1px solid var(--border-hairline);
       padding: 28px;
-      background: #050505;
+      background: #301C1B;
     }
     .spec-grid-3 {
       display: grid;
@@ -132,8 +132,8 @@
     /* Signature Stark Minimal Dotted Footer */
     .site-footer {
       position: relative;
-      background: #000000;
-      color: #ffffff;
+      background: #241615;
+      color: #FAF0EA;
       overflow: hidden;
     }
     .footer-dots {
@@ -170,7 +170,7 @@
       line-height: 1.04;
       letter-spacing: -0.03em;
       max-width: 11.2ch;
-      color: #ffffff;
+      color: #FAF0EA;
     }
     .site-footer__nav {
       list-style: none;
@@ -179,7 +179,7 @@
       gap: 10px;
     }
     .site-footer__nav a {
-      color: #ffffff;
+      color: #FAF0EA;
       text-decoration: none;
       font-size: clamp(16px, 1.05vw, 20px);
       font-weight: 400;
@@ -269,8 +269,8 @@
     }
     .modal-stark.is-open { display: flex; }
     .modal-stark-box {
-      background: #080808;
-      border: 1px solid #ffffff;
+      background: #2B1A19;
+      border: 1px solid #FAF0EA;
       max-width: 500px;
       width: 100%;
       padding: 32px;
@@ -289,8 +289,8 @@
       --surface: #15141c;
       --fg: #ffffff;
       --muted: #9a98a6;
-      --accent: #7c5cff;
-      --accent-text: #bdf7ee;
+      --accent: #A43828;
+      --accent-text: #fae8e5;
       --on-accent: #ffffff;
       --font-display: 'DM Sans', sans-serif;
       --font-sans: 'Inter', sans-serif;
@@ -305,6 +305,19 @@
     button:active, a:active { transform: scale(0.97); }
     body[data-motion="paused"] *, body[data-motion="paused"] *::before, body[data-motion="paused"] *::after { animation-play-state: paused !important; transition-duration: 0.01ms !important; }
   
+    /* Multi-device responsive polish */
+    @media (max-width: 960px) {
+      .hero-top-grid, .matrix-cards { grid-template-columns: minmax(0, 1fr); }
+      .site-footer__top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .stark-header { height: auto; min-height: 64px; padding: 10px 0; }
+      .stark-header-inner { padding: 0 16px; flex-wrap: wrap; gap: 10px; }
+      .stark-btn { padding: 7px 12px; font-size: 0.78rem; }
+      .container, .propulsion-hero, .site-footer { padding-left: 16px; padding-right: 16px; }
+      .site-footer__top, .spec-grid-3 { grid-template-columns: minmax(0, 1fr); }
+      .site-footer__top > *, .hero-top-grid > *, .matrix-cards > * { min-width: 0; max-width: 100%; }
+    }
   </style>
 </head>
 <body data-motion="active">

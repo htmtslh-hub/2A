@@ -2,15 +2,15 @@
   "id": "t90",
   "slug": "cast-and-render",
   "browser": "153.0.8010.12",
-  "date": "2026-10-22T02:05:52.814Z",
+  "date": "2026-11-25T13:12:13.128Z",
   "demo": "/demos/cast-and-render/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "408895ca2f91",
-  "sha256": "408895ca2f91efa13c450887aeb167a9fdef2a2b959f2579fcc1ff2dc4670945",
-  "demoHtmlSha256": "79546decc37d4730e2dfaa9960dabac03313ea90d5dec6db526158f0ccd6b4aa",
-  "demoSha256": "68f81f1042a9d102c1a39f85bda62d0e453f99c7b467e3ca0889a31b5366f216",
-  "bytes": 680679,
+  "revision": "fb07132b3f2e",
+  "sha256": "fb07132b3f2e9354221c3c7f40db8412ddbb3ca4a1b660e90ab0c1165146980b",
+  "demoHtmlSha256": "352e326190b962ec10a88e0d67d613d93039507870f7be67ada162f31d9c9a89",
+  "demoSha256": "cb1b484bf39c2e1957faca911b9aa2a11e4f06602aebed1805a662bc0b4f8b95",
+  "bytes": 560917,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.49,
+      "seconds": 2.561,
       "action": "cast-and-render-jump-chapter-02-mesh"
     },
     {
-      "seconds": 5.855,
+      "seconds": 6.553,
       "action": "cast-and-render-open-studio-sheet-and-close"
     },
     {
@@ -35,7 +31,7 @@
       "target": 4140
     },
     {
-      "seconds": 10.152,
+      "seconds": 10.448,
       "action": "cast-and-render-hover-chapter-03"
     }
   ],

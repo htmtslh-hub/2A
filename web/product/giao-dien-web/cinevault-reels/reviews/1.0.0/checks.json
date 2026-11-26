@@ -1,0 +1,731 @@
+{
+  "slug": "cinevault-reels",
+  "version": "1.0.0",
+  "date": "2026-11-26T00:55:48.839Z",
+  "os": "win32",
+  "zipBytes": 19970,
+  "sha256": "ba4c8580ace2f74712ebb8a401937d51e74f700e67f649a71a97ddd0747ebe88",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to projection room",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#main"
+          },
+          {
+            "label": "Cinevault Archive",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#main"
+          },
+          {
+            "label": "Projection deck",
+            "href": "#screening-room",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#screening-room"
+          },
+          {
+            "label": "Reels",
+            "href": "#catalogue",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#catalogue"
+          },
+          {
+            "label": "Screenings",
+            "href": "#schedule",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#schedule"
+          },
+          {
+            "label": "Notes",
+            "href": "#press",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#press"
+          },
+          {
+            "label": "Book print",
+            "href": "#print-loan",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#print-loan"
+          },
+          {
+            "label": "View screening dates",
+            "href": "#schedule",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#schedule"
+          },
+          {
+            "label": "Email prints@cinevault.example",
+            "href": "mailto:prints@cinevault.example?subject=Print%20loan%20inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:prints@cinevault.example?subject=Print%20loan%20inquiry"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to projection room",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              194,
+              57,
+              31
+            ],
+            "ratio": 5.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "booth-wordmark",
+            "text": "Cinevault Archive",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 16.56,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Projection deck",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 16.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(227, 194, 120)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 10.05,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "reel-badge",
+            "text": "Reel 01 / 04 · 35mm Color Print · 2026",
+            "colour": "rgb(227, 194, 120)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 10.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "reel-logline",
+            "text": "A tidal station keeper records foghorn e",
+            "colour": "rgb(210, 198, 184)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 11.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Directed by",
+            "colour": "rgb(245, 148, 126)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 8.43,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--slate",
+            "text": "View screening dates",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 15.18,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Curator note: Shot on Kodak 5219 tungste",
+            "colour": "rgb(210, 198, 184)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 10.26,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Request a 35mm or 16mm print loan",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 15.18,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Load next reel",
+          "colour": "rgb(243, 200, 109)",
+          "width": "3px",
+          "ratio": 11.9
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to projection room",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#main"
+          },
+          {
+            "label": "Cinevault Archive",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#main"
+          },
+          {
+            "label": "Projection deck",
+            "href": "#screening-room",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#screening-room"
+          },
+          {
+            "label": "Reels",
+            "href": "#catalogue",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#catalogue"
+          },
+          {
+            "label": "Screenings",
+            "href": "#schedule",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#schedule"
+          },
+          {
+            "label": "Notes",
+            "href": "#press",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#press"
+          },
+          {
+            "label": "Book print",
+            "href": "#print-loan",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#print-loan"
+          },
+          {
+            "label": "View screening dates",
+            "href": "#schedule",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#schedule"
+          },
+          {
+            "label": "Email prints@cinevault.example",
+            "href": "mailto:prints@cinevault.example?subject=Print%20loan%20inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:prints@cinevault.example?subject=Print%20loan%20inquiry"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/cinevault-reels/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to projection room",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              194,
+              57,
+              31
+            ],
+            "ratio": 5.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "booth-wordmark",
+            "text": "Cinevault Archive",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 16.56,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Projection deck",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 16.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(227, 194, 120)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 10.05,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "reel-badge",
+            "text": "Reel 01 / 04 · 35mm Color Print · 2026",
+            "colour": "rgb(227, 194, 120)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 10.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "reel-logline",
+            "text": "A tidal station keeper records foghorn e",
+            "colour": "rgb(210, 198, 184)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 11.2,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Directed by",
+            "colour": "rgb(245, 148, 126)",
+            "background": [
+              20,
+              17,
+              16
+            ],
+            "ratio": 8.43,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "btn btn--slate",
+            "text": "View screening dates",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 15.18,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Curator note: Shot on Kodak 5219 tungste",
+            "colour": "rgb(210, 198, 184)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 10.26,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Request a 35mm or 16mm print loan",
+            "colour": "rgb(246, 240, 228)",
+            "background": [
+              31,
+              26,
+              24
+            ],
+            "ratio": 15.18,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Load next reel",
+          "colour": "rgb(243, 200, 109)",
+          "width": "3px",
+          "ratio": 11.9
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "cinevault-reels/assets/css/style.css",
+    "cinevault-reels/assets/js/main.js",
+    "cinevault-reels/CUSTOMISE.md",
+    "cinevault-reels/index.html",
+    "cinevault-reels/LICENCE.txt",
+    "cinevault-reels/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

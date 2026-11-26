@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oakhaven Dispatch — Rail &amp; Infrastructure Crew Staffing</title>
+  <meta name="description" content="Daylight sandstone and forest green rail staffing showcase featuring an animated inline SVG four-zone corridor dispatch map, crew shift estimator and local TXT callout export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="od-skip" href="#main">Skip to main content</a>
+
+  <header class="od-head">
+    <div class="od-head-in">
+      <a class="od-brand" href="#corridor">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="26" height="26" rx="6" fill="#175c43"/>
+          <path d="M6 20h18M9 14l6-6 6 6M15 8v12" fill="none" stroke="#f5f1e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Oakhaven Dispatch</span>
+      </a>
+
+      <nav class="od-nav-wrap" aria-label="Primary navigation">
+        <ul class="od-nav" id="odNavList">
+          <li><a href="#corridor">Corridor Map</a></li>
+          <li><a href="#estimator">Shift Estimator</a></li>
+          <li><a href="#standards">Safety Standards</a></li>
+          <li><a href="#callout">Callout Desk</a></li>
+        </ul>
+      </nav>
+
+      <div class="od-tools">
+        <button type="button" id="motionToggleBtn" data-motion-toggle class="od-btn" aria-pressed="false">Pause motion</button>
+        <button type="button" id="odMenuBtn" class="od-btn od-menu-btn menu-toggle" aria-expanded="false" aria-controls="odNavList" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="od-wrap">
+    <section id="corridor" class="od-corridor" aria-labelledby="odHeroTitle">
+      <div class="od-hero-grid">
+        <div class="od-hero-copy">
+          <p class="od-eyebrow">Regional Rail &amp; Civil Crew Network (Demo)</p>
+          <h1 id="odHeroTitle">Certified Field Crews, Routed on Schedule.</h1>
+          <p class="od-lead">Oakhaven Dispatch mobilises signal engineers, overhead-line technicians and bridge inspectors across four regional corridors with transparent shift rosters.</p>
+          <div class="od-cta-row">
+            <button type="button" class="od-btn od-btn--green" id="odNextZoneBtn" data-next>Advance dispatch</button>
+            <a class="od-btn" href="#callout">Draft callout sheet</a>
+          </div>
+        </div>
+
+        <figure class="od-map-card" aria-labelledby="odMapCap">
+          <div class="od-map-top">
+            <div>
+              <span class="od-kicker">Active Corridor Zone</span>
+              <strong id="odZoneTitle">01 · North Signal Yard</strong>
+            </div>
+            <span class="od-mono" id="odZoneEta">ETA 45 min · Track Block A</span>
+          </div>
+
+          <svg id="odCorridorSvg" class="od-svg" viewBox="0 0 600 286" role="img" focusable="false" aria-label="Isometric daylight rail corridor map with four dispatch zones">
+            <rect x="1" y="1" width="598" height="284" rx="12" fill="#efe9dc" stroke="#c8bfad" stroke-width="1.5"/>
+            <path d="M40 226 L185 154 L360 154 L536 74" fill="none" stroke="#9ea8a0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M40 226 L185 154 L360 154 L536 74" fill="none" stroke="#175c43" stroke-width="3" stroke-dasharray="10 8"/>
+            <path d="M185 154 L270 76 L450 76" fill="none" stroke="#b5a992" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M360 154 L468 214" fill="none" stroke="#b5a992" stroke-width="5" stroke-linecap="round"/>
+
+            <g class="od-block">
+              <polygon points="74,218 114,198 154,218 114,238" fill="#d9d0be" stroke="#627068"/>
+              <polygon points="74,186 114,166 154,186 114,206" fill="#ffffff" stroke="#175c43" stroke-width="1.5"/>
+              <text x="64" y="254" class="od-svg-lbl">Z1 SIGNAL YARD</text>
+            </g>
+
+            <g class="od-block">
+              <polygon points="236,80 276,60 316,80 276,100" fill="#d9d0be" stroke="#627068"/>
+              <polygon points="236,52 276,32 316,52 276,72" fill="#ffffff" stroke="#175c43" stroke-width="1.5"/>
+              <text x="228" y="24" class="od-svg-lbl">Z2 BRIDGE SPAN</text>
+            </g>
+
+            <g class="od-block">
+              <polygon points="416,86 456,66 496,86 456,106" fill="#d9d0be" stroke="#627068"/>
+              <polygon points="416,56 456,36 496,56 456,76" fill="#ffffff" stroke="#8a5200" stroke-width="1.5"/>
+              <text x="412" y="24" class="od-svg-lbl">Z3 SUBSTATION</text>
+            </g>
+
+            <g class="od-block">
+              <polygon points="444,214 484,194 524,214 484,234" fill="#d9d0be" stroke="#627068"/>
+              <polygon points="444,184 484,164 524,184 484,204" fill="#ffffff" stroke="#175c43" stroke-width="1.5"/>
+              <text x="430" y="254" class="od-svg-lbl">Z4 ROLLING DEPOT</text>
+            </g>
+
+            <g id="odUnitMarker" transform="translate(114, 186)">
+              <circle cx="0" cy="0" r="17" fill="#175c43" opacity="0.22"/>
+              <circle cx="0" cy="0" r="9" fill="#175c43" stroke="#ffffff" stroke-width="2.5"/>
+            </g>
+            <text x="20" y="274" class="od-svg-meta" id="odSvgStatus">UNIT 01 · SIGNAL YARD · 45 MIN WINDOW</text>
+          </svg>
+
+          <div class="od-zone-bar" role="group" aria-label="Select rail corridor dispatch zone">
+            <button type="button" class="od-chip is-active" data-zone="0" aria-pressed="true">01 Signal Yard</button>
+            <button type="button" class="od-chip" data-zone="1" aria-pressed="false">02 Bridge Span</button>
+            <button type="button" class="od-chip" data-zone="2" aria-pressed="false">03 Substation</button>
+            <button type="button" class="od-chip" data-zone="3" aria-pressed="false">04 Rolling Depot</button>
+          </div>
+          <figcaption id="odMapCap" class="od-cap">Illustrative vector corridor diagram; click any zone or Advance dispatch to inspect mobilization windows.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="estimator" class="od-estimator" aria-labelledby="odEstHeading">
+      <div class="od-sec-head">
+        <h2 id="odEstHeading">Crew Shift Estimator &amp; Role Split</h2>
+        <p>Select crew size and shift duration to recalculate illustrative man-hours and certified role allocation locally.</p>
+      </div>
+
+      <div class="od-est-grid">
+        <div class="od-controls-card">
+          <fieldset class="od-picker">
+            <legend>Crew headcount</legend>
+            <div class="od-chip-row">
+              <button type="button" class="od-chip" data-crew="4" aria-pressed="false">4 Crew</button>
+              <button type="button" class="od-chip is-active" data-crew="8" aria-pressed="true">8 Crew</button>
+              <button type="button" class="od-chip" data-crew="16" aria-pressed="false">16 Crew</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="od-picker">
+            <legend>Shift window</legend>
+            <div class="od-chip-row">
+              <button type="button" class="od-chip is-active" data-hours="8" aria-pressed="true">Day 8h</button>
+              <button type="button" class="od-chip" data-hours="10" aria-pressed="false">Night 10h</button>
+              <button type="button" class="od-chip" data-hours="12" aria-pressed="false">Possession 12h</button>
+            </div>
+          </fieldset>
+
+          <div class="od-kpi-strip">
+            <div>
+              <span class="od-kicker">Total Roster Hours</span>
+              <strong class="od-big-num" id="odTotalHours">64 hrs</strong>
+            </div>
+            <div>
+              <span class="od-kicker">Safety Lead Ratio</span>
+              <strong class="od-big-num" id="odLeadRatio">1 : 4</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="od-table-card">
+          <table class="od-roster">
+            <thead>
+              <tr>
+                <th scope="col">Certified Role</th>
+                <th scope="col">Ticket</th>
+                <th scope="col">Assigned</th>
+                <th scope="col">Shift Hours</th>
+              </tr>
+            </thead>
+            <tbody id="odRosterBody">
+              <tr>
+                <td><strong>Site Safety Controller</strong></td>
+                <td class="od-mono">PTS-L3</td>
+                <td class="od-mono" data-role-count="lead">2</td>
+                <td class="od-mono" data-role-hrs="lead">16 h</td>
+              </tr>
+              <tr>
+                <td><strong>Signalling Technician</strong></td>
+                <td class="od-mono">SIG-B2</td>
+                <td class="od-mono" data-role-count="sig">3</td>
+                <td class="od-mono" data-role-hrs="sig">24 h</td>
+              </tr>
+              <tr>
+                <td><strong>Track &amp; Structural Fitter</strong></td>
+                <td class="od-mono">TRK-C1</td>
+                <td class="od-mono" data-role-count="trk">2</td>
+                <td class="od-mono" data-role-hrs="trk">16 h</td>
+              </tr>
+              <tr>
+                <td><strong>Plant &amp; Lookout Marshal</strong></td>
+                <td class="od-mono">LKO-A1</td>
+                <td class="od-mono" data-role-count="lko">1</td>
+                <td class="od-mono" data-role-hrs="lko">8 h</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="standards" class="od-standards" aria-labelledby="odStdHeading">
+      <div class="od-sec-head">
+        <h2 id="odStdHeading">Deployment Standards</h2>
+        <p>Sample operational commitments included for customisation—replace with your accredited safety protocols before publishing.</p>
+      </div>
+
+      <div class="od-card-grid">
+        <article class="od-card">
+          <span class="od-step-no">STEP 01</span>
+          <h3>Pre-Shift Ticket Audit</h3>
+          <p>Every operative credential, medical clearance and fatigue cap is verified prior to gate sign-in.</p>
+        </article>
+        <article class="od-card">
+          <span class="od-step-no">STEP 02</span>
+          <h3>Zone Brief &amp; Lockout</h3>
+          <p>Dedicated safety leads review track possession limits and isolation boundaries before tools roll out.</p>
+        </article>
+        <article class="od-card">
+          <span class="od-step-no">STEP 03</span>
+          <h3>Signed Handback Log</h3>
+          <p>Completed maintenance timesheets and snag photos are compiled into a clear supervisor signoff packet.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="callout" class="od-callout" aria-labelledby="odCallHeading">
+      <div class="od-callout-box">
+        <div>
+          <span class="od-kicker">Local Callout Generator (No Server)</span>
+          <h2 id="odCallHeading">Prepare a Crew Mobilisation Sheet</h2>
+          <p id="odCallSummary">Queued demo sheet: 01 · North Signal Yard · 8 specialists · Day 8h shift (64 total roster hours).</p>
+        </div>
+        <div class="od-cta-row">
+          <a class="od-btn od-btn--green" href="mailto:ops@oakhavendispatch.example?subject=Rail%20Crew%20Callout%20Request">Email ops@oakhavendispatch.example</a>
+          <button type="button" class="od-btn" id="odDownloadBtn">Download Callout (.txt)</button>
+        </div>
+        <p class="od-status" id="odStatusMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="od-foot">
+    <div class="od-foot-in">
+      <p><strong>Oakhaven Dispatch</strong> — Fictional rail staffing demo (<a href="mailto:ops@oakhavendispatch.example">ops@oakhavendispatch.example</a>). Replace all demo tickets and figures before launch.</p>
+      <a href="#corridor">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

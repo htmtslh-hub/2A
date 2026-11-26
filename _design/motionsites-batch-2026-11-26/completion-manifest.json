@@ -1,0 +1,73 @@
+{
+  "batchId": "manual-original-batch-2026-11-26",
+  "date": "2026-11-26T01:04:00.000Z",
+  "deploymentId": "dpl_Ev7hneLzWnis4ZwhVGgcAUw6Bf3U",
+  "productionUrl": "https://forgezone.store",
+  "newPromptsSyncedFromLive": [
+    "athlete-profile",
+    "film-discs",
+    "crystal-scroll",
+    "work-stack",
+    "card-story",
+    "floor-picker"
+  ],
+  "method": "independent_source_with_color_object_and_20pct_feature_transformation",
+  "templates": [
+    {
+      "id": "t350",
+      "slug": "loomfield-tapestry",
+      "tier": "free",
+      "category": "portfolio",
+      "promptId": "peculiar-atelier",
+      "promptOriginalSlug": "peculiar-atelier",
+      "version": "1.0.0",
+      "colorTransformation": "Light studio grey #E8E9EC + electric violet #5B15FF -> Deep Indigo Dye Vault #0E1420 + Warm Saffron Gold #E6A732 + Madder Clay #D96B52",
+      "objectTransformation": "Purple chrome octopus cloth PNG -> Original inline SVG Suspended Jacquard Tapestry with brass loom dowel, 4 weave motifs, damped spring finite RAF drape physics, fiber ledger & TXT spec export",
+      "zipBytes": 20380,
+      "sha256": "9d922d1b12eca8ec86abc067ba7bce41957e3e0ab5d25d599e2ffc4f386acce4",
+      "domSimilarityMax": 0.3313,
+      "forgeScore": 100,
+      "mp4Bytes": 571420,
+      "mp4Clicks": 2
+    },
+    {
+      "id": "t351",
+      "slug": "cinevault-reels",
+      "tier": "premium",
+      "category": "entertainment",
+      "promptId": "film-discs",
+      "promptOriginalSlug": "film-discs",
+      "version": "1.0.0",
+      "colorTransformation": "Stark white #F4F4F4 + black ink -> Darkroom Espresso #141110 + Projector Vermilion #C2391F + Silver Halide Brass #E3C278",
+      "objectTransformation": "Tilted Blu-ray/CD optical discs -> Original inline SVG Twin-Spool 35mm Cinema Projector with finite RAF inertia spin, 1.37/1.85/2.39 aperture matte switcher, 4-reel programme, screening table & JSON cue export",
+      "zipBytes": 19970,
+      "sha256": "ba4c8580ace2f74712ebb8a401937d51e74f700e67f649a71a97ddd0747ebe88",
+      "domSimilarityMax": 0.3893,
+      "forgeScore": 100,
+      "mp4Bytes": 511671,
+      "mp4Clicks": 2
+    },
+    {
+      "id": "t352",
+      "slug": "veranda-levels",
+      "tier": "premium",
+      "category": "commerce",
+      "promptId": "floor-picker",
+      "promptOriginalSlug": "floor-picker",
+      "version": "1.0.0",
+      "colorTransformation": "Twilight lavender-purple #6E638D + dusky pink sky -> Architectural Limestone Ivory #F4F0E8 + Deep Cedar Forest #1B4338 + Copper Terracotta #A83E1C",
+      "objectTransformation": "Twilight curved glass skyscraper render -> Original inline SVG 6-Tier Stepped Timber & Limestone Courtyard Cross-Section with finite RAF elevation datum & 3-angle solar arc simulator, Metric/Imperial toggle & TXT floor brief export",
+      "zipBytes": 20057,
+      "sha256": "5b2ccd3b05bce0105ae7c597de71e65b9fc7c622d4b4eef434be09a5a32316ab",
+      "domSimilarityMax": 0.3313,
+      "forgeScore": 100,
+      "mp4Bytes": 485312,
+      "mp4Clicks": 2
+    }
+  ],
+  "limits": [
+    "No real Safari/WebKit or physical iPhone/iPad/Android hardware test on this Windows workstation",
+    "No real paid checkout or external mail client launch tested",
+    "No git push performed per established batch convention"
+  ]
+}

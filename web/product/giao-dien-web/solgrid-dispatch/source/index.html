@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Solgrid Dispatch: Microgrid Solar &amp; Storage Planner</title>
+    <meta
+      name="description"
+      content="A charcoal basalt and solar copper microgrid planner with an animated solar array, inverter and lithium storage SVG schematic, live 4-window dispatch table and local JSON export."
+    />
+    <meta property="og:title" content="Solgrid Dispatch: Microgrid Solar &amp; Storage" />
+    <meta
+      property="og:description"
+      content="Model solar generation, site load and battery reserve across four daily dispatch windows."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to dispatch bay</a>
+    <header class="grid-topbar frame">
+      <a class="grid-brand" href="#main">
+        <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <rect x="4" y="8" width="28" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2.2" />
+          <line x1="13" y1="8" x2="13" y2="28" stroke="currentColor" stroke-width="1.8" />
+          <line x1="23" y1="8" x2="23" y2="28" stroke="currentColor" stroke-width="1.8" />
+          <line x1="4" y1="18" x2="32" y2="18" stroke="currentColor" stroke-width="1.8" />
+        </svg>
+        <span>Solgrid Dispatch</span>
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" class="site-nav" aria-label="Microgrid navigation">
+        <a href="#schematic">Schematic bay</a>
+        <a href="#ledger">Dispatch table</a>
+        <a href="#notes">System notes</a>
+        <button
+          type="button"
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="dispatch-banner frame" aria-labelledby="dispatch-title">
+        <div class="banner-copy">
+          <p class="bus-tag">Illustrative Local Microgrid Model · DC/AC Bus</p>
+          <h1 id="dispatch-title">Balance solar roofs and battery racks before peak tariff hits.</h1>
+          <p class="banner-sub">
+            Test four operating profiles, tune rooftop PV capacity and reserve floor, and
+            watch illustrative energy flow between solar cells, hybrid inverter and storage.
+          </p>
+          <div class="banner-cta">
+            <a class="btn btn--copper" href="#schematic">Simulate dispatch</a>
+            <a class="btn btn--slate" href="#ledger">Inspect 4-window ledger</a>
+          </div>
+        </div>
+        <div class="kpi-strip" aria-label="Live summary metrics">
+          <div class="kpi-tile">
+            <span class="kpi-label">Solar output</span>
+            <strong id="kpi-solar">11.4 kW</strong>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">Battery state</span>
+            <strong id="kpi-soc">78% SoC</strong>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">Self-consumption</span>
+            <strong id="kpi-self">86%</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="schematic-bay frame" id="schematic" aria-labelledby="bay-title">
+        <div class="bay-head">
+          <h2 id="bay-title">Live solar &amp; storage schematic</h2>
+          <p>
+            All figures are illustrative local estimates calculated in your browser. No
+            utility meter, inverter telemetry or external hardware connection is included.
+          </p>
+        </div>
+
+        <div class="bay-grid">
+          <fieldset class="scenario-controls" id="scenario-controls" hidden>
+            <legend>Dispatch scenario &amp; sizing</legend>
+            <div class="scenario-buttons" role="group" aria-label="Grid scenario">
+              <button type="button" class="mode-btn is-active" data-mode="midday" aria-pressed="true">Midday Solar Peak</button>
+              <button type="button" class="mode-btn" data-mode="peak" aria-pressed="false">Evening Tariff Surge</button>
+              <button type="button" class="mode-btn" data-mode="cloudy" aria-pressed="false">Cloudy Reserve</button>
+              <button type="button" class="mode-btn" data-mode="island" aria-pressed="false">Night Islanding</button>
+            </div>
+
+            <div class="stepper-row">
+              <div class="stepper-box">
+                <span class="stepper-name">PV array capacity</span>
+                <div class="stepper-ctrl">
+                  <button type="button" class="step-btn" id="pv-minus" aria-label="Decrease solar array by 2 kW">−2</button>
+                  <output id="pv-out">12 kW</output>
+                  <button type="button" class="step-btn" id="pv-plus" aria-label="Increase solar array by 2 kW">+2</button>
+                </div>
+              </div>
+              <div class="stepper-box">
+                <span class="stepper-name">Battery reserve floor</span>
+                <div class="stepper-ctrl">
+                  <button type="button" class="step-btn" id="res-minus" aria-label="Decrease battery reserve by 5 percent">−5%</button>
+                  <output id="res-out">25%</output>
+                  <button type="button" class="step-btn" id="res-plus" aria-label="Increase battery reserve by 5 percent">+5%</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="bay-actions">
+              <button type="button" class="btn btn--copper" id="export-json-btn">Export JSON plan</button>
+              <button type="button" class="btn btn--slate" id="reset-sim-btn">Reset defaults</button>
+            </div>
+          </fieldset>
+
+          <div class="schematic-frame">
+            <svg
+              id="microgrid-svg"
+              viewBox="0 0 640 300"
+              role="img"
+              focusable="false"
+              aria-label="Solgrid Dispatch schematic: 12 kW photovoltaic solar array feeding hybrid inverter, 78 percent charged battery rack and site load bus"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <rect x="8" y="8" width="624" height="284" rx="12" fill="#191512" stroke="#3d342d" stroke-width="2" />
+
+              <!-- Solar PV Array Object -->
+              <g transform="translate(30,44)">
+                <polygon points="18,18 150,18 164,126 4,126" fill="#233742" stroke="#6ad4cd" stroke-width="2" />
+                <line x1="50" y1="18" x2="43" y2="126" stroke="#4a8d96" stroke-width="1.5" />
+                <line x1="84" y1="18" x2="84" y2="126" stroke="#4a8d96" stroke-width="1.5" />
+                <line x1="118" y1="18" x2="125" y2="126" stroke="#4a8d96" stroke-width="1.5" />
+                <line x1="13" y1="54" x2="155" y2="54" stroke="#4a8d96" stroke-width="1.5" />
+                <line x1="9" y1="90" x2="159" y2="90" stroke="#4a8d96" stroke-width="1.5" />
+                <rect x="68" y="126" width="32" height="20" fill="#3d342d" />
+                <rect x="46" y="146" width="76" height="8" rx="3" fill="#594b40" />
+                <text x="84" y="178" text-anchor="middle" fill="#f6f0e6" font-family="Consolas, monospace" font-size="13">PV ARRAY</text>
+                <text id="svg-pv-readout" x="84" y="198" text-anchor="middle" fill="#e4912f" font-family="Consolas, monospace" font-size="14">11.4 kW</text>
+              </g>
+
+              <!-- DC Bus PV -> Inverter -->
+              <line x1="194" y1="126" x2="262" y2="126" stroke="#e4912f" stroke-width="4" />
+              <circle id="pulse-pv" cx="212" cy="126" r="6" fill="#f6f0e6" />
+
+              <!-- Hybrid Inverter Object -->
+              <g transform="translate(262,62)">
+                <rect x="0" y="0" width="116" height="128" rx="10" fill="#251f1b" stroke="#e4912f" stroke-width="2.2" />
+                <rect x="16" y="18" width="84" height="32" rx="4" fill="#14110f" stroke="#594b40" stroke-width="1.5" />
+                <text id="svg-mode-code" x="58" y="39" text-anchor="middle" fill="#6ad4cd" font-family="Consolas, monospace" font-size="13">SOLAR PEAK</text>
+                <path d="M24 82 Q36 66 48 82 T72 82 T92 82" fill="none" stroke="#e4912f" stroke-width="2.5" />
+                <text x="58" y="114" text-anchor="middle" fill="#cfc5b8" font-family="Consolas, monospace" font-size="12">HYBRID INV</text>
+              </g>
+
+              <!-- Bus Inverter -> Battery -->
+              <line x1="378" y1="126" x2="446" y2="126" stroke="#6ad4cd" stroke-width="4" />
+              <circle id="pulse-bat" cx="404" cy="126" r="6" fill="#f6f0e6" />
+
+              <!-- 6-Cell Lithium Storage Rack Object -->
+              <g transform="translate(446,44)">
+                <rect x="10" y="14" width="142" height="142" rx="8" fill="#211c18" stroke="#6ad4cd" stroke-width="2" />
+                <rect x="52" y="4" width="58" height="10" rx="3" fill="#6ad4cd" />
+                <rect id="cell-5" x="24" y="28" width="114" height="15" rx="3" fill="#6ad4cd" />
+                <rect id="cell-4" x="24" y="49" width="114" height="15" rx="3" fill="#6ad4cd" />
+                <rect id="cell-3" x="24" y="70" width="114" height="15" rx="3" fill="#6ad4cd" />
+                <rect id="cell-2" x="24" y="91" width="114" height="15" rx="3" fill="#6ad4cd" />
+                <rect id="cell-1" x="24" y="112" width="114" height="15" rx="3" fill="#6ad4cd" />
+                <rect id="cell-0" x="24" y="133" width="114" height="15" rx="3" fill="#e4912f" />
+                <text x="81" y="178" text-anchor="middle" fill="#f6f0e6" font-family="Consolas, monospace" font-size="13">LFP RACK</text>
+                <text id="svg-bat-readout" x="81" y="198" text-anchor="middle" fill="#6ad4cd" font-family="Consolas, monospace" font-size="14">78% SoC</text>
+              </g>
+            </svg>
+            <p class="schematic-status" id="schematic-status" role="status">
+              Midday Solar Peak · 12 kW array charging rack above 25% reserve floor.
+            </p>
+          </div>
+        </div>
+        <noscript>
+          <p class="nojs-box">
+            JavaScript is disabled. The default 12 kW Midday Solar Peak dispatch schedule is
+            shown in the ledger below.
+          </p>
+        </noscript>
+      </section>
+
+      <section class="schedule-ledger frame" id="ledger" aria-labelledby="ledger-title" data-reveal>
+        <div class="bay-head">
+          <h2 id="ledger-title">Four-window daily dispatch ledger</h2>
+          <p>Calculated energy balance across dawn, midday, evening peak and overnight blocks.</p>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Window</th>
+                <th scope="col">Solar gen</th>
+                <th scope="col">Site load</th>
+                <th scope="col">Battery delta</th>
+                <th scope="col">Net grid</th>
+              </tr>
+            </thead>
+            <tbody id="ledger-body">
+              <tr>
+                <th scope="row">06:00–10:00 · Dawn</th>
+                <td>12.4 kWh</td>
+                <td>9.6 kWh</td>
+                <td>+2.8 kWh</td>
+                <td>0.0 kWh</td>
+              </tr>
+              <tr>
+                <th scope="row">10:00–15:00 · Midday</th>
+                <td>31.2 kWh</td>
+                <td>14.0 kWh</td>
+                <td>+12.4 kWh</td>
+                <td>−4.8 kWh export</td>
+              </tr>
+              <tr>
+                <th scope="row">15:00–21:00 · Peak</th>
+                <td>6.8 kWh</td>
+                <td>19.2 kWh</td>
+                <td>−11.6 kWh</td>
+                <td>+0.8 kWh import</td>
+              </tr>
+              <tr>
+                <th scope="row">21:00–06:00 · Night</th>
+                <td>0.0 kWh</td>
+                <td>8.4 kWh</td>
+                <td>−5.4 kWh</td>
+                <td>+3.0 kWh import</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="field-limits frame" id="notes" aria-labelledby="notes-title" data-reveal>
+        <h2 id="notes-title">Engineering assumptions &amp; contact</h2>
+        <div class="notes-stack">
+          <details open>
+            <summary>Illustrative model boundaries</summary>
+            <p>
+              Solar yield scales linearly with array capacity for demonstration purposes and
+              excludes site shading, inverter derating curves and local utility tariffs.
+            </p>
+          </details>
+          <details>
+            <summary>Connecting live telemetry later</summary>
+            <p>
+              Replace the local `SCENARIOS` table in `assets/js/main.js` with your verified
+              read-only API or static commissioning dataset when integrating into production.
+            </p>
+          </details>
+        </div>
+        <div class="contact-strip">
+          <p>Solgrid Dispatch is a fictional microgrid demo. Replace this contact link before launch.</p>
+          <a class="btn btn--copper" href="mailto:dispatch@solgrid.example?subject=Microgrid%20review">
+            Email dispatch@solgrid.example
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="grid-footer frame">
+      <p>Solgrid Dispatch — Fictional microgrid planning template. Replace sample kW values and email before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

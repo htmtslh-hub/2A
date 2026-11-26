@@ -1,0 +1,44 @@
+{
+  "id": "t351",
+  "slug": "cinevault-reels",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T01:00:01.992Z",
+  "demo": "/demos/cinevault-reels/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "0be1f57366ae",
+  "sha256": "0be1f57366aed93797307cffc7df3058ac5a39b6d720692345b44371940e1bc0",
+  "demoHtmlSha256": "ef5f4f0ec1dffd31550c09e15c78f4c31a09aad6b32e040822b864a9031a66c7",
+  "demoSha256": "e1d560cbca57f9c3e3ccf4e4f79feab083a81655444e5ac04baa0b8d24165570",
+  "bytes": 511671,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.472,
+      "action": "click",
+      "selector": "#next-reel-btn"
+    },
+    {
+      "seconds": 4.833,
+      "action": "click",
+      "selector": "#next-reel-btn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cinevault-reels-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cinevault-reels-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cinevault-reels-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cinevault-reels-return.jpg"
+  ]
+}

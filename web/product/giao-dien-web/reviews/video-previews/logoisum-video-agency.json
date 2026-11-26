@@ -1,0 +1,44 @@
+{
+  "id": "t343",
+  "slug": "logoisum-video-agency",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:55:59.428Z",
+  "demo": "/demos/logoisum-video-agency/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "f194198abd73",
+  "sha256": "f194198abd7349f951acf92bf386fa152c88979aedc5afafd53bb878baab5040",
+  "demoHtmlSha256": "aaacb3b9c8ad4495682596355c4b5c720bdfd3e485fc01e4f64301ce03080393",
+  "demoSha256": "15134def9ddf3ad8cfeacaa2087664ade57339ef8ee17ee3a659a69e9aad98ac",
+  "bytes": 237417,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.474,
+      "action": "recompose-frames",
+      "ratio": "square"
+    },
+    {
+      "seconds": 4.834,
+      "action": "recompose-frames",
+      "ratio": "tall"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\logoisum-video-agency-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\logoisum-video-agency-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\logoisum-video-agency-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\logoisum-video-agency-return.jpg"
+  ]
+}

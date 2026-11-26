@@ -2,15 +2,15 @@
   "id": "t229",
   "slug": "ai-workflow-agents",
   "browser": "153.0.8010.12",
-  "date": "2026-11-04T00:15:55.782Z",
+  "date": "2026-11-25T13:08:23.044Z",
   "demo": "/demos/ai-workflow-agents/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "0db3feeb20bb",
-  "sha256": "0db3feeb20bb29412e61f79a480cccc551c72d54a658c162ab17875fb2ff7b78",
-  "demoHtmlSha256": "5c0d5fc0660a34bb5bebd7b18cb385d89f5e0b65bd02eaaac27089704450cf87",
-  "demoSha256": "37a2bcdae083dc2abec427d5dfca9c4d2dd805ce5c4528f2a155f37dd945b990",
-  "bytes": 1548938,
+  "revision": "e7131c4bf5fb",
+  "sha256": "e7131c4bf5fb7cb17fb12f1223c7d1b78f709d01e24a4e1962ed30b7982bc353",
+  "demoHtmlSha256": "f6c923092b329d38bc133b80a675c5a6d080cb42de9cec08202eaccc7c6b92a8",
+  "demoSha256": "71ab4ad0a89383df0f417b99e1db72274153dad326e560ff4442fdb9235a2ed3",
+  "bytes": 1592512,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.471,
+      "seconds": 2.528,
       "action": "click",
       "selector": "#cycleWorkerBtn"
     },
     {
-      "seconds": 4.819,
+      "seconds": 4.948,
       "action": "click",
       "selector": "#cycleWorkerBtn"
     },

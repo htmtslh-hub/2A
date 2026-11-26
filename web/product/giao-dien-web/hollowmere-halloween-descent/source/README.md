@@ -11,3 +11,8 @@ Welcome to the **Hollowmere Halloween Descent** commercial website template, eng
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Ordinary action colors
+
+Action buttons use lilac `#c7c5ed` with dark ink `#202039`; hover uses `#b0aced`. The ghost action uses the same hover palette. Edit the existing `.btn` rules; physical ember effects, media, transparency and scene motion remain independent.

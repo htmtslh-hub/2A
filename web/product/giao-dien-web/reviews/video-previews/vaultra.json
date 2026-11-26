@@ -2,15 +2,15 @@
   "id": "t94",
   "slug": "vaultra",
   "browser": "153.0.8010.12",
-  "date": "2026-10-23T03:18:22.073Z",
+  "date": "2026-11-25T13:11:40.787Z",
   "demo": "/demos/vaultra/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "0888da5de7ef",
-  "sha256": "0888da5de7ef204a39169666c46bcf54fdb47d39974a31fbf68f00a64a752cbf",
-  "demoHtmlSha256": "2ea918ffe4093372c4a4c35e749bc60831c45f81bd318b3d79c45c5d6eaa7438",
-  "demoSha256": "7fbe3507d61f0b20ed8c6c25e338c79e178772d41498f31c483aec8c5be8ad20",
-  "bytes": 1357061,
+  "revision": "2342a86d5671",
+  "sha256": "2342a86d567119bc7698dea8d7a4febd8e691b214331d2584614774e39734dc4",
+  "demoHtmlSha256": "f8bd05a30389b51d7fc47951f61b3b56169e0dc6244d5f9adee6ae8ae4734fad",
+  "demoSha256": "3e94fdeca3532ab1a2ded51d49f2a88d2eb57c8f53c8c256c345c713af02e5a1",
+  "bytes": 1330439,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 3.101,
+      "seconds": 3.409,
       "action": "vaultra-switch-eur-and-inspect-eth"
     },
     {
-      "seconds": 5.394,
+      "seconds": 5.483,
       "action": "vaultra-switch-auth-and-close"
     },
     {
@@ -35,7 +31,7 @@
       "target": 0
     },
     {
-      "seconds": 10.186,
+      "seconds": 10.45,
       "action": "vaultra-hover-get-started"
     }
   ],

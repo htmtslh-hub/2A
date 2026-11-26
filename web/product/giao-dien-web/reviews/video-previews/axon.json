@@ -2,15 +2,15 @@
   "id": "t302",
   "slug": "axon",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T10:14:29.578Z",
+  "date": "2026-11-25T13:04:31.658Z",
   "demo": "/demos/axon/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "29235eab9197",
-  "sha256": "29235eab91971e5c2223b8fe944af2f43b03535e0df4412b42f141341ce6b8f6",
-  "demoHtmlSha256": "c6e1a21e22a66edf2feb0415b6bf10d80f983643750a079f3ccd47150c59ff51",
-  "demoSha256": "84dc404c5b7def1e4826a142021a042baf4fab14bec4a9be5ec4c21e8fcaf285",
-  "bytes": 8002414,
+  "revision": "bb5d42800c66",
+  "sha256": "bb5d42800c66664f0fa8bb28540de5b4b4b850d2d878261e6568ad40b1c3b44f",
+  "demoHtmlSha256": "1b427de1ba2c29192ef1e1ee312db9b1f73e882e080a56ca88e4102d51806e3d",
+  "demoSha256": "a708eb43fe97d928785019fe4953536294b0e4f070b9d0bafbff5658f55f9836",
+  "bytes": 4632969,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.168,
+      "seconds": 7.24,
       "action": "click",
       "selector": ".ax-tag[data-filter=\"fluids\"]"
     },
     {
-      "seconds": 5.342,
+      "seconds": 10.219,
       "action": "click",
       "selector": ".ax-tag[data-filter=\"all\"]"
     },

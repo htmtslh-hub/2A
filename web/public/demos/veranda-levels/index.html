@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Veranda Levels: Timber Courtyard Elevation &amp; Sun Picker</title>
+    <meta
+      name="description"
+      content="An architectural limestone ivory and cedar green residential elevation showcase with a 6-level SVG timber courtyard cross-section, solar path simulator, metric/imperial toggle and local floor brief export."
+    />
+    <meta property="og:title" content="Veranda Levels: Timber Courtyard Elevation Picker" />
+    <meta
+      property="og:description"
+      content="Explore six terraced timber courtyard residences, test morning-to-afternoon sun angles and compare floor dimensions."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to elevation picker</a>
+    <header class="veranda-head">
+      <div class="head-cluster">
+        <a class="veranda-logo" href="#main">
+          <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+            <rect x="6" y="7" width="24" height="5" fill="var(--cedar)" />
+            <rect x="6" y="15" width="20" height="5" fill="var(--accent)" />
+            <rect x="6" y="23" width="24" height="6" fill="var(--cedar)" />
+          </svg>
+          <span>Veranda Levels</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Residence navigation">
+          <a href="#elevation">Elevation</a>
+          <a href="#metrics">Floor metrics</a>
+          <a href="#envelope">Timber craft</a>
+          <a href="#disclosures">Specifications</a>
+          <a href="#viewing">Book viewing</a>
+          <button
+            type="button"
+            id="motionToggleBtn"
+            data-motion-toggle
+            aria-pressed="false"
+            hidden
+          >
+            Pause motion
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="elevation-hero" id="elevation" aria-labelledby="elev-heading">
+        <div class="tower-canvas">
+          <svg
+            id="elevation-svg"
+            viewBox="0 0 460 440"
+            role="img"
+            focusable="false"
+            aria-label="Veranda Levels six-tier timber and limestone building cross-section highlighting Level 04 Garden Terrace at 12:30 Noon solar zenith"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <rect x="12" y="12" width="436" height="416" rx="14" fill="#ece6da" stroke="#c7bfb0" stroke-width="2" />
+            <!-- Solar Arc Trajectory -->
+            <path d="M56 150 Q230 16 404 150" fill="none" stroke="#b9ae9c" stroke-width="1.5" stroke-dasharray="5 6" />
+            <g id="sun-marker" transform="translate(230 83)">
+              <circle cx="0" cy="0" r="14" fill="#a83e1c" />
+              <circle cx="0" cy="0" r="20" fill="none" stroke="#a83e1c" stroke-width="1.5" stroke-dasharray="3 4" />
+            </g>
+            <!-- Courtyard Ground Plane & Trees -->
+            <rect x="34" y="378" width="392" height="16" rx="4" fill="#1b4338" />
+            <circle cx="72" cy="360" r="18" fill="#2d5f4e" />
+            <rect x="70" y="366" width="4" height="14" fill="#4f3b2c" />
+            <circle cx="388" cy="362" r="16" fill="#2d5f4e" />
+            <rect x="386" y="368" width="4" height="12" fill="#4f3b2c" />
+
+            <!-- Shadow Cast Polygon (updates with solar time) -->
+            <polygon id="solar-shadow" points="118,378 342,378 358,394 102,394" fill="#162b25" opacity="0.22" />
+
+            <!-- Six Stepped Limestone & Timber Residence Floors -->
+            <g id="building-floors" stroke="#162b25" stroke-width="1.8">
+              <g id="floor-6" data-svg-floor="6">
+                <rect x="144" y="126" width="172" height="38" rx="3" fill="#fcfaf5" />
+                <rect x="164" y="136" width="52" height="20" fill="#d5ded9" stroke="none" />
+                <rect x="234" y="136" width="52" height="20" fill="#d5ded9" stroke="none" />
+              </g>
+              <g id="floor-5" data-svg-floor="5">
+                <rect x="132" y="168" width="196" height="38" rx="3" fill="#fcfaf5" />
+                <rect x="150" y="178" width="56" height="20" fill="#d5ded9" stroke="none" />
+                <rect x="224" y="178" width="66" height="20" fill="#d5ded9" stroke="none" />
+              </g>
+              <g id="floor-4" data-svg-floor="4">
+                <rect x="122" y="210" width="216" height="38" rx="3" fill="#a83e1c" />
+                <rect x="142" y="220" width="60" height="20" fill="#f7e6dc" stroke="none" />
+                <rect x="220" y="220" width="76" height="20" fill="#f7e6dc" stroke="none" />
+              </g>
+              <g id="floor-3" data-svg-floor="3">
+                <rect x="116" y="252" width="228" height="38" rx="3" fill="#fcfaf5" />
+                <rect x="136" y="262" width="66" height="20" fill="#d5ded9" stroke="none" />
+                <rect x="220" y="262" width="84" height="20" fill="#d5ded9" stroke="none" />
+              </g>
+              <g id="floor-2" data-svg-floor="2">
+                <rect x="112" y="294" width="236" height="38" rx="3" fill="#fcfaf5" />
+                <rect x="132" y="304" width="70" height="20" fill="#d5ded9" stroke="none" />
+                <rect x="220" y="304" width="90" height="20" fill="#d5ded9" stroke="none" />
+              </g>
+              <g id="floor-1" data-svg-floor="1">
+                <rect x="108" y="336" width="244" height="42" rx="3" fill="#e0d9cb" />
+                <rect x="198" y="346" width="64" height="32" fill="#1b4338" stroke="none" />
+              </g>
+            </g>
+
+            <!-- Animated Datum Elevation Pointer -->
+            <g id="datum-marker" transform="translate(0 229)">
+              <line x1="42" y1="0" x2="112" y2="0" stroke="#a83e1c" stroke-width="2.5" />
+              <polygon points="116,0 106,-6 106,6" fill="#a83e1c" />
+              <text id="datum-code" x="42" y="-8" fill="#162b25" font-family="Consolas, monospace" font-size="13">LVL 04</text>
+            </g>
+            <text id="solar-caption" x="230" y="416" text-anchor="middle" fill="#162b25" font-family="Consolas, monospace" font-size="13">12:30 NOON ZENITH · SOUTH COURTYARD</text>
+          </svg>
+          <p class="elevation-readout" id="elevation-readout" role="status">
+            Level 04 · Garden Terrace · 142 m² · 12:30 Noon Zenith
+          </p>
+        </div>
+
+        <div class="elevation-deck">
+          <p class="plan-kicker">Cross-Laminated Timber Courtyard · Six Stepped Floors</p>
+          <h1 id="elev-heading">Choose your elevation and trace every hour of daylight.</h1>
+          <p class="deck-lead">
+            Inspect six stepped limestone-and-timber residences from podium courtyard to
+            penthouse canopy. Switch floors, test morning-to-evening sun angles and toggle
+            metric or imperial areas locally.
+          </p>
+
+          <div class="deck-cta">
+            <button type="button" class="btn btn--copper" id="next-floor-btn" data-next hidden>
+              Inspect next level
+            </button>
+            <a class="btn btn--cedar" href="#viewing">Schedule private tour</a>
+          </div>
+
+          <div class="picker-panel" id="picker-panel" hidden>
+            <div class="picker-block">
+              <div class="picker-head">
+                <label class="picker-label" for="floor-range">1. Residence level (01 – 06)</label>
+                <output id="range-badge">Level 04</output>
+              </div>
+              <input id="floor-range" class="floor-slider" type="range" min="1" max="6" step="1" value="4" />
+              <div class="floor-grid" role="group" aria-label="Select building floor">
+                <button type="button" class="lvl-btn" data-floor="1" aria-pressed="false">L01 Podium</button>
+                <button type="button" class="lvl-btn" data-floor="2" aria-pressed="false">L02 Elm</button>
+                <button type="button" class="lvl-btn" data-floor="3" aria-pressed="false">L03 Cedar</button>
+                <button type="button" class="lvl-btn is-active" data-floor="4" aria-pressed="true">L04 Terrace</button>
+                <button type="button" class="lvl-btn" data-floor="5" aria-pressed="false">L05 Canopy</button>
+                <button type="button" class="lvl-btn" data-floor="6" aria-pressed="false">L06 Penthouse</button>
+              </div>
+            </div>
+
+            <div class="picker-split">
+              <div class="picker-block">
+                <span class="picker-label">2. Daylight angle</span>
+                <div class="solar-row" role="group" aria-label="Daylight orientation time">
+                  <button type="button" class="tool-btn" data-sun="east" aria-pressed="false">08:30 East</button>
+                  <button type="button" class="tool-btn is-active" data-sun="noon" aria-pressed="true">12:30 Noon</button>
+                  <button type="button" class="tool-btn" data-sun="west" aria-pressed="false">16:30 West</button>
+                </div>
+              </div>
+              <div class="picker-block">
+                <span class="picker-label">3. Area unit</span>
+                <div class="unit-row" role="group" aria-label="Area measurement units">
+                  <button type="button" class="unit-btn is-active" data-unit="metric" aria-pressed="true">Metric (m²)</button>
+                  <button type="button" class="unit-btn" data-unit="imperial" aria-pressed="false">Imperial (sq ft)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <noscript>
+            <p class="nojs-note">
+              JavaScript is turned off. The Level 04 Garden Terrace specification and building
+              envelope summary remain readable below.
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+      <section class="residence-metrics" id="metrics" aria-labelledby="metrics-heading" data-reveal>
+        <div class="band-head">
+          <div>
+            <h2 id="metrics-heading">Selected residence metrics</h2>
+            <p>Illustrative architectural areas and guide pricing for demonstration. Replace with verified surveyor plans.</p>
+          </div>
+          <button type="button" class="btn btn--cedar" id="export-brief-btn" hidden>
+            Download floor brief TXT
+          </button>
+        </div>
+        <div class="metric-band" aria-label="Selected floor figures">
+          <div class="metric-box">
+            <span class="m-key">Residence name</span>
+            <output class="m-val" id="out-name">Level 04 · Garden Terrace</output>
+          </div>
+          <div class="metric-box">
+            <span class="m-key">Interior &amp; terrace</span>
+            <output class="m-val" id="out-area">142 m² + 28 m² deck</output>
+          </div>
+          <div class="metric-box">
+            <span class="m-key">Clear ceiling &amp; rooms</span>
+            <output class="m-val" id="out-plan">3.15 m · 3 Bedrooms</output>
+          </div>
+          <div class="metric-box">
+            <span class="m-key">Illustrative guide</span>
+            <output class="m-val" id="out-price">[YOUR PRICE] · Demo $940k</output>
+          </div>
+        </div>
+      </section>
+
+      <section class="courtyard-specs" id="envelope" aria-labelledby="envelope-heading" data-reveal>
+        <div class="band-head">
+          <div>
+            <h2 id="envelope-heading">Timber &amp; limestone building envelope</h2>
+            <p>Passive thermal mass and planted verandas designed for calm four-season living.</p>
+          </div>
+        </div>
+        <div class="envelope-row">
+          <article class="env-item">
+            <span class="env-tag">01 · Structure</span>
+            <h3>Cross-laminated spruce</h3>
+            <p>Exposed timber soffits over travertine base courses dampen footstep transfer.</p>
+          </article>
+          <article class="env-item">
+            <span class="env-tag">02 · Daylight</span>
+            <h3>Stepped deep terraces</h3>
+            <p>Each floor steps back 60 cm, shading summer noon sun while welcoming winter light.</p>
+          </article>
+          <article class="env-item">
+            <span class="env-tag">03 · Glazing</span>
+            <h3>Triple-pane cedar frames</h3>
+            <p>Operable clerestory vents encourage quiet cross-courtyard ventilation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="blueprint-faq" id="disclosures" aria-labelledby="faq-heading" data-reveal>
+        <div class="band-head">
+          <div>
+            <h2 id="faq-heading">Architectural disclosures</h2>
+            <p>Review these demo notes before publishing for a live property.</p>
+          </div>
+        </div>
+        <div class="faq-stack">
+          <details open>
+            <summary>Are floor areas and pricing live availability?</summary>
+            <p>No. Floor data in <code>assets/js/main.js</code> is fictional demo content. Replace it with verified surveyor plans.</p>
+          </details>
+          <details>
+            <summary>How is daylight orientation simulated?</summary>
+            <p>The solar buttons move the SVG sun marker across three presets (08:30, 12:30, 16:30) as an illustrative visual guide.</p>
+          </details>
+          <details>
+            <summary>Can I replace the SVG with architectural renders?</summary>
+            <p>Yes. Follow Prompt 05 in <code>CUSTOMISE.md</code> to swap in licensed drawings or renders safely.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="viewing-desk" id="viewing" aria-labelledby="viewing-heading" data-reveal>
+        <div class="viewing-card">
+          <div>
+            <h2 id="viewing-heading">Arrange a private model-room viewing</h2>
+            <p>
+              Veranda Levels is a fictional residential showcase template. Replace the demo
+              contact link below with your real sales desk email or booking URL.
+            </p>
+          </div>
+          <a class="btn btn--copper" href="mailto:viewing@verandalevels.example?subject=Veranda%20Levels%20private%20viewing">
+            Email viewing@verandalevels.example
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Veranda Levels — Fictional architectural residential static template. Replace demo floor areas, prices and email before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

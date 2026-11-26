@@ -97,7 +97,7 @@
   11. `archetype-11-web3-tokenomics-terminal`: Bảng điều khiển tài chính/Web3 với bộ quy đổi tỷ giá trực tiếp, thanh tiến độ chu kỳ và bảng thông số `tabular-nums`.
   12. `archetype-12-interactive-pricing-comparison`: Bảng giá đa tầng chuyển đổi Tháng/Năm + bảng so sánh tính năng đóng/mở (`accordion`) + viền `neon-orbit-border` ở gói khuyên dùng.
 
-- [ ] **Step 2: Thêm kiểm tra chống trùng cấu trúc DOM trong `qa-verifier.mjs`**
+- [x] **Step 2: Thêm kiểm tra chống trùng cấu trúc DOM trong `qa-verifier.mjs`**
   So sánh tập thẻ/class của mẫu mới với 15 mẫu gần nhất; báo FAIL ngay nếu trùng khung giao diện.
 
 ---
@@ -108,3 +108,96 @@
 - [ ] **Tuần 2 (Ngày 8 – Ngày 14):** Làm tiếp `[FREE-022]` đến `[FREE-042]` và `[PREMIUM-022]` đến `[PREMIUM-042]` (Nhóm Web3, Fintech, Developer Tools, Product Showcases).
 - [ ] **Tuần 3 (Ngày 15 – Ngày 21):** Làm tiếp `[FREE-043]` đến `[FREE-063]` và `[PREMIUM-043]` đến `[PREMIUM-063]` (Nhóm Editorial, Fashion, Architecture, Luxury Agency).
 - [ ] **Tuần 4 (Ngày 22 – Ngày 30):** Làm tiếp `[FREE-064]` đến `[FREE-090]` và `[PREMIUM-064]` đến `[PREMIUM-090]` + Tổng rà soát toàn bộ Catalog, kiểm tra toàn bộ `.mp4` và `.zip` trên `https://forgezone.store`.
+
+
+## Tiến độ đã xác minh — 15/11/2026
+
+- Hoàn thành Task 1 / Step 2: `qa-verifier.mjs` + test, tích hợp vào compiler trước ghi file/đóng gói và preview trước quay. Chi tiết thuật toán, lệnh chạy và giới hạn: `DOM-GATE.md`.
+- Cổng dùng 15 source HTML sửa gần nhất; phép đo DOM ancestry/multiset Dice khác phép Jaccard trong ForgeScore cũ. Ngưỡng quyết định `<45%`; không quy đổi điểm giữa hai thuật toán.
+- Kiểm thử tự động: 13/13 PASS; probe compiler reject thật giữ nguyên 7 hash source/demo/ZIP/catalog/state; probe preview reject giữ nguyên 995 tài nguyên. Lint: 0 error, 1 warning `vidCenter` có sẵn ngoài phần sửa.
+- Quét sáu draft 11/11: `storybook` / `clothing-rail` bị gắn cờ 48.0%; `equilibrium`, `fashion-lookbook`, `balloon-drop`, `blog-showcase` qua riêng cổng DOM. Không sửa cấu trúc giả tạo để hạ điểm; hai mẫu bị gắn cờ cần đối chiếu hình ảnh trước khi quyết định dựng lại.
+- ForgeScore cũ trả 97.5 cho sáu draft nhưng cả sáu đều thiếu WebP/MP4. Điểm này không phải chứng nhận nghiệm thu. Chưa chạy QA trình duyệt, kiểm font/tài sản, quay preview hoặc kiểm luồng tải trong lượt này.
+- Task 1 / Step 1 và Task 2 vẫn chưa hoàn thành. Không deploy, không cập nhật trạng thái mẫu thành hoàn thành, không sửa source của các draft đang dở.
+- Bằng chứng máy: `reviews/2026-11-15-dom-gate.json`, `2026-11-15-integration.json`, `2026-11-15-preview-preflight.json`, `2026-11-15-forgescore.json`.
+
+- Kiểm toán độc lập (review tĩnh) phát hiện wrapper `display:contents` né gate. Đã tái hiện 35.714%, thêm test đỏ rồi sửa; test hồi quy cuối PASS. Việc tái chạy runtime vẫn do agent chính thực hiện, không gán independent runtime PASS.
+
+
+## Tiến độ tiếp nối — 16/11/2026
+
+- Sáu mẫu storybook, clothing-rail, fashion-lookbook, balloon-drop, blog-showcase và equilibrium đã hoàn thiện và deploy theo ủy quyền của chủ sản phẩm. Hồ sơ: `_design/motionsites-completion/deployment/deployment-report.json`; domain `https://forgezone.store`; deployment `dpl_EAivvBHxr9ooGvgacXvpuV1xThJd`. Checkpoint 15/11 ở trên là lịch sử, không mô tả trạng thái hiện tại.
+- Chủ sản phẩm yêu cầu tiếp tục prompt khác, dùng prompt làm gợi ý và chỉnh/viết lại nguồn. Ca mới: vision-reveal (free), dreamcore-landing (premium), art-landing (premium); không sao chép thương hiệu hoặc media tham chiếu.
+- Vision Reveal: nguồn riêng đã dựng, sáu file, so sánh poster với RAF hữu hạn, soạn brief cục bộ. QA và kiểm toán độc lập đang chạy; chưa tính mẫu mới hoàn thành hoặc deploy ca mới.
+
+
+### Kết quả ca mới 16/11/2026 — ĐÃ DEPLOY
+
+- [x] Vision Reveal (t332/free), Dreamcore Landing (t333/premium), Art Landing / Open Form (t334/premium): ba bộ nguồn độc lập dùng prompt làm ý tưởng, mỗi ZIP sáu file, v1.0.0.
+- [XÁC MINH] QA Chromium/Firefox bốn khổ, kiểm toán độc lập Edge/Cốc Cốc; DOM gate qua ngưỡng45%, preview quay từ nguồn cuối, 18 file UTF-8 sạch. CLS tải ban đầu <0.1; Art mobile0.
+- [XÁC MINH] ZIP cuối:18732 /19193 /19677 byte; tải lại Drive khớp SHA. 21 tệp online khớp nguồn, Vision miễn phí tải đúng ZIP; hai premium chặn anonymous401. 12 lượt demo online và24 lượt trang chi tiết/video online đều PASS. Build/typecheck và270 preview manifest PASS.
+- Production READY: `dpl_DXzDPVk98LmVfNTFv77SngjXXjgZ`, https://forgezone.store. Sáu mẫu trước giữ nguyên mọi source/ZIP hash; deployment cũ được giữ lại.
+- Hồ sơ: `_design/motionsites-next-batch/HANDOVER.md`. Tiến độ này thay trạng thái đang làm của ca mới ở checkpoint trên; không đánh dấu toàn bộ lịch30 ngày hoàn thành. Không có chứng nhận sáng tạo15% hay fidelity từ điểm heuristic.
+
+
+### Ca B16/11/2026 — BA MẪU MỚI ĐÃ DEPLOY
+
+- [x] Audio Showcase / Tonefield (t335/free), Urban Jungle (t336/premium), CoderCrest (t337/premium): nguồn độc lập từ ý tưởng prompt. Audio có3WAV tự tổng hợp; Urban cóplanner minh họa; Coder làformatter JSON hoạt động thật.
+- [XÁC MINH] ZIP486240 /20043 /19455 byte, QA Chromium/Firefox4khổ, kiểm toán Edge/Cốc Cốc, CLS0 ở12ca tải ban đầu. UTF8:18filetext sạch, thêm3WAV gốc.
+- [XÁC MINH] Preview15giây quay bản demo đúng nguồn;273recording khớpmanifest; build/typecheck PASS.24tệp online khớpSHA; ZIPfree đúnggói,2premium chặn anonymous401.12ca demo online và24ca trangchi tiết/video online PASS.
+- Production READY `dpl_CPL2SYYTmELuXZfXErPBv2qzeNbi`, https://forgezone.store. Chín mẫu trước giữ nguyên mọi ZIP/source hash; deployment trước giữ lại; không Gitpush.
+- Bằng chứng `_design/motionsites-batch-2026-11-16b/HANDOVER.md`. Ca ba mẫu đã hoàn tất; không đánh dấu cả lịch30ngày hoàn thành.
+
+
+## Manual original batch — 2026-11-17
+
+Completed and deployed t338/pixel-grid-hover (free), t339/clearinvoice-saas-hero and t340/acreage-farming (premium). Independent original source from prompt ideas; finalZIP/browser/Drive/live verification recorded in `_design/motionsites-batch-2026-11-17/HANDOVER.md`. Production `dpl_Fy8B3wH5bDqhFb9VBvHG4mgFPNZF`, READY at https://forgezone.store. Protected maintained sources; no automatic legacy rebuild.
+
+
+## Manual original batch - 2026-11-17b
+
+Hoan thanh t341/beauty-categories (free), t342/hr-saas-hero va t343/logoisum-video-agency (premium). Nguon doc lap tu goi y prompt; exactZIP/browser/Drive/live verified. Production dpl_Bbt4yUFzK3hsKNVjP19MLVauUQXa READY https://forgezone.store. Evidence: `_design/motionsites-batch-2026-11-17b/HANDOVER.md`. Maintained source protected; no legacy auto-rebuild.
+
+
+## Ca17c / 17-11-2026
+
+Hoàn thành t344/faq-cta (free), t345/wisa-space và t346/flowmate (premium), nguồn tự viết từ ý tưởng prompt. [XÁC MINH] ZIP/browser/Drive/preview/build/livePASS;282recordings;productionREADY dpl_8FpdMfgeRFN1GovX7uo7FJCKxzpC tại https://forgezone.store. Bảo toàn200file nguồn/ZIP của18mẫu trước. Hồ sơ: `_design/motionsites-batch-2026-11-17c/HANDOVER.md`. Không đánh dấu cả lịch30ngày hoàn tất.
+
+
+## Ca 25-11-2026 (Thay đổi màu sắc & vật thể chủ đạo)
+
+Hoàn thành `t347/harborline-404` (free — từ prompt `404`/`nexto-404`: đổi sang xanh hải đồ đêm + đồng hổ phách + ngọn hải đăng/la bàn SVG), `t348/kilnform-atelier` (premium — từ `liquid-glass-agency`: đổi sang giấy cát ấm + đất nung + 4 bình gốm kiến trúc SVG) và `t349/solgrid-dispatch` (premium — từ `9`/`web3-eos-hero`: đổi sang đá bazan ấm + đồng mặt trời + sơ đồ PV/inverter/pin LFP 6 cell SVG). [XÁC MINH] 6 file `< 20 KiB` ZIP (`18.900` / `20.118` / `19.949` B), DOM gate `< 45%` (`33.7%` / `25.5%` / `33.7%`), `check-template.mjs --motion-default-on` PASS Chromium/Firefox, Edge/Cốc Cốc tương tác + motion PASS, `285/285` recordings + `previews:check` + `typecheck` + `next build` PASS, Drive `286/286` khớp, production READY `dpl_66DXm1cD9nd7rQ3kUKoeXtbY9Sy8` tại `https://forgezone.store`. Hồ sơ: `_design/motionsites-batch-2026-11-25/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit và phần cứng di động thật.
+
+
+## Ca 26-11-2026 (Cập nhật 6 prompt mới + biến đổi màu sắc, vật thể & >= 20% cấu trúc)
+
+Đồng bộ 6 prompt mới nhất từ MotionSites.ai (`athlete-profile`, `film-discs`, `crystal-scroll`, `work-stack`, `card-story`, `floor-picker`) vào `motionsites-master-bank.json` (748 mục). Hoàn thành `t350/loomfield-tapestry` (free — từ prompt `peculiar-atelier`: đổi sang chàm mực `#0E1420` + vàng nghệ `#E6A732` + đỏ đất madder + khung dệt Jacquard lò xo giảm chấn SVG), `t351/cinevault-reels` (premium — từ prompt mới `film-discs`: đổi sang espresso `#141110` + đỏ máy chiếu `#C2391F` + đồng bạc + máy chiếu 35mm 2 trục quay quán tính SVG & đổi tỷ lệ khung hình) và `t352/veranda-levels` (premium — từ prompt mới `floor-picker`: đổi sang đá vôi sáng `#F4F0E8` + xanh tuyết tùng `#1B4338` + đồng đất nung + mặt cắt gỗ CLT 6 tầng & quỹ đạo nắng SVG). [XÁC MINH] 6 file `< 20 KiB` ZIP (`20.380` / `19.970` / `20.057` B), DOM gate `< 45%` (`33.13%` / `38.93%` / `33.13%`), ForgeScore v2.0 `100/100` cả 3 mẫu, `check-template.mjs --motion-default-on` PASS Chromium `153` & Firefox `155`, tương tác + motion mặc định BẬT PASS trên Edge `158` & Cốc Cốc `156`, `288/288` recordings (`2 real clicks`/clip) + `check-memberships.cjs` (`2.275` checks) + `typecheck` + `next build` PASS, Drive `289/289` khớp, production READY `dpl_Ev7hneLzWnis4ZwhVGgcAUw6Bf3U` tại `https://forgezone.store`, 21/21 tài nguyên online khớp SHA-256, free `t350` tải đúng ZIP, premium `t351`/`t352` chặn ẩn danh `401`. Hồ sơ: `_design/motionsites-batch-2026-11-26/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit thật và phần cứng di động thật.
+
+
+## Ca B 26-11-2026 (Hoàn tất định mức 6/6 mẫu trong ngày — biến đổi màu sắc, vật thể & >= 20% cấu trúc)
+
+Hoàn thành `t353/cipherloom-relay` (free — từ `vela-terms-hero`: đổi sang rừng thông tối `#0E1A18` + xanh ngọc bạc hà `#1B7A5C` + vàng chanh + bảng mạch định tuyến 3 nút SVG & đo entropy mật khẩu), `t354/trackline-dossier` (premium — từ prompt mới `athlete-profile`: đổi sang bê tông sân vận động sáng `#F2F3F0` + xanh coban `#1543A8` + sân điền kinh 400m & đồng hồ bấm giờ SVG theo 4 cự ly) và `t355/quartz-treasury` (premium — từ prompt mới `crystal-scroll`: đổi sang giấy ngà `#F6F3EC` + tím mận `#52234F` + vàng đất + thang kỳ hạn 4 bậc & lăng kính SVG + bảng phân bổ trực tiếp). [XÁC MINH] 6 file `< 20 KiB` ZIP (`19.023` / `18.728` / `19.494` B), DOM gate `< 45%` (`42.59%` / `43.60%` / `35.37%`), ForgeScore v2.0 `100/100` cả 3 mẫu, `check-template.mjs --motion-default-on` PASS Chromium `153` & Firefox `155`, tương tác + motion mặc định BẬT PASS trên Edge `158` & Cốc Cốc `156`, `291/291` recordings (`2 real clicks`/clip) + `check-memberships.cjs` (`2.298` checks) + `typecheck` + `next build` PASS, Drive `292/292` khớp, production READY `dpl_5WT26XX4gJPB6Jh3QLbpUZnNDggf` tại `https://forgezone.store`, 21/21 tài nguyên online khớp SHA-256, free `t353` tải đúng ZIP, premium `t354`/`t355` chặn ẩn danh `401`. Hồ sơ: `_design/motionsites-batch-2026-11-26b/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit thật và phần cứng di động thật.
+
+
+## Ca C 26-11-2026 (Tăng tốc Phương án B: 9/9 mẫu trong ngày — biến đổi màu sắc, vật thể & >= 20% cấu trúc)
+
+Hoàn thành `t356/alder-fieldnotes` (free — từ `maya-lind-profile`: đổi sang xanh phiến đá đêm `#0F1722` + đồng hổ phách `#F0B443` + xanh ngọc `#5EEAD4` + máy hiện sóng SVG 16 dải tần, bản đồ đường đồng mức Bergen, 4 bước quy trình & xuất brief TXT cục bộ), `t357/sable-casedeck` (premium — từ prompt mới `work-stack`: đổi sang ô-liu khói `#171915` + đỏ son đất nung `#C83E1B` + xanh xô thơm + chồng 5 tấm dự án đẳng trục SVG chạy finite RAF, bộ lọc chuyên ngành, bảng danh mục triển lãm & xuất JSON cục bộ) và `t358/vellum-storyboard` (premium — từ prompt mới `card-story`: đổi sang sứ sáng `#F7F4EE` + xanh coban `#1D3C8A` + đỏ thẫm `#A82424` + lưới 9 thẻ nghiêng SVG, đồ thị đường cong cubic-bezier trực tiếp, chọn thời lượng & trình lập shot-list JSON cục bộ). [XÁC MINH] 6 file `< 20 KiB` ZIP (`20.207` / `20.265` / `20.104` B), DOM gate `< 45%` (`21.59%` / `24.11%` / `31.49%`), ForgeScore v2.0 `100/100` cả 3 mẫu, `check-template.mjs --motion-default-on` PASS Chromium `153.0.8010.12` & Firefox `155.0`, tương tác + motion mặc định BẬT PASS trên Edge `158.0.4370.33` & Cốc Cốc `156.0.8078.102`, `294/294` recordings (`179.12 MiB`, `2 real clicks`/clip) + `check-memberships.cjs` (`2.321` checks) + `typecheck` + `next build` PASS, Drive `295/295` khớp, production READY `dpl_zJeBhoqKv8hqs6Bf9gNPvtZtW4YW` tại `https://forgezone.store`, 21/21 tài nguyên online khớp SHA-256, free `t356` tải đúng ZIP qua `302 -> 200`, premium `t357`/`t358` chặn ẩn danh `401`, `9/9` demo & trang chi tiết/video online PASS trên Edge/Cốc Cốc/Firefox. Hồ sơ: `_design/motionsites-batch-2026-11-26c/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit thật, phần cứng di động thật và thanh toán trả phí thật.
+
+
+## Ca D 26-11-2026 (Mở rộng 12/12 mẫu trong ngày — biến đổi màu sắc, vật thể & >= 20% cấu trúc)
+
+Hoàn thành `t359/oakhaven-dispatch` (free — từ `norva-staffing-hero`: đổi sang đá sa thạch sáng `#F5F1E8` + xanh tín hiệu `#175C43` + vàng đất + sơ đồ tuyến đường sắt 4 phân khu đẳng trục SVG chạy finite RAF, bộ ước tính giờ công theo ca kíp `<table>` & xuất phiếu gọi kíp TXT cục bộ), `t360/cirrus-passring` (premium — từ `card-ring`: đổi sang chàm đêm sâu `#0C1224` + xanh ngọc bạc hà `#2ED6A1` + vòng quỹ đạo elip 5 thẻ hội viên SVG xoay finite RAF, spotlight thành viên, bảng gói thành viên & xuất thẻ JSON cục bộ) và `t361/almanac-twelve` (premium — từ `year-recap`: đổi sang giấy báo kem `#F6F2EA` + đỏ rượu vang `#7A1C38` + xanh Phổ + dải 6 áp phích halftone SVG trượt theo thước chia vạch tháng & thanh kéo `<input type="range">`, đánh dấu chương & xuất danh sách đọc TXT cục bộ). [XÁC MINH] 6 file `< 20 KiB` ZIP (`17.529` / `18.201` / `18.444` B), DOM gate `< 45%` (`41.29%` / `44.81%` / `39.09%`), ForgeScore v2.0 `100/100` cả 3 mẫu, `check-template.mjs --motion-default-on` PASS Chromium `153.0.8010.12` & Firefox `155.0`, tương tác + motion mặc định BẬT PASS trên Edge `158.0.4370.33` & Cốc Cốc `156.0.8078.102`, `297/297` recordings (`180.59 MiB`, `2 real clicks`/clip) + `check-memberships.cjs` (`2.344` checks) + `typecheck` + `next build` PASS, Drive `298/298` khớp, production READY `dpl_6rpRDmeU8dZrECh9voqxjENUayRs` tại `https://forgezone.store`, 21/21 tài nguyên online khớp SHA-256, free `t359` tải đúng ZIP (`17.529` B), premium `t360`/`t361` chặn ẩn danh `401`, `9/9` demo & trang chi tiết/video online PASS trên Edge/Cốc Cốc/Firefox. Hồ sơ: `_design/motionsites-batch-2026-11-26d/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit thật, phần cứng di động thật và thanh toán trả phí thật.
+
+
+## Ca E 26-11-2026 (Mở rộng 15/15 mẫu trong ngày — biến đổi màu sắc, vật thể & >= 20% cấu trúc)
+
+Hoàn thành `t362/solstice-colophon` (free — từ `vantix-footer`: đổi sang đá vôi sáng `#F4F1EA` + nâu đồng `#A63D14` + xanh thông `#1C3B32` + vòm quỹ đạo mặt trời 4 múi giờ SVG chạy finite RAF, hub 3 cột khắc chữ dọc `SOLSTICE`, 3 phạm vi dịch vụ + `<dl>` vận hành & xuất danh thiếp TXT cục bộ), `t363/maritime-drop` (premium — từ `sale-ring`: đổi sang rêu tối `#131915` + vàng cúc tín hiệu `#E8A427` + san hô dịu + 4 bản vẽ cắt may áo kỹ thuật SVG bao quanh bởi vòng chữ ma trận điểm xoay finite RAF, chọn size S–XL tô sáng bảng thông số đo `<table>` & xuất phiếu hỏi hàng TXT cục bộ) và `t364/bastion-chronicle` (premium — từ `dragon-knight`: đổi sang ngà băng sáng `#F3F5F7` + đá phiến sắt `#22354A` + ngọc lục bảo `#135E54` + cầu pháo đài & tháp canh khắc gỗ SVG kèm huy chương 5 hồi xoay finite RAF, từ điển địa danh `<dl>`/`<details>`, danh sách theo dõi tiến độ đọc `<progress>` & xuất ghi chú cốt truyện TXT cục bộ). [XÁC MINH] 6 file `< 20 KiB` ZIP (`17.192` / `17.981` / `18.024` B), DOM gate `< 45%` (`40.65%` / `40.89%` / `42.92%`), ForgeScore v2.0 chuẩn Vàng (`100` / `98.5` / `98.5`), `check-template.mjs --motion-default-on` PASS Chromium `153.0.8010.12` & Firefox `155.0`, tương tác + motion mặc định BẬT PASS trên Edge `158.0.4370.33` & Cốc Cốc `156.0.8078.102`, `300/300` recordings (`181.86 MiB`, `2 real clicks`/clip) + `check-memberships.cjs` (`2.367` checks) + `typecheck` + `next build` PASS, Drive `301/301` khớp, production READY `dpl_5CGdpqDRKTnNX8bTMvo6r3HtpTYD` tại `https://forgezone.store`, 21/21 tài nguyên online khớp SHA-256, free `t362` tải đúng ZIP (`17.192` B), premium `t363`/`t364` chặn ẩn danh `401`, `9/9` demo & trang chi tiết/video online PASS trên Edge/Cốc Cốc/Firefox. Hồ sơ: `_design/motionsites-batch-2026-11-26e/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit thật, phần cứng di động thật và thanh toán trả phí thật.
+
+
+## Ca F 26-11-2026 (Mở rộng 18/18 mẫu trong ngày — biến đổi màu sắc, vật thể & >= 20% cấu trúc)
+
+Hoàn thành `t365/caliper-wrist` (free — từ `wellness-device`: đổi sang sứ linen sáng `#F6F3ED` + đất nung `#9E3A1E` + xanh khuynh diệp `#1F5B48` + mặt đồng hồ cảm biến quang học PPG đeo tay SVG xoay finite RAF qua 4 kênh đo, bộ mô phỏng điểm sẵn sàng bằng 2 thanh trượt `<input type="range">`, 3 `<article>` cấu tạo phần cứng, `<dl>`/`<details>` kiểm chuẩn & xuất phiếu thông số TXT cục bộ), `t366/meridian-talent` (premium — từ `grow-ai-hero`: đổi sang kem thạch cao `#F5F2EA` + tím mận `#4B1D4E` + hổ phách `#8C4F00` + giao diện 2 cột bất đối xứng với danh sách bước dọc & dải tuyển dụng 4 chặng SVG chạy finite RAF, form `<select>`/`<output>` tính giờ phỏng vấn `<table>`, trích dẫn `<blockquote>` & khung xem trước `<pre>` xuất hồ sơ JSON cục bộ) và `t367/courtline-pro` (premium — từ `slam-dunk-hero`: đổi sang đá phiến xanh đêm `#0E171D` + vàng chanh `#D7F25A` + đất nung `#FF9A6E` + bản vẽ bóng thi đấu & vạch cung sân gỗ SVG xoay finite RAF qua 4 phiên bản, bộ chọn mặt sân `<fieldset>` cập nhật PSI/độ nảy/`<meter>`, 4 `<article>` sản phẩm, bảng thông số `<table>` tự tô sáng & xuất phiếu trang bị đội TXT cục bộ). [XÁC MINH] 6 file `< 20 KiB` ZIP (`17.663` / `18.421` / `17.854` B), DOM gate `< 45%` (`42.24%` / `38.43%` / `43.96%`), ForgeScore v2.0 chuẩn Vàng (`97` / `97` / `98.5`), `check-template.mjs --motion-default-on` PASS Chromium `153.0.8010.12` & Firefox `155.0`, tương tác + motion mặc định BẬT PASS trên Edge `158.0.4370.33` & Cốc Cốc `156.0.8078.102`, `303/303` recordings (`183.16 MiB`, `2 real clicks`/clip) + `check-memberships.cjs` (`2.390` checks) + `typecheck` + `next build` PASS, Drive `304/304` khớp, production READY `dpl_9LBoSR49A6K69Y6bhnJrqPCihWuV` tại `https://forgezone.store`, 21/21 tài nguyên online khớp SHA-256, free `t365` tải đúng ZIP (`17.663` B), premium `t366`/`t367` chặn ẩn danh `401`, `9/9` demo & trang chi tiết/video online (`readyState: 4`) PASS trên Edge/Cốc Cốc/Firefox. Hồ sơ: `_design/motionsites-batch-2026-11-26f/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit thật, phần cứng di động thật và thanh toán trả phí thật.
+
+
+## Ca G 26-11-2026 (Mở rộng 21/21 mẫu trong ngày — biến đổi màu sắc, vật thể & >= 20% cấu trúc)
+
+Hoàn thành `t368/barometer-bay` (free — từ `forecast-center`: đổi sang nền cát hải đồ sáng `#F4F2EC` + xanh hải quân `#12324A` + hổ phách `#8C4700` + biểu đồ đường áp suất 6 ngày SVG chạy finite RAF qua 4 trạm khí tượng ven biển, nút chuyển đổi `°C / °F` toàn trang, bảng tổng hợp 6 ngày `<table>`, 3 cảm biến `<ol>` & xuất bản tin TXT cục bộ), `t369/foliodeck-stage` (premium — từ `pro-ai-deck`: đổi sang xanh rừng vân sam `#0D1916` + vàng giấy da `#E8C56E` + xanh ngọc `#6ED6B2` + sân khấu trình chiếu 5 trang slide với đèn lồng hình học SVG chạy finite RAF, điều hướng phím mũi tên & `<progress>`, gợi ý diễn giả `<blockquote>`, vùng ghi chú `<textarea>` & xuất kịch bản `.md` cục bộ) và `t370/kinetix-gantry` (premium — từ `automation-machines-hero`: đổi sang bê tông kỹ thuật sáng `#EEECE6` + than thép `#1E2429` + đỏ son `#B33616` + coban `#1E4D7A` + cánh tay robot 2 khớp động học SVG xoay finite RAF qua 4 chế độ trạm, form `<fieldset>` (`Demo only`) tính sản lượng chu kỳ & `<meter>`, ma trận 3 gói `<table>`, 3 `<details>` tiêu chuẩn & xuất cấu hình JSON cục bộ). [XÁC MINH] 6 file `< 18 KiB` ZIP (`17.921` / `17.965` / `17.917` B), DOM gate `< 45%` (`33.45%` / `43.60%` / `33.45%`), **ForgeScore v2.0 `100/100`** (`0` điểm trừ cả 3 mẫu), `check-template.mjs --motion-default-on` PASS Chromium `153.0.8010.12` & Firefox `155.0`, tương tác + motion mặc định BẬT PASS trên Edge `158.0.4370.33` & Cốc Cốc `156.0.8078.102`, `306/306` recordings (`184.52 MiB`, `2 real clicks`/clip) + `check-memberships.cjs` (`2.413` checks) + `typecheck` + `next build` PASS, Drive `307/307` khớp, production READY `dpl_DB2VHJN3A4okPNTGESJQdj8GEtyt` tại `https://forgezone.store`, 21/21 tài nguyên online khớp SHA-256, free `t368` tải đúng ZIP (`17.921` B), premium `t369`/`t370` chặn ẩn danh `401`, `9/9` demo & trang chi tiết/video online (`readyState: 4`) PASS trên Edge/Cốc Cốc/Firefox. Hồ sơ: `_design/motionsites-batch-2026-11-26g/HANDOVER.md`. Không Git push; chưa kiểm Safari/WebKit thật, phần cứng di động thật và thanh toán trả phí thật.

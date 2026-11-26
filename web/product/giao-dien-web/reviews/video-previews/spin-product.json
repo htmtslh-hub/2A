@@ -2,15 +2,15 @@
   "id": "t297",
   "slug": "spin-product",
   "browser": "153.0.8010.12",
-  "date": "2026-11-08T22:43:47.634Z",
+  "date": "2026-11-25T14:18:27.404Z",
   "demo": "/demos/spin-product/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "27ea9f9db2fc",
-  "sha256": "27ea9f9db2fcb59aea35c78d8b05bf75a7c7c96693dae715f1d871c4f92dc7c7",
-  "demoHtmlSha256": "3e168b6a8450c013ff13caa5799265812c4a822178b19f013117e1e2481c893a",
-  "demoSha256": "97155f2d6ab2db629ff477194b968fe90013d0941a19bfb866b9b4383f9b3a6b",
-  "bytes": 198952,
+  "revision": "05b0092bfe00",
+  "sha256": "05b0092bfe0014049ebda9f9d925754e69f543ee154885e03867859eb22a41d0",
+  "demoHtmlSha256": "dd8d29eaa5a6e0ad924e7f344a1287b26a6e45c1631ed6e429df188cb45c4501",
+  "demoSha256": "696f968808d8b321729410039bc9707cb716e720fc95c5c6ad734f23858f7772",
+  "bytes": 144155,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.641,
+      "seconds": 3.24,
       "action": "click",
       "selector": "#cta"
     },
     {
-      "seconds": 5.003,
+      "seconds": 5.222,
       "action": "click",
       "selector": "#looks .lk:last-child"
     },

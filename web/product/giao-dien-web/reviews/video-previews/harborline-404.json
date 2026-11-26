@@ -1,0 +1,34 @@
+{
+  "id": "t347",
+  "slug": "harborline-404",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T15:05:34.166Z",
+  "demo": "/demos/harborline-404/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "454280fc0dc2",
+  "sha256": "454280fc0dc26e5f8e2aa42ec18043614b7982192d5a91774a299af0792891b4",
+  "demoHtmlSha256": "21491ab40f0881b6b21e65f856c531d663da27590a4b21567cc38e633b0de7a2",
+  "demoSha256": "53672295eede2782538cf6d41963269d7a4126e3bb0a664b003877913fc9c8aa",
+  "bytes": 465709,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1220
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\harborline-404-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\harborline-404-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\harborline-404-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\harborline-404-return.jpg"
+  ]
+}

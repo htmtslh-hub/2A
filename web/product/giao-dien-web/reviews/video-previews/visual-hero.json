@@ -2,15 +2,15 @@
   "id": "t254",
   "slug": "visual-hero",
   "browser": "153.0.8010.12",
-  "date": "2026-11-05T23:41:51.532Z",
+  "date": "2026-11-25T14:18:23.801Z",
   "demo": "/demos/visual-hero/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "58e6122dff9a",
-  "sha256": "58e6122dff9af33a90a2bc991e8709c97a3f33aca6d084aef38069c506f203eb",
-  "demoHtmlSha256": "140db552c2ec4f1ec6ac206b294f369ff6af257fb41649188d2db37f903092b9",
-  "demoSha256": "241290e096e2a2d1b7f6e226a41ea4b23fda42c5bf0a3e314105ebc99e7cda44",
-  "bytes": 967037,
+  "revision": "720d4acbd9a5",
+  "sha256": "720d4acbd9a53186ce4b455d39b6c1cf81c15d2fc07fa4b25e6f160a9356c5ca",
+  "demoHtmlSha256": "c17593285943711390f629ad4ed4868d6e8b2804d9de86d1cebc3af7c9eb86e7",
+  "demoSha256": "1cf6eb87040c1f0e6fab815a17db62b1387b5a205a8360905d98df4ef6737361",
+  "bytes": 940638,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.429,
+      "seconds": 2.465,
       "action": "click",
       "selector": "[data-style=\"Editorial Brutalist Grid\"]"
     },
     {
-      "seconds": 4.818,
+      "seconds": 4.824,
       "action": "click",
       "selector": "[data-style=\"Liquid Specular Glass\"]"
     },

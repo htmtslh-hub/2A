@@ -2,15 +2,15 @@
   "id": "t324",
   "slug": "building-atlas",
   "browser": "153.0.8010.12",
-  "date": "2026-11-11T00:45:29.610Z",
+  "date": "2026-11-25T12:59:10.747Z",
   "demo": "/demos/building-atlas/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "0d471f07f473",
-  "sha256": "0d471f07f47307c604872dd44dfc89b736fb91e79770746abb7f56e89f509419",
-  "demoHtmlSha256": "35f3e1f3576ee02c90716fff40c3010eaa28634e44a2d580ea8280b8a6f4649f",
-  "demoSha256": "0f489dfc44349b9e84731551b848cbfbce54afb3057123fe8b18d33d9730b299",
-  "bytes": 607087,
+  "revision": "b482ea544eaf",
+  "sha256": "b482ea544eaf352add482f17ccf749493a39df318a56d9fca01fcea946d7b69d",
+  "demoHtmlSha256": "35b1d562d39198fdab8b5261ff48c6dcba490f1c122fdbe488232b0e3fa0824b",
+  "demoSha256": "70c149aa7ee1264e246fdefac4a4618fd1c461a334a89ae84280a45cc78a7ea0",
+  "bytes": 470845,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.554,
+      "seconds": 3.689,
       "action": "click",
       "selector": "#plnTourBtn"
     },
     {
-      "seconds": 4.854,
+      "seconds": 8.695,
       "action": "click",
       "selector": "#plnBackBtn"
     },

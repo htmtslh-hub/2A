@@ -127,3 +127,8 @@ I am editing riverine.ai. Use the current files I provide, not a remembered old 
 ## Final checklist
 
 Keep a backup. Check real copy/links, licensed imagery/fonts, responsive layout, video playback, keyboard focus and all documented demo limitations before publication. Do not send passwords, OTPs or API keys to an AI chat.
+
+
+### Current UI palette
+
+Ordinary navigation/actions use `.navigation` `#173329` and `.partner`/`.cta` `#D4E8C9` with dark ink. Keep shared white video foregrounds, river footage, shade alphas, and icon/sound indicators separate from ordinary UI actions.

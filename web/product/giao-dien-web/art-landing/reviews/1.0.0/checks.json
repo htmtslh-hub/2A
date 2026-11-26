@@ -1,0 +1,671 @@
+{
+  "slug": "art-landing",
+  "version": "1.0.0",
+  "date": "2026-11-16T10:12:25.273Z",
+  "os": "win32",
+  "zipBytes": 19677,
+  "sha256": "7fceb3071d1239416d62bd94dadf147229a03e2d23a555c27cfd8ebf168031fe",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#main"
+          },
+          {
+            "label": "Open FormGraphic print studies",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#main"
+          },
+          {
+            "label": "The collection",
+            "href": "#collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#collection"
+          },
+          {
+            "label": "Find your format",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Studio notes",
+            "href": "#notes",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#notes"
+          },
+          {
+            "label": "Find your format",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Tension",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Interval",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Counterform",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Download plan",
+            "href": "#plan-preview",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#plan-preview"
+          },
+          {
+            "label": "Open email draft",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Draft a studio enquiry",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "hello@example.com",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip",
+            "text": "Skip to content",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              233,
+              220,
+              111
+            ],
+            "ratio": 12.75,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "Open FormGraphic print studies",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              240,
+              237,
+              223
+            ],
+            "ratio": 15.27,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Graphic print studies",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              240,
+              237,
+              223
+            ],
+            "ratio": 15.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Art, outin the open.",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              223,
+              94,
+              64
+            ],
+            "ratio": 4.96,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Graphic studies for walls that could use",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              223,
+              94,
+              64
+            ],
+            "ratio": 4.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Find your format",
+            "colour": "rgb(240, 237, 223)",
+            "background": [
+              24,
+              23,
+              20
+            ],
+            "ratio": 15.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "demo-note",
+            "text": "Demo only. Dimensions are calculated fro",
+            "colour": "rgb(81, 77, 68)",
+            "background": [
+              240,
+              237,
+              223
+            ],
+            "ratio": 7.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Find your format",
+          "colour": "rgb(24, 23, 20)",
+          "width": "3px",
+          "ratio": 4.96
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#main"
+          },
+          {
+            "label": "Open FormGraphic print studies",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#main"
+          },
+          {
+            "label": "The collection",
+            "href": "#collection",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#collection"
+          },
+          {
+            "label": "Find your format",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Studio notes",
+            "href": "#notes",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#notes"
+          },
+          {
+            "label": "Find your format",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Tension",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Interval",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Counterform",
+            "href": "#frame",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#frame"
+          },
+          {
+            "label": "Download plan",
+            "href": "#plan-preview",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#plan-preview"
+          },
+          {
+            "label": "Open email draft",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Draft a studio enquiry",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "hello@example.com",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/art-landing/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 760,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip",
+            "text": "Skip to content",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              233,
+              220,
+              111
+            ],
+            "ratio": 12.75,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "Open FormGraphic print studies",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              240,
+              237,
+              223
+            ],
+            "ratio": 15.27,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Graphic print studies",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              240,
+              237,
+              223
+            ],
+            "ratio": 15.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Art, outin the open.",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              223,
+              94,
+              64
+            ],
+            "ratio": 4.96,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Graphic studies for walls that could use",
+            "colour": "rgb(24, 23, 20)",
+            "background": [
+              223,
+              94,
+              64
+            ],
+            "ratio": 4.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Find your format",
+            "colour": "rgb(240, 237, 223)",
+            "background": [
+              24,
+              23,
+              20
+            ],
+            "ratio": 15.27,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "demo-note",
+            "text": "Demo only. Dimensions are calculated fro",
+            "colour": "rgb(81, 77, 68)",
+            "background": [
+              240,
+              237,
+              223
+            ],
+            "ratio": 7.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Find your format",
+          "colour": "rgb(24, 23, 20)",
+          "width": "3px",
+          "ratio": 4.96
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "art-landing/assets/css/style.css",
+    "art-landing/assets/js/main.js",
+    "art-landing/CUSTOMISE.md",
+    "art-landing/index.html",
+    "art-landing/LICENCE.txt",
+    "art-landing/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

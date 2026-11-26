@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+The ordinary heading gradient starts at `#718D7B`. Its original 0.20 secondary-text alpha remains unchanged; keep alpha and scene paint separate from ordinary RGB edits.

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Trackline Dossier: Distance Runner Splits &amp; Chronometer</title>
+    <meta
+      name="description"
+      content="A stadium concrete and cobalt blue track athlete portfolio featuring an animated 400m oval and split chronometer SVG, four race distance profiles, season mark table and local press-card export."
+    />
+    <meta property="og:title" content="Trackline Dossier: Distance Runner Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore four track distance profiles, watch finite split-lap motion on the 400m oval SVG and inspect season competition marks."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to athlete dossier</a>
+    <header class="track-bar">
+      <div class="lane-wrap bar-row">
+        <a class="track-brand" href="#main">
+          <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+            <rect x="4" y="10" width="28" height="16" rx="8" fill="none" stroke="var(--accent)" stroke-width="2.4" />
+            <rect x="9" y="14" width="18" height="8" rx="4" fill="none" stroke="currentColor" stroke-width="1.6" />
+          </svg>
+          <span>Trackline Dossier</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="site-nav" aria-label="Athlete dossier navigation">
+          <ol class="track-nav-list">
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#oval-lab">Split oval</a></li>
+            <li><a href="#marks">Season marks</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#press-kit">Press desk</a></li>
+          </ol>
+          <button
+            type="button"
+            id="motionToggleBtn"
+            data-motion-toggle
+            aria-pressed="false"
+            hidden
+          >
+            Pause motion
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="runner-masthead lane-wrap" id="profile" aria-labelledby="athlete-name">
+        <div class="masthead-left">
+          <p class="bib-tag">Lane 04 · Middle &amp; Long Distance Profile (Fictional Demo)</p>
+          <h1 id="athlete-name">Sora Takahashi — Pacing every 400m split with discipline.</h1>
+          <p class="bio-lead">
+            Trackline Dossier showcases race splits, biomechanics telemetry and seasonal meet
+            progression for track and road athletes. Switch events below to trace lap pacing
+            around the 400m oval chronometer.
+          </p>
+          <div class="masthead-btns">
+            <button type="button" class="btn btn--cobalt" id="next-event-btn" data-next hidden>
+              Next distance split
+            </button>
+            <a class="btn btn--concrete" href="#press-kit">Open press kit</a>
+          </div>
+        </div>
+        <aside class="pb-card" aria-label="Selected event headline summary">
+          <span class="pb-kicker" id="pb-event-label">1500m Metric Mile</span>
+          <strong class="pb-mark" id="pb-time">3:36.42</strong>
+          <p class="pb-sub" id="pb-split">57.7 s / 400m avg · 192 spm cadence (demo)</p>
+          <a class="pb-link" href="#marks">Compare season meets</a>
+        </aside>
+      </article>
+
+      <section class="oval-telemetry lane-wrap" id="oval-lab" aria-labelledby="oval-title">
+        <div class="block-head">
+          <h2 id="oval-title">400m track oval &amp; split chronometer</h2>
+          <p>Select a competition distance to sweep the pace marker along the track and inspect illustrative lap telemetry.</p>
+        </div>
+
+        <div class="event-tabs" id="event-tabs" role="group" aria-label="Race distance profiles" hidden>
+          <button type="button" class="ev-btn" data-event="400" aria-pressed="false">400m Sprint</button>
+          <button type="button" class="ev-btn" data-event="800" aria-pressed="false">800m Middle</button>
+          <button type="button" class="ev-btn is-active" data-event="1500" aria-pressed="true">1500m Metric Mile</button>
+          <button type="button" class="ev-btn" data-event="5000" aria-pressed="false">5000m Tempo</button>
+        </div>
+
+        <div class="oval-stage">
+          <svg
+            id="track-svg"
+            viewBox="0 0 560 260"
+            role="img"
+            focusable="false"
+            aria-label="Trackline Dossier 400m blue running track oval and chronometer dial displaying 1500m Metric Mile split pace"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <rect x="8" y="8" width="544" height="244" rx="14" fill="#ffffff" stroke="#c8ced6" stroke-width="2" />
+            <!-- Blue Stadium Track Lanes -->
+            <rect x="34" y="42" width="308" height="176" rx="88" fill="#1543a8" stroke="#103382" stroke-width="2" />
+            <rect x="52" y="60" width="272" height="140" rx="70" fill="none" stroke="#85a6f0" stroke-width="1.4" stroke-dasharray="6 4" />
+            <rect x="68" y="76" width="240" height="108" rx="54" fill="#e5ece7" stroke="#1e5c35" stroke-width="2" />
+            <!-- Start/Finish Line -->
+            <line x1="188" y1="42" x2="188" y2="76" stroke="#ffffff" stroke-width="3" />
+            <text x="188" y="124" text-anchor="middle" fill="#121720" font-family="Consolas, monospace" font-size="13">400M OVAL</text>
+            <text id="svg-lap-text" x="188" y="144" text-anchor="middle" fill="#1e5c35" font-family="Consolas, monospace" font-size="13">3.75 LAPS · 57.7S</text>
+            <!-- Moving Pace Marker on Track -->
+            <g id="runner-dot" transform="translate(188 51)">
+              <circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#121720" stroke-width="2.5" />
+              <circle cx="0" cy="0" r="4" fill="#1543a8" />
+            </g>
+
+            <!-- Split Chronometer Dial -->
+            <g transform="translate(454,130)">
+              <circle cx="0" cy="0" r="72" fill="#f2f3f0" stroke="#121720" stroke-width="2.4" />
+              <circle cx="0" cy="0" r="58" fill="none" stroke="#c8ced6" stroke-width="1.5" stroke-dasharray="3 6" />
+              <line x1="0" y1="-68" x2="0" y2="-56" stroke="#1543a8" stroke-width="2.5" />
+              <line x1="68" y1="0" x2="56" y2="0" stroke="#121720" stroke-width="2" />
+              <line x1="0" y1="68" x2="0" y2="56" stroke="#121720" stroke-width="2" />
+              <line x1="-68" y1="0" x2="-56" y2="0" stroke="#121720" stroke-width="2" />
+              <g id="chrono-hand" transform="rotate(210)">
+                <line x1="0" y1="12" x2="0" y2="-52" stroke="#1543a8" stroke-width="3.2" stroke-linecap="round" />
+                <circle cx="0" cy="0" r="5.5" fill="#121720" />
+              </g>
+              <text id="svg-chrono-val" x="0" y="34" text-anchor="middle" fill="#121720" font-family="Consolas, monospace" font-size="13">3:36.42</text>
+            </g>
+          </svg>
+          <p class="oval-status" id="oval-status" role="status">
+            1500m Metric Mile · 3:36.42 PB · 57.7 s per 400m · 2.18 m stride
+          </p>
+        </div>
+
+        <div class="stat-strip" aria-label="Selected event biomechanics">
+          <div class="stat-tile">
+            <span>Avg 400m split</span>
+            <strong id="st-split">57.7 s</strong>
+          </div>
+          <div class="stat-tile">
+            <span>Cadence</span>
+            <strong id="st-cadence">192 spm</strong>
+          </div>
+          <div class="stat-tile">
+            <span>Stride length</span>
+            <strong id="st-stride">2.18 m</strong>
+          </div>
+          <div class="stat-tile">
+            <span>Closing 200m</span>
+            <strong id="st-kick">26.4 s</strong>
+          </div>
+        </div>
+        <noscript>
+          <p class="nojs-note">JavaScript is disabled. Default 1500m splits and seasonal competition marks remain readable below.</p>
+        </noscript>
+      </section>
+
+      <section class="season-marks lane-wrap" id="marks" aria-labelledby="marks-title" data-reveal>
+        <div class="block-head">
+          <h2 id="marks-title">Season competition ledger</h2>
+          <p>Fictional demonstration meet marks showing tabular alignment. Replace with verified World Athletics results.</p>
+        </div>
+        <div class="marks-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Competition (demo)</th>
+                <th scope="col">Event</th>
+                <th scope="col">Mark</th>
+                <th scope="col">Condition</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">12 May 2026</th>
+                <td>Osaka Twilight Classic</td>
+                <td>1500m</td>
+                <td>3:36.42</td>
+                <td>19 °C · Still</td>
+              </tr>
+              <tr>
+                <th scope="row">04 Jun 2026</th>
+                <td>Oslo Bislett Test Meet</td>
+                <td>800m</td>
+                <td>1:45.88</td>
+                <td>17 °C · Dry</td>
+              </tr>
+              <tr>
+                <th scope="row">21 Jun 2026</th>
+                <td>Zurich Pace Invitational</td>
+                <td>5000m</td>
+                <td>13:24.10</td>
+                <td>16 °C · Cool</td>
+              </tr>
+              <tr>
+                <th scope="row">09 Jul 2026</th>
+                <td>Kobe Relay Trials</td>
+                <td>400m</td>
+                <td>47.14</td>
+                <td>+0.4 m/s</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="training-blocks lane-wrap" id="training" aria-labelledby="training-title" data-reveal>
+        <div class="block-head">
+          <h2 id="training-title">Annual four-phase build</h2>
+          <p>Illustrative distance training macrocycle designed around spring and summer track peaks.</p>
+        </div>
+        <ul class="block-grid">
+          <li class="block-card">
+            <span class="phase-num">Phase 01 · Winter</span>
+            <h3>Aerobic base volume</h3>
+            <p>130 km weekly steady mileage, hill strides and progressive threshold tempos.</p>
+          </li>
+          <li class="block-card">
+            <span class="phase-num">Phase 02 · Early Spring</span>
+            <h3>Lactate threshold blocks</h3>
+            <p>Cruise intervals at 5000m rhythm paired with track mechanics drills twice weekly.</p>
+          </li>
+          <li class="block-card">
+            <span class="phase-num">Phase 03 · Competition</span>
+            <h3>Race-pace sharpening</h3>
+            <p>Specific 400m and 600m repeats on blue synthetic Mondo surface with timed recoveries.</p>
+          </li>
+          <li class="block-card">
+            <span class="phase-num">Phase 04 · Taper</span>
+            <h3>Championship readiness</h3>
+            <p>Reduced total mileage with crisp 200m kick rehearsals and full sleep recovery.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="press-kit lane-wrap" id="press-kit" aria-labelledby="press-title" data-reveal>
+        <div class="press-box">
+          <div>
+            <h2 id="press-title">Press &amp; partnership inquiries</h2>
+            <p>
+              Trackline Dossier and Sora Takahashi are fictional demo identities. Replace the
+              example management email and exportable JSON athlete card before publishing.
+            </p>
+          </div>
+          <div class="press-actions">
+            <button type="button" class="btn btn--concrete" id="export-card-btn" hidden>
+              Download press JSON
+            </button>
+            <a class="btn btn--cobalt" href="mailto:press@trackline.example?subject=Athlete%20press%20inquiry">
+              Email press@trackline.example
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer lane-wrap">
+      <p>Trackline Dossier — Fictional track athlete static template. Replace demo results and email before launch.</p>
+      <a href="#main">Back to top</a>
+    </footer>
+  </body>
+</html>

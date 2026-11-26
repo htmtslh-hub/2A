@@ -1,6 +1,6 @@
 # Cast & Render — 3D Object Studio (`v1.0.0`)
 
-Single-file scroll-scrubbed video landing page (`index.html`) for **Cast & Render**, a fictional 3D object & surface-shader studio at No. 112 Render Lane. Scrolling scrubs an all-intra 1080p studio video frame by frame while three editorial text panels cross-fade in and out over a warm paper wash (`#f2f0ec`) and SVG fractal-noise grain.
+Single-file scroll-scrubbed video landing page (`index.html`) for **Cast & Render**, a fictional 3D object & surface-shader studio at No. 112 Render Lane. Scrolling scrubs an all-intra 1080p studio video frame by frame while three editorial text panels cross-fade in and out over the original warm paper video wash and SVG fractal-noise grain. The separate UI canvas fallback now uses `#f4eff6`; the video veil and its blend remain unchanged.
 
 ## Included Files
 

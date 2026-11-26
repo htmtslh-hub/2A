@@ -11,8 +11,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { getNextCatalogId, syncCustomiseGuide } from './scaffold-template.mjs';
+import { getNextCatalogId, syncCustomiseGuide, assertGeneratedWritesAllowed } from './scaffold-template.mjs';
 import { buildForgeScoreV2Template } from './forgescore-v2-templates.mjs';
+import { assertTemplateDomUniqueness } from './qa-verifier.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '../../../');
@@ -4161,6 +4162,8 @@ export function buildSingleFileHtml(spec) {
 }
 
 export async function compileAndIntegratePrompt(slug, options = {}) {
+  assertGeneratedWritesAllowed(slug);
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error('Invalid template slug');
   const dataPath = path.resolve(__dirname, `data/${slug}.json`);
   if (!fs.existsSync(dataPath)) throw new Error(`Missing prompt data: ${dataPath}`);
   const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
@@ -4180,13 +4183,16 @@ export async function compileAndIntegratePrompt(slug, options = {}) {
     catalogId = getNextCatalogId();
   }
 
+  const spec = extractSpecFromPrompt(data);
+  const html = buildSingleFileHtml(spec);
+  // Reject clones before scaffolding, overwriting source, syncing demos or packaging.
+  assertTemplateDomUniqueness(slug, { html });
+
   const { scaffoldTemplate } = await import('./scaffold-template.mjs');
   if (!fs.existsSync(sourceHtmlPath) || options.forceRebuild) {
     scaffoldTemplate(slug, { tier: accessTier });
   }
 
-  const spec = extractSpecFromPrompt(data);
-  const html = buildSingleFileHtml(spec);
   fs.writeFileSync(sourceHtmlPath, html, 'utf8');
   syncCustomiseGuide(slug, data.title, [data.title, spec.headline, spec.subheadline]);
 

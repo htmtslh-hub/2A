@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### UI and status colors
+
+The ordinary UI ground uses indigo `#202039`; accent text uses `#d9d7f7`. The operational status dot retains its original green accent token. Keep status paint independent when editing the brand palette.

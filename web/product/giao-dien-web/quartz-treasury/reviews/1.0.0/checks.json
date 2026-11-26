@@ -1,0 +1,731 @@
+{
+  "slug": "quartz-treasury",
+  "version": "1.0.0",
+  "date": "2026-11-26T01:27:03.956Z",
+  "os": "win32",
+  "zipBytes": 19494,
+  "sha256": "f3ddec8b95f51e19074247ec696e0a8e9c0a8c36e590091c910caef67dbc6a20",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to maturity ledger",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#main"
+          },
+          {
+            "label": "Quartz Treasury",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#main"
+          },
+          {
+            "label": "Maturity ladder",
+            "href": "#ladder",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#ladder"
+          },
+          {
+            "label": "Bucket schedule",
+            "href": "#allocation-table",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#allocation-table"
+          },
+          {
+            "label": "Custody",
+            "href": "#custody",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#custody"
+          },
+          {
+            "label": "Disclosures",
+            "href": "#compliance",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#compliance"
+          },
+          {
+            "label": "Desk",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#desk"
+          },
+          {
+            "label": "Request sample memo",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#desk"
+          },
+          {
+            "label": "Email desk@quartztreasury.example",
+            "href": "mailto:desk@quartztreasury.example?subject=Treasury%20allocation%20memo",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:desk@quartztreasury.example?subject=Treasury%20allocation%20memo"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to maturity ledger",
+            "colour": "rgb(252, 250, 246)",
+            "background": [
+              82,
+              35,
+              79
+            ],
+            "ratio": 11.77,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Quartz Treasury",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 16.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Maturity ladder",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 16.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(89, 38, 86)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 10.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "folio-label",
+            "text": "Illustrative Sovereign Cash Management M",
+            "colour": "rgb(122, 79, 10)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 6.42,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Structured treasury reserves with transp",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "hero-lead",
+            "text": "Compare four illustrative cash-managemen",
+            "colour": "rgb(74, 63, 72)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 9.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "FIGCAPTION",
+            "text": "30-Day T-Bill Core · $1,000,000 illustra",
+            "colour": "rgb(89, 38, 86)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 10.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sleeve-btn",
+            "text": "Balanced Sovereign",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Replace this fictional demo contact with",
+            "colour": "rgb(74, 63, 72)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 9.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "30-Day T-Bill Core",
+          "colour": "rgb(30, 23, 29)",
+          "width": "3px",
+          "ratio": 16.85
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to maturity ledger",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#main"
+          },
+          {
+            "label": "Quartz Treasury",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#main"
+          },
+          {
+            "label": "Maturity ladder",
+            "href": "#ladder",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#ladder"
+          },
+          {
+            "label": "Bucket schedule",
+            "href": "#allocation-table",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#allocation-table"
+          },
+          {
+            "label": "Custody",
+            "href": "#custody",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#custody"
+          },
+          {
+            "label": "Disclosures",
+            "href": "#compliance",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#compliance"
+          },
+          {
+            "label": "Desk",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#desk"
+          },
+          {
+            "label": "Request sample memo",
+            "href": "#desk",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#desk"
+          },
+          {
+            "label": "Email desk@quartztreasury.example",
+            "href": "mailto:desk@quartztreasury.example?subject=Treasury%20allocation%20memo",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:desk@quartztreasury.example?subject=Treasury%20allocation%20memo"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/quartz-treasury/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 860,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to maturity ledger",
+            "colour": "rgb(252, 250, 246)",
+            "background": [
+              82,
+              35,
+              79
+            ],
+            "ratio": 11.77,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Quartz Treasury",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 16.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Maturity ladder",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 16.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Pause motion",
+            "colour": "rgb(89, 38, 86)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 10.32,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "folio-label",
+            "text": "Illustrative Sovereign Cash Management M",
+            "colour": "rgb(122, 79, 10)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 6.42,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Structured treasury reserves with transp",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "hero-lead",
+            "text": "Compare four illustrative cash-managemen",
+            "colour": "rgb(74, 63, 72)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 9.04,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "FIGCAPTION",
+            "text": "30-Day T-Bill Core · $1,000,000 illustra",
+            "colour": "rgb(89, 38, 86)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 10.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sleeve-btn",
+            "text": "Balanced Sovereign",
+            "colour": "rgb(30, 23, 29)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Replace this fictional demo contact with",
+            "colour": "rgb(74, 63, 72)",
+            "background": [
+              252,
+              250,
+              246
+            ],
+            "ratio": 9.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "30-Day T-Bill Core",
+          "colour": "rgb(30, 23, 29)",
+          "width": "3px",
+          "ratio": 16.85
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [
+        {
+          "selector": ".btn",
+          "failing": []
+        },
+        {
+          "selector": ".site-nav a",
+          "failing": []
+        },
+        {
+          "selector": ".site-footer a",
+          "failing": []
+        }
+      ],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "quartz-treasury/assets/css/style.css",
+    "quartz-treasury/assets/js/main.js",
+    "quartz-treasury/CUSTOMISE.md",
+    "quartz-treasury/index.html",
+    "quartz-treasury/LICENCE.txt",
+    "quartz-treasury/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

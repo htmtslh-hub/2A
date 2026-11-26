@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+The `.hud-brand` and `.hud-btn` surfaces use `rgba(236, 225, 214, 0.88)` with `#2a1f32` ink; hover uses `#f8f1ea`. The blue frame, noise grain and original HUD footer treatment remain independent.

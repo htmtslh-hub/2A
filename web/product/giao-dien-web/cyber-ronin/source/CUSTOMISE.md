@@ -145,3 +145,13 @@ Ask for visible error, expected result, triggering steps, last change, device/br
 ```
 
 Final checklist: known-good backup; verified copy/assets/destinations; tested responsive and keyboard behaviour; no fake business success; correct current online version; documents/secrets/backups excluded from hosting. If a change fails, stop unrelated edits and use Prompt 12 with current and last-good files.
+
+
+### Current UI ground
+
+The page and hero image backing retain the original `#C45A18`. Reference imagery, reveal masks, motion, material colors and existing cream text remain separate. Edit the existing `html, body` and `.hero` background rules in `index.html`.
+
+
+### Visible action palette
+
+The existing Reserve Now `.cart-btn` uses border `#C2DBAA` and text `#E4F1DE` over its original transparent backing. The unchanged page backing supports the artwork; this scoped action gives the loaded interface its mint accent. Preserve all image masks, media, alpha, geometry and motion.

@@ -2,15 +2,15 @@
   "id": "t325",
   "slug": "curved-reel",
   "browser": "153.0.8010.12",
-  "date": "2026-11-11T00:45:52.939Z",
+  "date": "2026-11-25T14:17:05.021Z",
   "demo": "/demos/curved-reel/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "9250c8bc74e8",
-  "sha256": "9250c8bc74e8654f47b688792b6a2801cde56f9f188867325e6c33fff20b6af7",
-  "demoHtmlSha256": "99257fb6c3cbe245bcfef431344627b9dda5d97622aa1c55eb64dda1409e4f98",
-  "demoSha256": "d067f30d7028596fd9a27332a07d756de58213dfb7f1fc6c6aa3a060bb61fa45",
-  "bytes": 761969,
+  "revision": "f80bf625c2ba",
+  "sha256": "f80bf625c2ba71d685f6e91b861bcdb1bebe50c891547009b16c75d2b4cd3dea",
+  "demoHtmlSha256": "ab31619723c3b8d3aa1e37ca1080246af4bd714c8c4aa74289aa1c42cbc363f6",
+  "demoSha256": "9560227a4b1d31a6add92f9f4fa3f3c57c8ee6477c2a08f9222fe08cc905a45e",
+  "bytes": 805862,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.272,
+      "seconds": 8.689,
       "action": "click",
       "selector": "#bNext"
     },
     {
-      "seconds": 5.72,
+      "seconds": 13.285,
       "action": "click",
       "selector": "#bNext"
     },

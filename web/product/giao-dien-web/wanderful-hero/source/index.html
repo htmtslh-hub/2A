@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Barlow:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #000000;
+      --bg: #081b1f;
       --text: #FFFFFF;
       --muted: rgba(255, 255, 255, 0.55);
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -191,8 +191,8 @@
       color: rgba(255, 255, 255, 0.55);
     }
     .wan49-cta-white {
-      background: #FFFFFF;
-      color: #000000;
+      background: #CFEAE6;
+      color: #0B2226;
       font-size: 15px;
       font-weight: 500;
       border-radius: 999px;
@@ -248,7 +248,7 @@
     .wan49-modal.is-open { display: flex; }
     .wan49-modal-box {
       max-width: 480px; width: 100%; border-radius: 26px; padding: 32px;
-      background: #0D1117; color: #fff; border: 1px solid rgba(255, 255, 255, 0.22);
+      background: #10282C; color: #fff; border: 1px solid rgba(255, 255, 255, 0.22);
     }
 
     @media (max-width: 860px) {
@@ -483,11 +483,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

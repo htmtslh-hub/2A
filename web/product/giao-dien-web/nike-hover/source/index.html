@@ -186,8 +186,8 @@
     .nik61-nike-cta:hover { transform: translateY(-4px); }
     .nik61-cta-top {
       width: 100%;
-      background: #FFFFFF;
-      color: #000000;
+      background: #cee7d5;
+      color: #10231b;
       padding: 6px 8px;
       text-align: center;
       font-family: var(--font-serif);
@@ -240,7 +240,7 @@
     .nik61-modal.is-open { display: flex; }
     .nik61-modal-box {
       max-width: 480px; width: 100%; border-radius: 2px; padding: 32px;
-      background: #0A0A0C; color: #fff; border: 1px solid var(--nike-red);
+      background: #14281f; color: #fff; border: 1px solid var(--nike-red);
     }
 
     @media (max-width: 860px) {
@@ -565,11 +565,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

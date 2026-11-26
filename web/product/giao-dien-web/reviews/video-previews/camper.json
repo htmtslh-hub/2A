@@ -2,15 +2,15 @@
   "id": "t75",
   "slug": "camper",
   "browser": "153.0.8010.12",
-  "date": "2026-10-19T07:27:28.035Z",
+  "date": "2026-11-25T13:11:59.600Z",
   "demo": "/demos/camper/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "79ad5224041c",
-  "sha256": "79ad5224041c4564ac1f3a9cab69ccc0021efa51eb1623c26170086938780e9b",
-  "demoHtmlSha256": "26186ede580c6c7d8a7a3830295c364f37884affb10fe9fcf527ca63d40e9190",
-  "demoSha256": "1dc16492c2f45b2302230319f508bb65fb1b164f9e0a5176fb2a899494edfd42",
-  "bytes": 1246487,
+  "revision": "9bfe4702eee1",
+  "sha256": "9bfe4702eee1990b1775008ecca9d66fde6800981c5005304b86ff5fcdecdafd",
+  "demoHtmlSha256": "96f6002b83e95885675017eae59ab768e02cf4daf98755a8586f03fb1ccd5420",
+  "demoSha256": "f7c1561b6e431190a164a819387ee24c24d70d427534635772c5823c8c56b910",
+  "bytes": 1240955,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.524,
+      "seconds": 2.534,
       "action": "camper-select-travel-and-hover-explore"
     },
     {
-      "seconds": 4.904,
+      "seconds": 4.965,
       "action": "camper-select-location-and-hover-signup"
     },
     {

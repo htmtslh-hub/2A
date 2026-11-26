@@ -1,0 +1,653 @@
+{
+  "slug": "faq-cta",
+  "version": "1.0.0",
+  "date": "2026-11-17T09:54:40.174Z",
+  "os": "win32",
+  "zipBytes": 18861,
+  "sha256": "ae7718ba741a5d5be1460d324c6af81bb2d10788b39e9a543aba07fc0326f6d3",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#main"
+          },
+          {
+            "label": "Clear Desk",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#main"
+          },
+          {
+            "label": "Answers",
+            "href": "#answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answers"
+          },
+          {
+            "label": "Quick start",
+            "href": "#quickstart",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#quickstart"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact-us",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#contact-us"
+          },
+          {
+            "label": "Browse the answers",
+            "href": "#answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answers"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#open-template",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#open-template"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#change-colours",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#change-colours"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#mobile-layout",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#mobile-layout"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#offline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#offline"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#save-answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#save-answers"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#answer-links",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answer-links"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#private-search",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#private-search"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#contact"
+          },
+          {
+            "label": "Read the opening guide",
+            "href": "#open-template",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#open-template"
+          },
+          {
+            "label": "Open your email app",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to the index",
+            "href": "#answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answers"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(40, 40, 29)",
+            "background": [
+              250,
+              244,
+              215
+            ],
+            "ratio": 13.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "Clear Desk",
+            "colour": "rgb(40, 40, 29)",
+            "background": [
+              241,
+              217,
+              95
+            ],
+            "ratio": 10.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Your site.Explained.",
+            "colour": "rgb(40, 40, 29)",
+            "background": [
+              241,
+              217,
+              95
+            ],
+            "ratio": 10.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Browse the answers",
+            "colour": "rgb(250, 244, 215)",
+            "background": [
+              40,
+              40,
+              29
+            ],
+            "ratio": 13.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Keep thewhole folder.",
+            "colour": "rgb(250, 244, 215)",
+            "background": [
+              40,
+              40,
+              29
+            ],
+            "ratio": 13.45,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Browse the answers",
+          "colour": "rgb(40, 40, 29)",
+          "width": "3px",
+          "ratio": 10.51
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#main"
+          },
+          {
+            "label": "Clear Desk",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#main"
+          },
+          {
+            "label": "Answers",
+            "href": "#answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answers"
+          },
+          {
+            "label": "Quick start",
+            "href": "#quickstart",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#quickstart"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact-us",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#contact-us"
+          },
+          {
+            "label": "Browse the answers",
+            "href": "#answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answers"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#open-template",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#open-template"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#change-colours",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#change-colours"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#mobile-layout",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#mobile-layout"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#offline",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#offline"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#save-answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#save-answers"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#answer-links",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answer-links"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#private-search",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#private-search"
+          },
+          {
+            "label": "Link to this answer",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#contact"
+          },
+          {
+            "label": "Read the opening guide",
+            "href": "#open-template",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#open-template"
+          },
+          {
+            "label": "Open your email app",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to the index",
+            "href": "#answers",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/faq-cta/index.html#answers"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(40, 40, 29)",
+            "background": [
+              250,
+              244,
+              215
+            ],
+            "ratio": 13.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "Clear Desk",
+            "colour": "rgb(40, 40, 29)",
+            "background": [
+              241,
+              217,
+              95
+            ],
+            "ratio": 10.51,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Your site.Explained.",
+            "colour": "rgb(40, 40, 29)",
+            "background": [
+              241,
+              217,
+              95
+            ],
+            "ratio": 10.51,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Browse the answers",
+            "colour": "rgb(250, 244, 215)",
+            "background": [
+              40,
+              40,
+              29
+            ],
+            "ratio": 13.45,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Keep thewhole folder.",
+            "colour": "rgb(250, 244, 215)",
+            "background": [
+              40,
+              40,
+              29
+            ],
+            "ratio": 13.45,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Browse the answers",
+          "colour": "rgb(40, 40, 29)",
+          "width": "3px",
+          "ratio": 10.51
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "faq-cta/assets/css/style.css",
+    "faq-cta/assets/js/main.js",
+    "faq-cta/CUSTOMISE.md",
+    "faq-cta/index.html",
+    "faq-cta/LICENCE.txt",
+    "faq-cta/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#ececec" />
+<title>NOWHERE — Stay out of the loop, pal</title>
+<meta name="description" content="Vol. 01. Nine looks for going quiet. Spin the ring, pick a fit, tap a dot to shop the item." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter+Tight:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="nwh-header">
+  <nav class="nwh-status" aria-label="Lookbook status and bag">
+    <div class="nwh-status-left">
+      <span id="nwhClock" class="nwh-cap tabular-nums">14:08</span>
+      <span class="nwh-cap" style="display:inline-flex;align-items:center;">
+        <span class="nwh-signal" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="nwh-low-txt">LOW SIGNAL</span>
+      </span>
+    </div>
+
+    <a href="#deck" class="nwh-brand">NOWHERE<span class="nwh-reg">®</span></a>
+
+    <div class="nwh-battery nwh-cap tabular-nums" aria-label="Decorative demo battery: 12 percent">
+      <span class="nwh-bat-box" aria-hidden="true"><span class="nwh-bat-fill"></span></span>
+      <span>12%</span>
+    </div>
+
+    <button type="button" id="motionToggleBtn" class="nwh-pill nwh-motion-btn" aria-pressed="false" aria-label="Toggle motion">
+      MOTION: ON
+    </button>
+
+    <button type="button" id="nwhBagBtn" class="nwh-pill nwh-bag-btn" aria-label="Open current look receipt">
+      BAG (<span id="nwhBagCount" class="nwh-bag-count tabular-nums">0</span>)
+    </button>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- SECTION 1: 100svh 3D RING & RECEIPT LOOKBOOK DECK -->
+  <section id="deck" class="nwh-deck" aria-label="NOWHERE Vol. 01 Interactive Lookbook">
+    <h1 class="nwh-sr-only">Stay out of the loop, <i>pal.</i></h1>
+    <p class="nwh-sr-only">Vol. 01. Nine looks for going quiet. Spin the ring, choose a fit, tap a dot to shop the item.</p>
+
+    <div id="nwhCodemark" class="nwh-codemark" aria-hidden="true"></div>
+
+    <button type="button" id="nwhLooksBtn" class="nwh-pill nwh-looks-trigger nav-toggle" data-menu-pattern="drawer" aria-expanded="false" aria-controls="nwhDrawer">
+      LOOKS
+    </button>
+
+    <div class="nwh-view-switch" role="group" aria-label="Display mode">
+      <button type="button" id="nwhRingBtn" class="nwh-view-btn nwh-cap" aria-pressed="true">RING</button>
+      <button type="button" id="nwhGridBtn" class="nwh-view-btn nwh-cap" aria-pressed="false">GRID</button>
+    </div>
+
+    <div id="nwhStage" class="nwh-stage has-custom-cursor" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Looks — arrow keys turn the ring, Enter opens the look">
+      <div id="nwhCrowd" class="nwh-crowd"></div><noscript><img class="nwh-static-look" src="assets/img/look-1.webp" alt="Somewhere Else — the first look in the nine-look collection"></noscript>
+      <div id="nwhGridCaps" class="nwh-grid-captions" aria-hidden="true"></div>
+      <div id="nwhSweep" class="nwh-sweep" aria-hidden="true"></div>
+      <div id="nwhCursor" class="nwh-cursor" aria-hidden="true">
+        <span id="nwhCursorLabel" class="nwh-cursor-inner nwh-cap">DRAG</span>
+      </div>
+      <div id="nwhLive" class="nwh-sr-only" aria-live="polite">Look 1: Somewhere Else</div>
+    </div>
+
+    <div class="nwh-dock">
+      <div class="nwh-dock-left">
+        <div class="nwh-counter-row">
+          <span id="nwhCounter" class="nwh-cap tabular-nums">01 / 09</span>
+          <button type="button" id="nwhAutoBtn" class="nwh-round-mini" aria-pressed="true" aria-label="Pause or play ring rotation">
+            <svg focusable="false" id="nwhAutoIcon" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <rect x="2.2" y="2" width="2.4" height="8" fill="currentColor"></rect>
+              <rect x="7.4" y="2" width="2.4" height="8" fill="currentColor"></rect>
+            </svg>
+          </button>
+          <button type="button" id="nwhNextBtn" class="nwh-round-mini" data-next-preview aria-label="Next look">
+            <svg focusable="false" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+              <path d="M4 2.2L8.2 6L4 9.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="nwhLookTitle" class="nwh-look-title">SOMEWHERE ELSE</div>
+      </div>
+
+      <div id="nwhDockPieces" class="nwh-dock-pieces"></div>
+
+      <div class="nwh-dock-right">
+        <span class="nwh-cap nwh-shop-label">SHOP THIS FIT</span>
+        <button type="button" id="nwhShopFitBtn" class="nwh-shop-cta" aria-label="Shop this fit">
+          <svg focusable="false" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- FOCUS LOOK VIEW -->
+    <div id="nwhFocus" class="nwh-focus" role="dialog" aria-modal="true" aria-labelledby="nwhFocusName" aria-hidden="true">
+      <div class="nwh-focus-top">
+        <div class="nwh-focus-heading">
+          <span id="nwhFocusNum" class="tabular-nums">01.</span>
+          <i id="nwhFocusName">Somewhere Else</i>
+        </div>
+        <button type="button" id="nwhFocusClose" class="nwh-focus-close" aria-label="Close look view">
+          <svg focusable="false" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M4.5 4.5l11 11M15.5 4.5l-11 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="nwhFocusStage" class="nwh-focus-stage"></div>
+      <div class="nwh-focus-hint nwh-cap">TAP A DOT TO SHOP THIS ITEM</div>
+
+      <!-- RECEIPT -->
+      <aside id="nwhReceipt" class="nwh-receipt" aria-label="Look receipt and sizing" aria-hidden="true">
+        <div class="nwh-rcp-head">
+          <div class="nwh-rcp-logo">NOWHERE<span class="nwh-reg">®</span></div>
+          <div class="nwh-cap">VOL. 01 · TILL 0004 · LISBON</div>
+          <div id="nwhRcpLook" class="nwh-cap">LOOK 01 — SOMEWHERE ELSE</div>
+        </div>
+        <div id="nwhRcpLines" class="nwh-rcp-lines"></div>
+        <div class="nwh-rcp-bundle">
+          <div id="nwhRcpMsg" class="nwh-rcp-msg nwh-cap"></div>
+          <div class="nwh-rcp-sub-rows">
+            <div class="nwh-rcp-row nwh-cap">
+              <span>SUBTOTAL</span>
+              <span id="nwhRcpSub" class="tabular-nums">$142</span>
+            </div>
+            <div class="nwh-rcp-row nwh-cap" style="margin-top:4px;color:var(--muted);">
+              <span>WHOLE FIT −10%</span>
+              <span id="nwhRcpDisc" class="tabular-nums">−$14.20</span>
+            </div>
+          </div>
+          <div class="nwh-rcp-total-row">
+            <span class="nwh-cap">TOTAL</span>
+            <span id="nwhRcpTotal" class="nwh-rcp-total-val tabular-nums">$127.80</span>
+          </div>
+          <button type="button" id="nwhWholeBtn" class="nwh-whole-cta nwh-cap">
+            <span id="nwhWholeLabel">ADD WHOLE FIT TO BAG</span>
+            <svg focusable="false" class="nwh-arrow" viewBox="0 0 20 12" width="18" height="11" aria-hidden="true">
+              <path d="M1 6h16M12.5 1.5L17.5 6l-5 4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="nwh-rcp-foot">
+          <div class="nwh-barcode" aria-hidden="true"></div>
+          <div class="nwh-cap">DEMO BAG · NO CHECKOUT OR ORDER SUBMISSION.</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SECTION 2: VOL. 01 NINE LOOKS ARCHIVE LEDGER -->
+  <section id="archive" class="nwh-section nwh-reveal" aria-labelledby="nwhArchiveHeading">
+    <div class="nwh-sec-head">
+      <div>
+        <div class="nwh-cap" style="margin-bottom:8px;">VOL. 01 · COMPLETE INDEX</div>
+        <h2 id="nwhArchiveHeading" class="nwh-sec-title">Nine Fits For <i>Going Quiet</i></h2>
+      </div>
+      <p class="nwh-sec-sub">Shot from an 8.4-metre overhead rig in our Lisbon studio. Select any look below to jump the 3D carousel ring and open its itemized thermal receipt.</p>
+    </div>
+    <div id="nwhLedgerGrid" class="nwh-ledger-grid"><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="0" role="img" aria-label="Look 1: Somewhere Else" style="background-image:url('assets/img/look-1.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 01</span><span class="nwh-cap tabular-nums">FIT $127.80</span></div><h3 class="nwh-ledger-name">Somewhere Else</h3><p class="nwh-cap">Ribbed Tank Top · Striped Open Shirt · Braided Belt</p><a href="#deck" class="nwh-pill" data-jump-look="0">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="1" role="img" aria-label="Look 2: Dial-Up" style="background-image:url('assets/img/look-2.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 02</span><span class="nwh-cap tabular-nums">FIT $291.60</span></div><h3 class="nwh-ledger-name">Dial-Up</h3><p class="nwh-cap">Corduroy Trucker · Pleated Shorts · Suede Moccasin</p><a href="#deck" class="nwh-pill" data-jump-look="1">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="2" role="img" aria-label="Look 3: Long Walks" style="background-image:url('assets/img/look-3.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 03</span><span class="nwh-cap tabular-nums">FIT $246.60</span></div><h3 class="nwh-ledger-name">Long Walks</h3><p class="nwh-cap">Polar Fleece Zip · Nylon Hike Shorts · Mesh Trainers</p><a href="#deck" class="nwh-pill" data-jump-look="2">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="3" role="img" aria-label="Look 4: Low Battery" style="background-image:url('assets/img/look-4.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 04</span><span class="nwh-cap tabular-nums">FIT $255.60</span></div><h3 class="nwh-ledger-name">Low Battery</h3><p class="nwh-cap">Yellow Anorak Shell · Fleece Joggers · Chunky Sandals</p><a href="#deck" class="nwh-pill" data-jump-look="3">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="4" role="img" aria-label="Look 5: No Reply" style="background-image:url('assets/img/look-5.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 05</span><span class="nwh-cap tabular-nums">FIT $322.20</span></div><h3 class="nwh-ledger-name">No Reply</h3><p class="nwh-cap">Navy Rollneck Knit · Wool Trousers · Leather Mary Janes</p><a href="#deck" class="nwh-pill" data-jump-look="4">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="5" role="img" aria-label="Look 6: Analog" style="background-image:url('assets/img/look-6.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 06</span><span class="nwh-cap tabular-nums">FIT $360.00</span></div><h3 class="nwh-ledger-name">Analog</h3><p class="nwh-cap">Corduroy Blazer · Black Slim Jeans · Desert Boots</p><a href="#deck" class="nwh-pill" data-jump-look="5">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="6" role="img" aria-label="Look 7: Rewind" style="background-image:url('assets/img/look-7.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 07</span><span class="nwh-cap tabular-nums">FIT $266.40</span></div><h3 class="nwh-ledger-name">Rewind</h3><p class="nwh-cap">Faded Black Hoodie · Carpenter Trousers · Retro Court Sneaker</p><a href="#deck" class="nwh-pill" data-jump-look="6">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="7" role="img" aria-label="Look 8: Out Of Office" style="background-image:url('assets/img/look-8.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 08</span><span class="nwh-cap tabular-nums">FIT $185.40</span></div><h3 class="nwh-ledger-name">Out Of Office</h3><p class="nwh-cap">Linen Camp Shirt · Pleated Bermuda · Leather Slides</p><a href="#deck" class="nwh-pill" data-jump-look="7">INSPECT IN 3D RING</a></article><article class="nwh-ledger-card"><div class="nwh-ledger-fig" data-ledger-fig="8" role="img" aria-label="Look 9: Paper Maps" style="background-image:url('assets/img/look-9.webp')"></div><div class="nwh-ledger-top"><span class="nwh-cap tabular-nums">LOOK 09</span><span class="nwh-cap tabular-nums">FIT $264.60</span></div><h3 class="nwh-ledger-name">Paper Maps</h3><p class="nwh-cap">Rugby Top · Tapered Khakis · Suede Low-Tops</p><a href="#deck" class="nwh-pill" data-jump-look="8">INSPECT IN 3D RING</a></article></div>
+  </section>
+
+  <!-- SECTION 3: INTERACTIVE WHOLE-FIT BUNDLE CALCULATOR -->
+  <section id="bundle-calc" class="nwh-section nwh-reveal" aria-labelledby="nwhCalcHeading">
+    <div class="nwh-sec-head">
+      <div>
+        <div class="nwh-cap" style="margin-bottom:8px;">TILL 0004 · AUTOMATIC PAIRING</div>
+        <h2 id="nwhCalcHeading" class="nwh-sec-title">Custom 3-Piece <i>Fit Estimator</i></h2>
+      </div>
+      <p class="nwh-sec-sub">Mix any top/outerwear, bottom, and footwear or accessory across Vol. 01 to preview the automatic 10% quiet-uniform reduction.</p>
+    </div>
+    <div class="nwh-builder">
+      <div>
+        <div class="nwh-cap">01 · TOP OR OUTERWEAR</div>
+        <div id="nwhSlotTop" class="nwh-slot-row"></div>
+        <div class="nwh-cap" style="margin-top:20px;">02 · TROUSER OR SHORT</div>
+        <div id="nwhSlotBot" class="nwh-slot-row"></div>
+        <div class="nwh-cap" style="margin-top:20px;">03 · FOOTWEAR OR ACCESSORY</div>
+        <div id="nwhSlotAcc" class="nwh-slot-row"></div>
+      </div>
+      <div style="border-left:1px dashed rgba(0,0,0,0.28);padding-left:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;">
+        <div>
+          <div class="nwh-cap">CUSTOM RECEIPT PREVIEW</div>
+          <div id="nwhCustomSummary" style="margin-top:14px;display:flex;flex-direction:column;gap:8px;"></div>
+        </div>
+        <div>
+          <div class="nwh-rcp-row nwh-cap">
+            <span>RAW SUBTOTAL</span>
+            <span id="nwhCalcSub" class="tabular-nums">$276</span>
+          </div>
+          <div class="nwh-rcp-row nwh-cap" style="color:var(--muted);margin-top:4px;">
+            <span>3-PIECE PAIRING −10%</span>
+            <span id="nwhCalcDisc" class="tabular-nums">−$27.60</span>
+          </div>
+          <div class="nwh-rcp-total-row" style="margin-top:10px;">
+            <span class="nwh-cap">BUNDLE TOTAL</span>
+            <span id="nwhCalcTotal" class="nwh-rcp-total-val tabular-nums">$248.40</span>
+          </div>
+          <button type="button" id="nwhCalcAddBtn" class="nwh-whole-cta nwh-cap" style="margin-top:14px;">
+            <span>ADD CUSTOM 3-PIECE TO BAG</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: FABRICATION & GARMENT PROVENANCE -->
+  <section id="places" class="nwh-section nwh-reveal" aria-labelledby="nwhProvHeading">
+    <div class="nwh-sec-head">
+      <div>
+        <div class="nwh-cap" style="margin-bottom:8px;">MATERIAL PROVENANCE · PORTUGAL &amp; ITALY</div>
+        <h2 id="nwhProvHeading" class="nwh-sec-title">Built Without <i>Broadcast</i></h2>
+      </div>
+      <p class="nwh-sec-sub">Zero external chest logos, unbleached internal care labels, and small-lot dye baths milled within 340 km of our Lisbon cutting room.</p>
+    </div>
+    <div class="nwh-provenance-grid">
+      <article class="nwh-prov-card">
+        <div class="nwh-prov-num tabular-nums">430 gsm</div>
+        <h3 class="nwh-cap" style="margin-bottom:8px;">14-WALE CORDUROY &amp; FLEECE</h3>
+        <p style="color:var(--muted);">Pigment-washed in Guimarães for chalky dry handfeel on the Corduroy Trucker, Corduroy Blazer, and Faded Black Hoodie.</p>
+      </article>
+      <article class="nwh-prov-card">
+        <div class="nwh-prov-num tabular-nums">0.0%</div>
+        <h3 class="nwh-cap" style="margin-bottom:8px;">EXTERNAL LOGO NOISE</h3>
+        <p style="color:var(--muted);">Every Vol. 01 garment carries its edition stamp strictly inside the left pocket bag with woven cotton size tabs.</p>
+      </article>
+      <article class="nwh-prov-card">
+        <div class="nwh-prov-num tabular-nums">48 hrs</div>
+        <h3 class="nwh-cap" style="margin-bottom:8px;">TILL 0004 DISPATCH</h3>
+        <p style="color:var(--muted);">Packed in recycled grey kraft sleeves with your printed thermal manifest from Rua do Poço dos Negros, Lisbon.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SECTION 5: LETTERS & POSTCARDS -->
+  <section id="letters" class="nwh-section nwh-reveal" aria-labelledby="nwhLettersHeading">
+    <div class="nwh-sec-head">
+      <div>
+        <div class="nwh-cap" style="margin-bottom:8px;">POSTCARDS · TWICE A YEAR</div>
+        <h2 id="nwhLettersHeading" class="nwh-sec-title">Paper Mail, <i>No Push Alerts</i></h2>
+      </div>
+      <p class="nwh-sec-sub">Preview the postcard form. Demo only: no address is stored and no email or postcard is sent.</p>
+    </div>
+    <form id="nwhPostcardForm" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+      <label for="nwhEmail" class="nwh-sr-only">Email for Vol. 02 postcard</label>
+      <input id="nwhEmail" type="email" required placeholder="NAME@DOMAIN.COM" class="nwh-cap" style="min-height:44px;padding:0 18px;border:1px dashed var(--ink);border-radius:999px;background:var(--paper);min-width:260px;flex:1;max-width:420px;" />
+      <button type="submit" class="nwh-pill is-solid" style="min-height:44px;padding:0 24px;">PREVIEW POSTCARD FORM</button>
+    </form><p id="nwhPostcardStatus" role="status" class="nwh-cap" style="margin-top:16px"></p>
+  </section>
+</main>
+
+<!-- LEFT LOOKS DRAWER -->
+<aside id="nwhDrawer" class="nwh-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Looks index drawer">
+  <div>
+    <div class="nwh-drawer-top">
+      <span class="nwh-cap">LOOKS · VOL. 01</span>
+      <button type="button" id="nwhDrawerClose" class="nwh-pill">CLOSE</button>
+    </div>
+    <ol id="nwhDrawerList" class="nwh-drawer-list"></ol>
+  </div>
+  <nav class="nwh-drawer-nav" aria-label="Editorial chapters">
+    <a href="#deck" class="nwh-pill" aria-current="page">Vol. 01</a>
+    <a href="#places" class="nwh-pill">Places</a>
+    <a href="#letters" class="nwh-pill">Letters</a>
+    <a href="#letters" class="nwh-pill">Postcards</a>
+  </nav>
+</aside>
+
+<div id="nwhToast" class="nwh-toast nwh-cap" role="status" aria-live="polite">ITEM ADDED TO YOUR BAG.</div>
+
+<footer class="nwh-footer nwh-cap">
+  <span>NOWHERE® STUDIO · VOL. 01 · TILL 0004 · LISBON</span>
+  <span>NINE LOOKS FOR GOING QUIET · ALL RIGHTS RESERVED</span>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

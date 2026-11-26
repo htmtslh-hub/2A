@@ -6,7 +6,7 @@ Adapt **RIVR** (`index.html`) for your own DeFi liquid staking protocol, smart v
 
 | Literal String | Count | Location & Role |
 | :--- | :---: | :--- |
-| `Fluid Asset Streams` | `4` | `<title>`, OpenGraph title, ARIA label, and `#heroHeadline` (`80px`, `#5E6470`) |
+| `Fluid Asset Streams` | `4` | `<title>`, OpenGraph title, ARIA label, and `#heroHeadline` (`80px`, `#4c696d`) |
 | `Fluid Staking` | `4` | Meta description, OpenGraph description, `#heroBadge`, and modal header |
 | `Book Demo` | `1` | Right navbar pill button (`#bookDemoBtn`, `rgba(30, 50, 90, 0.8)`) |
 | `5.2K` | `2` | Bottom-left glass card `#yieldersCount` and `VAULTS.strivr.yielders` |
@@ -31,8 +31,8 @@ Adapt **RIVR** (`index.html`) for your own DeFi liquid staking protocol, smart v
 5. **Interactive Smart Vault Strategy Pills:** Edit `.vault-pill` buttons (`stRIVR Liquid Vault`, `NFT Floor Stream`, `Delta-Neutral Treasury`) and the `VAULTS` object in `<script>`.
 6. **Live Vault Readout Bar:** Customise `14.8%` (`3`), `$184.2M` (`2`), and `< 1.2s` in `#vaultReadoutBar`.
 7. **Bottom-Left Yielders Card:** Replace `5.2K` (`2`), `Active Yielders` (`1`), and `Join Discord` (`1`) inside `#bottomLeftCard`.
-8. **Bottom-Right Faux-Cutout Corner:** Edit `Documentation` (`2`) and `Library` (`3`) inside `#bottomRightCorner`. Keep the two `56×56` `<svg>` mask paths (`fill="#f0f0f0"`) matching `--bg-canvas`.
-9. **Canvas & Navy Color Tokens:** Update `--bg-canvas` (`#f0f0f0`), `--ink-slate` (`#5E6470`), and `--ink-navy-90` (`rgba(30, 50, 90, 0.9)`).
+8. **Bottom-Right Faux-Cutout Corner:** Edit `Documentation` (`2`) and `Library` (`3`) inside `#bottomRightCorner`. The two `56×56` `<svg>` cutout masks (`.cutout-mask-top path, .cutout-mask-left path`) inherit `fill: var(--bg-canvas)` via CSS so they always stay seamless with `--bg-canvas`.
+9. **Canvas & Navy Color Tokens:** Update `--bg-canvas` (`#edf6f5`), `--ink-slate` (`#4c696d`), and `--ink-navy-90` (`rgba(19, 58, 34, 0.9)`).
 10. **Institutional Demo Modal:** Customise `#rivrModal`, `#rivrDemoForm`, and replace `protocol@rivr.example` (`2`).
 
 ## 12 AI Prompts
@@ -49,3 +49,8 @@ Adapt **RIVR** (`index.html`) for your own DeFi liquid staking protocol, smart v
 10. **Adjust Hero Border Radius:** `"Change .hero-card border-radius on desktop from 3rem to 2.25rem and match .bottom-right-cutout border-top-left-radius."`
 11. **Switch Font to Inter:** `"Load Inter:wght@400;500 from Google Fonts and update --font-helvetica to prioritize Inter."`
 12. **Translate UI to Japanese:** `"Translate all visible navigation links, hero copy, vault pills, and modal labels in index.html to Japanese."`
+
+
+### Current UI palette
+
+Ordinary outer canvas and ink tokens use `--bg-canvas: #edf6f5`, `--ink-slate: #4c696d`, and `--ink-navy-90/80/60` (`rgba(19, 58, 34, 0.9/0.8/0.6)`). The `.cutout-mask-top path, .cutout-mask-left path` CSS fill follows `var(--bg-canvas)` (`#edf6f5`) to keep the inverse-radius cutout seamless while keeping SVG path geometry, hero fluid video, and glass panes unchanged.

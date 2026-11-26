@@ -2,15 +2,15 @@
   "id": "t85",
   "slug": "murmur",
   "browser": "153.0.8010.12",
-  "date": "2026-10-21T01:52:46.316Z",
+  "date": "2026-11-25T13:12:22.402Z",
   "demo": "/demos/murmur/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "b848e4f94ae7",
-  "sha256": "b848e4f94ae7e749d0145da46842be44968b1cb6c72314328981be2d451e4ea6",
-  "demoHtmlSha256": "a73e0c50e040d4e2911b58d69e828ca30a684cd4c784e758e2b03ba5866de05b",
-  "demoSha256": "621ed38ff50c1df64ef45ae89b1311eef628412b4b1a537d9e5b41757a877502",
-  "bytes": 464319,
+  "revision": "64c57da4363c",
+  "sha256": "64c57da4363c681d5ae5748f124204cffe4362418d8377f909200b2a75d690ba",
+  "demoHtmlSha256": "c01f89afc22921034c65d81d1233a86c084c930e8f105e6093520a38a9a45bc4",
+  "demoSha256": "f7170caaf363cd99b0e8ccfc8174fff517a54a1b99f8887d8fd32bdcea62723c",
+  "bytes": 472355,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.581,
+      "seconds": 3.211,
       "action": "murmur-toggle-play"
     },
     {
-      "seconds": 4.937,
+      "seconds": 5.663,
       "action": "murmur-open-platform-and-switch-episode"
     },
     {

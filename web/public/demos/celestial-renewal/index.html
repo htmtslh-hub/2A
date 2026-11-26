@@ -14,10 +14,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0a0608;
+      --bg: #281a14;
       --fg: #ffffff;
       --muted: rgba(255, 255, 255, 0.76);
-      --border: rgba(255, 255, 255, 0.18);
+      --border: rgba(250, 243, 233, 0.18);
       --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -61,7 +61,7 @@
     }
     .cel89-nav-links a:hover { color: #ffffff; }
     .cel89-btn-pill {
-      background: #ffffff; color: #000000; padding: 13px 30px; border-radius: 999px; border: 0;
+      background: #efc5a8; color: #281a14; padding: 13px 30px; border-radius: 999px; border: 0;
       font-weight: 500; font-size: 14px; letter-spacing: 0.02em; cursor: pointer;
     }
 
@@ -140,6 +140,14 @@
 
     @media (max-width: 860px) {
       .cel89-nav-links { display: none; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 480px) {
+      .cel89-navbar { padding: 12px 12px !important; gap: 8px !important; }
+      .cel89-logo { font-size: 18px !important; }
+      .cel89-navbar > div:last-child { gap: 6px !important; }
+      .cel89-btn-pill, #motionToggleBtn { padding: 7px 10px !important; font-size: 11.5px !important; white-space: nowrap; }
     }
   </style>
 </head>
@@ -350,11 +358,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

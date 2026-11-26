@@ -2,15 +2,15 @@
   "id": "t231",
   "slug": "ai-workflow-hero",
   "browser": "153.0.8010.12",
-  "date": "2026-11-04T13:38:40.544Z",
+  "date": "2026-11-25T13:09:40.987Z",
   "demo": "/demos/ai-workflow-hero/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "2ca3d032045a",
-  "sha256": "2ca3d032045a01660f3361b1504b16930c3b3b9a0a656e3c75fdb6610e7a3fb0",
-  "demoHtmlSha256": "7373cefbb498554ea33a97e072e4f2416199935eb5b5a75a99fe488e31c91bee",
-  "demoSha256": "5da53ad169077b5835e1d07433973aa1f8f3ebe789dcef9249fa7e868b44e5bb",
-  "bytes": 1280239,
+  "revision": "793887218f62",
+  "sha256": "793887218f62a80f37120885f677da4622684652e29fd8d47bb71231a9d90c70",
+  "demoHtmlSha256": "dc21d82b644fcc397359f4290ecc6243675faff479633cf7b453f8236632d3c9",
+  "demoSha256": "1e2e1bd769a92b963633778e3f5f3defcfba5336a154a45de17b2bd746065775",
+  "bytes": 1665077,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.464,
+      "seconds": 2.668,
       "action": "click",
       "selector": "#cycleSignalBtn"
     },
     {
-      "seconds": 4.842,
+      "seconds": 4.998,
       "action": "click",
       "selector": "#cycleSignalBtn"
     },

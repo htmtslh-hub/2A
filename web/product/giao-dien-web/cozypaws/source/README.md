@@ -9,9 +9,9 @@ A viewport-height (`h-screen`, no scroll) pet store hero section built with **Re
   - **Tablet (`md` to `lg`)**: `text-7xl` display heading, `160px` / `120px` side cards at `top-[80px]`, and `60vh` / `75vh` / `60vh` bottom pet gallery.
   - **Mobile (below `md`)**: Compact `36px` centered heading, subtitle, `Explore Products` CTA pill, side-by-side product & video cards, `98K+ | 4.6★` stat strip, and 3-column bottom pet trio.
 - **Color Palette**:
-  - Mint background: `#EFFDF0`
-  - Primary dark green: `#1a3d1a` (hover `#2a5a2a`)
-  - Orange accent: `#E86A10` (hover `#d45e0d`)
+  - Blush background: `#F6E8EB`
+  - Primary plum: `#4B303C` (hover `#674956`)
+  - Brown accent: `#73513D` (hover `#5C3E2D`)
 
 ## Quick Start
 

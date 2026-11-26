@@ -1,0 +1,765 @@
+{
+  "slug": "vellum-storyboard",
+  "version": "1.0.0",
+  "date": "2026-11-26T02:33:52.193Z",
+  "os": "win32",
+  "zipBytes": 20104,
+  "sha256": "0e316371e44648e3c9224c4e15847f9f59522b7e5ecfa84c39eaab341be5a817",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#main"
+          },
+          {
+            "label": "Vellum Storyboard",
+            "href": "#stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#stage"
+          },
+          {
+            "label": "Preset Stage",
+            "href": "#stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#stage"
+          },
+          {
+            "label": "Chapter Beats",
+            "href": "#beats",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#beats"
+          },
+          {
+            "label": "Kit Specs",
+            "href": "#specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#specs"
+          },
+          {
+            "label": "Shot-List Lab",
+            "href": "#composer",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#composer"
+          },
+          {
+            "label": "Build shot-list",
+            "href": "#composer",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#composer"
+          },
+          {
+            "label": "Email hello@vellumstoryboard.example",
+            "href": "mailto:hello@vellumstoryboard.example?subject=Vellum%20Storyboard%20Licence%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@vellumstoryboard.example?subject=Vellum%20Storyboard%20Licence%20Enquiry"
+          },
+          {
+            "label": "hello@vellumstoryboard.example",
+            "href": "mailto:hello@vellumstoryboard.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@vellumstoryboard.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#stage"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "vs-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              29,
+              60,
+              138
+            ],
+            "ratio": 10.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Vellum Storyboard",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 15.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Preset Stage",
+            "colour": "rgb(75, 82, 99)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 7.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-btn vs-btn--ghost",
+            "text": "Pause motion",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-cap",
+            "text": "Illustrative vector storyboard matrix; s",
+            "colour": "rgb(75, 82, 99)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-kicker",
+            "text": "Editorial Motion Library · Static Kit (D",
+            "colour": "rgb(168, 36, 36)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 6.5,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Compose chapters before the first frame.",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 15.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-mono",
+            "text": "cubic-bezier(0.22, 1.00, 0.36, 1.00)",
+            "colour": "rgb(24, 52, 122)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 11.6,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Opening Establish",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-badge",
+            "text": "01 · Motion Engine",
+            "colour": "rgb(168, 36, 36)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-summary",
+            "text": "Sequence ready: 4 chapters · 17 s total ",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              236,
+              231,
+              220
+            ],
+            "ratio": 14.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "hello@vellumstoryboard.example",
+            "colour": "rgb(24, 52, 122)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 10.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle preset",
+          "colour": "rgb(24, 52, 122)",
+          "width": "2px",
+          "ratio": 10.56
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#main"
+          },
+          {
+            "label": "Vellum Storyboard",
+            "href": "#stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#stage"
+          },
+          {
+            "label": "Preset Stage",
+            "href": "#stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#stage"
+          },
+          {
+            "label": "Chapter Beats",
+            "href": "#beats",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#beats"
+          },
+          {
+            "label": "Kit Specs",
+            "href": "#specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#specs"
+          },
+          {
+            "label": "Shot-List Lab",
+            "href": "#composer",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#composer"
+          },
+          {
+            "label": "Build shot-list",
+            "href": "#composer",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#composer"
+          },
+          {
+            "label": "Email hello@vellumstoryboard.example",
+            "href": "mailto:hello@vellumstoryboard.example?subject=Vellum%20Storyboard%20Licence%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@vellumstoryboard.example?subject=Vellum%20Storyboard%20Licence%20Enquiry"
+          },
+          {
+            "label": "hello@vellumstoryboard.example",
+            "href": "mailto:hello@vellumstoryboard.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@vellumstoryboard.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#stage",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/vellum-storyboard/index.html#stage"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "vs-skip",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              29,
+              60,
+              138
+            ],
+            "ratio": 10.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Vellum Storyboard",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 15.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Preset Stage",
+            "colour": "rgb(75, 82, 99)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 7.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-btn vs-btn--ghost",
+            "text": "Pause motion",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.39,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-cap",
+            "text": "Illustrative vector storyboard matrix; s",
+            "colour": "rgb(75, 82, 99)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-kicker",
+            "text": "Editorial Motion Library · Static Kit (D",
+            "colour": "rgb(168, 36, 36)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 6.5,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Compose chapters before the first frame.",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 15.85,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-mono",
+            "text": "cubic-bezier(0.22, 1.00, 0.36, 1.00)",
+            "colour": "rgb(24, 52, 122)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 11.6,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H3",
+            "text": "Opening Establish",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 17.39,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-badge",
+            "text": "01 · Motion Engine",
+            "colour": "rgb(168, 36, 36)",
+            "background": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 7.14,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "vs-summary",
+            "text": "Sequence ready: 4 chapters · 17 s total ",
+            "colour": "rgb(23, 26, 34)",
+            "background": [
+              236,
+              231,
+              220
+            ],
+            "ratio": 14.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "hello@vellumstoryboard.example",
+            "colour": "rgb(24, 52, 122)",
+            "background": [
+              247,
+              244,
+              238
+            ],
+            "ratio": 10.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle preset",
+          "colour": "rgb(24, 52, 122)",
+          "width": "2px",
+          "ratio": 10.56
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "vellum-storyboard/assets/css/style.css",
+    "vellum-storyboard/assets/js/main.js",
+    "vellum-storyboard/CUSTOMISE.md",
+    "vellum-storyboard/index.html",
+    "vellum-storyboard/LICENCE.txt",
+    "vellum-storyboard/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

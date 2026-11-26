@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary outer studio backdrop, HUD chrome, and accents use `--paper: #f3f7ef`, `--ink: #10231b`, `--fg: #f3f7ef`, `--accent: #166a3b`, `--accent-text: #28be6c`, and `--border: rgba(243, 247, 239, 0.14)` (original alphas preserved). Keep the `.trend` paper radial gradient required by `.piece.cutout-white` `mix-blend-mode: multiply` unchanged.

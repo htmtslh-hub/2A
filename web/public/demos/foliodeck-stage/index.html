@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foliodeck Stage — Editorial Pitch Deck Studio (Demo)</title>
+  <meta name="description" content="Dark forest theatre-stage presentation template featuring five interactive slides with finite SVG motion, keyboard arrow support, speaker script scratchpad and Markdown export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="fd-header">
+    <div class="fd-wrap fd-nav-bar">
+      <a class="fd-brand" href="#stage">
+        <svg class="fd-icon" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="14" r="12" fill="#E8C56E"/>
+          <rect x="8" y="9" width="12" height="10" rx="2" fill="none" stroke="#0D1916" stroke-width="2.2"/>
+          <line x1="11" y1="14" x2="17" y2="14" stroke="#0D1916" stroke-width="2"/>
+        </svg>
+        <span>Foliodeck Stage</span>
+      </a>
+
+      <nav class="fd-nav" aria-label="Primary navigation">
+        <ul id="fdMenuList" class="fd-menu">
+          <li><a href="#stage">Keynote Stage</a></li>
+          <li><a href="#outline">Five Slides</a></li>
+          <li><a href="#cues">Speaker Cue</a></li>
+          <li><a href="#formats">Deliverables</a></li>
+          <li><a href="#script">Script Export</a></li>
+        </ul>
+      </nav>
+
+      <div class="fd-bar-right">
+        <button id="motionToggleBtn" class="fd-btn fd-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button id="fdMenuBtn" class="fd-btn fd-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="fdMenuList">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="stage" class="fd-hero">
+      <div class="fd-wrap">
+        <figure class="fd-deck-frame" aria-labelledby="fdSlideCaption">
+          <div class="fd-deck-top">
+            <span class="fd-pill-tag">KEYNOTE DECK 2026 · DEMO</span>
+            <span id="fdSlideCounter" class="fd-counter fd-num">01 / 05 · Opening Thesis</span>
+          </div>
+
+          <div class="fd-slide-grid">
+            <div class="fd-slide-copy">
+              <p id="fdSlideKicker" class="fd-kicker">Slide 01 · Narrative Hook</p>
+              <h1 id="fdSlideTitle">The Narrative Your Brand Deserves.</h1>
+              <p id="fdSlideBody" class="fd-lead">Structure board decks and founder pitches around one calm argument per frame, paired with crisp editorial typography and offline browser playback.</p>
+              <div class="fd-controls">
+                <button id="fdPrevBtn" class="fd-btn fd-btn-outline" type="button">Previous slide</button>
+                <button id="fdNextBtn" class="fd-btn fd-btn-primary" type="button" data-next>Next slide</button>
+              </div>
+            </div>
+
+            <div class="fd-visual-pane">
+              <svg class="fd-stage-svg" viewBox="0 0 540 330" role="img" aria-label="Animated geometric botanical lantern perspective keynote stage" focusable="false">
+                <rect x="0" y="0" width="540" height="330" rx="14" fill="#09120F"/>
+                <rect x="34" y="26" width="472" height="236" rx="10" fill="none" stroke="#264038" stroke-width="1.5"/>
+                <line x1="34" y1="220" x2="506" y2="220" stroke="#264038" stroke-width="1.5"/>
+                <path d="M 60 220 Q 150 118 270 165 T 480 120" fill="none" stroke="#2D574A" stroke-width="2" stroke-dasharray="5 6"/>
+
+                <g id="fdSlideBeacon" transform="translate(130, 142)">
+                  <circle cx="0" cy="0" r="52" fill="#E8C56E" fill-opacity="0.14"/>
+                  <circle cx="0" cy="0" r="30" fill="#E8C56E" fill-opacity="0.28" stroke="#E8C56E" stroke-width="2"/>
+                  <polygon points="0,-16 14,0 0,16 -14,0" fill="#E8C56E"/>
+                  <circle cx="0" cy="0" r="5" fill="#0D1916"/>
+                </g>
+
+                <path d="M 110 220 C 135 190, 175 195, 195 220" fill="none" stroke="#6ED6B2" stroke-width="2.5"/>
+                <path d="M 350 220 C 375 175, 425 180, 448 220" fill="none" stroke="#6ED6B2" stroke-width="2.5"/>
+                <text id="fdSvgCaption" x="270" y="294" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#E8C56E">SLIDE 01 / 05 · OPENING THESIS · ARROW KEYS SUPPORTED</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="fd-deck-foot">
+            <label class="fd-prog-label" for="fdDeckProgress">Deck progression</label>
+            <progress id="fdDeckProgress" class="fd-progress" max="5" value="1">1 of 5</progress>
+            <figcaption id="fdSlideCaption" class="fd-caption">Press Next slide, select any slide card below or use Left/Right arrow keys when focused outside text inputs.</figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="outline" class="fd-section fd-section-alt">
+      <div class="fd-wrap">
+        <div class="fd-head">
+          <h2>Five-Slide Storyboard Index</h2>
+          <p>Jump straight to any slide in the keynote deck to inspect how layout focus and lantern position update live.</p>
+        </div>
+
+        <ol class="fd-thumbs">
+          <li class="fd-reveal"><button class="fd-thumb is-active" type="button" data-slide="0" aria-pressed="true"><span>01</span><strong>Opening Thesis</strong><em>Clear value headline</em></button></li>
+          <li class="fd-reveal"><button class="fd-thumb" type="button" data-slide="1" aria-pressed="false"><span>02</span><strong>Market Friction</strong><em>Problem framing</em></button></li>
+          <li class="fd-reveal"><button class="fd-thumb" type="button" data-slide="2" aria-pressed="false"><span>03</span><strong>Product Proof</strong><em>Interactive craft</em></button></li>
+          <li class="fd-reveal"><button class="fd-thumb" type="button" data-slide="3" aria-pressed="false"><span>04</span><strong>Rollout Cadence</strong><em>Quarterly roadmap</em></button></li>
+          <li class="fd-reveal"><button class="fd-thumb" type="button" data-slide="4" aria-pressed="false"><span>05</span><strong>Partner Ask</strong><em>Next-step closing</em></button></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="cues" class="fd-section">
+      <div class="fd-wrap fd-cue-grid">
+        <blockquote class="fd-quote">
+          <p id="fdCueQuote">“Pause two seconds after revealing the headline so the room reads the thesis before you speak the opening line.”</p>
+          <footer id="fdCueMeta">— Presenter Timing Cue · Slide 01 (Target 45 seconds)</footer>
+        </blockquote>
+
+        <div class="fd-cue-panel">
+          <h2>Pacing &amp; Room Hygiene</h2>
+          <p>Replace sample speaker timing notes with your verified meeting talking points. Every slide carries an illustrative time budget inside <code>assets/js/main.js</code>.</p>
+          <p class="fd-trusted">Sample deck clients (demo): <strong>Alder Press</strong> · <strong>Vespera Lab</strong> · <strong>Marlin Audio</strong> · <strong>Kite Foundry</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="formats" class="fd-section fd-section-alt">
+      <div class="fd-wrap">
+        <div class="fd-head">
+          <h2>Offline Presentation Deliverables</h2>
+          <p>Built as a pure static web package so founders can present directly from a laptop folder without Wi-Fi.</p>
+        </div>
+
+        <div class="fd-deliv-grid">
+          <article class="fd-deliv fd-reveal">
+            <p class="fd-tag fd-num">FORMAT 01</p>
+            <h3>Zero-Dependency HTML Deck</h3>
+            <p>Opens instantaneously via <code>file://</code> across desktop browsers with zero font flicker or slide-tool subscriptions.</p>
+          </article>
+          <article class="fd-deliv fd-reveal">
+            <p class="fd-tag fd-num">FORMAT 02</p>
+            <h3>Print-Ready Handout CSS</h3>
+            <p>Dedicated print rules hide navigation bars cleanly when exporting slide summaries to PDF from your browser.</p>
+          </article>
+          <article class="fd-deliv fd-reveal">
+            <p class="fd-tag fd-num">FORMAT 03</p>
+            <h3>Local Markdown Script Export</h3>
+            <p>Draft quick speaker talking points below and download a clean <code>.md</code> cue sheet straight to your device.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="script" class="fd-section">
+      <div class="fd-wrap fd-script-box">
+        <div class="fd-script-head">
+          <p class="fd-kicker">Local Speaker Notes Pad (No Server)</p>
+          <h2>Draft &amp; Export Your Slide Cue Sheet (.md)</h2>
+          <p>Notes stay strictly inside your browser tab; click download to save a Markdown presenter outline locally.</p>
+        </div>
+
+        <label class="fd-ta-label" for="fdNoteInput">Custom presenter note appended to active slide:</label>
+        <textarea id="fdNoteInput" class="fd-textarea" rows="3">Emphasise offline reliability and one-file handoff for client workshops.</textarea>
+
+        <div class="fd-controls">
+          <button id="fdDownloadBtn" class="fd-btn fd-btn-primary" type="button">Download Presenter Script (.md)</button>
+          <a class="fd-btn fd-btn-outline" href="mailto:studio@foliodeckstage.example?subject=Foliodeck%20Stage%20Enquiry">Email studio@foliodeckstage.example</a>
+        </div>
+        <p id="fdStatusMsg" class="fd-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fd-footer">
+    <div class="fd-wrap fd-footer-row">
+      <p><strong>Foliodeck Stage</strong> — Fictional presentation studio demo (<a href="mailto:studio@foliodeckstage.example">studio@foliodeckstage.example</a>). Replace sample slides before presenting.</p>
+      <a href="#stage">Return to slide stage</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

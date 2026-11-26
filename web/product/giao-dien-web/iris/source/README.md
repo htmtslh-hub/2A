@@ -23,3 +23,8 @@ Single-file dark-mode landing hero (`index.html`) for **Iris**, a smart AI assis
   - Normalised head mesh with smoothed spherical vertex normals (`sphereNormals`), custom Fresnel lavender rim shells (`rimMaterial`), procedural tessellated spherical visor (`bezel` + `glass`), procedural depth-independent tracking eyes (`halo`, `ring`, `iris`, `pupil`, `glint`), and glowing violet antenna balls.
   - Built-in procedural geometry fallback (`buildFallbackHead` / `buildFallbackArm`) if either remote GLB is unreachable.
 - **Camera View-Offset Layout:** Uses `camera.setViewOffset(...)` inside a `ResizeObserver` to anchor the robot on the right half on desktop (`W * 0.695, H * 0.5 + 8`) and centred above the copy on `<= 860px` mobile screens without distorting perspective.
+
+
+### UI and physical scene colors
+
+The ordinary `.btn-try` and `.iris-send` gradients use `#704272` to `#673867`, with white labels and the original alpha/stops. The CSS page fallback is `#2a1f32`; the WebGL scene and its sphere retain their existing material colors. Edit the action rules separately from scene shaders, media and glow constants.

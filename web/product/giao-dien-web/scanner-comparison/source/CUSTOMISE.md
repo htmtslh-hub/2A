@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary outer UI uses `--bg: #edf6f5`, `--ink: #102a2e`, `--muted: #466165`, and `.sc-explore-btn` `#2E5F67` with `#ffffff` text. Keep the scanner canvas `PALETTE`, particle/card artwork, and code syntax palette unchanged.

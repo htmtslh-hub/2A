@@ -51,3 +51,9 @@ html.lenis body {
 .lenis.lenis-scrolling iframe {
   pointer-events: none;
 }
+
+/* Palette refresh: scoped ordinary UI paint; white logo/currentColor, gradients, media and translucent surfaces reserved. */
+div.min-h-screen.bg-black.text-white,
+#synapsex-hero, #synapsex-cinematic, #synapsex-metrics,
+#synapsex-technology, #synapsex-architecture, #synapsex-footer { background-color: #291E2A; }
+#synapsex-navbar .bg-white.text-black { background-color: #B9DDD0; color: #2A2330; }

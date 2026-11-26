@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courtline Pro — Engineered Match Basketballs (Demo)</title>
+  <meta name="description" content="Dark slate athletic equipment template featuring an animated match-ball seam blueprint SVG, surface pressure selector, specification table and local team sheet export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="cl-header">
+    <div class="cl-wrap cl-bar">
+      <a class="cl-brand" href="#edition">
+        <svg class="cl-emblem" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="14" r="12" fill="none" stroke="#D7F25A" stroke-width="2.2"/>
+          <path d="M2 14 H26 M14 2 V26 M6 6 C11 11 11 17 6 22 M22 6 C17 11 17 17 22 22" fill="none" stroke="#D7F25A" stroke-width="1.6"/>
+        </svg>
+        <span>Courtline Pro</span>
+      </a>
+
+      <nav class="cl-nav" aria-label="Primary navigation">
+        <ul id="clNavMenu" class="cl-nav-menu">
+          <li><a href="#edition">Arena Stage</a></li>
+          <li><a href="#surfaces">Surface Tune</a></li>
+          <li><a href="#lineup">Four Editions</a></li>
+          <li><a href="#specs">Spec Table</a></li>
+          <li><a href="#order">Team Sheet</a></li>
+        </ul>
+      </nav>
+
+      <div class="cl-bar-ctrl">
+        <button id="motionToggleBtn" class="cl-btn cl-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button id="clMenuBtn" class="cl-btn cl-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="clNavMenu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="edition" class="cl-hero">
+      <div class="cl-wrap">
+        <div class="cl-frame">
+          <div class="cl-frame-top">
+            <span id="clEdCode" class="cl-ed-code cl-num">EDITION 01 / 04 · OFFICIAL 29.5"</span>
+            <span id="clEdPrice" class="cl-ed-price cl-num">$68.00</span>
+          </div>
+
+          <div class="cl-hero-grid">
+            <div class="cl-copy">
+              <p class="cl-kicker">Match-Grade Composite Series (Illustrative Demo)</p>
+              <h1 id="clHeroTitle">Indoor Maple Official</h1>
+              <p id="clHeroDesc" class="cl-lead">Deep-pebble microfibre composite engineered for swept maple floors, paired with butyl air-lock bladders and recessed 1.8 mm control channels.</p>
+              <div class="cl-cta-row">
+                <button id="clNextEdBtn" class="cl-btn cl-btn-primary" type="button" data-next>Next court edition</button>
+                <a class="cl-btn cl-btn-outline" href="#order">Draft team sheet</a>
+              </div>
+            </div>
+
+            <div class="cl-visual-box">
+              <svg class="cl-ball-svg" viewBox="0 0 520 340" role="img" aria-label="Animated technical basketball seam and hardwood court arc blueprint" focusable="false">
+                <rect x="0" y="0" width="520" height="340" rx="14" fill="#0A1217"/>
+                <path d="M 36 310 A 224 224 0 0 1 484 310" fill="none" stroke="#223642" stroke-width="2" stroke-dasharray="6 6"/>
+                <line x1="26" y1="310" x2="494" y2="310" stroke="#223642" stroke-width="2"/>
+                <text x="260" y="196" text-anchor="middle" font-family="system-ui, sans-serif" font-size="82" font-weight="900" letter-spacing="8" fill="#182731">COURTLINE</text>
+
+                <g id="clBallRig" transform="translate(260, 166) rotate(0)">
+                  <circle cx="0" cy="0" r="96" fill="#C95328" stroke="#F4F2EC" stroke-width="2.5"/>
+                  <ellipse cx="-26" cy="-30" rx="34" ry="22" fill="#E37A4F" fill-opacity="0.35"/>
+                  <line x1="-96" y1="0" x2="96" y2="0" stroke="#0E171D" stroke-width="4"/>
+                  <line x1="0" y1="-96" x2="0" y2="96" stroke="#0E171D" stroke-width="4"/>
+                  <path d="M -68 -68 C -22 -24, -22 24, -68 68" fill="none" stroke="#0E171D" stroke-width="4"/>
+                  <path d="M 68 -68 C 22 -24, 22 24, 68 68" fill="none" stroke="#0E171D" stroke-width="4"/>
+                  <circle cx="0" cy="-96" r="6" fill="#D7F25A"/>
+                </g>
+
+                <text id="clSvgStatus" x="260" y="328" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#D7F25A">EDITION 01 · INDOOR MAPLE · 29.5 IN · 7.5–8.5 PSI</text>
+              </svg>
+
+              <div class="cl-ed-pills" role="group" aria-label="Select basketball edition">
+                <button class="cl-pill is-active" type="button" data-ed="0" aria-pressed="true">01 Maple 29.5"</button>
+                <button class="cl-pill" type="button" data-ed="1" aria-pressed="false">02 Asphalt 29.5"</button>
+                <button class="cl-pill" type="button" data-ed="2" aria-pressed="false">03 League 28.5"</button>
+                <button class="cl-pill" type="button" data-ed="3" aria-pressed="false">04 Youth 27.5"</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="surfaces" class="cl-section">
+      <div class="cl-wrap">
+        <div class="cl-sec-head">
+          <h2>Court Surface &amp; Inflation Tuning</h2>
+          <p>Switch playing surfaces to view recommended inflation range, rebound index and groove depth targets.</p>
+        </div>
+
+        <div class="cl-surf-grid">
+          <fieldset class="cl-fieldset">
+            <legend>Choose Primary Court Surface</legend>
+            <div class="cl-surf-btns">
+              <button class="cl-surf-btn is-active" type="button" data-surf="maple" aria-pressed="true">Hardwood Maple</button>
+              <button class="cl-surf-btn" type="button" data-surf="concrete" aria-pressed="false">Painted Concrete</button>
+              <button class="cl-surf-btn" type="button" data-surf="tarmac" aria-pressed="false">Outdoor Tarmac</button>
+            </div>
+          </fieldset>
+
+          <div class="cl-surf-readout" aria-live="polite">
+            <div class="cl-metric-row">
+              <span>Recommended Inflation</span>
+              <strong id="clPsiVal" class="cl-num">8.0 PSI</strong>
+            </div>
+            <div class="cl-metric-row">
+              <span>Channel Depth &amp; Cover</span>
+              <strong id="clCoverVal">1.8 mm · Soft Microfibre</strong>
+            </div>
+            <div class="cl-metric-row">
+              <span>Rebound Rating (1.8 m drop)</span>
+              <strong id="clBounceVal" class="cl-num">1.34 m</strong>
+            </div>
+            <label class="cl-meter-label" for="clGripMeter">Abrasion Shield Rating</label>
+            <meter id="clGripMeter" class="cl-meter" min="0" max="100" value="62">62%</meter>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lineup" class="cl-section cl-section-alt">
+      <div class="cl-wrap">
+        <div class="cl-sec-head">
+          <h2>Four-Edition Court Lineup</h2>
+          <p>Click any edition card to rotate the blueprint rig above and update your team equipment sheet.</p>
+        </div>
+
+        <div class="cl-cards">
+          <article class="cl-card">
+            <p class="cl-card-tag cl-num">01 · SIZE 7 · 29.5"</p>
+            <h3>Indoor Maple Official</h3>
+            <p>Full-grain feel microfibre shell with moisture-wicking tack for hardwood gymnasium leagues.</p>
+            <button class="cl-btn cl-btn-ghost cl-card-btn" type="button" data-ed-jump="0">Inspect edition 01</button>
+          </article>
+          <article class="cl-card">
+            <p class="cl-card-tag cl-num">02 · SIZE 7 · 29.5"</p>
+            <h3>Street Asphalt Armor</h3>
+            <p>Reinforced cross-linked rubber compound designed to resist coarse concrete and playground courts.</p>
+            <button class="cl-btn cl-btn-ghost cl-card-btn" type="button" data-ed-jump="1">Inspect edition 02</button>
+          </article>
+          <article class="cl-card">
+            <p class="cl-card-tag cl-num">03 · SIZE 6 · 28.5"</p>
+            <h3>League Women's Spec</h3>
+            <p>Intermediate 28.5-inch circumference balanced for quick release and perimeter accuracy.</p>
+            <button class="cl-btn cl-btn-ghost cl-card-btn" type="button" data-ed-jump="2">Inspect edition 03</button>
+          </article>
+          <article class="cl-card">
+            <p class="cl-card-tag cl-num">04 · SIZE 5 · 27.5"</p>
+            <h3>Youth Academy Grip</h3>
+            <p>Lighter 485 g carcass with wider pebble channels helping developing shooters square their form.</p>
+            <button class="cl-btn cl-btn-ghost cl-card-btn" type="button" data-ed-jump="3">Inspect edition 04</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="cl-section">
+      <div class="cl-wrap">
+        <div class="cl-sec-head">
+          <h2>Technical Comparison Table (Illustrative)</h2>
+          <p>Sample manufacturing tolerances for static presentation—replace with certified lab sheets prior to sale.</p>
+        </div>
+
+        <div class="cl-table-wrap">
+          <table class="cl-table">
+            <thead>
+              <tr>
+                <th scope="col">Edition</th>
+                <th scope="col">Size</th>
+                <th scope="col">Target Weight</th>
+                <th scope="col">Cover Compound</th>
+                <th scope="col">PSI Window</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-spec-row="0" class="is-active"><td>Indoor Maple Official</td><td class="cl-num">29.5" (7)</td><td class="cl-num">605 g</td><td>Dry-tack microfibre</td><td class="cl-num">7.5–8.5</td></tr>
+              <tr data-spec-row="1"><td>Street Asphalt Armor</td><td class="cl-num">29.5" (7)</td><td class="cl-num">620 g</td><td>Cross-linked rubber</td><td class="cl-num">8.0–9.0</td></tr>
+              <tr data-spec-row="2"><td>League Women's Spec</td><td class="cl-num">28.5" (6)</td><td class="cl-num">540 g</td><td>Hybrid composite</td><td class="cl-num">7.5–8.5</td></tr>
+              <tr data-spec-row="3"><td>Youth Academy Grip</td><td class="cl-num">27.5" (5)</td><td class="cl-num">485 g</td><td>Soft-touch rubber</td><td class="cl-num">7.0–8.0</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="cl-section cl-section-alt">
+      <div class="cl-wrap">
+        <div class="cl-order-box">
+          <p class="cl-kicker">Local Equipment Sheet (No Cart Backend)</p>
+          <h2>Save Your Team Specification Summary</h2>
+          <p id="clOrderSummary">Selected: 01 Indoor Maple Official ($68.00) · Surface: Hardwood Maple (8.0 PSI) · equipment@courtlinepro.example.</p>
+          <div class="cl-cta-row">
+            <button id="clDownloadBtn" class="cl-btn cl-btn-primary" type="button">Download Team Sheet (.txt)</button>
+            <a class="cl-btn cl-btn-outline" href="mailto:equipment@courtlinepro.example?subject=Courtline%20Pro%20Team%20Enquiry">Email equipment@courtlinepro.example</a>
+          </div>
+          <p id="clStatusMsg" class="cl-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cl-footer">
+    <div class="cl-wrap cl-footer-row">
+      <p><strong>Courtline Pro</strong> — Fictional athletic equipment showcase (<a href="mailto:equipment@courtlinepro.example">equipment@courtlinepro.example</a>). No checkout or inventory server included.</p>
+      <a href="#edition">Back to arena</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

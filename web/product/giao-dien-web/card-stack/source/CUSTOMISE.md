@@ -108,3 +108,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Index metadata contrast
+
+Index metadata retains the original gray `#a9a9a9` in the existing `.idx-row` color rule to preserve its original contrast over dark project photos. The separate muted root palette applies to the light controls; keep these roles independent. Hover behavior, project imagery, row geometry and opacity remain unchanged.

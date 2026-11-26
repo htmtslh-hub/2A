@@ -11,3 +11,8 @@ Welcome to the **Travel Journal** commercial website template, engineered to the
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary stat tiles, outer radial page gradient (`#f5f9f1` to `#e4eee0`), ink, and focus UI use `--bg: #f3f7ef`, `--fg: #10231b`, `--muted: #456352`, `--border: rgba(14, 27, 10, 0.1)`, and `--accent: #0a1b11`. Keep `.tra51-side-note` / `.tra51-modal-box` `#ffffff`, the iPhone mockup frame, and `.liquid-glass` masks unchanged.

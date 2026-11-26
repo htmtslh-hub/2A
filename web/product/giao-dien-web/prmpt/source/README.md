@@ -13,7 +13,7 @@
   - Thuật toán `buildLayout(count, cols)` tự động chia 10 ảnh bộ sưu tập thành lưới `2` cột (`< 640px`), `3` cột (`640–1024px`) hoặc `4` cột (`>= 1024px`) với tỷ lệ khung `2/3`.
   - Mỗi thẻ `.bp-card` phóng to từ `scale(0)` lên `scale(1)` khi đi vào khung nhìn (`enter`) và thu nhỏ về `scale(0)` khi rời đỉnh khung nhìn (`exit`) với `transform-origin` đối xứng (`right bottom` cho nửa trái, `left bottom` cho nửa phải).
 - **Giai đoạn Kết (Outro — `scrollY > vh + maxScroll`):**
-  - Lớp phủ trắng `#outro-overlay` hiện dần, cụm thông tin sản phẩm `#outro-info` trượt lên theo `data-outro-offset` (`166px` desktop / `132px` mobile), nút viên thuốc `#outro-buy` (`"view"`) phóng từ `scale(0)` lên `scale(1)` và chân trang `#outro-footer` hiện rõ.
+  - Lớp phủ giấy xanh nhạt `#outro-overlay` hiện dần, cụm thông tin sản phẩm `#outro-info` trượt lên theo `data-outro-offset` (`166px` desktop / `132px` mobile), nút viên thuốc `#outro-buy` (`"view"`) phóng từ `scale(0)` lên `scale(1)` và chân trang `#outro-footer` hiện rõ.
   - Biểu tượng `#circle-symbol` trong vòng tròn tự động nhảy ngẫu nhiên qua bộ ký tự `['8', '$', '^^', '%', '/']` khi cuộn (throttle `80ms`).
 
 ## Cấu trúc thư mục
@@ -47,3 +47,8 @@ npm install
 npm run dev      # Chạy máy chủ phát triển Vite
 npm run build    # Kiểm tra TypeScript (tsc --noEmit) và xuất bản dựng vào dist/
 ```
+
+
+## Bảng màu giấy giao diện
+
+Nền giấy giao diện dùng `#F8FBF6`, chỉnh chỉ tại rule `#outro-overlay` ở cuối `src/index.css`. Giữ nguyên màu trắng/đen của logo, con trỏ và các lớp dùng `mix-blend-exclusion`; giữ video, bảng đen, matte, opacity và công thức cuộn. `#scroll-spacer` giữ nền trắng để khớp phần trắng có sẵn trong video trên điện thoại. Màu RGB sau phép đảo trên giấy mới thay đổi có chủ đích; toán tử blend và alpha không đổi.

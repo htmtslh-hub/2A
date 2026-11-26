@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26c",
+  "date": "2026-11-26",
+  "shift": "C",
+  "deployment": {
+    "id": "dpl_zJeBhoqKv8hqs6Bf9gNPvtZtW4YW",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": false
+  },
+  "templates": [
+    {
+      "catalogId": "t356",
+      "slug": "alder-fieldnotes",
+      "accessTier": "free",
+      "category": "portfolio",
+      "sourcePromptId": "maya-lind-profile",
+      "version": "1.0.0",
+      "zipBytes": 20207,
+      "zipSha256": "b42078f98928cd1c7e5091332d3ca29f91284b306d3e3a38cb926ae4d166c0e2",
+      "domSimilarityMax": 0.2159,
+      "forgeScore": 100,
+      "mp4Bytes": 543723,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "028cdc676eca",
+      "liveUrl": "https://forgezone.store/?mau=t356"
+    },
+    {
+      "catalogId": "t357",
+      "slug": "sable-casedeck",
+      "accessTier": "premium",
+      "category": "portfolio",
+      "sourcePromptId": "work-stack",
+      "version": "1.0.0",
+      "zipBytes": 20265,
+      "zipSha256": "ddd5acc9e6d8ca12321b4eed9f16caf4674e8a7995625c1a8067ece6d024663f",
+      "domSimilarityMax": 0.2411,
+      "forgeScore": 100,
+      "mp4Bytes": 617411,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "da6cebf847d8",
+      "liveUrl": "https://forgezone.store/?mau=t357"
+    },
+    {
+      "catalogId": "t358",
+      "slug": "vellum-storyboard",
+      "accessTier": "premium",
+      "category": "commerce",
+      "sourcePromptId": "card-story",
+      "version": "1.0.0",
+      "zipBytes": 20104,
+      "zipSha256": "0e316371e44648e3c9224c4e15847f9f59522b7e5ecfa84c39eaab341be5a817",
+      "domSimilarityMax": 0.3149,
+      "forgeScore": 100,
+      "mp4Bytes": 671467,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "7a8b06e615af",
+      "liveUrl": "https://forgezone.store/?mau=t358"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 294,
+    "driveSyncedTotal": 295,
+    "membershipChecks": 2321,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t357/t358"
+    ]
+  }
+}

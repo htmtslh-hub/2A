@@ -2,15 +2,15 @@
   "id": "t320",
   "slug": "halo-prism",
   "browser": "153.0.8010.12",
-  "date": "2026-11-11T00:44:08.904Z",
+  "date": "2026-11-25T13:00:43.369Z",
   "demo": "/demos/halo-prism/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "3cf2731734a1",
-  "sha256": "3cf2731734a1286e04b9ad80f3999ae35e7e94d205774cc3b443df81ccf15fe6",
-  "demoHtmlSha256": "1aa02d378534a1544db9df3b18f9711e120213317e81d7f4c79281fcedf804b1",
-  "demoSha256": "5fde518eaf77546e3c5c394cd4f1b56e6e74312ec04e6cd4ea29e33d421461f3",
-  "bytes": 421187,
+  "revision": "56d03ae58bf1",
+  "sha256": "56d03ae58bf133ba4b2f9157a86b30019a5e8553c323f23daf058c52500f0fef",
+  "demoHtmlSha256": "ac8687ed18cbb5bba6ad4bda9c47eae061accab051091f2fff8a47e37b2bc670",
+  "demoSha256": "664ac85b5fca0bad5c2e1e71e88bd4a7c121e4c944073082c4b41cb155467b58",
+  "bytes": 468299,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.288,
+      "seconds": 31.23,
       "action": "click",
       "selector": "#hlpBeamPresetBtn"
     },
     {
-      "seconds": 5.623,
+      "seconds": 40.659,
       "action": "click",
       "selector": "#hlpBeamPresetBtn"
     },

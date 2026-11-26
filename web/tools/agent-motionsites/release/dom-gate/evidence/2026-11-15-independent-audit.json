@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-15",
+  "reviewer": "research_audit (read-only subagent)",
+  "status": "STATIC_REVIEW_FINDING_FIXED_RUNTIME_REVERIFIED_BY_PRIMARY",
+  "independent_tests_run": false,
+  "reason": "Independent read command did not return before interruption; no independent runtime PASS claimed.",
+  "unverified_design_risks": [
+    "Static DOM does not inspect JavaScript-created layout or WebGL/canvas appearance.",
+    "Latest-15 baseline uses file modification timestamps, not publication history."
+  ],
+  "mitigation": "Both limitations are explicit in DOM-GATE.md; static gate PASS does not authorize release.",
+  "finding": {
+    "priority": "P2",
+    "issue": "Neutral inline display:contents wrappers could disguise identical layout",
+    "reproduction_similarity_before_fix": 0.35714285714285715,
+    "regression_test_before_fix": "FAIL",
+    "regression_test_after_fix": "PASS",
+    "fix": "Flatten neutral inline display:contents wrappers for ancestry and sibling features; honour cascade and important",
+    "runtime_verifier": "primary agent",
+    "independent_runtime_reverification": false
+  },
+  "static_followup": "Reviewer found no remaining handoff-blocking finding in the described fix; final delta and runtime tests were not independently re-read/re-run."
+}

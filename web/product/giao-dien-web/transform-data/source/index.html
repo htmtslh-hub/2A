@@ -10,16 +10,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Schibsted+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f8f8f8;
-      --surface: #ffffff;
+      --bg: #faf0ea;
+      --surface: #f0ded5;
       --surface-elevated: #eef1ef;
-      --glass: rgba(14, 19, 17, 0.78);
-      --fg: #0e1311;
-      --muted: #505050;
-      --border: rgba(14, 19, 17, 0.12);
-      --accent: #16a34a;
-      --accent-text: #15803d;
-      --accent-strong: #5ae14c;
+      --glass: rgba(38, 22, 21, 0.78);
+      --fg: #301c1b;
+      --muted: #5f433e;
+      --border: rgba(48, 28, 27, 0.12);
+      --accent: #9e3f32;
+      --accent-text: #8f2e20;
+      --accent-strong: #e8b8ad;
       --on-accent: #0e1311;
       --font-display: 'Schibsted Grotesk', sans-serif;
       --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
@@ -69,7 +69,7 @@
       border: none; font-size: 13px; font-weight: 600; cursor: pointer;
     }
     .tra18-btn-ghost {
-      padding: 9px 16px; border-radius: 999px; background: rgba(14,19,17,0.06);
+      padding: 9px 16px; border-radius: 999px; background: rgba(48,28,27,0.06);
       border: 1px solid var(--border); color: var(--fg); font-size: 12px; font-weight: 600; cursor: pointer;
     }
 
@@ -96,7 +96,7 @@
     .tra18-h1 {
       font-family: var(--font-display); font-weight: 700;
       font-size: clamp(44px, 6.8vw, 80px); line-height: 0.96; letter-spacing: -0.05em;
-      color: #000000; margin-bottom: 20px;
+      color: #301c1b; margin-bottom: 20px;
     }
     .tra18-subtitle {
       font-size: clamp(17px, 2vw, 20px); color: var(--muted);
@@ -126,7 +126,7 @@
       flex: 1; border: none; background: transparent; font-size: 16px; color: var(--fg); outline: none;
     }
     .tra18-submit-circle {
-      width: 36px; height: 36px; border-radius: 50%; background: #000000; color: #ffffff;
+      width: 36px; height: 36px; border-radius: 50%; background: #301c1b; color: #ffffff;
       border: none; display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
     }
     .tra18-console-actions {
@@ -180,6 +180,15 @@
 
     @media (max-width: 1024px) { .tra18-grid-3 { grid-template-columns: 1fr; } }
     @media (max-width: 768px) { .tra18-nav-links { display: none; } }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 768px) {
+      .tra18-nav-links { display: none !important; }
+      .tra18-header { padding: 12px 12px !important; gap: 8px !important; }
+      .tra18-logo { font-size: 14px !important; gap: 6px !important; }
+      .tra18-header > div:last-child { gap: 6px !important; }
+      .tra18-btn-dark, #motionToggleBtn { padding: 7px 10px !important; font-size: 11.5px !important; white-space: nowrap; }
+    }
   </style>
 </head>
 <body>
@@ -510,11 +519,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

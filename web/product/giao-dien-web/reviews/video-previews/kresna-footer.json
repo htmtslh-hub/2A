@@ -2,15 +2,15 @@
   "id": "t109",
   "slug": "kresna-footer",
   "browser": "153.0.8010.12",
-  "date": "2026-10-25T23:25:33.189Z",
+  "date": "2026-11-25T14:20:03.629Z",
   "demo": "/demos/kresna-footer/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "cb1d40420150",
-  "sha256": "cb1d40420150a3a27ea035d0b6f19c9ef7a64b178d602ab9ab070f36961996b2",
-  "demoHtmlSha256": "2f05564a0606c0f8c9fd15dd6b12097aaa7a225dc744b0981f31bbf79eaa7e38",
-  "demoSha256": "127170428996c6c4e3b2d70f2465a602968ca867ebeb67d2e273c4f3041624ee",
-  "bytes": 284900,
+  "revision": "7c1cf2488d5e",
+  "sha256": "7c1cf2488d5ead9751d32a4de8012a2ad8955d73a592488a8743a380208e2a1e",
+  "demoHtmlSha256": "f2e7e1557788bbfd019344d408c3d0dd54fb29f0967a47ae0952376190e61fc0",
+  "demoSha256": "0125a3901e54f40312ac67c657a872108f7bc4ddc12c912562a234955d0e4989",
+  "bytes": 301020,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.46,
+      "seconds": 2.516,
       "action": "click",
       "selector": "#openModalBtn"
     },
     {
-      "seconds": 4.89,
+      "seconds": 5.033,
       "action": "click",
       "selector": "#openModalBtn"
     },

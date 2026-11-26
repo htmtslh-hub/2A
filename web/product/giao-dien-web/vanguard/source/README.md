@@ -29,3 +29,8 @@ npm run build
 - **Interactive Agency Dossier & Brief Modal (15% Creative Boost):** Clicking `SEE OUR WORK`, `GET IN TOUCH`, or any desktop navigation link opens an interactive Selected Works & Project Brief modal with scope selection and live confirmation.
 
 See `CUSTOMISE.md` for 10 step-by-step customisation instructions and 12 copy-paste AI prompts.
+
+
+## Current UI palette
+
+Ordinary hero/control paint uses `#1C2927`, hover `#283B37`, and dialog backing `#141F1DF2` (original compiled alpha byte F2). Dialog actions use `#EDC29A`/`#20312D`, hover `#F5D9BD`. Edit the scoped block at the end of `src/index.css`; preserve video, gradients, geometry and alpha.

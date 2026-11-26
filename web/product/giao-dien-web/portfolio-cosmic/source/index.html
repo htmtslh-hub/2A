@@ -36,8 +36,8 @@
     }
     .por90-cta-btn {
       display: inline-flex; align-items: center; gap: 10px;
-      background: linear-gradient(135deg, #89AACC 0%, #4E85BF 100%);
-      color: #06090e; border: none; border-radius: 999px; padding: 12px 28px;
+      background: linear-gradient(135deg, #EFC5A8 0%, #D9AA8D 100%);
+      color: #281A14; border: none; border-radius: 999px; padding: 12px 28px;
       font-weight: 600; font-size: 14px; cursor: pointer;
     }
     .por90-cutout-3d {
@@ -244,11 +244,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

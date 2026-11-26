@@ -2,15 +2,15 @@
   "id": "t195",
   "slug": "contact-cybernetic",
   "browser": "153.0.8010.12",
-  "date": "2026-11-01T08:19:38.892Z",
+  "date": "2026-11-25T13:08:45.901Z",
   "demo": "/demos/contact-cybernetic/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "435d7e487d70",
-  "sha256": "435d7e487d700e188863e182a1b1c5943bc90a48fff4cabadd399e5ec8519371",
-  "demoHtmlSha256": "f895306aff86bba1b98ae3acb66827087fcf8b0c7270bcde782dce831315664b",
-  "demoSha256": "871c4ce3a1526138dccf7f06fa3365bab9db1cc69a94892bde6ca52fece5dadf",
-  "bytes": 637455,
+  "revision": "0e6677db3879",
+  "sha256": "0e6677db387958a0d6c11d014ca0b20bf03156f060a77388b5d0318c011cb751",
+  "demoHtmlSha256": "f33e7e8961e5649d2597b2b62fd3989859c78716534e05f8a0f140a121ba18d3",
+  "demoSha256": "035e4a71b230dbbfa9d3b955ad70e7170b1aff2f2f81d82e27bebc97ed1ad935",
+  "bytes": 602235,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.564,
+      "seconds": 2.678,
       "action": "click",
       "selector": "<button type=\"button\" class=\"con33-scope-pill scope-pill-btn\" data-next-preview=\"true\" data-scope=\"Brand\">Brand</button>"
     },
     {
-      "seconds": 4.905,
+      "seconds": 5.011,
       "action": "click",
       "selector": "<button type=\"button\" class=\"con33-scope-pill scope-pill-btn is-selected\" data-next-preview=\"true\" data-scope=\"Brand\">Brand</button>"
     },

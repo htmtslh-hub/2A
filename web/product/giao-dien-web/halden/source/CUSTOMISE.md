@@ -21,11 +21,11 @@ Nếu thay đổi phông chữ, hãy cập nhật liên kết Google Fonts và t
 Tìm khối `:root` ở đầu thẻ `<style>`:
 ```css
 :root {
-  --ink:   #0b1013;
-  --panel: rgba(14, 19, 23, 0.84);
-  --line:  rgba(255, 255, 255, 0.08);
+  --ink:   #252a15;
+  --panel: rgba(23, 17, 13, 0.84);
+  --line:  rgba(245, 246, 233, 0.08);
   --hover: rgba(255, 255, 255, 0.065);
-  --text:  #ffffff;
+  --text:  #f5f6e9;
   --soft:  rgba(255, 255, 255, 0.74);
   --muted: rgba(255, 255, 255, 0.60);
   --ease:  cubic-bezier(0.22, 1, 0.36, 1);

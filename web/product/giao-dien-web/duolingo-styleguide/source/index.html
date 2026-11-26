@@ -10,17 +10,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #F7F9FA;
-      --surface: #FFFFFF;
-      --surface-dark: #100F3E;
-      --surface-dark-card: #1B1A55;
-      --fg: #1E293B;
-      --muted: #475569;
-      --border: #E2E8F0;
-      --border-dark: rgba(255, 255, 255, 0.16);
-      --accent: #58CC02;
-      --accent-shadow: #46A302;
-      --accent-text: #1B5E20;
+      --bg: #faf0ea;
+      --surface: #f0ded5;
+      --surface-dark: #2b0b13;
+      --surface-dark-card: #3f131f;
+      --fg: #301c1b;
+      --muted: #735550;
+      --border: #f1e4ed;
+      --border-dark: rgba(250, 240, 234, 0.16);
+      --accent: #e9a297;
+      --accent-shadow: #2a99c7;
+      --accent-text: #8c3628;
       --sky: #1CB0F6;
       --sky-shadow: #1899D6;
       --danger: #FF4B4B;
@@ -204,6 +204,15 @@
     @media (max-width: 768px) {
       .duo76-nav-links { display: none; }
       .duo76-swatch-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 860px) {
+      .duo76-nav-links { display: none !important; }
+      .duo76-nav-inner { padding: 12px 14px !important; gap: 8px !important; flex-wrap: wrap; }
+      .duo76-nav-inner > div:last-child { gap: 6px !important; flex-wrap: wrap; }
+      .duo76-brand { font-size: 16px !important; gap: 6px !important; }
+      .duo76-btn-ghost, .duo76-btn-green { padding: 7px 11px !important; font-size: 12px !important; white-space: nowrap; }
     }
   </style>
 </head>
@@ -606,11 +615,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

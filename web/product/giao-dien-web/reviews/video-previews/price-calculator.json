@@ -2,15 +2,15 @@
   "id": "t110",
   "slug": "price-calculator",
   "browser": "153.0.8010.12",
-  "date": "2026-10-25T23:26:02.612Z",
+  "date": "2026-11-25T13:11:48.412Z",
   "demo": "/demos/price-calculator/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "7740d5270009",
-  "sha256": "7740d5270009fe78e69bb8a1b69b95cbe49a5b809aaf456a3de80823a2b6dbd2",
-  "demoHtmlSha256": "27e3f2253354e99ecbec6451f798743a531cd034bc9db25854bdfb2fce0288f0",
-  "demoSha256": "f50205fb0ec424e9e0e370f9778b4c631b2d2e7273eca94b5ea44a57bd397c86",
-  "bytes": 338170,
+  "revision": "6fee1610cb22",
+  "sha256": "6fee1610cb2294f1400791fe2445a0d4520cb2c35e7d0564a8889b9b9f3a6841",
+  "demoHtmlSha256": "e2e4b2a1ad8c54e67e7fa5e1b1e27ad358b09f2225893d2b63a6c8b008e473f8",
+  "demoSha256": "b46eff8557cba72915b687d2c234442256d75192b5ba3b627521631031c68ed2",
+  "bytes": 511568,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.457,
+      "seconds": 2.876,
       "action": "click",
       "selector": "#openBreakdownBtn"
     },
     {
-      "seconds": 4.834,
+      "seconds": 5.082,
       "action": "click",
       "selector": "#openBreakdownBtn"
     },

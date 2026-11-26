@@ -13,14 +13,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-white: #ffffff;
-      --bg-card: #f7f7f9;
-      --ink-indigo: #1a0b54;
-      --ink-soft: rgba(26, 11, 84, 0.72);
+      --bg-white: #f5f6e9;
+      --bg-card: #f8f8f2;
+      --ink-indigo: #191d06;
+      --ink-soft: rgba(25, 29, 6, 0.72);
       --coral-neg: #f43f5e;
       --indigo-pos: #6366f1;
       --accent: #1a0b54;
-      --accent-text: #a3265c;
+      --accent-text: #446217;
       --font-display: 'Plus Jakarta Sans', sans-serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -119,7 +119,7 @@
       margin-bottom: 16px;
     }
     .nx-grad-text {
-      background: linear-gradient(90deg, #1a0b54 0%, #c83e7b 35%, #f47b52 70%, #1a0b54 100%);
+      background: linear-gradient(90deg, #364311 0%, #53691f 35%, #6f671e 70%, #364311 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -206,6 +206,14 @@
       .nx-orb { width: 250px; height: 250px; margin: 16px auto; }
     }
       @media (max-width: 560px) { html { font-size: 14px; } }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 768px) {
+      .nx-header { padding: 12px 14px !important; gap: 8px !important; flex-wrap: wrap; }
+      .nx-nav { gap: 6px !important; flex-wrap: wrap; justify-content: flex-end; }
+      .nx-nav > a { display: none !important; }
+      .nx-btn { padding: 7px 10px !important; font-size: 11.5px !important; }
+    }
   </style>
 </head>
 <body>

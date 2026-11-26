@@ -1,0 +1,557 @@
+{
+  "slug": "pixel-grid-hover",
+  "version": "1.0.0",
+  "date": "2026-11-17T00:38:05.954Z",
+  "os": "win32",
+  "zipBytes": 17465,
+  "sha256": "5c581d2ad5ed755ce71dd37b02fbbe74e224aa0bee1c5f714bbac258b8b51ea4",
+  "exception": true,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#main"
+          },
+          {
+            "label": "Square Practice▦",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#main"
+          },
+          {
+            "label": "Selected work",
+            "href": "#work",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#work"
+          },
+          {
+            "label": "The practice",
+            "href": "#practice",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#practice"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#contact"
+          },
+          {
+            "label": "Explore the studies",
+            "href": "#work",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#work"
+          },
+          {
+            "label": "Email the studio",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(32, 27, 25)",
+            "background": [
+              255,
+              245,
+              233
+            ],
+            "ratio": 15.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "Square Practice▦",
+            "colour": "rgb(32, 27, 25)",
+            "background": [
+              247,
+              131,
+              64
+            ],
+            "ratio": 6.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Identityin squares.",
+            "colour": "rgb(32, 27, 25)",
+            "background": [
+              247,
+              131,
+              64
+            ],
+            "ratio": 6.72,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Explore the studies",
+            "colour": "rgb(255, 245, 233)",
+            "background": [
+              32,
+              27,
+              25
+            ],
+            "ratio": 15.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Fold House",
+            "colour": "rgb(247, 131, 64)",
+            "background": [
+              32,
+              27,
+              25
+            ],
+            "ratio": 6.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "A system.Not just a symbol.",
+            "colour": "rgb(255, 245, 233)",
+            "background": [
+              32,
+              27,
+              25
+            ],
+            "ratio": 15.82,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Explore the studies",
+          "colour": "rgb(32, 27, 25)",
+          "width": "3px",
+          "ratio": 6.72
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#main"
+          },
+          {
+            "label": "Square Practice▦",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#main"
+          },
+          {
+            "label": "Selected work",
+            "href": "#work",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#work"
+          },
+          {
+            "label": "The practice",
+            "href": "#practice",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#practice"
+          },
+          {
+            "label": "Contact",
+            "href": "#contact",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#contact"
+          },
+          {
+            "label": "Explore the studies",
+            "href": "#work",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#work"
+          },
+          {
+            "label": "Email the studio",
+            "href": "mailto:hello@example.com",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:hello@example.com"
+          },
+          {
+            "label": "Back to top",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4329/pixel-grid-hover/index.html#main"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 950,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to content",
+            "colour": "rgb(32, 27, 25)",
+            "background": [
+              255,
+              245,
+              233
+            ],
+            "ratio": 15.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "brand",
+            "text": "Square Practice▦",
+            "colour": "rgb(32, 27, 25)",
+            "background": [
+              247,
+              131,
+              64
+            ],
+            "ratio": 6.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Identityin squares.",
+            "colour": "rgb(32, 27, 25)",
+            "background": [
+              247,
+              131,
+              64
+            ],
+            "ratio": 6.72,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "primary",
+            "text": "Explore the studies",
+            "colour": "rgb(255, 245, 233)",
+            "background": [
+              32,
+              27,
+              25
+            ],
+            "ratio": 15.82,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "BUTTON",
+            "text": "Fold House",
+            "colour": "rgb(247, 131, 64)",
+            "background": [
+              32,
+              27,
+              25
+            ],
+            "ratio": 6.72,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "A system.Not just a symbol.",
+            "colour": "rgb(255, 245, 233)",
+            "background": [
+              32,
+              27,
+              25
+            ],
+            "ratio": 15.82,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Explore the studies",
+          "colour": "rgb(32, 27, 25)",
+          "width": "3px",
+          "ratio": 6.72
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "pixel-grid-hover/assets/css/style.css",
+    "pixel-grid-hover/assets/js/main.js",
+    "pixel-grid-hover/CUSTOMISE.md",
+    "pixel-grid-hover/index.html",
+    "pixel-grid-hover/LICENCE.txt",
+    "pixel-grid-hover/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

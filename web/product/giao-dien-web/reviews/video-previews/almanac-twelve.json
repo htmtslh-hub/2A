@@ -1,0 +1,44 @@
+{
+  "id": "t361",
+  "slug": "almanac-twelve",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T03:35:54.113Z",
+  "demo": "/demos/almanac-twelve/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "88b58c71c89a",
+  "sha256": "88b58c71c89a08d8d43a04914be887f522fdf644ca798450bfa45cd005262d2f",
+  "demoHtmlSha256": "ce675fe1b8fe1a84e74a9c1798ed6920a272fa1fda2d363b3c7418fecad19d17",
+  "demoSha256": "bf32ec7df732320248a98b3eb525ae2aa4250a4befcd395d2b6fd308e579030c",
+  "bytes": 485672,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.465,
+      "action": "click",
+      "selector": "#atNextChBtn"
+    },
+    {
+      "seconds": 4.841,
+      "action": "click",
+      "selector": "#atNextChBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1636
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\almanac-twelve-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\almanac-twelve-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\almanac-twelve-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\almanac-twelve-return.jpg"
+  ]
+}

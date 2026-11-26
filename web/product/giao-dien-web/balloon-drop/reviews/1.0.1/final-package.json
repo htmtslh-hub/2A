@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-16",
+  "scope": "Final package documentation-only delta; historical browser report is retained unchanged.",
+  "baselineZip": "E:\\DONG_PHU\\2A\\_design\\motionsites-completion\\technical-baselines\\balloon-drop.zip",
+  "baselineBytes": 770624,
+  "baselineSha256": "6859f2c097297f5c1b4d2490024d899c4ea7c4eeb5c503f183062f44fbb958c5",
+  "browserEvidence": "checks.json",
+  "finalZip": "E:\\DONG_PHU\\2A\\web\\product\\giao-dien-web\\balloon-drop\\balloon-drop.zip",
+  "finalBytes": 771080,
+  "finalSha256": "cde7021ea364967967c1bfe31f57263052d8d1ff3ffc37c412246934941c4804",
+  "changedFiles": [
+    "LICENCE.txt",
+    "README.md"
+  ],
+  "allOtherEntryBytesUnchanged": true,
+  "zipCrcValid": true,
+  "allFinalEntriesMatchSource": true,
+  "reviewNoticeCoversReferenceDerivedCodeAndMedia": true,
+  "browserRerun": "Not repeated for two documentation changes. Every HTML/CSS/JS/media/vendor/CUSTOMISE byte is identical to the browser-tested baseline."
+}

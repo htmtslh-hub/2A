@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Scoped home UI palette
+
+Home logo and heading use `#c2dbaa` in Noir and `#286242` in Paper. The search action uses `#49d88a`, dark text `#0e1813`, and hover `#78e2a8`. These selectors are guarded by `body:not(.pln-reading)`. Edit the ordinary home chrome block at the end of the style element; shared root ink, book covers, plate backdrops and reader material colors remain independent.

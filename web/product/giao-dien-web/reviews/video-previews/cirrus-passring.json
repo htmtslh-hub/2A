@@ -1,0 +1,44 @@
+{
+  "id": "t360",
+  "slug": "cirrus-passring",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T03:35:34.426Z",
+  "demo": "/demos/cirrus-passring/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "12cfc2b982b3",
+  "sha256": "12cfc2b982b399b1e7e4d33b9933b9b60fc64d6226cf0a0a633707fd8f2e39e5",
+  "demoHtmlSha256": "443aa9486abd297c33a8e77a62a4908fc3424f87be91e9e501816d14bfa7a3b2",
+  "demoSha256": "dc6ba2f6efc75363cbcbdd0881e05ad2b9d9bca2496764d56ecab11533d8329c",
+  "bytes": 590167,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.459,
+      "action": "click",
+      "selector": "#crNextBtn"
+    },
+    {
+      "seconds": 4.835,
+      "action": "click",
+      "selector": "#crNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1296
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cirrus-passring-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cirrus-passring-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cirrus-passring-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\cirrus-passring-return.jpg"
+  ]
+}

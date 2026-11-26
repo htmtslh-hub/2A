@@ -9,12 +9,12 @@
   - Tìm kiếm nhị phân (`nearestIndex`) và bộ nhớ đệm `LRU` (`LRU_MAX = 24` `ImageBitmap`) vẽ trực tiếp lên `<canvas width="1920" height="1080">`, nội suy mượt theo hằng số `LERP_TAU = 8` và `SNAP = 0.002`.
   - Cơ chế dự phòng kép: khi đang giải mã hoặc trên trình duyệt không hỗ trợ `VideoDecoder` (hoặc sau `WATCHDOG = 60000ms`), tự động dùng `<video>` (`video.currentTime = current`) bên dưới mà không bao giờ tự phát (`play()`).
 - **3 phân cảnh chữ tuần tự (`Sequential Text Sections`):**
-  - **Phân cảnh 1 (`p < 0.20` → mờ dần tới `0.28`):** Tiêu đề `"Advancing resources for a cleaner future"` và phụ đề `"Sustainable power with purpose"` màu xanh navy `#1D3045` trên nền mây sáng, kèm nút tròn `48px` (`ArrowRight`).
-  - **Phân cảnh 2 (`p: 0.32 → 0.40 → 0.55 → 0.63`):** Thông điệp trung tâm `"We build lasting partnerships with vision and precision across every frontier"` với 3 sắc độ `#1D3045` (`100%`, `80%`, `50%`) và cụm điều hướng dọc (`ArrowDown`, 3 chấm tiến độ, `ChevronUp`).
+  - **Phân cảnh 1 (`p < 0.20` → mờ dần tới `0.28`):** Tiêu đề `"Advancing resources for a cleaner future"` và phụ đề `"Sustainable power with purpose"` màu xanh navy `#1C253E` trên nền mây sáng, kèm nút tròn `48px` (`ArrowRight`).
+  - **Phân cảnh 2 (`p: 0.32 → 0.40 → 0.55 → 0.63`):** Thông điệp trung tâm `"We build lasting partnerships with vision and precision across every frontier"` với 3 sắc độ `#1C253E` (`100%`, `80%`, `50%`) và cụm điều hướng dọc (`ArrowDown`, 3 chấm tiến độ, `ChevronUp`).
   - **Phân cảnh 3 (`p: 0.67 → 0.75 → 1.00`):** Nhãn `"Halder | Nordvik"`, tiêu đề `"Fueling ambition, shaping tomorrow."` và cụm `"Contact Nordvik"` chữ trắng nổi bật trên khung cảnh núi tối.
 - **Thanh điều hướng tự đảo màu tại `p > 0.55` & Menu di động toàn màn hình:**
-  - Chuyển màu mượt (`duration-500`) từ `#1D3045` sang `#FFFFFF` khi video bay vào vùng tối.
-  - Menu overlay `#1D3045` trên màn hình `<lg` với hiệu ứng trượt bậc thang (`i * 60ms`), khóa cuộn `body` và đóng bằng phím `Escape`.
+  - Chuyển màu mượt (`duration-500`) từ `#1C253E` sang `#FFFFFF` khi video bay vào vùng tối.
+  - Menu overlay `#1C253E` trên màn hình `<lg` với hiệu ứng trượt bậc thang (`i * 60ms`), khóa cuộn `body` và đóng bằng phím `Escape`.
 
 ## Cấu trúc thư mục
 
@@ -49,3 +49,8 @@ npm install
 npm run dev      # Chạy máy chủ phát triển Vite
 npm run build    # Kiểm tra TypeScript (tsc --noEmit) và xuất bản dựng vào dist/
 ```
+
+
+## Current UI palette
+
+The shared dark UI ink is `#1C253E` with corresponding `rgba(28, 37, 62, ...)` values at the original alpha. White text in dark video phases, scroll thresholds, media and masks remain unchanged.

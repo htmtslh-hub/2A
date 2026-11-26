@@ -2,15 +2,15 @@
   "id": "t311",
   "slug": "sun-timeline",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T23:51:24.071Z",
+  "date": "2026-11-25T13:01:11.384Z",
   "demo": "/demos/sun-timeline/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "4e174da45a82",
-  "sha256": "4e174da45a82812b005435ab938e98e7c9aff92e6b6a79d29e067b368b0fccf5",
-  "demoHtmlSha256": "d22b32b0e77f4a05b4bb5acf34e32e1e08be832511b4e818bf36bd4816ac87d8",
-  "demoSha256": "1af8a10141687cf05a818b7c14a6efefb6eecb33e237bbbf601239474cab6192",
-  "bytes": 309517,
+  "revision": "5149325c4c6c",
+  "sha256": "5149325c4c6c657c81fe6b95c110330c60e99532fbd3d0a2c72668ddbb033504",
+  "demoHtmlSha256": "deb2b10235e7c6c0992bf4df358392ba53c67998e76a9efec277535bd1c2983c",
+  "demoSha256": "0be011e0185b5ab834553d45c7bf8e467bc7077082573794f40750ed3262d124",
+  "bytes": 285221,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 3.972,
+      "seconds": 5.625,
       "action": "click",
       "selector": "[data-stage=\"6\"]"
     },
     {
-      "seconds": 6.269,
+      "seconds": 9.044,
       "action": "click",
       "selector": "[data-stage=\"8\"]"
     },

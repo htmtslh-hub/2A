@@ -110,3 +110,8 @@ Update the <header>, <nav>, and <footer> links in index.html to match our site a
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary dark surface, ink, and pill UI use `--bg-forest: #1e1710`, `--ink: #f3f7ef`, `--accent-text: #b2efcd`, and tinted `.te-white-pill` (`#E6F4EA` / `#1E1710`), while preserving original `--ink-soft: rgba(255, 255, 255, 0.85)` and `--ink-mute: rgba(255, 255, 255, 0.65)`. Keep botanical imagery and semantic formula visuals unchanged.

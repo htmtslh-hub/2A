@@ -2,15 +2,15 @@
   "id": "t317",
   "slug": "phoenix-ignis",
   "browser": "153.0.8010.12",
-  "date": "2026-11-10T09:04:20.224Z",
+  "date": "2026-11-25T14:17:44.299Z",
   "demo": "/demos/phoenix-ignis/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "1258402680df",
-  "sha256": "1258402680df3e18f4b512adaf892e32d78f3ea2fa51cd8f264390162305bdc7",
-  "demoHtmlSha256": "690439e5346b8699a359df3fe0265de7c9613ef47700e9ab445de5eae1ca9cef",
-  "demoSha256": "28f7e8e9ed1398471d1fd22d0d8404806f36c2a95138c20511815c4163391e82",
-  "bytes": 882674,
+  "revision": "a495e3dd27eb",
+  "sha256": "a495e3dd27eb8a41a9313c011724f090e3fbf08f52e8fac3cb1619a84c4b8e89",
+  "demoHtmlSha256": "c0791d1fe820317b1d7e38e9f2b70618ecf6397f4b4d086bf15c98743879d852",
+  "demoSha256": "cdd9fcd2ad533c8e5e520db9051641894410ce09a48896db865969137814125a",
+  "bytes": 913045,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.928,
+      "seconds": 3.52,
       "action": "click",
       "selector": "<button type=\"button\" class=\"switch-pill active\" data-creature=\"kraken\" data-next-preview=\"true\">\n          <span class=\"switch-dot\" aria-hidden=\"true\"></span>Kraken\n        </butt"
     },
     {
-      "seconds": 5.231,
+      "seconds": 5.377,
       "action": "click",
       "selector": "<button type=\"button\" class=\"switch-pill active\" data-creature=\"kraken\" data-next-preview=\"true\">\n          <span class=\"switch-dot\" aria-hidden=\"true\"></span>Kraken\n        </butt"
     },

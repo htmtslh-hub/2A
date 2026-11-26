@@ -11,3 +11,8 @@ Welcome to the **Norro. — Curved Cinema Showreel** commercial website template
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current theme colors
+
+Dark UI canvas uses `#202039`, light UI canvas `#f1f2fa`. Light-theme secondary text uses `#605d7b`, separately from dark-theme `#d8d7e3`; keep the `body.light` selector when editing. Media, curved masks, blending, theme behavior and original alpha values remain separate.

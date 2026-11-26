@@ -1,6 +1,6 @@
 # ATRIUM MTL — An Archive of Light Cast in Stone (`atrium-mtl`)
 
-**ATRIUM MTL** is an editorial museum and brutalist architectural photography archive landing page built as a single-viewport composition on warm off-white paper (`#f5f4ef`). It combines a floating white header card, oversized uppercase `Archivo` display typography (`An archive / of light / cast in / stone`), a 3-to-6-column opposing infinite mosaic (`14.6s` loop) of cropped monochrome photography and grain-textured primary color tiles (`#ef5d44`, `#fcdd71`, `#9fd5f7`, `#f9f6f1`, `#151515`), a coordinated Web Animations API (WAAPI) load entrance with seamless marquee handoff, and five responsive layout modes (`desk`, `tab-l`, `tab-p`, `mob-l`, `mob`).
+**ATRIUM MTL** is an editorial museum and brutalist architectural photography archive landing page built as a single-viewport composition on cool paper (`#E7EEF0`). It combines a floating white header card, oversized uppercase `Archivo` display typography (`An archive / of light / cast in / stone`), a 3-to-6-column opposing infinite mosaic (`14.6s` loop) of cropped monochrome photography and grain-textured primary color tiles (`#ef5d44`, `#fcdd71`, `#9fd5f7`, `#f9f6f1`, `#151515`), a coordinated Web Animations API (WAAPI) load entrance with seamless marquee handoff, and five responsive layout modes (`desk`, `tab-l`, `tab-p`, `mob-l`, `mob`).
 
 ## Key Highlights
 

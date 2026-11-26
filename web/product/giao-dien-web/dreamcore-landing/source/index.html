@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A fictional dream exhibition with original procedural architecture. Change rooms and make a downloadable SVG postcard locally."
+    />
+    <title>Dreamcore: Rooms without an address</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="shell">
+      <a class="wordmark" href="#main">Dreamcore</a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#rooms">The rooms</a><a href="#postcard">Make a postcard</a
+        ><button id="motionToggleBtn" aria-pressed="false" hidden>
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="dream-hero shell" aria-labelledby="title">
+        <h1 id="title">Somewhere you<br />almost remember.</h1>
+        <div class="invitation">
+          <p>
+            An imaginary exhibition of places that only exist in the browser.
+          </p>
+          <a class="primary" href="#observatory">Enter the dream</a>
+        </div>
+        <figure id="observatory">
+          <div class="world-stage">
+            <svg
+              class="world"
+              data-world="atrium"
+              viewBox="0 0 1200 600"
+              role="img"
+              focusable="false"
+              aria-label="An impossible archway, an apricot sky, and a small green sun."
+            >
+              <rect width="1200" height="600" fill="var(--color-sky)" />
+              <circle cx="905" cy="148" r="70" fill="var(--color-sun)" />
+              <path d="M0 345H1200V600H0Z" fill="var(--color-ground)" />
+              <g stroke="var(--color-grid)" stroke-width="2" fill="none">
+                <path
+                  d="M600 345L0 600M600 345L240 600M600 345L480 600M600 345L720 600M600 345L960 600M600 345L1200 600M0 390H1200M0 455H1200M0 545H1200"
+                />
+              </g>
+              <path
+                d="M366 522V260A234 234 0 0 1 834 260V522H742V260A142 142 0 0 0 458 260V522Z"
+                fill="var(--color-stone)"
+              />
+              <path
+                d="M390 522V260A210 210 0 0 1 810 260V522H834V260A234 234 0 0 0 366 260V522Z"
+                fill="var(--color-shadow)"
+              />
+              <path
+                d="M458 522L1200 600H1040L366 522Z"
+                fill="var(--color-shadow)"
+              /></svg
+            ><svg
+              class="world"
+              data-world="tide"
+              viewBox="0 0 1200 600"
+              role="img"
+              focusable="false"
+              aria-label="A still pool under a low moon. The staircase ends at the horizon."
+              hidden
+            >
+              <rect width="1200" height="600" fill="var(--color-sky)" />
+              <circle cx="320" cy="175" r="82" fill="var(--color-sun)" />
+              <path d="M0 320H1200V600H0Z" fill="var(--color-ground)" />
+              <g stroke="var(--color-grid)" stroke-width="2">
+                <path d="M0 375H1200M0 440H1200M0 525H1200" />
+              </g>
+              <path
+                d="M480 530V480H530V425H580V370H630V315H680V260H730V205H780V530Z"
+                fill="var(--color-stone)"
+              />
+              <path d="M780 205L840 245V530H780Z" fill="var(--color-shadow)" />
+              <ellipse
+                cx="590"
+                cy="558"
+                rx="230"
+                ry="18"
+                fill="var(--color-shadow)"
+              /></svg
+            ><svg
+              class="world"
+              data-world="field"
+              viewBox="0 0 1200 600"
+              role="img"
+              focusable="false"
+              aria-label="A door standing alone where the green ground meets an endless sky."
+              hidden
+            >
+              <rect width="1200" height="600" fill="var(--color-sky)" />
+              <circle cx="820" cy="195" r="100" fill="var(--color-sun)" />
+              <path
+                d="M0 350Q300 270 600 350T1200 350V600H0Z"
+                fill="var(--color-ground)"
+              />
+              <path
+                d="M0 500Q300 390 600 460T1200 460V600H0Z"
+                fill="var(--color-sun)"
+              />
+              <path d="M520 490V155H690V490Z" fill="var(--color-stone)" />
+              <path d="M540 470V175H670V470Z" fill="var(--color-sky)" />
+              <path d="M540 470V175L630 220V490Z" fill="var(--color-shadow)" />
+              <path
+                d="M520 490L900 600H1070L690 490Z"
+                fill="var(--color-shadow)"
+              />
+            </svg>
+          </div>
+          <figcaption>
+            <div>
+              <h2 id="room-title">The quiet atrium</h2>
+              <p id="room-description">
+                An impossible archway, an apricot sky, and a small green sun.
+              </p>
+            </div>
+            <div class="room-controls" hidden>
+              <button id="previous" aria-label="Previous room">Previous</button
+              ><output id="position" aria-live="polite">1 of 3</output
+              ><button id="next" aria-label="Next room">Next</button>
+            </div>
+          </figcaption>
+        </figure>
+      </section>
+      <section
+        class="room-index shell"
+        id="rooms"
+        aria-labelledby="rooms-heading"
+      >
+        <div class="index-intro">
+          <h2 id="rooms-heading">No map.<br />Just a feeling.</h2>
+          <p>
+            Three original vector rooms, made from familiar objects in
+            unfamiliar company. Choose a place and take your time there.
+          </p>
+        </div>
+        <ol class="room-list">
+          <li>
+            <a href="#observatory" data-room="0"
+              ><span class="room-number">01</span
+              ><span
+                ><strong>The quiet atrium</strong
+                ><span
+                  >A threshold with nothing on the other side. Follow the floor
+                  lines until they meet.</span
+                ></span
+              ><span class="room-verb">Enter room</span></a
+            >
+          </li>
+          <li>
+            <a href="#observatory" data-room="1"
+              ><span class="room-number">02</span
+              ><span
+                ><strong>The tide room</strong
+                ><span
+                  >The water holds still. The stairs suggest somewhere else,
+                  without promising an arrival.</span
+                ></span
+              ><span class="room-verb">Enter room</span></a
+            >
+          </li>
+          <li>
+            <a href="#observatory" data-room="2"
+              ><span class="room-number">03</span
+              ><span
+                ><strong>The far field</strong
+                ><span
+                  >A door without a wall. A soft horizon that leaves the rest to
+                  your imagination.</span
+                ></span
+              ><span class="room-verb">Enter room</span></a
+            >
+          </li>
+        </ol>
+      </section>
+      <section class="interlude shell" aria-labelledby="interlude-title">
+        <h2 id="interlude-title">The architecture<br />of almost.</h2>
+        <p>
+          Dreamcore borrows the grammar of a familiar place, then leaves a word
+          out. Scale slips. Shadows point somewhere unexpected. You recognise
+          the pieces, even when the room refuses to become a memory.
+        </p>
+        <p>
+          These rooms are drawn in code. There is no photograph behind the
+          frame, no destination to find, and no right way to feel.
+        </p>
+      </section>
+      <section
+        class="postcard shell"
+        id="postcard"
+        aria-labelledby="postcard-title"
+      >
+        <div class="postcard-intro">
+          <h2 id="postcard-title">A souvenir<br />from nowhere.</h2>
+          <p>
+            Choose a room above. Give it another light. Leave a line for
+            someone, or keep the place to yourself.
+          </p>
+          <p class="demo-note">
+            Demo only. Your postcard is made on this device. Nothing is uploaded
+            or sent.
+          </p>
+        </div>
+        <div class="postcard-tool" hidden>
+          <form id="postcard-form">
+            <fieldset>
+              <legend>Choose the light</legend>
+              <label
+                ><input type="radio" name="palette" value="apricot" checked />
+                Apricot</label
+              ><label
+                ><input type="radio" name="palette" value="saltwater" />
+                Saltwater</label
+              ><label
+                ><input type="radio" name="palette" value="dusk" /> Dusk</label
+              >
+            </fieldset>
+            <label for="message"
+              >A line to keep <span>(optional, 60 characters)</span></label
+            ><input
+              id="message"
+              maxlength="60"
+              placeholder="I have been here before, in a dream."
+            /><button type="submit" class="primary">Make my postcard</button>
+          </form>
+          <div class="postcard-output" id="postcard-output" hidden>
+            <div id="postcard-preview"></div>
+            <a
+              id="download-postcard"
+              href="#postcard-output"
+              download="dreamcore-postcard.svg"
+              >Download SVG postcard</a
+            >
+            <p id="postcard-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <noscript
+          ><p>
+            Turn on JavaScript to change rooms and create a downloadable
+            postcard. The first artwork and all room descriptions are available
+            here.
+          </p></noscript
+        >
+      </section>
+      <section class="visitor-notes shell" aria-labelledby="visitor-title">
+        <h2 id="visitor-title">Before you leave.</h2>
+        <details>
+          <summary>Is this a place I can visit?</summary>
+          <p>
+            Only here. Dreamcore is an imaginary exhibition and a working
+            website template. It has no physical address or ticket service.
+          </p>
+        </details>
+        <details>
+          <summary>What do I download?</summary>
+          <p>
+            A self-contained SVG of your chosen room, colours and message. It
+            opens in a browser or vector editor. It does not include scripts,
+            external images or your browsing data.
+          </p>
+        </details>
+        <details>
+          <summary>Can I change the artwork?</summary>
+          <p>
+            The template includes editable SVG shapes and colour tokens. Read
+            CUSTOMISE.md in the downloaded website package for the room data and
+            exact edit locations.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="shell">
+      <p>A fictional exhibition. No physical venue, tickets or bookings.</p>
+      <a href="#main">Return to the beginning</a>
+    </footer>
+  </body>
+</html>

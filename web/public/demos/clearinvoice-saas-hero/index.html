@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ClearInvoice: Make the work add up</title>
+    <meta
+      name="description"
+      content="A local quote draft editor for independent work. Edit three line items, calculate exact cent totals and download a text draft."
+    />
+    <meta property="og:title" content="ClearInvoice quote studio" />
+    <meta
+      property="og:description"
+      content="A clear scope, an exact total, a draft you can keep."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="#main"
+        >ClearInvoice<span aria-hidden="true">/</span></a
+      ><button
+        class="nav-toggle"
+        aria-controls="navigation"
+        aria-expanded="false"
+        hidden
+      >
+        Menu
+      </button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#quote">Draft a quote</a><a href="#method">How it works</a
+        ><a href="#limits">Before you send</a
+        ><button
+          id="motionToggleBtn"
+          data-motion-toggle
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="hero wrap">
+        <section class="hero-copy" aria-labelledby="hero-title">
+          <h1 id="hero-title">Make the<br />work add up.</h1>
+          <p>A clear scope, an exact total, a quote draft you can keep.</p>
+          <a class="primary" href="#quote">Make your draft</a>
+          <p class="small">A working local tool. No account needed.</p>
+        </section>
+        <figure class="receipt" aria-labelledby="receipt-heading">
+          <svg
+            class="receipt-mark"
+            viewBox="0 0 80 80"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path
+              d="M8 12H72V68H8Z M22 27L34 39L57 19"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="5"
+            />
+          </svg>
+          <figcaption id="receipt-heading">Quote draft</figcaption>
+          <p id="receipt-client">Prepared for Fieldwork Studio</p>
+          <dl id="receipt-lines">
+            <div>
+              <dt>Identity direction × 1</dt>
+              <dd>USD 450.00</dd>
+            </div>
+            <div>
+              <dt>Page design × 2</dt>
+              <dd>USD 600.00</dd>
+            </div>
+            <div>
+              <dt>Handover session × 1</dt>
+              <dd>USD 90.00</dd>
+            </div>
+          </dl>
+          <div class="receipt-total">
+            <span>Total</span><strong id="grand-total">USD 1,140.00</strong>
+          </div>
+          <p id="receipt-status" class="small">
+            Illustrative amounts. No tax or conversion applied.
+          </p>
+        </figure>
+      </div>
+      <section
+        class="quote-workspace"
+        id="quote"
+        aria-labelledby="quote-heading"
+      >
+        <div class="wrap">
+          <div class="workspace-heading">
+            <h2 id="quote-heading">Put a number<br />on the scope.</h2>
+            <p>Edit the demo amounts. Keep your draft as a plain text file.</p>
+          </div>
+          <div id="quote-form">
+            <fieldset id="quote-fields" disabled>
+              <legend class="sr-only">Quote draft details</legend>
+              <div class="client-fields">
+                <label for="client"
+                  >Prepared for<input
+                    id="client"
+                    name="client"
+                    value="Fieldwork Studio"
+                    maxlength="80"
+                    autocomplete="off" /></label
+                ><label for="currency"
+                  >Currency<select id="currency" name="currency">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="GBP">GBP</option>
+                  </select></label
+                >
+              </div>
+              <p class="small">
+                Changing currency changes the label only. It does not convert
+                amounts.
+              </p>
+              <div class="line-heading" aria-hidden="true">
+                <span>Work item</span><span>Quantity</span
+                ><span>Unit price</span>
+              </div>
+              <div class="quote-line">
+                <label for="item-0"
+                  ><span class="mobile-label">Work item 1</span
+                  ><input
+                    id="item-0"
+                    data-description
+                    value="Identity direction"
+                    maxlength="120"
+                    required /></label
+                ><label for="qty-0"
+                  ><span class="mobile-label">Quantity, item 1</span
+                  ><input
+                    id="qty-0"
+                    data-quantity
+                    inputmode="numeric"
+                    value="1"
+                    required
+                    aria-describedby="input-help" /></label
+                ><label for="price-0"
+                  ><span class="mobile-label">Unit price, item 1</span
+                  ><input
+                    id="price-0"
+                    data-price
+                    inputmode="decimal"
+                    value="450.00"
+                    required
+                    aria-describedby="input-help"
+                /></label>
+              </div>
+              <div class="quote-line">
+                <label for="item-1"
+                  ><span class="mobile-label">Work item 2</span
+                  ><input
+                    id="item-1"
+                    data-description
+                    value="Page design"
+                    maxlength="120"
+                    required /></label
+                ><label for="qty-1"
+                  ><span class="mobile-label">Quantity, item 2</span
+                  ><input
+                    id="qty-1"
+                    data-quantity
+                    inputmode="numeric"
+                    value="2"
+                    required
+                    aria-describedby="input-help" /></label
+                ><label for="price-1"
+                  ><span class="mobile-label">Unit price, item 2</span
+                  ><input
+                    id="price-1"
+                    data-price
+                    inputmode="decimal"
+                    value="300.00"
+                    required
+                    aria-describedby="input-help"
+                /></label>
+              </div>
+              <div class="quote-line">
+                <label for="item-2"
+                  ><span class="mobile-label">Work item 3</span
+                  ><input
+                    id="item-2"
+                    data-description
+                    value="Handover session"
+                    maxlength="120"
+                    required /></label
+                ><label for="qty-2"
+                  ><span class="mobile-label">Quantity, item 3</span
+                  ><input
+                    id="qty-2"
+                    data-quantity
+                    inputmode="numeric"
+                    value="1"
+                    required
+                    aria-describedby="input-help" /></label
+                ><label for="price-2"
+                  ><span class="mobile-label">Unit price, item 3</span
+                  ><input
+                    id="price-2"
+                    data-price
+                    inputmode="decimal"
+                    value="90.00"
+                    required
+                    aria-describedby="input-help"
+                /></label>
+              </div>
+              <p id="input-help" class="small">
+                Quantities: whole numbers from 0 to 1,000. Prices: 0 to
+                99,999.99, with a decimal point and up to two decimal places.
+              </p>
+            </fieldset>
+            <p id="quote-feedback" role="status" aria-live="polite">
+              Enable JavaScript to edit this draft. The sample breakdown above
+              is always readable.
+            </p>
+            <p class="editor-total">
+              Draft total
+              <output id="editor-total" aria-live="polite">USD 1,140.00</output>
+            </p>
+            <div class="draft-actions" hidden>
+              <button type="button" class="primary" id="download-quote">
+                Download text draft</button
+              ><button type="button" id="reset-quote">Reset sample</button>
+            </div>
+          </div>
+          <noscript
+            ><p>
+              Nothing is sent. This page needs JavaScript to calculate or
+              download a draft.
+            </p></noscript
+          >
+        </div>
+      </section>
+      <section class="method wrap" id="method" aria-labelledby="method-title">
+        <h2 id="method-title">From scope<br />to a saved draft.</h2>
+        <ol>
+          <li>
+            <h3>Name the work.</h3>
+            <p>
+              Use a description your client will recognise. The draft holds
+              three line items; set a quantity to zero to leave one out of the
+              total.
+            </p>
+          </li>
+          <li>
+            <h3>Check the breakdown.</h3>
+            <p>
+              Each line multiplies a whole quantity by a price in cents. The
+              total is the sum of those line amounts. No tax, discount or
+              exchange rate is added.
+            </p>
+          </li>
+          <li>
+            <h3>Keep your own copy.</h3>
+            <p>
+              The downloaded text includes the client, currency, line
+              quantities, unit prices and total. It is a draft for review, not a
+              sent invoice.
+            </p>
+          </li>
+        </ol>
+      </section>
+      <aside class="limits" id="limits" aria-labelledby="limits-title">
+        <div class="wrap">
+          <h2 id="limits-title">Review before<br />you send.</h2>
+          <div>
+            <p>
+              This tool makes a scope and price draft. Add your business
+              details, terms, dates and any required invoice information in your
+              own workflow.
+            </p>
+            <p>
+              The page does not save between visits, process payments or email
+              anyone. The example brand, client and amounts are fictional.
+            </p>
+            <a href="mailto:hello@example.com"
+              >Ask about this template by email</a
+            >
+            <p class="small">Demo email address. Replace before publishing.</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+    <footer class="wrap">
+      <p>ClearInvoice / Quote studio</p>
+      <a href="#quote">Back to your draft</a>
+      <p>Calculated here. Kept by you.</p>
+    </footer>
+  </body>
+</html>

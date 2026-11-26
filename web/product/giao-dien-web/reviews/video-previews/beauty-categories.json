@@ -1,0 +1,44 @@
+{
+  "id": "t341",
+  "slug": "beauty-categories",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:18.423Z",
+  "demo": "/demos/beauty-categories/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "c02ecfff9d59",
+  "sha256": "c02ecfff9d5927617a1396c8515059442de3283976d8b2e4d67f098d02aa070a",
+  "demoHtmlSha256": "e8790ae4c5ffb5c27410eaaa3e7efdbf0cd751f110d4fe95cf43a5a35b7ff928",
+  "demoSha256": "893b6135dd10cef75c2d3acce8e4db3126d9018b1c1f310927eb4e64bdf335b6",
+  "bytes": 369356,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.484,
+      "action": "build-gift-list",
+      "category": "face"
+    },
+    {
+      "seconds": 5.475,
+      "action": "build-gift-list",
+      "category": "body"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\beauty-categories-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\beauty-categories-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\beauty-categories-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\beauty-categories-return.jpg"
+  ]
+}

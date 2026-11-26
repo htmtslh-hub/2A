@@ -1,0 +1,779 @@
+{
+  "slug": "courtline-pro",
+  "version": "1.0.0",
+  "date": "2026-11-26T07:57:22.986Z",
+  "os": "win32",
+  "zipBytes": 17854,
+  "sha256": "a1444a8ceeaa79406fef892b235a63ab3a4e4473c5e8c0541c81adcdb82d3fa4",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#main"
+          },
+          {
+            "label": "Courtline Pro",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#edition"
+          },
+          {
+            "label": "Arena Stage",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#edition"
+          },
+          {
+            "label": "Surface Tune",
+            "href": "#surfaces",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#surfaces"
+          },
+          {
+            "label": "Four Editions",
+            "href": "#lineup",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#lineup"
+          },
+          {
+            "label": "Spec Table",
+            "href": "#specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#specs"
+          },
+          {
+            "label": "Team Sheet",
+            "href": "#order",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#order"
+          },
+          {
+            "label": "Draft team sheet",
+            "href": "#order",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#order"
+          },
+          {
+            "label": "Email equipment@courtlinepro.example",
+            "href": "mailto:equipment@courtlinepro.example?subject=Courtline%20Pro%20Team%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:equipment@courtlinepro.example?subject=Courtline%20Pro%20Team%20Enquiry"
+          },
+          {
+            "label": "equipment@courtlinepro.example",
+            "href": "mailto:equipment@courtlinepro.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:equipment@courtlinepro.example"
+          },
+          {
+            "label": "Back to arena",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#edition"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(14, 23, 29)",
+            "background": [
+              215,
+              242,
+              90
+            ],
+            "ratio": 14.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Courtline Pro",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 16.19,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-btn cl-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 14.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-ed-code cl-num",
+            "text": "EDITION 01 / 04 · OFFICIAL 29.5\"",
+            "colour": "rgb(255, 154, 110)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 7.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-ed-price cl-num",
+            "text": "$68.00",
+            "colour": "rgb(215, 242, 90)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 12.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Indoor Maple Official",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 14.48,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-lead",
+            "text": "Deep-pebble microfibre composite enginee",
+            "colour": "rgb(185, 200, 210)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 9.46,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Court Surface & Inflation Tuning",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 16.19,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Switch playing surfaces to view recommen",
+            "colour": "rgb(185, 200, 210)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 10.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Four-Edition Court Lineup",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              16,
+              28,
+              35
+            ],
+            "ratio": 15.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Click any edition card to rotate the blu",
+            "colour": "rgb(185, 200, 210)",
+            "background": [
+              16,
+              28,
+              35
+            ],
+            "ratio": 10.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "equipment@courtlinepro.example",
+            "colour": "rgb(215, 242, 90)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 14.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Next court edition",
+          "colour": "rgb(215, 242, 90)",
+          "width": "3px",
+          "ratio": 12.92
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#main"
+          },
+          {
+            "label": "Courtline Pro",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#edition"
+          },
+          {
+            "label": "Arena Stage",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#edition"
+          },
+          {
+            "label": "Surface Tune",
+            "href": "#surfaces",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#surfaces"
+          },
+          {
+            "label": "Four Editions",
+            "href": "#lineup",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#lineup"
+          },
+          {
+            "label": "Spec Table",
+            "href": "#specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#specs"
+          },
+          {
+            "label": "Team Sheet",
+            "href": "#order",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#order"
+          },
+          {
+            "label": "Draft team sheet",
+            "href": "#order",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#order"
+          },
+          {
+            "label": "Email equipment@courtlinepro.example",
+            "href": "mailto:equipment@courtlinepro.example?subject=Courtline%20Pro%20Team%20Enquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:equipment@courtlinepro.example?subject=Courtline%20Pro%20Team%20Enquiry"
+          },
+          {
+            "label": "equipment@courtlinepro.example",
+            "href": "mailto:equipment@courtlinepro.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:equipment@courtlinepro.example"
+          },
+          {
+            "label": "Back to arena",
+            "href": "#edition",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/courtline-pro/index.html#edition"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(14, 23, 29)",
+            "background": [
+              215,
+              242,
+              90
+            ],
+            "ratio": 14.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Courtline Pro",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 16.19,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-btn cl-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 14.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-ed-code cl-num",
+            "text": "EDITION 01 / 04 · OFFICIAL 29.5\"",
+            "colour": "rgb(255, 154, 110)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 7.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-ed-price cl-num",
+            "text": "$68.00",
+            "colour": "rgb(215, 242, 90)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 12.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Indoor Maple Official",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 14.48,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "cl-lead",
+            "text": "Deep-pebble microfibre composite enginee",
+            "colour": "rgb(185, 200, 210)",
+            "background": [
+              21,
+              34,
+              43
+            ],
+            "ratio": 9.46,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Court Surface & Inflation Tuning",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 16.19,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Switch playing surfaces to view recommen",
+            "colour": "rgb(185, 200, 210)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 10.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Four-Edition Court Lineup",
+            "colour": "rgb(244, 242, 236)",
+            "background": [
+              16,
+              28,
+              35
+            ],
+            "ratio": 15.47,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Click any edition card to rotate the blu",
+            "colour": "rgb(185, 200, 210)",
+            "background": [
+              16,
+              28,
+              35
+            ],
+            "ratio": 10.11,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "equipment@courtlinepro.example",
+            "colour": "rgb(215, 242, 90)",
+            "background": [
+              14,
+              23,
+              29
+            ],
+            "ratio": 14.44,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Next court edition",
+          "colour": "rgb(215, 242, 90)",
+          "width": "3px",
+          "ratio": 12.92
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "courtline-pro/assets/css/style.css",
+    "courtline-pro/assets/js/main.js",
+    "courtline-pro/CUSTOMISE.md",
+    "courtline-pro/index.html",
+    "courtline-pro/LICENCE.txt",
+    "courtline-pro/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

@@ -13,13 +13,13 @@
       --page-bg: #F4F6F8;
       --phone-bg: #8A9AAA;
       --text: #FFFFFF;
-      --ink: #111827;
+      --ink: #202039;
       --font-sans: 'Helvetica Now Var', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body {
-      background: radial-gradient(circle at 50% 25%, #FFFFFF 0%, #E8EEF3 100%);
+      background: radial-gradient(circle at 50% 25%, #F6F5FD 0%, #DFDDF2 100%);
       color: var(--ink);
       font-family: var(--font-sans);
       overflow-x: clip;
@@ -27,10 +27,10 @@
       scroll-behavior: smooth;
       -webkit-font-smoothing: antialiased;
     }
-    .skip-link { position: fixed; top: -100px; left: 16px; z-index: 9999; padding: 10px 18px; background: #1A1A1E; color: #fff; font-weight: 700; border-radius: 999px; text-decoration: none; }
-    .skip-link:focus-visible { top: 16px; outline: 2px solid #1A1A1E; }
+    .skip-link { position: fixed; top: -100px; left: 16px; z-index: 9999; padding: 10px 18px; background: #202039; color: #fff; font-weight: 700; border-radius: 999px; text-decoration: none; }
+    .skip-link:focus-visible { top: 16px; outline: 2px solid #202039; }
     a, button { font-family: inherit; }
-    a:focus-visible, button:focus-visible { outline: 2px solid #D4AF37; outline-offset: 3px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #4B4799; outline-offset: 3px; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
     .is-motion-paused *, .is-motion-paused *::before, .is-motion-paused *::after { animation-play-state: paused !important; transition-duration: 0.01ms !important; }
 
@@ -114,8 +114,8 @@
       background: #FFFFFF;
       border-radius: 28px;
       padding: 26px;
-      border: 1px solid rgba(17, 24, 39, 0.08);
-      box-shadow: 0 20px 50px rgba(17, 24, 39, 0.06);
+      border: 1px solid rgba(32, 32, 57, 0.08);
+      box-shadow: 0 20px 50px rgba(32, 32, 57, 0.06);
     }
 
     /* Realistic 375x780 Phone Frame Mockup */
@@ -531,11 +531,6 @@
         revealEls.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-          if (dispMap && card.id === 'heroPopoutRig') dispMap.setAttribute('scale', '0');
-        });
-      });
 
       // Group 3.3: Seamless Fullscreen Modal Transition
       var modal = document.getElementById('seamlessModal');

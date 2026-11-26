@@ -110,3 +110,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary dark emerald UI uses `--bg: #10231b`, `--surface: rgba(21, 35, 28, 0.76)`, `--surface-2: rgba(251, 248, 253, 0.06)`, `--text: #ffffff`, `--muted: rgba(238, 250, 244, 0.76)`, `--accent: #2bca72`, `--accent-text: #c0f2d6`, `--border: rgba(251, 248, 253, 0.14)`, and `.wel17-modal-box` `#15231C` (original alphas preserved). Keep semantic status indicators and telemetry media unchanged.

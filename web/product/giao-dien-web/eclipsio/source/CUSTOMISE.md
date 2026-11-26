@@ -17,18 +17,18 @@ In the `<head>` of `index.html`, locate:
 ```
 `Inter` (variable `100..900`, including `750` for the headline) is used across the UI, while `Poppins 600` styles the partner-logo names inside `.logo-strip`.
 
-### Step 3: Tune Reference Unit `--u` & Solar-Orange Palette (`:root`)
+### Step 3: Tune Reference Unit `--u` & Slate-Blue Palette (`:root`)
 At the top of `<style>`, `:root` controls the `1448×1086` scaling unit and colour tokens:
 ```css
 :root {
   --u: min(calc(100vw / 1448), calc(100dvh / 1086));
-  --black: #000000;
+  --black: #131B27;
   --white: #ffffff;
-  --sub: #bcbcbe;
-  --peach: #f7c69b;
-  --orange: #ee7f20;
-  --orange-top: #f28a2a;
-  --orange-bot: #ec7a1c;
+  --sub: #CAD3DC;
+  --peach: #BDD3E7;
+  --orange: #466889;
+  --orange-top: #4B6E91;
+  --orange-bot: #3C5D80;
 }
 ```
 
@@ -49,17 +49,17 @@ In `<header class="nav-zone anim-nav">`:
 - Update the white `Start Creating` button (`right: 62u`).
 
 ### Step 6: Customise the Warm-Glass Badge (`43.9u`)
-In `<div class="badge anim-badge" id="heroBadge">`, edit `"Shine Your Name Brighter Tonight"`. The lower-left orange rim and top hairline sheen are defined on `.badge` and `.badge::before`.
+In `<div class="badge anim-badge" id="heroBadge">`, edit `"Shine Your Name Brighter Tonight"`. The lower-left blue rim and top hairline sheen are defined on `.badge` and `.badge::before`.
 
 ### Step 7: Update the Two-Line Headline & Subline
 In `<section class="hero-copy">`:
 - Headline (`78.8u / 81u`, weight `750`): edit the two `.headline__line` spans (`"Launch a Personal Brand That "` and `"Outshines Every Résumé"`).
-- Subline (`22.6u / 36u`, `.031em` tracking, `#bcbcbe`): edit the two `.subline__line` spans.
+- Subline (`22.6u / 36u`, `.031em` tracking, `#CAD3DC`): edit the two `.subline__line` spans.
 
 ### Step 8: Customise the Hero Buttons (`55.4u` tall, `14u` apart)
 In `<div class="cta-row">`:
-- `#heroCreateBtn`: filled orange gradient pill (`#f28a2a → #ec7a1c`) with a hairline white border.
-- `#heroSamplesBtn`: `#050507` pill with a grey-to-burnt-orange gradient border (`::before`).
+- `#heroCreateBtn`: filled slate-blue gradient pill (`#4B6E91 → #3C5D80`) with a hairline white border.
+- `#heroSamplesBtn`: `#050507` pill with a grey-to-slate-blue gradient border (`::before`).
 
 ### Step 9: Edit the Frosted-Glass Logo Strip (`892×56u`, `46s` Marquee)
 In `<section class="logo-strip anim-strip" id="logoStrip">`, update the five fictional partner logos (`Layers`, `Circooles`, `Quotient`, `Hourglass`, `Catalog`). Always keep both `.marquee-group` blocks identical so the `46s` `-50%` loop has no seam.

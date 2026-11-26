@@ -2,15 +2,15 @@
   "id": "t308",
   "slug": "agent-hero",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T23:48:34.017Z",
+  "date": "2026-11-25T12:59:52.397Z",
   "demo": "/demos/agent-hero/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "a56d731f8632",
-  "sha256": "a56d731f8632cf50ccb7ac659d1a0c532937bbfd77edac2ed5a24ae000b7da25",
-  "demoHtmlSha256": "dd6bca023df347b48c3c5a9e712c146d9b44a0ceae3c8b74ed5fdcbe14bd94d8",
-  "demoSha256": "c25d58e4f2fced1e47319f835ff7a1151d85d2d2830e658e1eca13e833648f54",
-  "bytes": 561655,
+  "revision": "52480ce84a7b",
+  "sha256": "52480ce84a7b12f416a82a3f8ac7ea84615a95722d35209f4daa4fb88a941fe1",
+  "demoHtmlSha256": "548d76d6bc023a9aadf3cd83b5a544efd559088ab974aba475435e68dbd158cd",
+  "demoSha256": "e5d85ee26608570ec2cf08d89141631b57943f12286327f333ae6290185e245e",
+  "bytes": 330220,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 4.183,
+      "seconds": 14.128,
       "action": "click",
       "selector": "#railProductBtn"
     },
     {
-      "seconds": 7.489,
+      "seconds": 31.487,
       "action": "click",
       "selector": "#railReviewsBtn"
     },

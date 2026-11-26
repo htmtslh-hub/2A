@@ -26,3 +26,13 @@ Everything visual is in index.html: CSS tokens in :root, styles in <style>, cont
 ## Checked
 
 Windows Chromium 153.0.8010.12, Edge 155.0.4283.62 and CocCoc 152.0.7977.124 were used during development. Chromium checked widths 320–1920, touch mask events, reduced motion and fallbacks. No physical Safari/iPhone or touch-device claim is made. External services may change or stop serving assets. See LICENCE.txt for source terms and third-party limitations.
+
+
+### Current UI ground
+
+The page and hero image backing retain the original `#C45A18`. Reference imagery, reveal masks, motion, material colors and existing cream text remain separate. Edit the existing `html, body` and `.hero` background rules in `index.html`.
+
+
+### Visible action palette
+
+The existing Reserve Now `.cart-btn` uses border `#C2DBAA` and text `#E4F1DE` over its original transparent backing. The unchanged page backing supports the artwork; this scoped action gives the loaded interface its mint accent. Preserve all image masks, media, alpha, geometry and motion.

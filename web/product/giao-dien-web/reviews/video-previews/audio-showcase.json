@@ -1,0 +1,44 @@
+{
+  "id": "t335",
+  "slug": "audio-showcase",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-25T12:56:22.317Z",
+  "demo": "/demos/audio-showcase/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "6bdac33f0116",
+  "sha256": "6bdac33f01167dfa3ae9f8b920a1fe50cf0169d8a75201bda9af6f3cb9929a4b",
+  "demoHtmlSha256": "fa2fad554ebc54ff84eb68843f4a8ba4a9f869b79c67f51718f44235de2fd5e2",
+  "demoSha256": "f9160ef5ffc1546f9d42c08231b421d3c2a58163caca905f88d1662198660069",
+  "bytes": 396691,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.549,
+      "action": "click",
+      "selector": "#play"
+    },
+    {
+      "seconds": 4.897,
+      "action": "click",
+      "selector": "#next"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\audio-showcase-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\audio-showcase-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\audio-showcase-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\audio-showcase-return.jpg"
+  ]
+}

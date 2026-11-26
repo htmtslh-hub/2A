@@ -11,3 +11,8 @@ Welcome to the **Rocket Course & Lovable Templates Pricing** (`rocket-pricing` /
 - **3-Layer CSS Design Tokens**: Edit `:root` variables in `index.html` to rebrand colors, surfaces, and fluid `clamp()` typography.
 - **Hardware-Accelerated Motion**: Smooth `cubic-bezier(0.22, 1, 0.36, 1)` transitions, `IntersectionObserver` scroll reveals, finite `requestAnimationFrame` counters, and an in-session `Motion: ON/PAUSED` toggle.
 - **Accessibility & Craft Floor**: Semantic landmarks (`<header>`, `<nav>`, `<main>`, `<footer>`), `.skip-link`, `tabular-nums`, and responsive breakpoints from `320px` to `1440px+`.
+
+
+### Current UI palette
+
+Ordinary pricing cards and primary CTA use `--bg-card: #0c0a08`, `--ink: #faf3e9`, `--accent-text: #f6e3d4`, and `.rk-cta-light` `#F2D3BD` (hover `#E9C4A8`) with `#281A14` text. Keep the black rocket/media backing, translucent text alphas, and spotlight effects unchanged.

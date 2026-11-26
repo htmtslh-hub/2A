@@ -2,15 +2,15 @@
   "id": "t167",
   "slug": "email-marketing",
   "browser": "153.0.8010.12",
-  "date": "2026-10-29T00:29:56.606Z",
+  "date": "2026-11-25T13:10:30.606Z",
   "demo": "/demos/email-marketing/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "b9464189d9a9",
-  "sha256": "b9464189d9a9d0dbe7feb60a4cb1a0c56588843c3fa7dc2577b54fd07d26a318",
-  "demoHtmlSha256": "f92ecbacecb254b7a8ed46464c8115e7e4bee733db7e6aa8e6cd70ef35f2a200",
-  "demoSha256": "009b40cf321e3b858a1c8bced01f7b9242d46a191dc6acc06e97e240a6e5e2fd",
-  "bytes": 629977,
+  "revision": "bf9c5a024422",
+  "sha256": "bf9c5a024422a0a597221fb607672782590d9acb251fd40cb1e9fe7b56ba2126",
+  "demoHtmlSha256": "b935bc6e1c37ec9ead28eebd2998f52c2b5e828144477a8e75429317c84c8fc5",
+  "demoSha256": "255427f7afec2a3e93906538acff3b823baed3c19daf527b86a23e0dff02acc4",
+  "bytes": 654486,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.479,
+      "seconds": 2.514,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },
     {
-      "seconds": 4.901,
+      "seconds": 5.03,
       "action": "click",
       "selector": "#exploreMagneticBtn"
     },

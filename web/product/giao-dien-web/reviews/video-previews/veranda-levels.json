@@ -1,0 +1,44 @@
+{
+  "id": "t352",
+  "slug": "veranda-levels",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T01:00:21.322Z",
+  "demo": "/demos/veranda-levels/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "5c690ce7726a",
+  "sha256": "5c690ce7726a0856c65c849f169607212369e8a56b339db3ac431cece790460c",
+  "demoHtmlSha256": "3e712730d61d8611ad6b5ded71113ff40840816e2b52a7a85fc9a3f950f60907",
+  "demoSha256": "9106c9b0cc0381d7398a3607b3b3c14665b1d3795dbdc806425eebdaf1361a15",
+  "bytes": 485312,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.459,
+      "action": "click",
+      "selector": "#next-floor-btn"
+    },
+    {
+      "seconds": 4.835,
+      "action": "click",
+      "selector": "#next-floor-btn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1650
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\veranda-levels-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\veranda-levels-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\veranda-levels-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\veranda-levels-return.jpg"
+  ]
+}

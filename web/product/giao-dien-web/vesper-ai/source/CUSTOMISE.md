@@ -155,3 +155,8 @@ index.html without adding external libraries.
 | `index.html` | `Watch Demo` | 1 | Hero ghost CTA button |
 | `index.html` | `hf_20260818_072341_50851634-bbc3-4c33-9acc-7647d4db44aa.mp4` | 1 | Hero background MP4 video source |
 | `index.html` | `.stat` | 3 | Three bottom performance statistics |
+
+
+### Current UI palette
+
+Ordinary chrome (`#site-nav a`, `.btn-solid`, `.badge`, `.hero h1 em`, `.lede`, `.stats`, `--border: rgba(248, 243, 236, 0.16)`) uses the Vesper sage/ivory/slate UI palette (`#211F2C`, `#302C3E`, `#C6DBC1`, `#242126`, `#F8F3EC`). Keep the `#000000` video matte, `.btn-ghost` translucencies, and SVG artwork unchanged.

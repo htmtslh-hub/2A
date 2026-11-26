@@ -109,3 +109,8 @@ Update the <header>, <nav aria-label="Primary Navigation">, and <footer> links i
 ```text
 Audit index.html against ForgeScore v2.0: verify zero Emoji icons, zero transition: all, overflow-x: clip, <= 4 backdrop-filter declarations, visible :focus-visible outlines, and active #motionToggleBtn support.
 ```
+
+
+### Current UI palette
+
+Ordinary marine-cyan HUD chrome uses `--accent: #40c2d6` plus scoped `.st-pill-btn` and `.st-epoch-card` tints at exact original alphas. Keep the opaque WebGL `#gl` solar shader and timeline artwork unchanged.

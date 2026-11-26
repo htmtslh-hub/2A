@@ -2,15 +2,15 @@
   "id": "t303",
   "slug": "velia",
   "browser": "153.0.8010.12",
-  "date": "2026-11-09T10:14:50.111Z",
+  "date": "2026-11-25T13:03:51.562Z",
   "demo": "/demos/velia/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "2f1ce461462e",
-  "sha256": "2f1ce461462ea553f08460005116444ef2673810bf9013e57790c415d11362e4",
-  "demoHtmlSha256": "0f3ae629fb6615f5df8a5c180c51c8ce846a081fa43c24d81d3834a665dfb98f",
-  "demoSha256": "7fe12cf0a5971720bab51c62484e61a86bedc9d4b4f94fcc6e821f0682b1bc90",
-  "bytes": 904930,
+  "revision": "b1d6e3a1240a",
+  "sha256": "b1d6e3a1240ab15c2ff5debe7ee4c01f9691427c57236d9d641c42ff774172c3",
+  "demoHtmlSha256": "79d37532f63b16b989d79653c1b5b91b01d0f07b3007aa1600cff9ba3066955a",
+  "demoSha256": "dab91d7a2cf7f5c238a71c3f255bd9bd018acb39f323100bd84abe54258e04b8",
+  "bytes": 622601,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,12 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 2.727,
+      "seconds": 9.766,
       "action": "click",
       "selector": "#exploreBtn"
     },
     {
-      "seconds": 5.038,
+      "seconds": 17.247,
       "action": "click",
       "selector": "#benefitsBtn"
     },

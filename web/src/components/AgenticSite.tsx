@@ -206,7 +206,7 @@ export default function AgenticSite({
   useEffect(() => {
     const el = botRef.current;
     if (!el) return;
-    const timer = startBot(el);
+    const stopBot = startBot(el);
     el.setAttribute('role', 'button');
     el.setAttribute('tabindex', '0');
     el.removeAttribute('aria-hidden');
@@ -226,7 +226,7 @@ export default function AgenticSite({
     el.addEventListener('focusin', onPause);
     el.addEventListener('focusout', onResume);
     const cleanupBot = () => {
-      clearInterval(timer);
+      stopBot();
       el.removeEventListener('click', onOpenBot);
       el.removeEventListener('keydown', onKeyDown);
       el.removeEventListener('mouseenter', onPause);
@@ -236,6 +236,18 @@ export default function AgenticSite({
     };
     return cleanupBot;
   }, []);
+
+  /* --- đóng Dynamic Island khi chạm ra ngoài trên màn hình cảm ứng --- */
+  useEffect(() => {
+    if (!state.island) return;
+    const onPointerDown = (e: PointerEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (target && target.closest('[data-island]')) return;
+      setState({ island: false });
+    };
+    document.addEventListener('pointerdown', onPointerDown, true);
+    return () => document.removeEventListener('pointerdown', onPointerDown, true);
+  }, [state.island, setState]);
 
   useEffect(() => {
     const el = botRef.current;

@@ -2,15 +2,15 @@
   "id": "t227",
   "slug": "travel-journal",
   "browser": "153.0.8010.12",
-  "date": "2026-11-04T00:14:55.005Z",
+  "date": "2026-11-25T13:06:47.256Z",
   "demo": "/demos/travel-journal/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "cd553d995fec",
-  "sha256": "cd553d995fec3065162bb1dab0b67e2ce5dbc4227367181c87bdcd120eb1e488",
-  "demoHtmlSha256": "f2a557c240cae5daee59045d0ee2ab4254023beb855e2476ee04c3649bc4b29b",
-  "demoSha256": "725cc88fe05fb581cae6e0aa8f703784074b6e06f896b3a41f3357e39e69a838",
-  "bytes": 223360,
+  "revision": "18dec79cb3e1",
+  "sha256": "18dec79cb3e152075501cd2317450d3b202ede1a8cc1cb45e9fd3123365b149f",
+  "demoHtmlSha256": "e0908867ff63c772bc18fa64fbb6b82c9ab97345d80c073f5e1a58857da195d2",
+  "demoSha256": "93e43e7fa6bae72f29aa7e4591107b940dd629e2ba65a7be2056c57fce51081c",
+  "bytes": 216657,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,16 +18,12 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.464,
+      "seconds": 2.552,
       "action": "click",
       "selector": "#regionCycleBtn"
     },
     {
-      "seconds": 4.83,
+      "seconds": 4.912,
       "action": "click",
       "selector": "#regionCycleBtn"
     },

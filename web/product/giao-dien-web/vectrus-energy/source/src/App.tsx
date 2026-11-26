@@ -2,7 +2,7 @@ import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { ArrowDown, ArrowRight, ChevronUp, Info, X } from 'lucide-react';
 import { useVideoScrub } from '@/useVideoScrub';
 
-const DARK = '#1D3045';
+const DARK = '#1C253E';
 const VIDEO_SRC =
   'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260821_114821_a8ca298f-be2c-4613-a4dd-51b69e16bbde.mp4';
 
@@ -269,7 +269,7 @@ export default function App() {
               <Stagger visible={s1Visible} delay={150}>
                 <p
                   className="mt-6 text-sm tracking-[0.3em] uppercase"
-                  style={{ color: '#1D304590' }}
+                  style={{ color: '#1C253E90' }}
                 >
                   Sustainable power with purpose
                 </p>
@@ -286,7 +286,7 @@ export default function App() {
                   onClick={() => scrollToFraction(0.45)}
                   className="w-12 h-12 rounded-full flex items-center justify-center hover:opacity-70 transition-opacity cursor-pointer"
                   style={{
-                    border: '1px solid #1D304580',
+                    border: '1px solid #1C253E80',
                     color: DARK,
                   }}
                 >
@@ -316,10 +316,10 @@ export default function App() {
                   }}
                 >
                   We build lasting partnerships with vision{' '}
-                  <span style={{ color: 'rgba(29, 48, 69, 0.8)' }}>
+                  <span style={{ color: 'rgba(28, 37, 62, 0.8)' }}>
                     and precision
                   </span>{' '}
-                  <span style={{ color: 'rgba(29, 48, 69, 0.5)' }}>
+                  <span style={{ color: 'rgba(28, 37, 62, 0.5)' }}>
                     across every frontier
                   </span>
                 </h2>
@@ -334,7 +334,7 @@ export default function App() {
                   onClick={() => scrollToFraction(0.85)}
                   className="w-12 h-12 rounded-full flex items-center justify-center hover:opacity-70 transition-opacity cursor-pointer"
                   style={{
-                    border: '1px solid rgba(29, 48, 69, 0.4)',
+                    border: '1px solid rgba(28, 37, 62, 0.4)',
                     color: DARK,
                   }}
                 >
@@ -350,11 +350,11 @@ export default function App() {
                   />
                   <span
                     className="block w-1.5 h-1.5 rounded-full"
-                    style={{ backgroundColor: 'rgba(29, 48, 69, 0.4)' }}
+                    style={{ backgroundColor: 'rgba(28, 37, 62, 0.4)' }}
                   />
                   <span
                     className="block w-1.5 h-1.5 rounded-full"
-                    style={{ backgroundColor: 'rgba(29, 48, 69, 0.4)' }}
+                    style={{ backgroundColor: 'rgba(28, 37, 62, 0.4)' }}
                   />
                 </div>
               </Stagger>
@@ -366,8 +366,8 @@ export default function App() {
                   onClick={() => scrollToFraction(0)}
                   className="mt-2 w-10 h-10 rounded-full flex items-center justify-center hover:opacity-70 transition-opacity cursor-pointer"
                   style={{
-                    border: '1px solid rgba(29, 48, 69, 0.3)',
-                    color: 'rgba(29, 48, 69, 0.8)',
+                    border: '1px solid rgba(28, 37, 62, 0.3)',
+                    color: 'rgba(28, 37, 62, 0.8)',
                   }}
                 >
                   <ChevronUp size={16} />

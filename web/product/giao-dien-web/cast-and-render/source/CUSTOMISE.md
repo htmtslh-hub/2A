@@ -13,14 +13,14 @@ In `index.html`, edit `<title>Cast &amp; Render — 3D Object Studio</title>` an
 Edit `:root` in the `<style>` block:
 ```css
 :root {
-  --fg: #0d0c0b;
-  --fg-soft: rgba(13, 12, 11, .64);
-  --fg-faint: rgba(13, 12, 11, .42);
-  --shade: #f2f0ec;
-  --rule: rgba(13, 12, 11, .16);
+  --fg: #10231b;
+  --fg-soft: rgba(9, 13, 11, 0.64);
+  --fg-faint: rgba(9, 13, 11, 0.42);
+  --shade: #f4eff6;
+  --rule: rgba(9, 13, 11, 0.16);
   --ease: cubic-bezier(.22, .61, .36, 1);
-  --pill-bg: #0a0908;
-  --pill-fg: #ffffff;
+  --pill-bg: #0b080e;
+  --pill-fg: #f3f7ef;
 }
 ```
 

@@ -2,15 +2,15 @@
   "id": "t83",
   "slug": "meadowbell",
   "browser": "153.0.8010.12",
-  "date": "2026-10-21T01:12:14.574Z",
+  "date": "2026-11-25T13:11:29.283Z",
   "demo": "/demos/meadowbell/index.html",
   "status": "recorded",
   "productVersion": "1.0.0",
-  "revision": "04d6f2aa1089",
-  "sha256": "04d6f2aa1089310b868bf5a560bc1827faf475bd5822dc2c872c394fba10f6b4",
-  "demoHtmlSha256": "a03f100b93f7a00bbbe14862fcce704ba28ba110cffd6bceceefd77d7f7ffb83",
-  "demoSha256": "ac501fb48d03f4ea04e864e994fa0e9549ae48b67c48db12950dc1b1c1a28f32",
-  "bytes": 1564284,
+  "revision": "86965ca2ff2e",
+  "sha256": "86965ca2ff2ee479932bd35577bc5f0e222580018e3b29dd5a06dbcae3773cb2",
+  "demoHtmlSha256": "32f91035fba06e498facee45e5e25a3669099cd9a4e6b6150b6c5428b57c5af4",
+  "demoSha256": "675163354670d48a8c07ee1fa627018732836aca79c82df5586c97c417d1efa6",
+  "bytes": 1768265,
   "duration": 14.966667,
   "width": 960,
   "height": 600,
@@ -18,15 +18,11 @@
   "audio": false,
   "actions": [
     {
-      "seconds": 1,
-      "action": "hover hero"
-    },
-    {
-      "seconds": 2.457,
+      "seconds": 2.708,
       "action": "meadowbell-open-preview-modal"
     },
     {
-      "seconds": 5.254,
+      "seconds": 5.409,
       "action": "meadowbell-switch-chapter-and-close"
     },
     {
@@ -35,7 +31,7 @@
       "target": 380
     },
     {
-      "seconds": 10.115,
+      "seconds": 10.821,
       "action": "meadowbell-hover-chapter-card"
     }
   ],

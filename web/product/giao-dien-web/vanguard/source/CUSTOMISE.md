@@ -108,3 +108,8 @@ Deploy the contents of `built/` to Vercel, Netlify, Cloudflare Pages, or any sta
 | `250+` | `src/App.tsx` | 1 | Stat 1 value (`Brands Transformed`) |
 | `95%` | `src/App.tsx` | 1 | Stat 2 value (`Client Retention`) |
 | `10+` | `src/App.tsx` | 1 | Stat 3 value (`Years in the Game`) |
+
+
+## Current UI palette
+
+Ordinary hero/control paint uses `#1C2927`, hover `#283B37`, and dialog backing `#141F1DF2` (original compiled alpha byte F2). Dialog actions use `#EDC29A`/`#20312D`, hover `#F5D9BD`. Edit the scoped block at the end of `src/index.css`; preserve video, gradients, geometry and alpha.

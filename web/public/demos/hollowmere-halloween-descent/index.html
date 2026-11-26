@@ -11,12 +11,12 @@
   <style>
     :root {
       --night: #110A2A;
-      --ink: #F4F0FF;
+      --ink: #f1f2fa;
       --soft: rgba(232, 226, 255, 0.78);
       --ember: #FF9A3C;
-      --accent: #FF9A3C;
-      --accent-text: #FFB870;
-      --accent-2: #96EBFF;
+      --accent: #b0aced;
+      --accent-text: #c5c2f2;
+      --accent-2: #a4ece0;
       --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
       --artH: calc(100vw * 1520 / 2688);
       --font-display: "Oswald", sans-serif;
@@ -285,15 +285,15 @@
     .btn {
       height: 38px; padding: 0 18px;
       border-radius: 2px; border: none;
-      background: #ffffff; color: var(--night);
+      background: #c7c5ed; color: #202039;
       font-family: var(--font-sans); font-size: 12.5px; font-weight: 600;
       display: inline-flex; align-items: center;
       text-decoration: none; cursor: pointer;
       transition: background-color 0.3s var(--ease), color 0.3s var(--ease), transform 0.3s var(--ease);
     }
     .btn:hover {
-      background: var(--ember);
-      color: #1A0B05;
+      background: #b0aced;
+      color: #202039;
       transform: translateY(-2px);
     }
     .btn.ghost-btn {
@@ -302,9 +302,9 @@
       border: 1px solid rgba(244, 240, 255, 0.6);
     }
     .btn.ghost-btn:hover {
-      background: var(--ember);
-      color: #1A0B05;
-      border-color: var(--ember);
+      background: #b0aced;
+      color: #202039;
+      border-color: #b0aced;
     }
 
     .hm-footer {
@@ -332,6 +332,15 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+    }
+  
+    /* Multi-device responsive polish */
+    @media (max-width: 767px) {
+      .copy-block { left: 16px !important; right: 16px !important; width: auto !important; max-width: none !important; transform: none !important; }
+      .btn-row { flex-wrap: wrap; justify-content: center; gap: 10px; }
+    }
+    @media (max-width: 380px) {
+      .hero-h1 { font-size: clamp(24px, 8vw, 32px) !important; letter-spacing: 0.12em !important; padding-left: 0.12em !important; }
     }
   </style>
 </head>

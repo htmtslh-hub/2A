@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinetix Gantry — Articulated Workcell Robotics (Demo)</title>
+  <meta name="description" content="Daylight Swiss-industrial engineering datasheet template featuring an articulated two-joint SVG robotic arm with finite kinematics, throughput calculator and live JSON workcell export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="kg-header">
+    <a class="kg-brand" href="#workcell">
+      <svg class="kg-emblem" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="24" height="24" rx="5" fill="#1E2429"/>
+        <path d="M8 21 L12 12 L20 9" fill="none" stroke="#EEECE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="12" cy="12" r="2.6" fill="#E86A4A"/>
+      </svg>
+      <span>Kinetix Gantry</span>
+    </a>
+
+    <nav class="kg-nav" aria-label="Primary navigation">
+      <ul id="kgNavMenu" class="kg-nav-menu">
+        <li><a href="#workcell">Kinematic Cell</a></li>
+        <li><a href="#calculator">Cycle Estimator</a></li>
+        <li><a href="#modules">Cell Matrix</a></li>
+        <li><a href="#tolerances">Tolerances</a></li>
+        <li><a href="#specsheet">Spec JSON</a></li>
+      </ul>
+    </nav>
+
+    <div class="kg-bar-ctrl">
+      <button id="motionToggleBtn" class="kg-btn kg-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button id="kgMenuBtn" class="kg-btn kg-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="kgNavMenu">Menu</button>
+    </div>
+  </header>
+
+  <main id="main" class="kg-sheet">
+    <section id="workcell" class="kg-panel kg-hero-grid">
+      <div class="kg-spec-col">
+        <p class="kg-kicker">Six-Axis Industrial Cell Architecture (Demo)</p>
+        <h1>Precision Motion Cells Engineered for Repeatability.</h1>
+        <p class="kg-lead">Kinetix pairs rigid cast-alloy links with harmonic gear drives for continuous seam welding, optical pick-and-place and compact benchtop automation.</p>
+
+        <dl class="kg-mini-specs">
+          <div><dt>Active Program</dt><dd id="kgProgName" class="kg-num">01 · Weld Seam</dd></div>
+          <div><dt>Repeatability</dt><dd id="kgProgTol" class="kg-num">±0.02 mm</dd></div>
+          <div><dt>Rated Payload</dt><dd id="kgProgLoad" class="kg-num">12.0 kg</dd></div>
+          <div><dt>Joint Angles</dt><dd id="kgProgAngles" class="kg-num">J1 -28° · J2 +48°</dd></div>
+        </dl>
+
+        <menu class="kg-cta-row">
+          <li><button id="kgNextProgBtn" class="kg-btn kg-btn-primary" type="button" data-next>Cycle arm posture</button></li>
+          <li><a class="kg-btn kg-btn-outline" href="#specsheet">Export cell JSON</a></li>
+        </menu>
+      </div>
+
+      <figure class="kg-rig-col">
+        <figcaption class="kg-rig-head">
+          <span id="kgRigMode" class="kg-mono">CELL 01 / 04 · ARC WELDING</span>
+          <span class="kg-mono kg-accent-label">KINEMATIC BLUEPRINT</span>
+        </figcaption>
+
+        <svg class="kg-arm-svg" viewBox="0 0 560 360" role="img" aria-label="Animated articulated two-joint industrial robot arm blueprint" focusable="false">
+          <rect x="0" y="0" width="560" height="360" rx="12" fill="#E3E0D7"/>
+          <line x1="28" y1="296" x2="532" y2="296" stroke="#1E2429" stroke-width="2.5"/>
+          <path d="M 100 296 A 180 180 0 0 1 460 296" fill="none" stroke="#C5C0B4" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <path d="M 160 296 A 120 120 0 0 1 400 296" fill="none" stroke="#C5C0B4" stroke-width="1.5" stroke-dasharray="4 6"/>
+
+          <polygon points="212,296 348,296 326,246 234,246" fill="#1E2429"/>
+          <rect x="242" y="232" width="76" height="16" rx="4" fill="#3B454F"/>
+
+          <g id="kgShoulderJoint" transform="translate(280, 232) rotate(-28)">
+            <rect x="-15" y="-116" width="30" height="122" rx="12" fill="#FAF9F5" stroke="#1E2429" stroke-width="3"/>
+            <circle cx="0" cy="0" r="18" fill="#B33616" stroke="#1E2429" stroke-width="3"/>
+            <circle cx="0" cy="0" r="6" fill="#FAF9F5"/>
+
+            <g id="kgElbowJoint" transform="translate(0, -108) rotate(48)">
+              <rect x="-11" y="-96" width="22" height="102" rx="10" fill="#1E4D7A" stroke="#1E2429" stroke-width="3"/>
+              <circle cx="0" cy="0" r="14" fill="#FAF9F5" stroke="#1E2429" stroke-width="3"/>
+              <circle cx="0" cy="0" r="5" fill="#B33616"/>
+
+              <g transform="translate(0, -92)">
+                <rect x="-16" y="-8" width="32" height="14" rx="4" fill="#1E2429"/>
+                <path d="M -10 -8 L -14 -24 L -4 -28 M 10 -8 L 14 -24 L 4 -28" fill="none" stroke="#B33616" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+
+          <text id="kgSvgReadout" x="280" y="336" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#1E2429">PRESET 01 · WELD SEAM · J1 -28° · J2 +48° · CYCLE 4.2 S</text>
+        </svg>
+
+        <menu class="kg-presets" aria-label="Select robotic arm workcell preset">
+          <li><button class="kg-chip is-active" type="button" data-prog="0" aria-pressed="true">01 Weld Seam</button></li>
+          <li><button class="kg-chip" type="button" data-prog="1" aria-pressed="false">02 Optical Pick</button></li>
+          <li><button class="kg-chip" type="button" data-prog="2" aria-pressed="false">03 Laser Etch</button></li>
+          <li><button class="kg-chip" type="button" data-prog="3" aria-pressed="false">04 Pallet Stack</button></li>
+        </menu>
+      </figure>
+    </section>
+
+    <section id="calculator" class="kg-panel">
+      <h2>Workcell Throughput Estimator (Illustrative)</h2>
+      <p class="kg-sub">Model estimated cycles per hour and motor duty load based on payload mass and reach envelope.</p>
+
+      <form id="kgCalcForm" class="kg-form-grid" aria-label="Workcell throughput parameters">
+        <fieldset class="kg-fieldset">
+          <legend>Payload &amp; Reach Envelope</legend>
+          <label for="kgPayloadInput">
+            <span>Payload Mass: <strong id="kgPayloadText" class="kg-num">8 kg</strong></span>
+            <input id="kgPayloadInput" type="range" min="1" max="25" step="1" value="8">
+          </label>
+          <label for="kgReachSelect">
+            <span>Reach Envelope</span>
+            <select id="kgReachSelect">
+              <option value="900" selected>900 mm (Compact Cell)</option>
+              <option value="1300">1300 mm (Standard Bay)</option>
+              <option value="1800">1800 mm (Wide Gantry)</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <aside class="kg-output-card">
+          <p class="kg-kicker">Calculated Cell Output</p>
+          <output id="kgRateOutput" class="kg-num" for="kgPayloadInput kgReachSelect">860 cycles / hr</output>
+          <label class="kg-meter-label" for="kgDutyMeter">Harmonic Drive Duty Margin</label>
+          <meter id="kgDutyMeter" class="kg-meter" min="0" max="100" value="44">44%</meter>
+          <p class="kg-demo-note">Demo only — calculates locally in your browser; no plant telemetry is transmitted.</p>
+        </aside>
+      </form>
+    </section>
+
+    <section id="modules" class="kg-panel">
+      <h2>Modular Deployment Matrix (Sample Specs)</h2>
+      <p class="kg-sub">Replace illustrative payload, cycle and enclosure specs with your certified robotics datasheet.</p>
+
+      <div class="kg-table-wrap">
+        <table class="kg-table">
+          <thead>
+            <tr>
+              <th scope="col">Cell Package</th>
+              <th scope="col">Primary Application</th>
+              <th scope="col">Reach</th>
+              <th scope="col">Max Load</th>
+              <th scope="col">Ingress</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="kg-card"><td>Cell A · Compact</td><td>Benchtop Optical Inspection</td><td class="kg-num">900 mm</td><td class="kg-num">5.0 kg</td><td class="kg-num">IP54</td></tr>
+            <tr class="kg-card"><td>Cell B · Fabrication</td><td>Continuous Seam Welding</td><td class="kg-num">1300 mm</td><td class="kg-num">12.0 kg</td><td class="kg-num">IP65</td></tr>
+            <tr class="kg-card"><td>Cell C · Logistics</td><td>High-Duty Case Palletising</td><td class="kg-num">1800 mm</td><td class="kg-num">25.0 kg</td><td class="kg-num">IP65</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tolerances" class="kg-panel">
+      <h2>Mechanical Envelope &amp; Controller Disclosures</h2>
+      <div class="kg-details-stack">
+        <details open>
+          <summary>ISO 9283 Repeatability &amp; Absolute Encoders</summary>
+          <p>Sealed harmonic gear drives with battery-free absolute encoders eliminate manual zeroing sequences after mains power cycles (illustrative spec).</p>
+        </details>
+        <details>
+          <summary>Dual-Channel Safety I/O &amp; Fieldbus Interfaces</summary>
+          <p>Supports deterministic 1 kHz motion control loops and hardware-interlocked emergency stop relays in industrial builds.</p>
+        </details>
+        <details>
+          <summary>Offline Static Template Boundaries</summary>
+          <p>This package contains pure HTML, CSS and vanilla JS with zero live PLC sockets or external runtime scripts.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="specsheet" class="kg-panel kg-json-split">
+      <div>
+        <p class="kg-kicker">Local Cell Specification Export (No Server)</p>
+        <h2>Download Configured Workcell JSON</h2>
+        <p id="kgExportSummary" class="kg-lead">Preset: 01 Weld Seam · Payload 8 kg · Reach 900 mm · Est. 860 cycles/hr.</p>
+        <menu class="kg-cta-row">
+          <li><button id="kgDownloadBtn" class="kg-btn kg-btn-primary" type="button">Download Workcell Spec (.json)</button></li>
+          <li><a class="kg-btn kg-btn-outline" href="mailto:engineering@kinetixgantry.example?subject=Kinetix%20Gantry%20Workcell">Email engineering@kinetixgantry.example</a></li>
+        </menu>
+        <p id="kgStatusMsg" class="kg-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <pre id="kgJsonPreview" class="kg-pre" aria-label="Live workcell specification JSON">{
+  "preset": "01 Weld Seam",
+  "payloadKg": 8,
+  "reachMm": 900,
+  "estimatedCyclesPerHour": 860
+}</pre>
+    </section>
+  </main>
+
+  <footer class="kg-footer">
+    <p><strong>Kinetix Gantry</strong> — Fictional industrial robotics showcase (<a href="mailto:engineering@kinetixgantry.example">engineering@kinetixgantry.example</a>). Replace illustrative tolerances before sale.</p>
+    <a href="#workcell">Back to cell</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

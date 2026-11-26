@@ -14,6 +14,12 @@ export const WEB_CATEGORY_LABELS: Record<LangCode, Record<WebCategory, string>> 
  * conservation programmes and public research belong to education.
  */
 export const TEMPLATE_CATEGORIES = {
+  'sunwell-foundry': 'portfolio',
+  'aeris-plenum': 'commerce',
+  'verbena-apothecary': 'commerce',
+  'wayfarer-ledger': 'entertainment',
+  'gridpress-studio': 'portfolio',
+  'aegis-mesh': 'communication',
   'barometer-bay': 'education',
   'foliodeck-stage': 'communication',
   'kinetix-gantry': 'portfolio',

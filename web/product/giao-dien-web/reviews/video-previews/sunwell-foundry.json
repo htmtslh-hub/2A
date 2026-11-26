@@ -1,0 +1,44 @@
+{
+  "id": "t374",
+  "slug": "sunwell-foundry",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T11:44:36.478Z",
+  "demo": "/demos/sunwell-foundry/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "8f0efd78df1f",
+  "sha256": "8f0efd78df1fd55422d6273740a5795aced63642bccac71cadebba77d3a4fc74",
+  "demoHtmlSha256": "0ceba86113861aac6a2573c44fa32633c895bdc5e487ee3b978401c59097004a",
+  "demoSha256": "e6ef494e60fdf14c0956e10b84e489366f00f70d9732477918421da18aff0f94",
+  "bytes": 511007,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.461,
+      "action": "click",
+      "selector": "#swNextBtn"
+    },
+    {
+      "seconds": 4.841,
+      "action": "click",
+      "selector": "#swNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 843
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sunwell-foundry-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sunwell-foundry-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sunwell-foundry-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\sunwell-foundry-return.jpg"
+  ]
+}

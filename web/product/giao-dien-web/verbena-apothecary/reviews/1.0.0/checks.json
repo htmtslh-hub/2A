@@ -1,0 +1,869 @@
+{
+  "slug": "verbena-apothecary",
+  "version": "1.0.0",
+  "date": "2026-11-26T11:41:52.239Z",
+  "os": "win32",
+  "zipBytes": 18331,
+  "sha256": "c798948dac8deb26a218782874657ae61d2db025794f5e59568f0b94252be070",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#main"
+          },
+          {
+            "label": "Verbena Apothecary",
+            "href": "#distillery",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#distillery"
+          },
+          {
+            "label": "Blends",
+            "href": "#distillery",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#distillery"
+          },
+          {
+            "label": "Catalogue",
+            "href": "#catalogue",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#catalogue"
+          },
+          {
+            "label": "Provenance",
+            "href": "#provenance",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#provenance"
+          },
+          {
+            "label": "Ritual",
+            "href": "#ritual",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#ritual"
+          },
+          {
+            "label": "Sample Tray",
+            "href": "#ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#ledger"
+          },
+          {
+            "label": "Browse 4 formulations",
+            "href": "#catalogue",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#catalogue"
+          },
+          {
+            "label": "Email atelier@verbenaapothecary.example",
+            "href": "mailto:atelier@verbenaapothecary.example?subject=Verbena%20Sample%20Inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:atelier@verbenaapothecary.example?subject=Verbena%20Sample%20Inquiry"
+          },
+          {
+            "label": "atelier@verbenaapothecary.example",
+            "href": "mailto:atelier@verbenaapothecary.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:atelier@verbenaapothecary.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#distillery",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#distillery"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              36,
+              59,
+              46
+            ],
+            "ratio": 12.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Verbena Apothecary",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 14.33,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-btn va-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 15.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-blend-name",
+            "text": "Batch 01 · Neroli Hydrosol",
+            "colour": "rgb(97, 36, 62)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 10.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-chip is-active",
+            "text": "01 Neroli",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              97,
+              36,
+              62
+            ],
+            "ratio": 11.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-cap",
+            "text": "Illustrative apothecary shelf; switch fo",
+            "colour": "rgb(75, 86, 78)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 7.28,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-kicker",
+            "text": "Small-Batch Botanical Formulations (Demo",
+            "colour": "rgb(125, 69, 13)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 6.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Cold-Pressed Botanicals Bottled for Refi",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 14.33,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-lead",
+            "text": "Verbena Apothecary blends traceable Medi",
+            "colour": "rgb(75, 86, 78)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 6.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-btn va-btn-outline",
+            "text": "Browse 4 formulations",
+            "colour": "rgb(36, 59, 46)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 11.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-kicker",
+            "text": "Refillable Apothecary Shelf",
+            "colour": "rgb(125, 69, 13)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 7.31,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Four Core Formulations (Illustrative Dem",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 15.61,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-price va-num",
+            "text": "€44",
+            "colour": "rgb(36, 59, 46)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 10.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-kicker",
+            "text": "Ingredient Traceability",
+            "colour": "rgb(125, 69, 13)",
+            "background": [
+              232,
+              225,
+              213
+            ],
+            "ratio": 5.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Sourcing Standards & Refill Ledger",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              232,
+              225,
+              213
+            ],
+            "ratio": 12.64,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "01 Neroli",
+          "colour": "rgb(97, 36, 62)",
+          "width": "3px",
+          "ratio": 10.91
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#main"
+          },
+          {
+            "label": "Verbena Apothecary",
+            "href": "#distillery",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#distillery"
+          },
+          {
+            "label": "Blends",
+            "href": "#distillery",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#distillery"
+          },
+          {
+            "label": "Catalogue",
+            "href": "#catalogue",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#catalogue"
+          },
+          {
+            "label": "Provenance",
+            "href": "#provenance",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#provenance"
+          },
+          {
+            "label": "Ritual",
+            "href": "#ritual",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#ritual"
+          },
+          {
+            "label": "Sample Tray",
+            "href": "#ledger",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#ledger"
+          },
+          {
+            "label": "Browse 4 formulations",
+            "href": "#catalogue",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#catalogue"
+          },
+          {
+            "label": "Email atelier@verbenaapothecary.example",
+            "href": "mailto:atelier@verbenaapothecary.example?subject=Verbena%20Sample%20Inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:atelier@verbenaapothecary.example?subject=Verbena%20Sample%20Inquiry"
+          },
+          {
+            "label": "atelier@verbenaapothecary.example",
+            "href": "mailto:atelier@verbenaapothecary.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:atelier@verbenaapothecary.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#distillery",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/verbena-apothecary/index.html#distillery"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              36,
+              59,
+              46
+            ],
+            "ratio": 12.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Verbena Apothecary",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 14.33,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-btn va-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 15.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-blend-name",
+            "text": "Batch 01 · Neroli Hydrosol",
+            "colour": "rgb(97, 36, 62)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 10.91,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-chip is-active",
+            "text": "01 Neroli",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              97,
+              36,
+              62
+            ],
+            "ratio": 11.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-cap",
+            "text": "Illustrative apothecary shelf; switch fo",
+            "colour": "rgb(75, 86, 78)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 7.28,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-kicker",
+            "text": "Small-Batch Botanical Formulations (Demo",
+            "colour": "rgb(125, 69, 13)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 6.71,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Cold-Pressed Botanicals Bottled for Refi",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 14.33,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-lead",
+            "text": "Verbena Apothecary blends traceable Medi",
+            "colour": "rgb(75, 86, 78)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 6.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-btn va-btn-outline",
+            "text": "Browse 4 formulations",
+            "colour": "rgb(36, 59, 46)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 11.47,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-kicker",
+            "text": "Refillable Apothecary Shelf",
+            "colour": "rgb(125, 69, 13)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 7.31,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Four Core Formulations (Illustrative Dem",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              251,
+              249,
+              244
+            ],
+            "ratio": 15.61,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-price va-num",
+            "text": "€44",
+            "colour": "rgb(36, 59, 46)",
+            "background": [
+              243,
+              239,
+              231
+            ],
+            "ratio": 10.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "va-kicker",
+            "text": "Ingredient Traceability",
+            "colour": "rgb(125, 69, 13)",
+            "background": [
+              232,
+              225,
+              213
+            ],
+            "ratio": 5.92,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Sourcing Standards & Refill Ledger",
+            "colour": "rgb(26, 33, 28)",
+            "background": [
+              232,
+              225,
+              213
+            ],
+            "ratio": 12.64,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "01 Neroli",
+          "colour": "rgb(97, 36, 62)",
+          "width": "3px",
+          "ratio": 10.91
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "verbena-apothecary/assets/css/style.css",
+    "verbena-apothecary/assets/js/main.js",
+    "verbena-apothecary/CUSTOMISE.md",
+    "verbena-apothecary/index.html",
+    "verbena-apothecary/LICENCE.txt",
+    "verbena-apothecary/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

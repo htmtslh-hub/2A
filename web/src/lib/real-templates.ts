@@ -46,6 +46,218 @@ export interface RealTemplate {
 }
 
 export const REAL_TEMPLATES: Record<string, RealTemplate> = {
+  t374: {
+    "slug": "sunwell-foundry",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Sunwell Foundry: Daylight Studio",
+        "desc": "Hồ sơ kiến trúc ánh sáng tự nhiên tông đá travertine sáng, xanh biển sâu và đất nung với mặt cắt giếng trời lăng kính SVG chạy finite RAF qua 4 công trình, bộ tính độ rọi mặt trời cục bộ (Demo only), 3 trụ cột vật liệu và xuất hồ sơ nghiên cứu TXT.",
+        "tags": [
+          "Kiến trúc ánh sáng",
+          "Giếng trời SVG",
+          "Tính độ rọi mặt trời"
+        ]
+      },
+      "en": {
+        "name": "Sunwell Foundry: Daylight Studio",
+        "desc": "A warm travertine, deep pelagic teal and terracotta architectural daylight studio featuring an animated skylight prism SVG across four commissions, local solar-altitude and glazing calculator (Demo only), discipline specs and offline TXT study brief export.",
+        "tags": [
+          "Daylight architecture",
+          "Skylight prism SVG",
+          "Solar estimator"
+        ]
+      },
+      "zh": {
+        "name": "Sunwell Foundry：采光建筑事务所",
+        "desc": "暖洞石、深海青与赤陶配色建筑采光作品集，内置四座展馆天窗棱镜剖面矢量平移动画、本地太阳高度角与玻璃透光估算器、三项工艺指标及离线 TXT 研究简报导出。",
+        "tags": [
+          "采光建筑",
+          "天窗棱镜矢量",
+          "照度估算器"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t375: {
+    "slug": "aeris-plenum",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Aeris Plenum: Laminar Purifier",
+        "desc": "Hồ sơ kỹ thuật máy lọc khí dòng tầng êm ái tông đá phiến đêm, bạc hà băng và đồng ấm với mặt cắt buồng lọc SVG chạy finite RAF qua 4 mức ồn, bảng số lần trao đổi khí ACH tự tính theo 4 diện tích phòng và xuất thông số JSON cục bộ.",
+        "tags": [
+          "Máy lọc khí dòng tầng",
+          "Buồng lọc SVG",
+          "Bảng tính ACH phòng"
+        ]
+      },
+      "en": {
+        "name": "Aeris Plenum: Laminar Purifier",
+        "desc": "A deep alpine slate, glacial mint and warm copper clean-air engineering showcase featuring an animated laminar chamber cross-section SVG across four acoustic stages, live room ACH turnover table, three-stage filtration stack and local JSON specification export.",
+        "tags": [
+          "Laminar air purifier",
+          "Chamber diagram SVG",
+          "Live room ACH table"
+        ]
+      },
+      "zh": {
+        "name": "Aeris Plenum：层流静音空气净化",
+        "desc": "深高山石板、冰薄荷与暖铜配色洁净空气工程展示页，内置四档声学风速层流腔体剖面矢量动画、四类房型换气次数实时联动表、三级滤芯结构及本地 JSON 规格表导出。",
+        "tags": [
+          "静音净化器",
+          "层流剖面矢量",
+          "房间换气计算表"
+        ]
+      }
+    }
+  },
+  t376: {
+    "slug": "verbena-apothecary",
+    "cat": "commerce",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Verbena Apothecary: Refill Store",
+        "desc": "Cửa hàng thảo mộc chiết xuất thủ công tông thạch cao ấm, xanh ô-liu rừng, hổ phách và mận với kệ 4 lọ tinh chất SVG chạy finite RAF, nút đổi dung tích 50 ml / 100 ml tự cập nhật giá & lượng thủy tinh tiết kiệm, khay mẫu cục bộ và xuất danh mục TXT.",
+        "tags": [
+          "Cửa hàng thảo mộc",
+          "Kệ tinh chất SVG",
+          "Đổi dung tích refill"
+        ]
+      },
+      "en": {
+        "name": "Verbena Apothecary: Refill Store",
+        "desc": "A warm alabaster clay, botanical olive, pressed amber and plum editorial storefront featuring an animated four-flacon SVG shelf, live 50 ml / 100 ml refill pricing toggle, browser-local sample tray counter, harvest provenance and offline TXT sample list export.",
+        "tags": [
+          "Botanical storefront",
+          "Four-flacon SVG",
+          "Refill size switcher"
+        ]
+      },
+      "zh": {
+        "name": "Verbena Apothecary：草本补充装商店",
+        "desc": "暖雪花石膏、植物橄榄绿、琥珀与梅紫配色手工草本商店模板，内置四瓶精油陈列架矢量动画、50 ml / 100 ml 补充装实时计价切换、本地试用托盘计数及离线 TXT 清单导出。",
+        "tags": [
+          "草本电商",
+          "精油瓶矢量架",
+          "补充装容量切换"
+        ]
+      }
+    }
+  },
+  t371: {
+    "slug": "wayfarer-ledger",
+    "cat": "entertainment",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Wayfarer Ledger: Slow Rail Atlas",
+        "desc": "Sổ tay hành trình đường sắt chậm tông xanh lam đêm, cam đèn lồng và xanh bạc hà với bản đồ địa hình SVG 4 tuyến chạy finite RAF, bộ chọn lịch trình 3/5/7 ngày tự cập nhật chặng dừng, ô ghi chú lộ trình và xuất sổ hành trình TXT cục bộ. Không kèm API đặt vé trực tiếp.",
+        "tags": [
+          "Lập hành trình đường sắt",
+          "Bản đồ tuyến SVG",
+          "Xuất sổ TXT"
+        ]
+      },
+      "en": {
+        "name": "Wayfarer Ledger: Slow Rail Atlas",
+        "desc": "A nocturnal ultramarine, lantern apricot and seafoam mint slow-travel route planner featuring an animated topographic rail map SVG across four scenic corridors, interactive 3/5/7 day itinerary switcher, local trip prompt scratchpad and offline TXT route ledger export. Static showcase; no live booking API.",
+        "tags": [
+          "Slow rail planner",
+          "Topographic route SVG",
+          "TXT ledger export"
+        ]
+      },
+      "zh": {
+        "name": "Wayfarer Ledger：慢旅铁路手账",
+        "desc": "暮蓝、灯笼杏橙与海沫薄荷配色慢节奏铁路与海渡行程规划页，内置四条景观走廊拓扑矢量地图平移动画、3/5/7 天行程天数切换、本地旅行草稿区及离线 TXT 行程单导出。纯静态模板，不含实时订票接口。",
+        "tags": [
+          "铁路行程规划",
+          "拓扑航线矢量",
+          "TXT 行程导出"
+        ]
+      }
+    },
+    "access": "free"
+  },
+  t372: {
+    "slug": "gridpress-studio",
+    "cat": "portfolio",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Gridpress Studio: Proof Wall",
+        "desc": "Bảng duyệt chiến dịch mạng xã hội phong cách xưởng in tông giấy lưu trữ sáng, xanh coban và đỏ son với tường 6 khung mẫu SVG có kính ngắm chạy finite RAF, nút chuyển tỷ lệ 1:1 / 4:5 / 16:9 tự cập nhật bảng lịch đăng và xuất brief chiến dịch JSON cục bộ.",
+        "tags": [
+          "Tường duyệt 6 khung SVG",
+          "Đổi tỷ lệ 1:1 / 4:5 / 16:9",
+          "Xuất brief JSON"
+        ]
+      },
+      "en": {
+        "name": "Gridpress Studio: Proof Wall",
+        "desc": "A daylight archival chalk, editorial cobalt and vermilion social campaign showcase featuring an animated six-tile SVG proof wall with finite RAF loupe tracking, live 1:1 / 4:5 / 16:9 aspect-ratio switcher updating export specs in real time, grid principles and local JSON campaign brief export.",
+        "tags": [
+          "Six-tile proof wall",
+          "Aspect-ratio switcher",
+          "JSON brief export"
+        ]
+      },
+      "zh": {
+        "name": "Gridpress Studio：社媒印样墙",
+        "desc": "档案纸白、编辑钴蓝与朱红配色社交媒体视觉系统展示页，内置六宫格印样矢量墙与平滑取景框动画、1:1 / 4:5 / 16:9 比例实时切换联动排期表、网格规范及本地 JSON 方案导出。纯静态模板。",
+        "tags": [
+          "六格印样墙",
+          "画幅比例切换",
+          "JSON 方案导出"
+        ]
+      }
+    }
+  },
+  t373: {
+    "slug": "aegis-mesh",
+    "cat": "communication",
+    "video": true,
+    "version": "1.0.0",
+    "copy": {
+      "vi": {
+        "name": "Aegis Mesh: Dual-Hop Relay",
+        "desc": "Trang giới thiệu mạng chuyển tiếp mã hoá không lưu nhật ký tông than chì obsidian, đồng champagne và ngọc lục bảo với khiên lục giác SVG 4 nút chạy finite RAF, trình mô phỏng thuật toán mã hoá kèm thước đo độ bền và xuất file cấu hình WireGuard mẫu cục bộ.",
+        "tags": [
+          "Mạng chuyển tiếp VPN",
+          "Khiên lục giác SVG",
+          "Xuất cấu hình mẫu"
+        ]
+      },
+      "en": {
+        "name": "Aegis Mesh: Dual-Hop Relay",
+        "desc": "An obsidian graphite, burnished champagne brass and emerald zero-log VPN mesh showcase featuring a hexagonal cryptographic shield and four-region relay lattice SVG driven by finite RAF, local cipher and dual-hop latency simulator, audit guarantees and downloadable WireGuard-format sample profile.",
+        "tags": [
+          "Zero-log VPN mesh",
+          "Cryptographic SVG",
+          "Sample config export"
+        ]
+      },
+      "zh": {
+        "name": "Aegis Mesh：双跳加密中继网络",
+        "desc": "黑曜石石墨、香槟黄铜与验证祖母绿配色零日志中继网络展示页，内置六边形加密盾牌与四节点矢量拓扑环动画、本地加密套件与延迟模拟器、审计声明及 WireGuard 示例配置文件本地导出。",
+        "tags": [
+          "零日志中继",
+          "六边形加密矢量",
+          "配置文件导出"
+        ]
+      }
+    }
+  },
   t368: {
     "slug": "barometer-bay",
     "cat": "education",

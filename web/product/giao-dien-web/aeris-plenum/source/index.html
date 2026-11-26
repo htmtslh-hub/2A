@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aeris Plenum — Acoustic Laminar Air Purifier Dossier (Demo)</title>
+  <meta name="description" content="Alpine slate engineering showcase for a low-noise laminar air purifier with animated cross-section chamber SVG, live room ACH table, filtration stages and local JSON spec export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="ap-header">
+    <div class="ap-bar">
+      <a class="ap-brand" href="#chamber">
+        <svg class="ap-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="14" r="11" fill="none" stroke="#6FE3C1" stroke-width="2.2"/>
+          <path d="M7 14 Q14 8 21 14 Q14 20 7 14 Z" fill="#E5A25D"/>
+        </svg>
+        <span>Aeris Plenum</span>
+      </a>
+
+      <nav class="ap-nav" aria-label="Primary navigation">
+        <ul id="apNavList" class="ap-nav-list">
+          <li><a href="#chamber">Air Chamber</a></li>
+          <li><a href="#stages">Filtration</a></li>
+          <li><a href="#rooms">Room ACH</a></li>
+          <li><a href="#acoustics">Acoustics</a></li>
+          <li><a href="#spec">Spec JSON</a></li>
+        </ul>
+      </nav>
+
+      <div class="ap-ctrl">
+        <button id="motionToggleBtn" class="ap-btn ap-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button id="apMenuBtn" class="ap-btn ap-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="apNavList">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="ap-dossier">
+    <div class="ap-band">
+      <section id="chamber" class="ap-hero-split" aria-labelledby="apHeroTitle">
+        <div class="ap-hero-left">
+          <p class="ap-kicker">Laminar Acoustic Purification · Model AP-04 (Demo)</p>
+          <h1 id="apHeroTitle">Quiet Air Architecture Built for Unbroken Focus.</h1>
+          <p class="ap-lead">Aeris Plenum pairs a straight-vane brushless impeller with sealed H13 media to circulate clean room air below library ambient thresholds.</p>
+
+          <div class="ap-btn-row">
+            <button id="apNextBtn" class="ap-btn ap-btn-primary" type="button" data-next>Cycle airflow stage</button>
+            <a class="ap-btn ap-btn-outline" href="#spec">Export spec sheet</a>
+          </div>
+
+          <div class="ap-mode-bar" role="group" aria-label="Select acoustic airflow mode">
+            <button class="ap-pill is-active" type="button" data-mode="0" aria-pressed="true">01 Whisper (18 dBA)</button>
+            <button class="ap-pill" type="button" data-mode="1" aria-pressed="false">02 Study (24 dBA)</button>
+            <button class="ap-pill" type="button" data-mode="2" aria-pressed="false">03 Studio (31 dBA)</button>
+            <button class="ap-pill" type="button" data-mode="3" aria-pressed="false">04 Purge (42 dBA)</button>
+          </div>
+        </div>
+
+        <figure class="ap-chamber-card">
+          <div class="ap-stage-bar">
+            <span id="apModeTitle" class="ap-mode-name">Stage 01 · Whisper Night</span>
+            <span id="apModeStat" class="ap-num">18 dBA · 140 m³/h · 6 W</span>
+          </div>
+
+          <svg class="ap-svg" viewBox="0 0 720 300" role="img" aria-label="Cross-section of laminar air purifier chamber showing airflow velocity shuttle" focusable="false">
+            <rect x="0" y="0" width="720" height="300" rx="14" fill="#0B1114"/>
+            <rect x="38" y="34" width="644" height="214" rx="12" fill="#131D22" stroke="#283B44" stroke-width="2"/>
+
+            <rect x="78" y="54" width="38" height="174" rx="6" fill="#1C2C33" stroke="#6FE3C1" stroke-width="1.5"/>
+            <rect x="148" y="54" width="52" height="174" rx="6" fill="#1C2C33" stroke="#E5A25D" stroke-width="1.5"/>
+            <rect x="232" y="54" width="44" height="174" rx="6" fill="#1C2C33" stroke="#6FE3C1" stroke-width="1.5"/>
+
+            <path id="apStreamPath" d="M 52 141 C 170 112, 290 170, 410 141 C 510 118, 595 148, 666 141" fill="none" stroke="#6FE3C1" stroke-width="3" stroke-linecap="round" class="ap-stream-line"/>
+            <path d="M 52 96 C 190 88, 340 106, 666 96" fill="none" stroke="#2F4954" stroke-width="1.5" stroke-dasharray="5 6"/>
+            <path d="M 52 186 C 190 194, 340 176, 666 186" fill="none" stroke="#2F4954" stroke-width="1.5" stroke-dasharray="5 6"/>
+
+            <line x1="330" y1="141" x2="624" y2="141" stroke="#283B44" stroke-width="2"/>
+            <circle cx="348" cy="141" r="6" fill="#6FE3C1"/>
+            <circle cx="436" cy="141" r="6" fill="#6FE3C1"/>
+            <circle cx="524" cy="141" r="6" fill="#E5A25D"/>
+            <circle cx="612" cy="141" r="6" fill="#E5A25D"/>
+
+            <g id="apFlowCartridge" transform="translate(348, 141)">
+              <rect x="-24" y="-28" width="48" height="56" rx="12" fill="#E5A25D" fill-opacity="0.18" stroke="#E5A25D" stroke-width="2.5"/>
+              <circle cx="0" cy="0" r="10" fill="none" stroke="#6FE3C1" stroke-width="2"/>
+              <circle cx="0" cy="0" r="4" fill="#6FE3C1"/>
+            </g>
+
+            <text x="97" y="242" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#A9BDC4">MESH</text>
+            <text x="174" y="242" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#E5A25D">HEPA H13</text>
+            <text x="254" y="242" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#A9BDC4">CARBON</text>
+            <text x="348" y="200" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#EEF4F6">18 dBA</text>
+            <text x="436" y="200" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#EEF4F6">24 dBA</text>
+            <text x="524" y="200" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#EEF4F6">31 dBA</text>
+            <text x="612" y="200" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#EEF4F6">42 dBA</text>
+            <text id="apSvgStatus" x="360" y="278" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#6FE3C1">STAGE 01 · WHISPER NIGHT · 140 M³/H · LAMINAR FLOW LOCKED</text>
+          </svg>
+          <figcaption class="ap-cap">Switch acoustic speeds to update laminar streamline amplitude and room air-change rates below.</figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <div class="ap-bench ap-reveal">
+      <section id="stages" class="ap-panel" aria-labelledby="apStagesTitle">
+        <p class="ap-kicker">Three-Stage Media Stack</p>
+        <h2 id="apStagesTitle">Sealed Cartridge &amp; Live Output</h2>
+
+        <div class="ap-telemetry" aria-label="Active airflow metrics">
+          <p><span>Noise Floor</span><strong id="apNoiseDd" class="ap-num">18 dBA</strong></p>
+          <p><span>Clean Air CADR</span><strong id="apCadrDd" class="ap-num">140 m³/h</strong></p>
+          <p><span>Power Draw</span><strong id="apWattDd" class="ap-num">6 W</strong></p>
+          <p><span>Media Lifespan</span><strong id="apLifeDd" class="ap-num">14 months</strong></p>
+        </div>
+
+        <article class="ap-stage-row">
+          <span class="ap-step-num">STAGE 01</span>
+          <h3>Washable Stainless Pre-Mesh</h3>
+          <p>Captures lint, pet dander and coarse dust before fine pleats load up, preserving static pressure across months.</p>
+        </article>
+        <article class="ap-stage-row">
+          <span class="ap-step-num">STAGE 02</span>
+          <h3>Deep-Pleat HEPA H13 Core</h3>
+          <p>3.8 m² borosilicate microfibre folded on uniform spacers traps 99.95% of 0.3 µm particulates at low resistance.</p>
+        </article>
+        <article class="ap-stage-row">
+          <span class="ap-step-num">STAGE 03</span>
+          <h3>Pelletised Coconut Carbon Bed</h3>
+          <p>1.1 kg activated carbon honeycomb adsorbs cooking VOCs, smoke odours and urban nitrogen dioxide without ozone.</p>
+        </article>
+      </section>
+
+      <div class="ap-right-stack">
+        <section id="rooms" class="ap-panel" aria-labelledby="apRoomsTitle">
+          <p class="ap-kicker">Computed Room Turnover</p>
+          <h2 id="apRoomsTitle">Air Changes Per Hour (Sample)</h2>
+          <p class="ap-muted">Recalculates automatically when you change airflow stage above.</p>
+
+          <div class="ap-table-wrap">
+            <table class="ap-table">
+              <thead>
+                <tr>
+                  <th scope="col">Room</th>
+                  <th scope="col">Area</th>
+                  <th scope="col">ACH</th>
+                  <th scope="col">99% Clear</th>
+                  <th scope="col">Power</th>
+                </tr>
+              </thead>
+              <tbody id="apRoomBody">
+                <tr data-area="18"><td>Bedroom</td><td class="ap-num">18 m²</td><td class="ap-num">3.1 ACH</td><td class="ap-num">39 min</td><td class="ap-num">6 W</td></tr>
+                <tr data-area="32"><td>Home Study</td><td class="ap-num">32 m²</td><td class="ap-num">1.7 ACH</td><td class="ap-num">70 min</td><td class="ap-num">6 W</td></tr>
+                <tr data-area="48"><td>Living Hall</td><td class="ap-num">48 m²</td><td class="ap-num">1.2 ACH</td><td class="ap-num">99 min</td><td class="ap-num">6 W</td></tr>
+                <tr data-area="65"><td>Open Loft</td><td class="ap-num">65 m²</td><td class="ap-num">0.9 ACH</td><td class="ap-num">132 min</td><td class="ap-num">6 W</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="acoustics" class="ap-panel" aria-labelledby="apAcousticsTitle">
+          <p class="ap-kicker">Hardware Guarantees</p>
+          <h2 id="apAcousticsTitle">Zero Whine, Zero Cloud Locks</h2>
+          <div class="ap-two-col">
+            <article class="ap-note-card">
+              <h3>Sine-Wave Impeller</h3>
+              <p>Field-oriented brushless drive eliminates low-RPM ticking and harmonic buzz in sleep mode.</p>
+            </article>
+            <article class="ap-note-card">
+              <h3>Offline Controls</h3>
+              <p>Tactile rotary detent works locally without Wi-Fi pairing, accounts or filter subscriptions.</p>
+            </article>
+          </div>
+          <details class="ap-faq-item">
+            <summary>Filter cadence &amp; static demo scope</summary>
+            <p>Typical duty runs 10–14 months per H13 + Carbon cassette. This static showcase demonstrates interactive specs offline without live sensor APIs.</p>
+          </details>
+        </section>
+      </div>
+    </div>
+
+    <div class="ap-band">
+      <section id="spec" class="ap-panel ap-export ap-reveal" aria-labelledby="apSpecTitle">
+        <p class="ap-kicker">Offline Engineering Sheet</p>
+        <h2 id="apSpecTitle">Download Active Acoustic Specification (.json)</h2>
+        <p class="ap-muted"><output id="apSpecSummary">Active stage: 01 Whisper Night · 18 dBA · 140 m³/h · 6 W · labs@aerisplenum.example.</output></p>
+        <div class="ap-btn-row ap-center">
+          <button id="apDownloadBtn" class="ap-btn ap-btn-primary" type="button">Download Spec (.json)</button>
+          <a class="ap-btn ap-btn-outline" href="mailto:labs@aerisplenum.example?subject=Aeris%20Plenum%20Spec%20Inquiry">Email labs@aerisplenum.example</a>
+        </div>
+        <p id="apStatus" class="ap-status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="ap-footer">
+    <p><strong>Aeris Plenum</strong> — Static clean-air engineering showcase (<a href="mailto:labs@aerisplenum.example">labs@aerisplenum.example</a>). Illustrative acoustic values.</p>
+    <a href="#chamber">Return to top</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

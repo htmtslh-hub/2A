@@ -1,0 +1,749 @@
+{
+  "slug": "wayfarer-ledger",
+  "version": "1.0.0",
+  "date": "2026-11-26T09:57:24.277Z",
+  "os": "win32",
+  "zipBytes": 18579,
+  "sha256": "519d1984f1e47ae15784bc659c8ec53ee2260e3ff52c0683482a5a79e4b0f056",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#main"
+          },
+          {
+            "label": "Wayfarer Ledger",
+            "href": "#atlas",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#atlas"
+          },
+          {
+            "label": "Route Atlas",
+            "href": "#atlas",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#atlas"
+          },
+          {
+            "label": "Day Ledger",
+            "href": "#itinerary",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#itinerary"
+          },
+          {
+            "label": "Trip Brief",
+            "href": "#promptbox",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#promptbox"
+          },
+          {
+            "label": "Packing Notes",
+            "href": "#packing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#packing"
+          },
+          {
+            "label": "Save Ledger",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#export"
+          },
+          {
+            "label": "Download route ledger",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#export"
+          },
+          {
+            "label": "Email desk@wayfarerledger.example",
+            "href": "mailto:desk@wayfarerledger.example?subject=Wayfarer%20Ledger%20Route%20Note",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:desk@wayfarerledger.example?subject=Wayfarer%20Ledger%20Route%20Note"
+          },
+          {
+            "label": "desk@wayfarerledger.example",
+            "href": "mailto:desk@wayfarerledger.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:desk@wayfarerledger.example"
+          },
+          {
+            "label": "Return to atlas",
+            "href": "#atlas",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#atlas"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(15, 26, 43)",
+            "background": [
+              242,
+              178,
+              99
+            ],
+            "ratio": 9.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Wayfarer Ledger",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 15.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-btn wl-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 14.46,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-kicker",
+            "text": "Nocturnal Rail & Ferry Itinerary Studio ",
+            "colour": "rgb(125, 224, 195)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 11.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Where Will Your Next Slow Journey Lead?",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 15.97,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-lead",
+            "text": "Plot scenic mountain railways, coastal f",
+            "colour": "rgb(185, 203, 226)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 10.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-btn wl-btn-outline",
+            "text": "Download route ledger",
+            "colour": "rgb(242, 178, 99)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 9.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-route-name",
+            "text": "01 · Kyoto to Kanazawa Rail",
+            "colour": "rgb(242, 178, 99)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 8.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-caption",
+            "text": "Illustrative topographic route chart; se",
+            "colour": "rgb(185, 203, 226)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 9.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Day-by-Day Route Ledger (Illustrative)",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 14.46,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-kicker",
+            "text": "Local Travel Notebook Export (No Server)",
+            "colour": "rgb(125, 224, 195)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 10.02,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle rail corridor",
+          "colour": "rgb(125, 224, 195)",
+          "width": "3px",
+          "ratio": 11.07
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#main"
+          },
+          {
+            "label": "Wayfarer Ledger",
+            "href": "#atlas",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#atlas"
+          },
+          {
+            "label": "Route Atlas",
+            "href": "#atlas",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#atlas"
+          },
+          {
+            "label": "Day Ledger",
+            "href": "#itinerary",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#itinerary"
+          },
+          {
+            "label": "Trip Brief",
+            "href": "#promptbox",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#promptbox"
+          },
+          {
+            "label": "Packing Notes",
+            "href": "#packing",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#packing"
+          },
+          {
+            "label": "Save Ledger",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#export"
+          },
+          {
+            "label": "Download route ledger",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#export"
+          },
+          {
+            "label": "Email desk@wayfarerledger.example",
+            "href": "mailto:desk@wayfarerledger.example?subject=Wayfarer%20Ledger%20Route%20Note",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:desk@wayfarerledger.example?subject=Wayfarer%20Ledger%20Route%20Note"
+          },
+          {
+            "label": "desk@wayfarerledger.example",
+            "href": "mailto:desk@wayfarerledger.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:desk@wayfarerledger.example"
+          },
+          {
+            "label": "Return to atlas",
+            "href": "#atlas",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/wayfarer-ledger/index.html#atlas"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(15, 26, 43)",
+            "background": [
+              242,
+              178,
+              99
+            ],
+            "ratio": 9.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Wayfarer Ledger",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 15.97,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-btn wl-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 14.46,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-kicker",
+            "text": "Nocturnal Rail & Ferry Itinerary Studio ",
+            "colour": "rgb(125, 224, 195)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 11.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Where Will Your Next Slow Journey Lead?",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 15.97,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-lead",
+            "text": "Plot scenic mountain railways, coastal f",
+            "colour": "rgb(185, 203, 226)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 10.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-btn wl-btn-outline",
+            "text": "Download route ledger",
+            "colour": "rgb(242, 178, 99)",
+            "background": [
+              15,
+              26,
+              43
+            ],
+            "ratio": 9.41,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-route-name",
+            "text": "01 · Kyoto to Kanazawa Rail",
+            "colour": "rgb(242, 178, 99)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 8.52,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-caption",
+            "text": "Illustrative topographic route chart; se",
+            "colour": "rgb(185, 203, 226)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 9.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Day-by-Day Route Ledger (Illustrative)",
+            "colour": "rgb(242, 245, 250)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 14.46,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "wl-kicker",
+            "text": "Local Travel Notebook Export (No Server)",
+            "colour": "rgb(125, 224, 195)",
+            "background": [
+              21,
+              35,
+              56
+            ],
+            "ratio": 10.02,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle rail corridor",
+          "colour": "rgb(125, 224, 195)",
+          "width": "3px",
+          "ratio": 11.07
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "wayfarer-ledger/assets/css/style.css",
+    "wayfarer-ledger/assets/js/main.js",
+    "wayfarer-ledger/CUSTOMISE.md",
+    "wayfarer-ledger/index.html",
+    "wayfarer-ledger/LICENCE.txt",
+    "wayfarer-ledger/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

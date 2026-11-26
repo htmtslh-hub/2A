@@ -1,0 +1,44 @@
+{
+  "id": "t373",
+  "slug": "aegis-mesh",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T10:09:55.520Z",
+  "demo": "/demos/aegis-mesh/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "9d0cd68ef2d1",
+  "sha256": "9d0cd68ef2d1348f45d7eff1564e7999879f0fec49faae82286aba6d3de72974",
+  "demoHtmlSha256": "1277c2ea2644a2235befee6856ec9e2772d52574c2e5f4336722b271988145da",
+  "demoSha256": "f7f2cba1818caaabb118d08e0faafa8b86bd19335d2ba7771bd536ec8ab31407",
+  "bytes": 595178,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.474,
+      "action": "click",
+      "selector": "#amNextRelayBtn"
+    },
+    {
+      "seconds": 4.868,
+      "action": "click",
+      "selector": "#amNextRelayBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1533
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aegis-mesh-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aegis-mesh-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aegis-mesh-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aegis-mesh-return.jpg"
+  ]
+}

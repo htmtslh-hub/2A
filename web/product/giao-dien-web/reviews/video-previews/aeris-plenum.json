@@ -1,0 +1,44 @@
+{
+  "id": "t375",
+  "slug": "aeris-plenum",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T11:44:55.348Z",
+  "demo": "/demos/aeris-plenum/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "2481004d8932",
+  "sha256": "2481004d89323c1377d49214e5807f28b915f6b3b2342590bb9656016a680faa",
+  "demoHtmlSha256": "16325d6abfdb5528174760b9cf97eec335513ec2dd482fc7ab5cd7e63641f272",
+  "demoSha256": "327e81095b8d0cafb14ddff579aefd44bfa31ea293678169cef765bdd3fce0e0",
+  "bytes": 469410,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.485,
+      "action": "click",
+      "selector": "#apNextBtn"
+    },
+    {
+      "seconds": 4.861,
+      "action": "click",
+      "selector": "#apNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 841
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aeris-plenum-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aeris-plenum-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aeris-plenum-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\aeris-plenum-return.jpg"
+  ]
+}

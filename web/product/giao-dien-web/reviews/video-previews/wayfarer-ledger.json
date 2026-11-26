@@ -1,0 +1,44 @@
+{
+  "id": "t371",
+  "slug": "wayfarer-ledger",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T10:06:03.372Z",
+  "demo": "/demos/wayfarer-ledger/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "6db6a3b48fe3",
+  "sha256": "6db6a3b48fe3fad4fe6ce5b934aa00d3cfda177449bbaae21316cd4ffd12d83e",
+  "demoHtmlSha256": "4d508feef84604527b8b7cbd723ffbb0aaf6ea693f8a578a68c1a016204f1a03",
+  "demoSha256": "8ff2bcba317a979ea040ddfaf68199f09cc57b9bb4b34ae3b2ace3e8a1483c07",
+  "bytes": 448387,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.459,
+      "action": "click",
+      "selector": "#wlNextRouteBtn"
+    },
+    {
+      "seconds": 4.822,
+      "action": "click",
+      "selector": "#wlNextRouteBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1565
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wayfarer-ledger-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wayfarer-ledger-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wayfarer-ledger-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\wayfarer-ledger-return.jpg"
+  ]
+}

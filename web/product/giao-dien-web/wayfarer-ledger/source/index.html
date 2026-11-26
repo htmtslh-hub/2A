@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wayfarer Ledger — Slow Rail & Coastal Route Planner (Demo)</title>
+  <meta name="description" content="Nocturnal railway atlas travel planner template with an animated topographic route SVG, customizable trip pace itinerary and local TXT travel ledger export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="wl-header">
+    <a class="wl-brand" href="#atlas">
+      <svg class="wl-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+        <circle cx="14" cy="14" r="12" fill="#F2B263"/>
+        <path d="M8 18 L14 7 L20 18 L14 15 Z" fill="#0F1A2B"/>
+      </svg>
+      <span>Wayfarer Ledger</span>
+    </a>
+
+    <nav class="wl-nav" aria-label="Primary navigation">
+      <ul id="wlMenuList" class="wl-menu">
+        <li><a href="#atlas">Route Atlas</a></li>
+        <li><a href="#itinerary">Day Ledger</a></li>
+        <li><a href="#promptbox">Trip Brief</a></li>
+        <li><a href="#packing">Packing Notes</a></li>
+        <li><a href="#export">Save Ledger</a></li>
+      </ul>
+    </nav>
+
+    <div class="wl-ctrl">
+      <button id="motionToggleBtn" class="wl-btn wl-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button id="wlMenuBtn" class="wl-btn wl-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="wlMenuList">Menu</button>
+    </div>
+  </header>
+
+  <main id="main" class="wl-main">
+    <section id="atlas" class="wl-hero">
+      <div class="wl-hero-copy">
+        <p class="wl-kicker">Nocturnal Rail &amp; Ferry Itinerary Studio (Demo)</p>
+        <h1>Where Will Your Next Slow Journey Lead?</h1>
+        <p class="wl-lead">Plot scenic mountain railways, coastal ferries and quiet neighbourhood stays in one offline-ready travel notebook with zero live booking lock-in.</p>
+        <menu class="wl-actions">
+          <li><button id="wlNextRouteBtn" class="wl-btn wl-btn-primary" type="button" data-next>Cycle rail corridor</button></li>
+          <li><a class="wl-btn wl-btn-outline" href="#export">Download route ledger</a></li>
+        </menu>
+      </div>
+
+      <figure class="wl-map-card" aria-labelledby="wlMapCap">
+        <div class="wl-map-head">
+          <span id="wlRouteName" class="wl-route-name">01 · Kyoto to Kanazawa Rail</span>
+          <span id="wlRouteMeta" class="wl-mono wl-num">225 KM · 2H 15M EXPRESS</span>
+        </div>
+
+        <svg class="wl-map-svg" viewBox="0 0 720 300" role="img" aria-label="Animated nocturnal topographic slow-travel rail and coastal corridor map" focusable="false">
+          <rect x="0" y="0" width="720" height="300" rx="14" fill="#0B1320"/>
+          <path d="M 30 220 Q 170 150 320 190 T 690 140" fill="none" stroke="#1E304B" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <path d="M 30 120 Q 220 70 400 130 T 690 90" fill="none" stroke="#1E304B" stroke-width="1.5" stroke-dasharray="4 6"/>
+
+          <path d="M 85 215 C 185 110, 290 225, 415 135 C 500 72, 575 185, 635 110" fill="none" stroke="#7DE0C3" stroke-width="3.5" stroke-linecap="round"/>
+
+          <circle cx="110" cy="195" r="7" fill="#F2B263"/>
+          <circle cx="280" cy="175" r="7" fill="#F2B263"/>
+          <circle cx="445" cy="122" r="7" fill="#F2B263"/>
+          <circle cx="610" cy="125" r="7" fill="#F2B263"/>
+
+          <g id="wlTrainDot" transform="translate(110, 195)">
+            <circle cx="0" cy="0" r="24" fill="#F2B263" fill-opacity="0.18" stroke="#F2B263" stroke-width="2.5"/>
+            <circle cx="0" cy="0" r="12" fill="none" stroke="#7DE0C3" stroke-width="2" stroke-dasharray="3 4"/>
+            <circle cx="0" cy="0" r="5" fill="#F2B263"/>
+          </g>
+
+          <text x="110" y="252" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#C5D6EC">KYOTO</text>
+          <text x="280" y="252" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#C5D6EC">BERGEN</text>
+          <text x="445" y="252" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#C5D6EC">LISBON</text>
+          <text x="610" y="252" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#C5D6EC">ZURICH</text>
+          <text id="wlSvgStatus" x="360" y="282" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#F2B263">CORRIDOR 01 · KYOTO TO KANAZAWA · 5 DAYS · SCENIC PACE</text>
+        </svg>
+
+        <menu class="wl-route-pills" aria-label="Select curated slow-travel corridor">
+          <li><button class="wl-pill is-active" type="button" data-route="0" aria-pressed="true">01 Kyoto Rail</button></li>
+          <li><button class="wl-pill" type="button" data-route="1" aria-pressed="false">02 Bergen Fjord</button></li>
+          <li><button class="wl-pill" type="button" data-route="2" aria-pressed="false">03 Lisbon Coast</button></li>
+          <li><button class="wl-pill" type="button" data-route="3" aria-pressed="false">04 Zurich Pass</button></li>
+        </menu>
+        <figcaption id="wlMapCap" class="wl-caption">Illustrative topographic route chart; select any corridor or press Cycle rail corridor to glide the wayfinder beacon.</figcaption>
+      </figure>
+    </section>
+
+    <section id="itinerary" class="wl-panel">
+      <div class="wl-panel-head">
+        <div>
+          <h2>Day-by-Day Route Ledger (Illustrative)</h2>
+          <p class="wl-muted">Adjust trip length below to preview how stops unfold across the selected rail corridor.</p>
+        </div>
+        <div class="wl-days-bar" role="group" aria-label="Choose trip duration">
+          <button class="wl-day-btn" type="button" data-days="3" aria-pressed="false">3 Days</button>
+          <button class="wl-day-btn is-active" type="button" data-days="5" aria-pressed="true">5 Days</button>
+          <button class="wl-day-btn" type="button" data-days="7" aria-pressed="false">7 Days</button>
+        </div>
+      </div>
+
+      <ol id="wlStopsList" class="wl-stops">
+        <li class="wl-stop"><strong>Day 01 · Station Departure</strong><p>Morning express out of Kyoto Station along Lake Biwa with tea-house stop near Omi-Hachiman.</p></li>
+        <li class="wl-stop"><strong>Day 02 · Craft Quarter</strong><p>Walk Higashi Chaya wooden lanes at dawn before visiting small lacquer workshops and covered markets.</p></li>
+        <li class="wl-stop"><strong>Day 03 · Coastal Loop</strong><p>Local commuter train up the Noto peninsula ridge for harbour seafood and cedar temple walks.</p></li>
+        <li class="wl-stop"><strong>Day 04 · Garden &amp; Print</strong><p>Slow afternoon through Kenrokuen paths, woodblock bookshops and quiet neighbourhood kissaten.</p></li>
+        <li class="wl-stop"><strong>Day 05 · Return Express</strong><p>Late morning departure via Hokuriku valley stops with window seating reserved on the mountain side.</p></li>
+      </ol>
+    </section>
+
+    <section id="promptbox" class="wl-panel">
+      <h2>Personalise Your Trip Prompt (Local Scratchpad)</h2>
+      <p class="wl-muted">Draft preferences, food notes or departure season directly in the browser—your note is appended to the downloadable ledger.</p>
+      <label class="wl-ta-label" for="wlPromptInput">Custom itinerary prompt:</label>
+      <textarea id="wlPromptInput" class="wl-textarea" rows="3">Planning a 5-day October rail trip with quiet cafés, coastal hikes and early-morning trains.</textarea>
+    </section>
+
+    <section id="packing" class="wl-panel">
+      <h2>Practical Transit Notes &amp; Scope</h2>
+      <dl class="wl-dl">
+        <div>
+          <dt>Rail Pass Cadence (Sample)</dt>
+          <dd>Book regional seat reservations 48 hours ahead for scenic panoramic carriages during autumn foliage weeks.</dd>
+        </div>
+        <div>
+          <dt>Light Luggage Rule</dt>
+          <dd>Keep total pack size under 40 litres so overhead railway racks remain effortless on tight local transfers.</dd>
+        </div>
+        <div>
+          <dt>Static Offline Scope</dt>
+          <dd>Runs 100% locally in the browser with zero live ticket API, login gate or hidden location tracking.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="export" class="wl-panel wl-export">
+      <p class="wl-kicker">Local Travel Notebook Export (No Server)</p>
+      <h2>Save Your Configured Route Ledger (.txt)</h2>
+      <p id="wlExportSummary" class="wl-muted">Active corridor: 01 Kyoto to Kanazawa Rail · 5 Days · desk@wayfarerledger.example.</p>
+      <menu class="wl-actions">
+        <li><button id="wlDownloadBtn" class="wl-btn wl-btn-primary" type="button">Download Travel Ledger (.txt)</button></li>
+        <li><a class="wl-btn wl-btn-outline" href="mailto:desk@wayfarerledger.example?subject=Wayfarer%20Ledger%20Route%20Note">Email desk@wayfarerledger.example</a></li>
+      </menu>
+      <p id="wlStatusMsg" class="wl-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="wl-footer">
+    <p><strong>Wayfarer Ledger</strong> — Fictional slow-travel route planner demo (<a href="mailto:desk@wayfarerledger.example">desk@wayfarerledger.example</a>). Verify live rail timetables before travelling.</p>
+    <a href="#atlas">Return to atlas</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunwell Foundry — Architectural Daylight &amp; Spatial Studio (Demo)</title>
+  <meta name="description" content="Warm daylight architectural portfolio template with an animated skylight prism SVG, interactive solar-altitude calculator, studio disciplines and local TXT commission brief export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="sw-header">
+    <div class="sw-bar">
+      <a class="sw-brand" href="#atrium">
+        <svg class="sw-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect x="3" y="3" width="22" height="22" rx="4" fill="none" stroke="#0E4D5C" stroke-width="2.2"/>
+          <polygon points="14,6 22,20 6,20" fill="#B84422"/>
+        </svg>
+        <span>Sunwell Foundry</span>
+      </a>
+
+      <nav class="sw-nav" aria-label="Primary navigation">
+        <ul id="swNavList" class="sw-nav-list">
+          <li><a href="#atrium">Commissions</a></li>
+          <li><a href="#practice">Disciplines</a></li>
+          <li><a href="#note">Ethos</a></li>
+          <li><a href="#daylight">Daylight Lab</a></li>
+          <li><a href="#brief">Brief Export</a></li>
+        </ul>
+      </nav>
+
+      <div class="sw-ctrl">
+        <button id="motionToggleBtn" class="sw-btn sw-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button id="swMenuBtn" class="sw-btn sw-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="swNavList">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="sw-layout">
+    <div class="sw-primary">
+      <section id="atrium" class="sw-hero-block" aria-labelledby="swHeroTitle">
+        <p class="sw-kicker">Spatial Light &amp; Exhibition Architecture (Demo)</p>
+        <h1 id="swHeroTitle">Sculpting Daylight Chambers, One Measured Aperture at a Time.</h1>
+        <p class="sw-lead">Sunwell Foundry designs travertine lightwells, acoustic galleries and kinetic louvers calibrated to seasonal sun paths across northern and coastal sites.</p>
+
+        <div class="sw-btn-row">
+          <button id="swNextBtn" class="sw-btn sw-btn-primary" type="button" data-next>Cycle commission</button>
+          <a class="sw-btn sw-btn-outline" href="#brief">Export project brief</a>
+        </div>
+
+        <ul class="sw-hero-stats" aria-label="Selected commission data">
+          <li><span>Active Site</span><strong id="swSiteName">01 · Glass Pavilion</strong></li>
+          <li><span>Aperture Ratio</span><strong id="swApertureVal" class="sw-num">24%</strong></li>
+          <li><span>Target Lux</span><strong id="swLuxHero" class="sw-num">620 lx</strong></li>
+        </ul>
+
+        <figure class="sw-stage">
+          <svg class="sw-svg" viewBox="0 0 600 360" role="img" aria-label="Architectural daylight atrium cross-section with moving solar prism shaft" focusable="false">
+            <rect x="0" y="0" width="600" height="360" rx="14" fill="#ECE6DA"/>
+            <rect x="28" y="28" width="544" height="304" rx="10" fill="#F9F6F0" stroke="#CFC5B4" stroke-width="2"/>
+            <polygon points="180,28 420,28 380,68 220,68" fill="#0E4D5C" fill-opacity="0.16" stroke="#0E4D5C" stroke-width="2"/>
+            <line x1="28" y1="278" x2="572" y2="278" stroke="#CFC5B4" stroke-width="2"/>
+
+            <polygon id="swSunBeam" points="230,68 330,68 410,278 190,278" fill="#B84422" fill-opacity="0.14"/>
+            <line x1="230" y1="68" x2="190" y2="278" stroke="#B84422" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <line x1="330" y1="68" x2="410" y2="278" stroke="#0E4D5C" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+            <circle cx="135" cy="278" r="6" fill="#0E4D5C"/>
+            <circle cx="245" cy="278" r="6" fill="#0E4D5C"/>
+            <circle cx="355" cy="278" r="6" fill="#0E4D5C"/>
+            <circle cx="465" cy="278" r="6" fill="#0E4D5C"/>
+
+            <g id="swPrismNode" transform="translate(135, 195)">
+              <polygon points="0,-24 22,16 -22,16" fill="#B84422" fill-opacity="0.22" stroke="#B84422" stroke-width="2.5"/>
+              <circle cx="0" cy="4" r="6" fill="#0E4D5C"/>
+            </g>
+
+            <text x="135" y="302" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#171D22">01 PAVILION</text>
+            <text x="245" y="302" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#171D22">02 SOUNDROOM</text>
+            <text x="355" y="302" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#171D22">03 KINETIC</text>
+            <text x="465" y="302" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#171D22">04 SOLSTICE</text>
+            <text id="swSvgLabel" x="300" y="323" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#0E4D5C">COMMISSION 01 · GLASS PAVILION · 45° ALTITUDE · 620 LX</text>
+          </svg>
+
+          <div class="sw-pills" role="group" aria-label="Select studio commission">
+            <button class="sw-pill is-active" type="button" data-work="0" aria-pressed="true">01 Glass Pavilion</button>
+            <button class="sw-pill" type="button" data-work="1" aria-pressed="false">02 Tidal Soundroom</button>
+            <button class="sw-pill" type="button" data-work="2" aria-pressed="false">03 Stone Wall</button>
+            <button class="sw-pill" type="button" data-work="3" aria-pressed="false">04 Solstice Atrium</button>
+          </div>
+          <figcaption id="swCaption" class="sw-cap">Press Cycle commission or pick a site above to glide the daylight focal prism.</figcaption>
+        </figure>
+      </section>
+
+      <section id="practice" class="sw-reveal" aria-labelledby="swPracticeTitle">
+        <p class="sw-kicker">Studio Disciplines</p>
+        <h2 id="swPracticeTitle">Three Craft Pillars Across Every Commission</h2>
+        <ol class="sw-grid-3">
+          <li>
+            <article class="sw-card">
+              <p class="sw-idx">01 · LIGHTWELLS</p>
+              <h3>Calibrated Roof Apertures</h3>
+              <p>Chamfered timber and travertine reveals soften midday sun into even museum-grade washes without mechanical blinds.</p>
+              <p class="sw-spec-row"><span>18° bevel diffuser</span><strong class="sw-num">99.2% UV block</strong></p>
+            </article>
+          </li>
+          <li>
+            <article class="sw-card">
+              <p class="sw-idx">02 · ACOUSTICS</p>
+              <h3>Resonant Stone Surfaces</h3>
+              <p>Micro-fluted limestone panels tune reverberation times for spoken lecture halls and chamber music rooms.</p>
+              <p class="sw-spec-row"><span>0.72 s RT60 target</span><strong class="sw-num">24 mm pitch</strong></p>
+            </article>
+          </li>
+          <li>
+            <article class="sw-card">
+              <p class="sw-idx">03 · TIMBERWORK</p>
+              <h3>Dry-Joined Modular Frames</h3>
+              <p>Demountable Douglas fir trusses let galleries reconfigure exhibition bays with zero wet demolition waste.</p>
+              <p class="sw-spec-row"><span>4.8 m span grid</span><strong class="sw-num">94% reuse rate</strong></p>
+            </article>
+          </li>
+        </ol>
+      </section>
+
+      <section id="note" class="sw-reveal" aria-labelledby="swEthosTitle">
+        <h2 id="swEthosTitle" class="sr-only">Curatorial Statement</h2>
+        <blockquote class="sw-quote">
+          <p>“When daylight enters through stone rather than glass alone, visitors register the passing hour without ever checking a screen.”</p>
+          <footer><cite>Maren Lindholm · Principal Architect, Sunwell Foundry (Fictional Demo)</cite></footer>
+        </blockquote>
+      </section>
+    </div>
+
+    <aside class="sw-rail" aria-label="Interactive daylight workbench and export">
+      <section id="daylight" class="sw-panel sw-reveal" aria-labelledby="swLabTitle">
+        <p class="sw-kicker">Interactive Daylight Lab</p>
+        <h2 id="swLabTitle">Solar Altitude &amp; Glazing</h2>
+
+        <form id="swDaylightForm" class="sw-form" novalidate>
+          <p class="sw-demo-note">Demo only — calculates lux locally in your browser; nothing is transmitted.</p>
+          <fieldset class="sw-controls">
+            <legend class="sr-only">Daylight study parameters</legend>
+            <div class="sw-field">
+              <label for="swAngleRange">Solar altitude: <output id="swAngleOut" class="sw-num" for="swAngleRange">45°</output></label>
+              <input id="swAngleRange" type="range" min="15" max="75" step="5" value="45">
+            </div>
+            <div class="sw-field">
+              <label for="swGlazeSelect">Skylight glazing finish</label>
+              <select id="swGlazeSelect">
+                <option value="clear" selected>Low-iron clear glass (86% VLT)</option>
+                <option value="fritted">Ceramic fritted glass (64% VLT)</option>
+                <option value="alabaster">Honed alabaster baffle (48% VLT)</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <div class="sw-readouts">
+            <div class="sw-metric"><span>Floor Illuminance</span><output id="swLuxOut" class="sw-num">620 lx</output></div>
+            <div class="sw-metric"><span>Glare Control</span><output id="swGlareOut" class="sw-num">84 / 100</output></div>
+            <div class="sw-metric">
+              <label for="swBalanceMeter">Daylight uniformity</label>
+              <meter id="swBalanceMeter" min="0" max="100" low="50" high="80" optimum="90" value="84">84%</meter>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section id="brief" class="sw-panel sw-reveal" aria-labelledby="swBriefTitle">
+        <p class="sw-kicker">Local Commission Summary</p>
+        <h2 id="swBriefTitle">Export Daylight Study (.txt)</h2>
+        <pre id="swBriefPre" class="sw-pre" tabindex="0"></pre>
+        <div class="sw-rail-actions">
+          <button id="swDownloadBtn" class="sw-btn sw-btn-primary" type="button">Download Study (.txt)</button>
+          <a class="sw-btn sw-btn-outline" href="mailto:studio@sunwellfoundry.example?subject=Sunwell%20Commission%20Brief">Email studio@sunwellfoundry.example</a>
+        </div>
+        <p id="swStatus" class="sw-status" role="status" aria-live="polite"></p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="sw-footer">
+    <p><strong>Sunwell Foundry</strong> — Static architectural portfolio template (<a href="mailto:studio@sunwellfoundry.example">studio@sunwellfoundry.example</a>). Works offline.</p>
+    <a href="#atrium">Back to top</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

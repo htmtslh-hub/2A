@@ -1,13 +1,15 @@
 {
   "lastRunDate": "2026-11-26",
-  "todayCopiedCount": 21,
+  "todayCopiedCount": 27,
   "processedSlugs": [
     "404-planet",
     "_design",
     "abstract-future-sculpt",
     "acreage-farming",
     "adoratorio-summer",
+    "aegis-mesh",
     "aeris",
+    "aeris-plenum",
     "aerosix",
     "aerox-studio",
     "aethera",
@@ -130,6 +132,7 @@
     "geospace-canvas",
     "glass-portfolio",
     "glow-features",
+    "gridpress-studio",
     "gridwork-co",
     "guardnet-benefits",
     "halden",
@@ -303,6 +306,7 @@
     "strata-ai",
     "subscription-agency",
     "sun-timeline",
+    "sunwell-foundry",
     "swatch-luxury-chronograph",
     "synapsex",
     "tana-elephant",
@@ -332,6 +336,7 @@
     "velora",
     "venture-fund",
     "veranda-levels",
+    "verbena-apothecary",
     "verdant",
     "verra-events-hero",
     "vertex-shops",
@@ -349,6 +354,7 @@
     "wander-far",
     "wanderful-hero",
     "watchroom",
+    "wayfarer-ledger",
     "web3-eos-hero",
     "websi-atelier",
     "wellbeing-os",
@@ -596,7 +602,13 @@
     "slam-dunk-hero",
     "forecast-center",
     "pro-ai-deck",
-    "automation-machines-hero"
+    "automation-machines-hero",
+    "ai-trip-planner",
+    "social-media-posts-hero",
+    "imperial-vpn",
+    "immersive-ocean",
+    "reveal-hero",
+    "luxury-editorial-ecommerce-design"
   ],
   "history": [
     {
@@ -1414,10 +1426,52 @@
       ],
       "deploymentId": "dpl_DB2VHJN3A4okPNTGESJQdj8GEtyt",
       "evidence": "_design/motionsites-batch-2026-11-26g/completion-manifest.json"
+    },
+    {
+      "batchId": "manual-original-batch-2026-11-26h",
+      "date": "2026-11-26T10:15:25.436Z",
+      "status": "built_verified_deployed",
+      "method": "independent_source_with_color_object_and_20pct_transformation",
+      "created": 3,
+      "free": 1,
+      "premium": 2,
+      "catalogIds": [
+        "t371",
+        "t372",
+        "t373"
+      ],
+      "slugs": [
+        "wayfarer-ledger",
+        "gridpress-studio",
+        "aegis-mesh"
+      ],
+      "deploymentId": "dpl_EbWCKhx4RARXuDmX4ruPtEvpkkbQ",
+      "evidence": "_design/motionsites-batch-2026-11-26h/completion-manifest.json"
+    },
+    {
+      "batchId": "manual-original-batch-2026-11-26i",
+      "date": "2026-11-26T11:51:00.813Z",
+      "status": "built_verified_deployed",
+      "method": "independent_source_with_color_object_and_20pct_transformation",
+      "created": 3,
+      "free": 1,
+      "premium": 2,
+      "catalogIds": [
+        "t374",
+        "t375",
+        "t376"
+      ],
+      "slugs": [
+        "sunwell-foundry",
+        "aeris-plenum",
+        "verbena-apothecary"
+      ],
+      "deploymentId": "dpl_5GrpVqZhtektmyK3xEdtb7VgcsbP",
+      "evidence": "_design/motionsites-batch-2026-11-26i/completion-manifest.json"
     }
   ],
-  "todayFreeCount": 7,
-  "todayPremiumCount": 14,
+  "todayFreeCount": 9,
+  "todayPremiumCount": 18,
   "processedPromptHashes": [
     "aa5f58f6ac4d3806dcbc1d54c34773bfaa8d8e37d80579513ccaad8135239694",
     "98a578e9d85ce3e6d4a80b5fc09a94e31a8796088975de98245db90e56bfd3fb",
@@ -1582,9 +1636,15 @@
     "39755e3964c67a8ddf06a954f25806e5242c2da43e57f69baa440f09404f86bb",
     "8ba702f22fa97849ca898cfdd147a5dc130dee03e205bae866c811671c65e8e2",
     "7cea8afc59b2675c3aa634228a3582f41c7d58ecb473917babef7516c156607c",
-    "47c641eb92ca1da01a392902547f537ce6ac06dd9e6384a17c259814155d2d29"
+    "47c641eb92ca1da01a392902547f537ce6ac06dd9e6384a17c259814155d2d29",
+    "7474b033ca4375628195dc7171975ddf4ca66c03b8cb022a784651788086bfdf",
+    "797e69465113b6795cfb7e3affe63a871ec54b119e518b1c8dab103913eaba45",
+    "3a78be3ea5b48967fa53000dbf5dfd2ce9014c558bfc910c8b6555edb2c3235b",
+    "6a98189c77fd23768ae75e00b114a4953224a867931729ad8c5adaba63cbc5be",
+    "335bf8b8627714906498628fbea881a4e8ef4114ebea8fc975df8cf2e5099a64",
+    "0d6ecbf4019cf86394e3f173d5540e37951f7deda2c216df718e1f30f587eeb5"
   ],
-  "todayCreatedCount": 21,
+  "todayCreatedCount": 27,
   "todayBuilt": [
     "loomfield-tapestry",
     "cinevault-reels",
@@ -1606,7 +1666,13 @@
     "courtline-pro",
     "barometer-bay",
     "foliodeck-stage",
-    "kinetix-gantry"
+    "kinetix-gantry",
+    "wayfarer-ledger",
+    "gridpress-studio",
+    "aegis-mesh",
+    "sunwell-foundry",
+    "aeris-plenum",
+    "verbena-apothecary"
   ],
-  "lastManualBuild": "2026-11-26T09:08:58.294Z"
+  "lastManualBuild": "2026-11-26T11:51:00.813Z"
 }

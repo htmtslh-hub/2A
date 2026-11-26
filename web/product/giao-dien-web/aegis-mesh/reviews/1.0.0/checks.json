@@ -1,0 +1,961 @@
+{
+  "slug": "aegis-mesh",
+  "version": "1.0.0",
+  "date": "2026-11-26T10:07:29.867Z",
+  "os": "win32",
+  "zipBytes": 20291,
+  "sha256": "709e05cf2d379dff42e3bfb2d7ee7fd8fc860e5a2801e6d5d8110a5d3b21aebd",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#main"
+          },
+          {
+            "label": "Aegis Mesh home",
+            "href": "#shield",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#shield"
+          },
+          {
+            "label": "Relay Map",
+            "href": "#shield",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#shield"
+          },
+          {
+            "label": "Cipher Lab",
+            "href": "#simulator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#simulator"
+          },
+          {
+            "label": "Audits",
+            "href": "#audits",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#audits"
+          },
+          {
+            "label": "Attestation",
+            "href": "#attestation",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#attestation"
+          },
+          {
+            "label": "Profile",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#export"
+          },
+          {
+            "label": "Get Config",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#export"
+          },
+          {
+            "label": "Tune cipher profile",
+            "href": "#simulator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#simulator"
+          },
+          {
+            "label": "security@aegismesh.example",
+            "href": "mailto:security@aegismesh.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:security@aegismesh.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#shield",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#shield"
+          },
+          {
+            "label": "Audit controls",
+            "href": "#audits",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#audits"
+          },
+          {
+            "label": "Sample config",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#export"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 1,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [
+          "amBeamPulse"
+        ],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(16, 21, 28)",
+            "background": [
+              227,
+              193,
+              121
+            ],
+            "ratio": 10.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Aegis Mesh",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 16.63,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "Zero-Log Relay Protocol",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 8.35,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-btn am-btn-ghost",
+            "text": "Motion: On",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              23,
+              28,
+              35
+            ],
+            "ratio": 7.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-kicker",
+            "text": "Audited Dual-Hop Mesh · RAM-Only Relays",
+            "colour": "rgb(92, 224, 168)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 11.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Sovereign packet routing built for quiet",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 16.63,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-caption",
+            "text": "Entry bridge YYZ → Core Vault → Exit Zur",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 7.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-pill is-active",
+            "text": "Zurich",
+            "colour": "rgb(227, 193, 121)",
+            "background": [
+              52,
+              54,
+              53
+            ],
+            "ratio": 7.09,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-kicker",
+            "text": "Interactive Cipher Workbench",
+            "colour": "rgb(92, 224, 168)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 10.02,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Model latency, overhead, and encryption ",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 15.06,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-demo-note",
+            "text": "Demo only — calculates tunnel profile lo",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              39,
+              44,
+              48
+            ],
+            "ratio": 12.79,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "LABEL",
+            "text": "Exit jurisdiction",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 15.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Dual-hop entry bridge",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              30,
+              40,
+              55
+            ],
+            "ratio": 13.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "Separates ingress IP from exit relay met",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              30,
+              40,
+              55
+            ],
+            "ratio": 6.77,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-badge",
+            "text": "Sample · Demo Keys",
+            "colour": "rgb(227, 193, 121)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 9.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Aegis Mesh · Independent static security",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              13,
+              18,
+              24
+            ],
+            "ratio": 8.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(227, 193, 121)",
+            "background": [
+              13,
+              18,
+              24
+            ],
+            "ratio": 10.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle exit relay",
+          "colour": "rgb(92, 224, 168)",
+          "width": "2px",
+          "ratio": 11.07
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#main"
+          },
+          {
+            "label": "Aegis Mesh home",
+            "href": "#shield",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#shield"
+          },
+          {
+            "label": "Relay Map",
+            "href": "#shield",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#shield"
+          },
+          {
+            "label": "Cipher Lab",
+            "href": "#simulator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#simulator"
+          },
+          {
+            "label": "Audits",
+            "href": "#audits",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#audits"
+          },
+          {
+            "label": "Attestation",
+            "href": "#attestation",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#attestation"
+          },
+          {
+            "label": "Profile",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#export"
+          },
+          {
+            "label": "Get Config",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#export"
+          },
+          {
+            "label": "Tune cipher profile",
+            "href": "#simulator",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#simulator"
+          },
+          {
+            "label": "security@aegismesh.example",
+            "href": "mailto:security@aegismesh.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:security@aegismesh.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#shield",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#shield"
+          },
+          {
+            "label": "Audit controls",
+            "href": "#audits",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#audits"
+          },
+          {
+            "label": "Sample config",
+            "href": "#export",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/aegis-mesh/index.html#export"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 1,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [
+          "amBeamPulse"
+        ],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(16, 21, 28)",
+            "background": [
+              227,
+              193,
+              121
+            ],
+            "ratio": 10.62,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Aegis Mesh",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 16.63,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "Zero-Log Relay Protocol",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 8.35,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-btn am-btn-ghost",
+            "text": "Motion: On",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              23,
+              28,
+              35
+            ],
+            "ratio": 7.8,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-kicker",
+            "text": "Audited Dual-Hop Mesh · RAM-Only Relays",
+            "colour": "rgb(92, 224, 168)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 11.07,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Sovereign packet routing built for quiet",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              16,
+              21,
+              28
+            ],
+            "ratio": 16.63,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-caption",
+            "text": "Entry bridge YYZ → Core Vault → Exit Zur",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 7.56,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-pill is-active",
+            "text": "Zurich",
+            "colour": "rgb(227, 193, 121)",
+            "background": [
+              52,
+              54,
+              53
+            ],
+            "ratio": 7.09,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-kicker",
+            "text": "Interactive Cipher Workbench",
+            "colour": "rgb(92, 224, 168)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 10.02,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Model latency, overhead, and encryption ",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 15.06,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-demo-note",
+            "text": "Demo only — calculates tunnel profile lo",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              39,
+              44,
+              48
+            ],
+            "ratio": 12.79,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "LABEL",
+            "text": "Exit jurisdiction",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 15.06,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "Dual-hop entry bridge",
+            "colour": "rgb(242, 244, 247)",
+            "background": [
+              30,
+              40,
+              55
+            ],
+            "ratio": 13.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SMALL",
+            "text": "Separates ingress IP from exit relay met",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              30,
+              40,
+              55
+            ],
+            "ratio": 6.77,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "am-badge",
+            "text": "Sample · Demo Keys",
+            "colour": "rgb(227, 193, 121)",
+            "background": [
+              23,
+              31,
+              42
+            ],
+            "ratio": 9.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "Aegis Mesh · Independent static security",
+            "colour": "rgb(164, 176, 194)",
+            "background": [
+              13,
+              18,
+              24
+            ],
+            "ratio": 8.57,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "Back to top",
+            "colour": "rgb(227, 193, 121)",
+            "background": [
+              13,
+              18,
+              24
+            ],
+            "ratio": 10.9,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle exit relay",
+          "colour": "rgb(92, 224, 168)",
+          "width": "2px",
+          "ratio": 11.07
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "aegis-mesh/assets/css/style.css",
+    "aegis-mesh/assets/js/main.js",
+    "aegis-mesh/CUSTOMISE.md",
+    "aegis-mesh/index.html",
+    "aegis-mesh/LICENCE.txt",
+    "aegis-mesh/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

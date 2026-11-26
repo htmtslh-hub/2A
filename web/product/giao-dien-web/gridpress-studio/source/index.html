@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gridpress Studio — Editorial Social Proof Wall (Demo)</title>
+  <meta name="description" content="Daylight printmaker pinboard template for social media campaign design featuring an animated six-tile SVG proof loupe, aspect-ratio switcher, schedule table and JSON brief export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="gp-header">
+    <a class="gp-brand" href="#wall">
+      <svg class="gp-logo" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+        <rect x="2" y="2" width="10" height="10" rx="2" fill="#183B78"/>
+        <rect x="16" y="2" width="10" height="10" rx="2" fill="#A82E18"/>
+        <rect x="2" y="16" width="10" height="10" rx="2" fill="#1C2128"/>
+        <rect x="16" y="16" width="10" height="10" rx="2" fill="#183B78"/>
+      </svg>
+      <span>Gridpress Studio</span>
+    </a>
+
+    <nav class="gp-nav" aria-label="Primary navigation">
+      <ul id="gpNavList" class="gp-nav-list">
+        <li><a href="#wall">Proof Wall</a></li>
+        <li><a href="#schedule">Cadence</a></li>
+        <li><a href="#rules">Grid Rules</a></li>
+        <li><a href="#specs">Deliverables</a></li>
+        <li><a href="#brief">Brief JSON</a></li>
+      </ul>
+    </nav>
+
+    <div class="gp-ctrl">
+      <button id="motionToggleBtn" class="gp-btn gp-btn-ghost" type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <button id="gpMenuBtn" class="gp-btn gp-btn-ghost menu-toggle" type="button" aria-expanded="false" aria-controls="gpNavList">Menu</button>
+    </div>
+  </header>
+
+  <main id="main" class="gp-sheet">
+    <section id="wall" class="gp-hero-sheet">
+      <div class="gp-top-split">
+        <div class="gp-title-block">
+          <p class="gp-kicker">Editorial Social Systems &amp; Campaign Proofs (Demo)</p>
+          <h1>Six Cohesive Formats Built on One Typographic Proof Grid.</h1>
+        </div>
+        <div class="gp-top-right">
+          <p class="gp-lead">Inspect how a single launch campaign scales cleanly across square carousels, portrait stories and widescreen headers without losing hierarchy.</p>
+          <menu class="gp-btn-row">
+            <li><button id="gpNextTileBtn" class="gp-btn gp-btn-primary" type="button" data-next>Focus next proof tile</button></li>
+            <li><a class="gp-btn gp-btn-outline" href="#brief">Export campaign brief</a></li>
+          </menu>
+        </div>
+      </div>
+
+      <div class="gp-pinboard">
+        <figure class="gp-wall-stage">
+          <div class="gp-stage-meta">
+            <span id="gpTileTitle" class="gp-tile-name">01 · Launch Manifesto Card</span>
+            <span id="gpRatioTag" class="gp-mono">RATIO 1:1 · 1080 × 1080 PX</span>
+          </div>
+
+          <svg class="gp-wall-svg" viewBox="0 0 690 380" role="img" aria-label="Animated six-tile social campaign proof wall with sliding registration loupe" focusable="false">
+            <rect x="0" y="0" width="690" height="380" rx="12" fill="#EAE6DD"/>
+            <g fill="#C9C3B5">
+              <circle cx="24" cy="24" r="1.5"/><circle cx="666" cy="24" r="1.5"/><circle cx="24" cy="356" r="1.5"/><circle cx="666" cy="356" r="1.5"/>
+            </g>
+
+            <rect x="30" y="28" width="194" height="146" rx="10" fill="#183B78"/>
+            <rect x="48" y="54" width="96" height="10" rx="3" fill="#F5F3EE"/>
+            <rect x="48" y="74" width="140" height="8" rx="3" fill="#A9C0E8"/>
+            <circle cx="184" cy="134" r="22" fill="#A82E18"/>
+
+            <rect x="248" y="28" width="194" height="146" rx="10" fill="#1C2128"/>
+            <rect x="266" y="54" width="110" height="10" rx="3" fill="#F5F3EE"/>
+            <line x1="266" y1="88" x2="416" y2="88" stroke="#E0A958" stroke-width="3"/>
+            <rect x="266" y="106" width="136" height="8" rx="3" fill="#9AA5B2"/>
+
+            <rect x="466" y="28" width="194" height="146" rx="10" fill="#FAF8F3" stroke="#C9C3B5" stroke-width="2"/>
+            <rect x="484" y="114" width="26" height="40" rx="3" fill="#183B78"/>
+            <rect x="520" y="88" width="26" height="66" rx="3" fill="#A82E18"/>
+            <rect x="556" y="64" width="26" height="90" rx="3" fill="#183B78"/>
+            <rect x="592" y="100" width="26" height="54" rx="3" fill="#1C2128"/>
+
+            <rect x="30" y="196" width="194" height="146" rx="10" fill="#A82E18"/>
+            <circle cx="127" cy="268" r="44" fill="none" stroke="#F5F3EE" stroke-width="3"/>
+            <rect x="86" y="262" width="82" height="12" rx="4" fill="#F5F3EE"/>
+
+            <rect x="248" y="196" width="194" height="146" rx="10" fill="#FAF8F3" stroke="#C9C3B5" stroke-width="2"/>
+            <rect x="268" y="220" width="154" height="10" rx="3" fill="#1C2128"/>
+            <rect x="268" y="242" width="118" height="8" rx="3" fill="#596370"/>
+            <rect x="268" y="286" width="84" height="28" rx="6" fill="#183B78"/>
+
+            <rect x="466" y="196" width="194" height="146" rx="10" fill="#223A34"/>
+            <path d="M 490 292 L 535 244 L 580 278 L 634 226" fill="none" stroke="#F5F3EE" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="634" cy="226" r="8" fill="#E0A958"/>
+
+            <g id="gpFocusFrame" transform="translate(30, 28)">
+              <rect x="-5" y="-5" width="204" height="156" rx="13" fill="none" stroke="#A82E18" stroke-width="4" stroke-dasharray="14 8"/>
+              <circle cx="199" cy="-5" r="7" fill="#A82E18"/>
+            </g>
+
+            <text id="gpSvgStatus" x="345" y="366" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#1C2128">PROOF 01 / 06 · LAUNCH MANIFESTO · 1:1 SQUARE · SAFE MARGIN 64 PX</text>
+          </svg>
+          <figcaption class="gp-cap">Press Focus next proof tile or click any specimen below to glide the registration loupe.</figcaption>
+        </figure>
+
+        <aside class="gp-inspector" aria-label="Active proof tile controls">
+          <p class="gp-kicker">Active Tile Inspection</p>
+          <h2 id="gpCardHead">Launch Manifesto Card</h2>
+          <p id="gpCardCopy" class="gp-muted">Lead announcement frame pairing a cobalt ink ground with a high-contrast headline block and vermilion registration accent.</p>
+
+          <fieldset class="gp-ratio-bar">
+            <legend class="sr-only">Choose export aspect ratio</legend>
+            <button class="gp-ratio-btn is-active" type="button" data-ratio="1:1" aria-pressed="true">1:1 Square</button>
+            <button class="gp-ratio-btn" type="button" data-ratio="4:5" aria-pressed="false">4:5 Portrait</button>
+            <button class="gp-ratio-btn" type="button" data-ratio="16:9" aria-pressed="false">16:9 Wide</button>
+          </fieldset>
+
+          <menu class="gp-tile-btns" aria-label="Select campaign proof tile">
+            <li><button class="gp-tile-btn is-active" type="button" data-tile="0" aria-pressed="true">01 Manifesto</button></li>
+            <li><button class="gp-tile-btn" type="button" data-tile="1" aria-pressed="false">02 Essay</button></li>
+            <li><button class="gp-tile-btn" type="button" data-tile="2" aria-pressed="false">03 Chart</button></li>
+            <li><button class="gp-tile-btn" type="button" data-tile="3" aria-pressed="false">04 Poster</button></li>
+            <li><button class="gp-tile-btn" type="button" data-tile="4" aria-pressed="false">05 Release</button></li>
+            <li><button class="gp-tile-btn" type="button" data-tile="5" aria-pressed="false">06 Metric</button></li>
+          </menu>
+        </aside>
+      </div>
+    </section>
+
+    <section id="schedule" class="gp-panel gp-panel-tint">
+      <h2>Campaign Publishing Cadence (Illustrative)</h2>
+      <p class="gp-muted">Dimensions update automatically as you switch between 1:1, 4:5 and 16:9 proof formats above.</p>
+
+      <div class="gp-table-wrap">
+        <table class="gp-table">
+          <thead>
+            <tr>
+              <th scope="col">Slot</th>
+              <th scope="col">Proof Tile</th>
+              <th scope="col">Channel</th>
+              <th scope="col">Export Size</th>
+              <th scope="col">Safe Margin</th>
+            </tr>
+          </thead>
+          <tbody id="gpTableBody">
+            <tr data-trow="0" class="is-active"><td class="gp-mono">MON 09:00</td><td>01 Launch Manifesto</td><td>LinkedIn &amp; Feed</td><td class="gp-mono">1080 × 1080 px</td><td class="gp-mono">64 px</td></tr>
+            <tr data-trow="1"><td class="gp-mono">TUE 14:00</td><td>02 Founder Essay</td><td>Newsletter Header</td><td class="gp-mono">1080 × 1080 px</td><td class="gp-mono">64 px</td></tr>
+            <tr data-trow="2"><td class="gp-mono">WED 11:00</td><td>03 Benchmark Chart</td><td>Carousel Slide 2</td><td class="gp-mono">1080 × 1080 px</td><td class="gp-mono">64 px</td></tr>
+            <tr data-trow="3"><td class="gp-mono">THU 16:00</td><td>04 Event Poster</td><td>Community Feed</td><td class="gp-mono">1080 × 1080 px</td><td class="gp-mono">64 px</td></tr>
+            <tr data-trow="4"><td class="gp-mono">FRI 10:00</td><td>05 Release Note</td><td>Changelog Card</td><td class="gp-mono">1080 × 1080 px</td><td class="gp-mono">64 px</td></tr>
+            <tr data-trow="5"><td class="gp-mono">SAT 12:00</td><td>06 Quarterly Metric</td><td>Recap Digest</td><td class="gp-mono">1080 × 1080 px</td><td class="gp-mono">64 px</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="rules" class="gp-panel">
+      <h2>Three Editorial Grid Principles</h2>
+      <ol class="gp-rules-grid">
+        <li>
+          <article class="gp-rule">
+            <p class="gp-mono gp-tag">RULE 01</p>
+            <h3>Locked Safe Margins</h3>
+            <p>Maintain 64 px perimeter breathing room on every social crop so platform overlays never clip headlines.</p>
+          </article>
+        </li>
+        <li>
+          <article class="gp-rule">
+            <p class="gp-mono gp-tag">RULE 02</p>
+            <h3>Two-Accent Restraint</h3>
+            <p>Anchor all six tiles on cobalt ink and vermilion proof marks so a diverse feed reads as one studio voice.</p>
+          </article>
+        </li>
+        <li>
+          <article class="gp-rule">
+            <p class="gp-mono gp-tag">RULE 03</p>
+            <h3>Verified Typography First</h3>
+            <p>Every campaign frame carries one readable display thesis rather than crowding micro-text over busy imagery.</p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section id="specs" class="gp-panel gp-panel-tint">
+      <h2>Asset Handoff &amp; Template Scope</h2>
+      <dl class="gp-spec-dl">
+        <div>
+          <dt>Offline Publishing Scope</dt>
+          <dd>Gridpress Studio presents visual proof systems and exports a local JSON campaign brief with zero social network API dependency.</dd>
+        </div>
+        <div>
+          <dt>Custom Artwork Replacement</dt>
+          <dd>Follow <code>CUSTOMISE.md</code> to swap inline SVG proof tiles or reference optimised local WebP stills inside <code>assets/</code>.</dd>
+        </div>
+        <div>
+          <dt>Print &amp; Review Sheet Ready</dt>
+          <dd>Includes a dedicated print stylesheet that hides navigation controls so creative directors can archive clean campaign handouts.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="brief" class="gp-panel gp-export-box">
+      <p class="gp-kicker">Local Campaign Spec Export (No Server)</p>
+      <h2>Save Active Proof Wall Configuration (.json)</h2>
+      <p class="gp-muted"><output id="gpBriefSummary">Active tile: 01 Launch Manifesto Card · Format: 1:1 Square (1080 × 1080 px) · proofs@gridpressstudio.example.</output></p>
+      <menu class="gp-btn-row">
+        <li><button id="gpDownloadBtn" class="gp-btn gp-btn-primary" type="button">Download Campaign Brief (.json)</button></li>
+        <li><a class="gp-btn gp-btn-outline" href="mailto:proofs@gridpressstudio.example?subject=Gridpress%20Campaign%20Inquiry">Email proofs@gridpressstudio.example</a></li>
+      </menu>
+      <p id="gpStatusMsg" class="gp-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="gp-footer">
+    <p><strong>Gridpress Studio</strong> — Fictional campaign proof wall demo (<a href="mailto:proofs@gridpressstudio.example">proofs@gridpressstudio.example</a>). No social API integration included.</p>
+    <a href="#wall">Back to proof wall</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

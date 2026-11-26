@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26h",
+  "date": "2026-11-26",
+  "shift": "H",
+  "deployment": {
+    "id": "dpl_EbWCKhx4RARXuDmX4ruPtEvpkkbQ",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": false
+  },
+  "templates": [
+    {
+      "catalogId": "t371",
+      "slug": "wayfarer-ledger",
+      "accessTier": "free",
+      "category": "entertainment",
+      "sourcePromptId": "ai-trip-planner",
+      "version": "1.0.0",
+      "zipBytes": 18579,
+      "zipSha256": "c43b78625690a91d62bbe1c3e45a3a53f1425fc3168f591f5c058c19ee9d50a5",
+      "domSimilarityMax": 0.3536,
+      "forgeScore": 100,
+      "mp4Bytes": 448387,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "6db6a3b48fe3",
+      "liveUrl": "https://forgezone.store/?mau=t371"
+    },
+    {
+      "catalogId": "t372",
+      "slug": "gridpress-studio",
+      "accessTier": "premium",
+      "category": "portfolio",
+      "sourcePromptId": "social-media-posts-hero",
+      "version": "1.0.0",
+      "zipBytes": 18184,
+      "zipSha256": "15a563dd547716deafd562b6de98304c22d4f998623a93ee94b7b95679fb998c",
+      "domSimilarityMax": 0.4033,
+      "forgeScore": 100,
+      "mp4Bytes": 505965,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "15d7e8a306c8",
+      "liveUrl": "https://forgezone.store/?mau=t372"
+    },
+    {
+      "catalogId": "t373",
+      "slug": "aegis-mesh",
+      "accessTier": "premium",
+      "category": "communication",
+      "sourcePromptId": "imperial-vpn",
+      "version": "1.0.0",
+      "zipBytes": 20291,
+      "zipSha256": "709e05cf2d379dff42e3bfb2d7ee7fd8fc860e5a2801e6d5d8110a5d3b21aebd",
+      "domSimilarityMax": 0.2628,
+      "forgeScore": 100,
+      "mp4Bytes": 595178,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "9d0cd68ef2d1",
+      "liveUrl": "https://forgezone.store/?mau=t373"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 309,
+    "driveSyncedTotal": 310,
+    "membershipChecks": 2436,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t372/t373"
+    ]
+  }
+}

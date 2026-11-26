@@ -1,0 +1,79 @@
+{
+  "batchId": "manual-original-batch-2026-11-26i",
+  "date": "2026-11-26",
+  "shift": "I",
+  "deployment": {
+    "id": "dpl_5GrpVqZhtektmyK3xEdtb7VgcsbP",
+    "productionUrl": "https://forgezone.store",
+    "readyState": "READY",
+    "gitPushed": false
+  },
+  "templates": [
+    {
+      "catalogId": "t374",
+      "slug": "sunwell-foundry",
+      "accessTier": "free",
+      "category": "portfolio",
+      "sourcePromptId": "immersive-ocean",
+      "version": "1.0.0",
+      "zipBytes": 17583,
+      "zipSha256": "92bfd528c675f8be168f59a82f5218321ae27c7d6e6f78bee00dac2017bd293f",
+      "domSimilarityMax": 0.2428,
+      "forgeScore": 100,
+      "mp4Bytes": 511007,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "8f0efd78df1f",
+      "liveUrl": "https://forgezone.store/?mau=t374"
+    },
+    {
+      "catalogId": "t375",
+      "slug": "aeris-plenum",
+      "accessTier": "premium",
+      "category": "commerce",
+      "sourcePromptId": "reveal-hero",
+      "version": "1.0.0",
+      "zipBytes": 17424,
+      "zipSha256": "446c16ba7698659514a69716d917941c2c012585472c66b1d9bb86b97073710f",
+      "domSimilarityMax": 0.2831,
+      "forgeScore": 100,
+      "mp4Bytes": 469410,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "2481004d8932",
+      "liveUrl": "https://forgezone.store/?mau=t375"
+    },
+    {
+      "catalogId": "t376",
+      "slug": "verbena-apothecary",
+      "accessTier": "premium",
+      "category": "commerce",
+      "sourcePromptId": "luxury-editorial-ecommerce-design",
+      "version": "1.0.0",
+      "zipBytes": 18331,
+      "zipSha256": "e01733cf27f06ce052a887487808489c9ef536e15f5a48426f6d9a83dc4c9531",
+      "domSimilarityMax": 0.3412,
+      "forgeScore": 100,
+      "mp4Bytes": 544051,
+      "mp4DurationSec": 14.966667,
+      "mp4Revision": "bfad3e0afbb9",
+      "liveUrl": "https://forgezone.store/?mau=t376"
+    }
+  ],
+  "verification": {
+    "chromiumVersion": "153.0.8010.12",
+    "firefoxVersion": "155.0",
+    "edgeVersion": "158.0.4370.33",
+    "cocCocVersion": "156.0.8078.102",
+    "previewRecordingsTotal": 312,
+    "driveSyncedTotal": 313,
+    "membershipChecks": 2459,
+    "liveAssetsMatched": "21/21",
+    "liveFreeDownloadVerified": true,
+    "livePremiumBlocked401": true,
+    "liveBrowserChecks": "9/9 PASS",
+    "notTested": [
+      "Safari / WebKit",
+      "Physical iOS/Android hardware",
+      "Live paid checkout for t375/t376"
+    ]
+  }
+}

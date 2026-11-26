@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aegis Mesh — Encrypted Dual-Hop Relay Network</title>
+  <meta name="description" content="Static showcase for an audited zero-log dual-hop VPN mesh with interactive cipher simulator, live relay map, and local tunnel profile export.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="am-topbar">
+    <div class="am-topbar-inner">
+      <a class="am-brand" href="#shield" aria-label="Aegis Mesh home">
+        <svg class="am-brand-mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false">
+          <polygon points="14,2 25,8 25,20 14,26 3,20 3,8" fill="none" stroke="currentColor" stroke-width="2"></polygon>
+          <polygon points="14,7 20,10.5 20,17.5 14,21 8,17.5 8,10.5" fill="currentColor" opacity="0.24"></polygon>
+          <circle cx="14" cy="14" r="2.5" fill="currentColor"></circle>
+        </svg>
+        <span class="am-brand-text">
+          <strong>Aegis Mesh</strong>
+          <small>Zero-Log Relay Protocol</small>
+        </span>
+      </a>
+
+      <nav class="am-nav" aria-label="Primary">
+        <button
+          type="button"
+          id="amMenuToggle"
+          class="am-btn menu-toggle"
+          aria-expanded="false"
+          aria-controls="amNavList"
+        >Menu</button>
+        <ul id="amNavList" class="am-nav-list">
+          <li><a href="#shield">Relay Map</a></li>
+          <li><a href="#simulator">Cipher Lab</a></li>
+          <li><a href="#audits">Audits</a></li>
+          <li><a href="#attestation">Attestation</a></li>
+          <li><a href="#export">Profile</a></li>
+        </ul>
+      </nav>
+
+      <div class="am-top-actions">
+        <button
+          type="button"
+          id="motionToggleBtn"
+          class="am-btn am-btn-ghost"
+          data-motion-toggle="true"
+          aria-pressed="false"
+        >Motion: On</button>
+        <a class="am-btn am-btn-brass" href="#export">Get Config</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="am-vault">
+    <section id="shield" class="am-hero" aria-labelledby="heroHeading">
+      <div class="am-hero-copy">
+        <p class="am-kicker">Audited Dual-Hop Mesh · RAM-Only Relays</p>
+        <h1 id="heroHeading">Sovereign packet routing built for quiet certainty.</h1>
+        <p class="am-lead">
+          Aegis Mesh isolates every session inside an ephemeral key tunnel across diskless jurisdictions.
+          Inspect exit corridors, test cipher resilience, and generate a clean WireGuard-format sample offline.
+        </p>
+
+        <div class="am-hero-actions">
+          <button type="button" id="amNextRelayBtn" class="am-btn am-btn-brass" data-next="true">
+            Cycle exit relay
+          </button>
+          <a class="am-btn am-btn-outline" href="#simulator">Tune cipher profile</a>
+        </div>
+
+        <dl class="am-telemetry" aria-label="Active tunnel telemetry">
+          <div>
+            <dt>Active exit</dt>
+            <dd id="amActiveExit">Zurich · CH-04</dd>
+          </div>
+          <div>
+            <dt>Median RTT</dt>
+            <dd id="amHeroRtt">18 ms</dd>
+          </div>
+          <div>
+            <dt>Key rotation</dt>
+            <dd id="amHeroRekey">Every 120 s</dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="am-stage">
+        <svg
+          class="am-lattice-svg"
+          viewBox="0 0 540 420"
+          role="img"
+          aria-label="Hexagonal cryptographic shield surrounded by four dual-hop exit relays"
+          focusable="false"
+        >
+          <defs>
+            <radialGradient id="amShieldGlow" cx="50%" cy="50%" r="54%">
+              <stop offset="0%" stop-color="#E3C179" stop-opacity="0.22"></stop>
+              <stop offset="65%" stop-color="#5CE0A8" stop-opacity="0.06"></stop>
+              <stop offset="100%" stop-color="#10151C" stop-opacity="0"></stop>
+            </radialGradient>
+            <linearGradient id="amShieldFace" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#222E40"></stop>
+              <stop offset="100%" stop-color="#131B26"></stop>
+            </linearGradient>
+          </defs>
+
+          <rect x="0" y="0" width="540" height="420" rx="18" fill="#141C27"></rect>
+          <circle cx="270" cy="210" r="176" fill="url(#amShieldGlow)"></circle>
+
+          <g stroke="#2A3648" stroke-width="1" fill="none">
+            <polygon points="270,38 418,124 418,296 270,382 122,296 122,124"></polygon>
+            <polygon points="270,84 378,147 378,273 270,336 162,273 162,147" stroke-dasharray="4 6"></polygon>
+            <line x1="270" y1="210" x2="122" y2="124"></line>
+            <line x1="270" y1="210" x2="418" y2="124"></line>
+            <line x1="270" y1="210" x2="418" y2="296"></line>
+            <line x1="270" y1="210" x2="122" y2="296"></line>
+          </g>
+
+          <path id="amHopPath" d="M 122 296 L 270 210 L 122 124" fill="none" stroke="#5CE0A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="am-hop-beam"></path>
+
+          <g class="am-shield-core">
+            <polygon points="270,132 336,162 330,242 270,288 210,242 204,162" fill="url(#amShieldFace)" stroke="#E3C179" stroke-width="2.2"></polygon>
+            <polygon points="270,152 316,174 312,232 270,266 228,232 224,174" fill="none" stroke="#5CE0A8" stroke-width="1.2" opacity="0.72"></polygon>
+            <circle cx="270" cy="204" r="14" fill="none" stroke="#E3C179" stroke-width="2"></circle>
+            <rect x="266" y="200" width="8" height="10" rx="2" fill="#E3C179"></rect>
+            <text x="270" y="246" text-anchor="middle" fill="#A4B0C2" font-size="11" font-family="monospace" letter-spacing="2">AEGIS·V4</text>
+          </g>
+
+          <g class="am-node-list" font-family="monospace" font-size="12">
+            <g class="am-node" data-node="zurich">
+              <circle cx="122" cy="124" r="12" fill="#171F2A" stroke="#E3C179" stroke-width="2"></circle>
+              <circle cx="122" cy="124" r="4" fill="#E3C179"></circle>
+              <text x="122" y="98" text-anchor="middle" fill="#F2F4F7">ZRH · CH-04</text>
+            </g>
+            <g class="am-node" data-node="reykjavik">
+              <circle cx="418" cy="124" r="12" fill="#171F2A" stroke="#7E91AB" stroke-width="1.8"></circle>
+              <circle cx="418" cy="124" r="4" fill="#7E91AB"></circle>
+              <text x="418" y="98" text-anchor="middle" fill="#F2F4F7">REK · IS-02</text>
+            </g>
+            <g class="am-node" data-node="tokyo">
+              <circle cx="418" cy="296" r="12" fill="#171F2A" stroke="#7E91AB" stroke-width="1.8"></circle>
+              <circle cx="418" cy="296" r="4" fill="#7E91AB"></circle>
+              <text x="418" y="330" text-anchor="middle" fill="#F2F4F7">TYO · JP-09</text>
+            </g>
+            <g class="am-node" data-node="toronto">
+              <circle cx="122" cy="296" r="12" fill="#171F2A" stroke="#5CE0A8" stroke-width="1.8"></circle>
+              <circle cx="122" cy="296" r="4" fill="#5CE0A8"></circle>
+              <text x="122" y="330" text-anchor="middle" fill="#F2F4F7">YYZ · CA-07</text>
+            </g>
+          </g>
+
+          <g id="amRelayRing" transform="translate(122, 124)">
+            <circle cx="0" cy="0" r="22" fill="none" stroke="#E3C179" stroke-width="2" stroke-dasharray="6 5"></circle>
+            <circle cx="0" cy="0" r="29" fill="none" stroke="#5CE0A8" stroke-width="1.2" opacity="0.7"></circle>
+          </g>
+        </svg>
+
+        <figcaption id="amStageCaption" class="am-caption">
+          Entry bridge YYZ → Core Vault → Exit ZRH · CH-04 (ChaCha20-Poly1305, dual-hop locked)
+        </figcaption>
+
+        <div class="am-node-pills" role="group" aria-label="Select exit corridor">
+          <button type="button" class="am-pill is-active" data-region="zurich" aria-pressed="true">Zurich</button>
+          <button type="button" class="am-pill" data-region="reykjavik" aria-pressed="false">Reykjavik</button>
+          <button type="button" class="am-pill" data-region="tokyo" aria-pressed="false">Tokyo</button>
+          <button type="button" class="am-pill" data-region="toronto" aria-pressed="false">Toronto</button>
+        </div>
+      </figure>
+    </section>
+
+    <section id="simulator" class="am-panel am-reveal" aria-labelledby="simHeading">
+      <div class="am-section-head">
+        <p class="am-kicker">Interactive Cipher Workbench</p>
+        <h2 id="simHeading">Model latency, overhead, and encryption posture</h2>
+      </div>
+
+      <form id="amConfigForm" class="am-form" novalidate>
+        <p class="am-demo-note">
+          Demo only — calculates tunnel profile locally in your browser; no keys or telemetry leave your device.
+        </p>
+
+        <fieldset class="am-fieldgrid">
+          <legend class="sr-only">Tunnel configuration parameters</legend>
+
+          <div class="am-field">
+            <label for="amRegionSelect">Exit jurisdiction</label>
+            <select id="amRegionSelect" name="region">
+              <option value="zurich" selected>Zurich · CH-04 (Swiss privacy statute)</option>
+              <option value="reykjavik">Reykjavik · IS-02 (Geothermal bare-metal)</option>
+              <option value="tokyo">Tokyo · JP-09 (Trans-Pacific peering)</option>
+              <option value="toronto">Toronto · CA-07 (North American IX)</option>
+            </select>
+          </div>
+
+          <div class="am-field">
+            <label for="amCipherSelect">Authenticated cipher</label>
+            <select id="amCipherSelect" name="cipher">
+              <option value="chacha" selected>ChaCha20-Poly1305 (256-bit)</option>
+              <option value="aes">AES-256-GCM (NI-accelerated)</option>
+              <option value="xchacha">XChaCha20-Poly1305 + PQ PSK</option>
+            </select>
+          </div>
+
+          <label class="am-check" for="amDoubleHop">
+            <input type="checkbox" id="amDoubleHop" name="doubleHop" checked>
+            <span>
+              <strong>Dual-hop entry bridge</strong>
+              <small>Separates ingress IP from exit relay metadata</small>
+            </span>
+          </label>
+
+          <label class="am-check" for="amKillSwitch">
+            <input type="checkbox" id="amKillSwitch" name="killSwitch" checked>
+            <span>
+              <strong>Strict firewall kill-switch</strong>
+              <small>Drops clearnet packets if handshake pauses</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="am-readout" aria-label="Computed tunnel metrics">
+          <div class="am-metric">
+            <span class="am-metric-label">Estimated RTT</span>
+            <output id="amLatencyOut" for="amRegionSelect amCipherSelect amDoubleHop">18 ms</output>
+          </div>
+          <div class="am-metric">
+            <span class="am-metric-label">Frame overhead</span>
+            <output id="amOverheadOut" for="amCipherSelect amDoubleHop">4.1%</output>
+          </div>
+          <div class="am-metric am-metric-wide">
+            <div class="am-meter-head">
+              <label for="amStrengthMeter">Posture score</label>
+              <output id="amStrengthText" for="amCipherSelect amDoubleHop amKillSwitch">96 / 100</output>
+            </div>
+            <meter id="amStrengthMeter" min="0" max="100" low="65" high="85" optimum="98" value="96">96%</meter>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section id="audits" class="am-audits am-reveal" aria-labelledby="auditHeading">
+      <div class="am-section-head">
+        <p class="am-kicker">Architecture Guarantees</p>
+        <h2 id="auditHeading">Three verifiable controls under every relay</h2>
+      </div>
+
+      <div class="am-pillar-grid">
+        <article class="am-pillar">
+          <p class="am-pillar-index">01 · VOLATILE BOOT</p>
+          <h3>Diskless RAM-only relays</h3>
+          <p>Nodes network-boot signed read-only images into volatile memory; power loss clears all state.</p>
+          <dl class="am-spec-dl">
+            <div><dt>Storage</dt><dd>0 drives</dd></div>
+            <div><dt>Boot check</dt><dd>TPM 2.0</dd></div>
+          </dl>
+        </article>
+
+        <article class="am-pillar">
+          <p class="am-pillar-index">02 · HYBRID HANDSHAKE</p>
+          <h3>Post-quantum pre-shared layer</h3>
+          <p>Curve25519 handshakes pair with optional lattice KEM keys to defend recorded ciphertext.</p>
+          <dl class="am-spec-dl">
+            <div><dt>Rekey</dt><dd>120 seconds</dd></div>
+            <div><dt>Secrecy</dt><dd>Per-session</dd></div>
+          </dl>
+        </article>
+
+        <article class="am-pillar">
+          <p class="am-pillar-index">03 · OPEN BUILDS</p>
+          <h3>Reproducible client binaries</h3>
+          <p>Deterministic container builds let reviewers verify SHA-256 digests against public source trees.</p>
+          <dl class="am-spec-dl">
+            <div><dt>Manifest</dt><dd>SLSA Level 3</dd></div>
+            <div><dt>Telemetry</dt><dd>None</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="attestation" class="am-quote-band am-reveal" aria-labelledby="quoteHeading">
+      <h2 id="quoteHeading" class="sr-only">Independent security audit attestation</h2>
+      <blockquote class="am-quote">
+        <p>“Across 14 unannounced bare-metal nodes, engineers confirmed zero disk mounts, zero DNS leakage, and deterministic two-minute rekeying.”</p>
+        <footer>
+          <cite>Helvetia Cryptographic Assurance · Annual Audit (Q3)</cite>
+          <code class="am-hash">SHA256: 9d4a·7f12·c80e·4b61</code>
+        </footer>
+      </blockquote>
+    </section>
+
+    <section id="export" class="am-export am-reveal" aria-labelledby="exportHeading">
+      <div class="am-section-head">
+        <p class="am-kicker">Offline Provisioning</p>
+        <h2 id="exportHeading">Export sample WireGuard-format tunnel file</h2>
+      </div>
+
+      <div class="am-export-grid">
+        <div class="am-code-panel">
+          <div class="am-code-bar">
+            <span id="amConfFilename">aegis-zurich-ch04.conf.txt</span>
+            <span class="am-badge">Sample · Demo Keys</span>
+          </div>
+          <pre id="amConfPreview" class="am-code" tabindex="0"></pre>
+        </div>
+
+        <aside class="am-export-side">
+          <h3>Take this configuration locally</h3>
+          <p>Download a plain-text reference file for your chosen region and cipher. Swap demo keys before real use.</p>
+          <div class="am-export-actions">
+            <button type="button" id="amDownloadBtn" class="am-btn am-btn-brass">Download .txt profile</button>
+            <button type="button" id="amCopyBtn" class="am-btn am-btn-outline">Copy to clipboard</button>
+          </div>
+          <p id="amActionStatus" class="am-status" role="status" aria-live="polite"></p>
+
+          <div class="am-contact-box">
+            <p class="am-contact-label">Security disclosure &amp; enterprise peering</p>
+            <a href="mailto:security@aegismesh.example">security@aegismesh.example</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="am-footer">
+    <div class="am-footer-inner">
+      <p><strong>Aegis Mesh</strong> · Independent static security template · Works offline with zero trackers.</p>
+      <p><a href="#shield">Back to top</a> · <a href="#audits">Audit controls</a> · <a href="#export">Sample config</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

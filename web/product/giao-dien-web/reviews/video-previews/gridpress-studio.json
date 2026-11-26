@@ -1,0 +1,44 @@
+{
+  "id": "t372",
+  "slug": "gridpress-studio",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T10:06:22.406Z",
+  "demo": "/demos/gridpress-studio/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "15d7e8a306c8",
+  "sha256": "15d7e8a306c809f8521d116dffa9850201c3a0b46c3ba7a012fbf311b8f7835d",
+  "demoHtmlSha256": "89f260ec7e68540f775de322c71d2968db1b7e1b00c75f7932749dca1111782e",
+  "demoSha256": "9c549cb80bf99b47bb1d39a57d189821d07ee2051a931aa0767dcad2a1ae6c0a",
+  "bytes": 505965,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.467,
+      "action": "click",
+      "selector": "#gpNextTileBtn"
+    },
+    {
+      "seconds": 4.831,
+      "action": "click",
+      "selector": "#gpNextTileBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1502
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\gridpress-studio-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\gridpress-studio-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\gridpress-studio-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\gridpress-studio-return.jpg"
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "slug": "gridpress-studio",
+  "version": "1.0.0",
+  "date": "2026-11-26T09:58:39.552Z",
+  "os": "win32",
+  "zipBytes": 18184,
+  "sha256": "15a563dd547716deafd562b6de98304c22d4f998623a93ee94b7b95679fb998c",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#main"
+          },
+          {
+            "label": "Gridpress Studio",
+            "href": "#wall",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#wall"
+          },
+          {
+            "label": "Proof Wall",
+            "href": "#wall",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#wall"
+          },
+          {
+            "label": "Cadence",
+            "href": "#schedule",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#schedule"
+          },
+          {
+            "label": "Grid Rules",
+            "href": "#rules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#rules"
+          },
+          {
+            "label": "Deliverables",
+            "href": "#specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#specs"
+          },
+          {
+            "label": "Brief JSON",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#brief"
+          },
+          {
+            "label": "Export campaign brief",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#brief"
+          },
+          {
+            "label": "Email proofs@gridpressstudio.example",
+            "href": "mailto:proofs@gridpressstudio.example?subject=Gridpress%20Campaign%20Inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:proofs@gridpressstudio.example?subject=Gridpress%20Campaign%20Inquiry"
+          },
+          {
+            "label": "proofs@gridpressstudio.example",
+            "href": "mailto:proofs@gridpressstudio.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:proofs@gridpressstudio.example"
+          },
+          {
+            "label": "Back to proof wall",
+            "href": "#wall",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#wall"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              24,
+              59,
+              120
+            ],
+            "ratio": 10.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Gridpress Studio",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 14.59,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-btn gp-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 15.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-kicker",
+            "text": "Editorial Social Systems & Campaign Proo",
+            "colour": "rgb(168, 46, 24)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 6.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Six Cohesive Formats Built on One Typogr",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 14.59,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-lead",
+            "text": "Inspect how a single launch campaign sca",
+            "colour": "rgb(80, 88, 99)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 6.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-btn gp-btn-outline",
+            "text": "Export campaign brief",
+            "colour": "rgb(24, 59, 120)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 10.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-cap",
+            "text": "Press Focus next proof tile or click any",
+            "colour": "rgb(80, 88, 99)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 6.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-kicker",
+            "text": "Active Tile Inspection",
+            "colour": "rgb(168, 46, 24)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 6.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Launch Manifesto Card",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 15.64,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-ratio-btn is-active",
+            "text": "1:1 Square",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              168,
+              46,
+              24
+            ],
+            "ratio": 6.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Campaign Publishing Cadence (Illustrativ",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              234,
+              230,
+              221
+            ],
+            "ratio": 12.99,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-muted",
+            "text": "Dimensions update automatically as you s",
+            "colour": "rgb(80, 88, 99)",
+            "background": [
+              234,
+              230,
+              221
+            ],
+            "ratio": 5.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "proofs@gridpressstudio.example",
+            "colour": "rgb(24, 59, 120)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Focus next proof tile",
+          "colour": "rgb(168, 46, 24)",
+          "width": "3px",
+          "ratio": 6.17
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#main"
+          },
+          {
+            "label": "Gridpress Studio",
+            "href": "#wall",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#wall"
+          },
+          {
+            "label": "Proof Wall",
+            "href": "#wall",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#wall"
+          },
+          {
+            "label": "Cadence",
+            "href": "#schedule",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#schedule"
+          },
+          {
+            "label": "Grid Rules",
+            "href": "#rules",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#rules"
+          },
+          {
+            "label": "Deliverables",
+            "href": "#specs",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#specs"
+          },
+          {
+            "label": "Brief JSON",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#brief"
+          },
+          {
+            "label": "Export campaign brief",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#brief"
+          },
+          {
+            "label": "Email proofs@gridpressstudio.example",
+            "href": "mailto:proofs@gridpressstudio.example?subject=Gridpress%20Campaign%20Inquiry",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:proofs@gridpressstudio.example?subject=Gridpress%20Campaign%20Inquiry"
+          },
+          {
+            "label": "proofs@gridpressstudio.example",
+            "href": "mailto:proofs@gridpressstudio.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:proofs@gridpressstudio.example"
+          },
+          {
+            "label": "Back to proof wall",
+            "href": "#wall",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/gridpress-studio/index.html#wall"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              24,
+              59,
+              120
+            ],
+            "ratio": 10.85,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Gridpress Studio",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 14.59,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-btn gp-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 15.64,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-kicker",
+            "text": "Editorial Social Systems & Campaign Proo",
+            "colour": "rgb(168, 46, 24)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 6.17,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Six Cohesive Formats Built on One Typogr",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 14.59,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-lead",
+            "text": "Inspect how a single launch campaign sca",
+            "colour": "rgb(80, 88, 99)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 6.49,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-btn gp-btn-outline",
+            "text": "Export campaign brief",
+            "colour": "rgb(24, 59, 120)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 10.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-cap",
+            "text": "Press Focus next proof tile or click any",
+            "colour": "rgb(80, 88, 99)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 6.96,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-kicker",
+            "text": "Active Tile Inspection",
+            "colour": "rgb(168, 46, 24)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 6.61,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Launch Manifesto Card",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              252,
+              251,
+              248
+            ],
+            "ratio": 15.64,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-ratio-btn is-active",
+            "text": "1:1 Square",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              168,
+              46,
+              24
+            ],
+            "ratio": 6.84,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Campaign Publishing Cadence (Illustrativ",
+            "colour": "rgb(28, 33, 40)",
+            "background": [
+              234,
+              230,
+              221
+            ],
+            "ratio": 12.99,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "gp-muted",
+            "text": "Dimensions update automatically as you s",
+            "colour": "rgb(80, 88, 99)",
+            "background": [
+              234,
+              230,
+              221
+            ],
+            "ratio": 5.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "A",
+            "text": "proofs@gridpressstudio.example",
+            "colour": "rgb(24, 59, 120)",
+            "background": [
+              245,
+              243,
+              238
+            ],
+            "ratio": 9.78,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Focus next proof tile",
+          "colour": "rgb(168, 46, 24)",
+          "width": "3px",
+          "ratio": 6.17
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "gridpress-studio/assets/css/style.css",
+    "gridpress-studio/assets/js/main.js",
+    "gridpress-studio/CUSTOMISE.md",
+    "gridpress-studio/index.html",
+    "gridpress-studio/LICENCE.txt",
+    "gridpress-studio/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

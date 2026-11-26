@@ -1,0 +1,779 @@
+{
+  "slug": "sunwell-foundry",
+  "version": "1.0.0",
+  "date": "2026-11-26T11:39:34.649Z",
+  "os": "win32",
+  "zipBytes": 17583,
+  "sha256": "92bfd528c675f8be168f59a82f5218321ae27c7d6e6f78bee00dac2017bd293f",
+  "exception": false,
+  "browsers": {
+    "chromium": {
+      "version": "153.0.8010.12",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#main"
+          },
+          {
+            "label": "Sunwell Foundry",
+            "href": "#atrium",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#atrium"
+          },
+          {
+            "label": "Commissions",
+            "href": "#atrium",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#atrium"
+          },
+          {
+            "label": "Disciplines",
+            "href": "#practice",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#practice"
+          },
+          {
+            "label": "Ethos",
+            "href": "#note",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#note"
+          },
+          {
+            "label": "Daylight Lab",
+            "href": "#daylight",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#daylight"
+          },
+          {
+            "label": "Brief Export",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#brief"
+          },
+          {
+            "label": "Export project brief",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#brief"
+          },
+          {
+            "label": "Email studio@sunwellfoundry.example",
+            "href": "mailto:studio@sunwellfoundry.example?subject=Sunwell%20Commission%20Brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:studio@sunwellfoundry.example?subject=Sunwell%20Commission%20Brief"
+          },
+          {
+            "label": "studio@sunwellfoundry.example",
+            "href": "mailto:studio@sunwellfoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:studio@sunwellfoundry.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#atrium",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#atrium"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              14,
+              77,
+              92
+            ],
+            "ratio": 9.4,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Sunwell Foundry",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.34,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-btn sw-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.42,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-kicker",
+            "text": "Spatial Light & Exhibition Architecture ",
+            "colour": "rgb(184, 68, 34)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 4.87,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Sculpting Daylight Chambers, One Measure",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.34,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-lead",
+            "text": "Sunwell Foundry designs travertine light",
+            "colour": "rgb(77, 87, 96)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 6.65,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-btn sw-btn-outline",
+            "text": "Export project brief",
+            "colour": "rgb(14, 77, 92)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 9.08,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "01 · Glass Pavilion",
+            "colour": "rgb(14, 77, 92)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 8.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-cap",
+            "text": "Press Cycle commission or pick a site ab",
+            "colour": "rgb(77, 87, 96)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 7.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“When daylight enters through stone rath",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              236,
+              230,
+              218
+            ],
+            "ratio": 13.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-kicker",
+            "text": "Interactive Daylight Lab",
+            "colour": "rgb(184, 68, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 5.22,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Solar Altitude & Glazing",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.42,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle commission",
+          "colour": "rgb(184, 68, 34)",
+          "width": "3px",
+          "ratio": 4.87
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    },
+    "firefox": {
+      "version": "155.0",
+      "structure": {
+        "lang": "en",
+        "h1": 1,
+        "landmarks": {
+          "header": true,
+          "nav": true,
+          "main": true,
+          "footer": true
+        },
+        "duplicateIds": [],
+        "headingJumps": [],
+        "badSvg": 0,
+        "links": [
+          {
+            "label": "Skip to main content",
+            "href": "#main",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#main"
+          },
+          {
+            "label": "Sunwell Foundry",
+            "href": "#atrium",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#atrium"
+          },
+          {
+            "label": "Commissions",
+            "href": "#atrium",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#atrium"
+          },
+          {
+            "label": "Disciplines",
+            "href": "#practice",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#practice"
+          },
+          {
+            "label": "Ethos",
+            "href": "#note",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#note"
+          },
+          {
+            "label": "Daylight Lab",
+            "href": "#daylight",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#daylight"
+          },
+          {
+            "label": "Brief Export",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#brief"
+          },
+          {
+            "label": "Export project brief",
+            "href": "#brief",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#brief"
+          },
+          {
+            "label": "Email studio@sunwellfoundry.example",
+            "href": "mailto:studio@sunwellfoundry.example?subject=Sunwell%20Commission%20Brief",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:studio@sunwellfoundry.example?subject=Sunwell%20Commission%20Brief"
+          },
+          {
+            "label": "studio@sunwellfoundry.example",
+            "href": "mailto:studio@sunwellfoundry.example",
+            "ok": true,
+            "sameOrigin": false,
+            "url": "mailto:studio@sunwellfoundry.example"
+          },
+          {
+            "label": "Back to top",
+            "href": "#atrium",
+            "ok": true,
+            "sameOrigin": true,
+            "url": "http://127.0.0.1:4328/sunwell-foundry/index.html#atrium"
+          }
+        ]
+      },
+      "viewports": [
+        {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "height": 900,
+          "smallTargets": []
+        },
+        {
+          "width": 820,
+          "scrollWidth": 820,
+          "clientWidth": 820,
+          "height": 1180,
+          "smallTargets": []
+        },
+        {
+          "width": 375,
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "height": 812,
+          "smallTargets": []
+        },
+        {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "height": 740,
+          "smallTargets": []
+        }
+      ],
+      "menu": {
+        "breakpoint": 820,
+        "ariaControls": true,
+        "open": true,
+        "openNoOverflow": true,
+        "escapeClosesAndFocuses": true,
+        "linkCloses": true,
+        "pattern": "responsive-navigation",
+        "resetOnDesktop": true,
+        "closedBackOnMobile": true
+      },
+      "keyboard": {
+        "hiddenMenuSkipped": true,
+        "shiftTabBack": true,
+        "skipVisible": true,
+        "skipLandsInMain": true
+      },
+      "fallbacks": {
+        "zoom200": {
+          "width": 720,
+          "scrollWidth": 720,
+          "clientWidth": 720
+        },
+        "reducedMotion": {
+          "allVisible": true,
+          "runningAnimations": 0,
+          "policy": "owner-default-on-2026-10-05",
+          "defaultOn": true,
+          "manualPause": true
+        },
+        "motionAfter5s": [],
+        "file": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "allVisible": true,
+          "styled": true
+        },
+        "noJsNoFont320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true,
+          "navLinksVisible": true
+        },
+        "offlineFile320": {
+          "width": 320,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "allVisible": true
+        }
+      },
+      "contrast": {
+        "pairs": [
+          {
+            "element": "skip-link",
+            "text": "Skip to main content",
+            "colour": "rgb(255, 255, 255)",
+            "background": [
+              14,
+              77,
+              92
+            ],
+            "ratio": 9.4,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "SPAN",
+            "text": "Sunwell Foundry",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.34,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-btn sw-btn-ghost",
+            "text": "Pause motion",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.42,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-kicker",
+            "text": "Spatial Light & Exhibition Architecture ",
+            "colour": "rgb(184, 68, 34)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 4.87,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H1",
+            "text": "Sculpting Daylight Chambers, One Measure",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 15.34,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-lead",
+            "text": "Sunwell Foundry designs travertine light",
+            "colour": "rgb(77, 87, 96)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 6.65,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-btn sw-btn-outline",
+            "text": "Export project brief",
+            "colour": "rgb(14, 77, 92)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 9.08,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "STRONG",
+            "text": "01 · Glass Pavilion",
+            "colour": "rgb(14, 77, 92)",
+            "background": [
+              246,
+              243,
+              236
+            ],
+            "ratio": 8.48,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-cap",
+            "text": "Press Cycle commission or pick a site ab",
+            "colour": "rgb(77, 87, 96)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 7.12,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "P",
+            "text": "“When daylight enters through stone rath",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              236,
+              230,
+              218
+            ],
+            "ratio": 13.68,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "sw-kicker",
+            "text": "Interactive Daylight Lab",
+            "colour": "rgb(184, 68, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 5.22,
+            "threshold": 4.5,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          },
+          {
+            "element": "H2",
+            "text": "Solar Altitude & Glazing",
+            "colour": "rgb(23, 29, 34)",
+            "background": [
+              252,
+              251,
+              247
+            ],
+            "ratio": 16.42,
+            "threshold": 3,
+            "overImage": false,
+            "method": "css",
+            "pass": true
+          }
+        ],
+        "focus": {
+          "element": "Cycle commission",
+          "colour": "rgb(184, 68, 34)",
+          "width": "3px",
+          "ratio": 4.87
+        },
+        "overImageNeedsManualCheck": []
+      },
+      "hover": [],
+      "axe": [],
+      "console": [],
+      "network": []
+    }
+  },
+  "zipEntries": [
+    "sunwell-foundry/assets/css/style.css",
+    "sunwell-foundry/assets/js/main.js",
+    "sunwell-foundry/CUSTOMISE.md",
+    "sunwell-foundry/index.html",
+    "sunwell-foundry/LICENCE.txt",
+    "sunwell-foundry/README.md"
+  ],
+  "files": [
+    "CUSTOMISE.md",
+    "LICENCE.txt",
+    "README.md",
+    "assets/css/style.css",
+    "assets/js/main.js",
+    "index.html"
+  ],
+  "sourceMatchesExtracted": true,
+  "docs": {
+    "steps": 10,
+    "prompts": 12,
+    "unfilledMarkers": [],
+    "countErrors": []
+  },
+  "failures": []
+}

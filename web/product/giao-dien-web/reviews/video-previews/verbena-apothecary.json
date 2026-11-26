@@ -1,0 +1,44 @@
+{
+  "id": "t376",
+  "slug": "verbena-apothecary",
+  "browser": "153.0.8010.12",
+  "date": "2026-11-26T11:45:14.499Z",
+  "demo": "/demos/verbena-apothecary/index.html",
+  "status": "recorded",
+  "productVersion": "1.0.0",
+  "revision": "bfad3e0afbb9",
+  "sha256": "bfad3e0afbb9d37409f276175100238fdeaa94c73a999e84871783c0973a309c",
+  "demoHtmlSha256": "db632a7841f4d3fad929f27128016c5a0010cfb7462a2ee7dced480f3278d374",
+  "demoSha256": "939afa9dc934f499ef43ad402deaf01753018c2423b61b3271a700c635b7129a",
+  "bytes": 544051,
+  "duration": 14.966667,
+  "width": 960,
+  "height": 600,
+  "fps": 30,
+  "audio": false,
+  "actions": [
+    {
+      "seconds": 2.47,
+      "action": "click",
+      "selector": "#vaNextBtn"
+    },
+    {
+      "seconds": 4.834,
+      "action": "click",
+      "selector": "#vaNextBtn"
+    },
+    {
+      "seconds": 6.7,
+      "action": "scroll",
+      "target": 1358
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "frames": [
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\verbena-apothecary-hero.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\verbena-apothecary-interaction.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\verbena-apothecary-scroll.jpg",
+    "web\\product\\giao-dien-web\\reviews\\video-previews\\screenshots\\verbena-apothecary-return.jpg"
+  ]
+}
